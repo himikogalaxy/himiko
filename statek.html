@@ -58,11 +58,16 @@ details ul{margin:0;padding:0 14px 10px 34px;font-size:14px;color:var(--dim)}
 .karta b{font:700 22px 'Barlow Condensed',sans-serif;display:block}
 .drzewo{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
 .ukryj{display:none!important}
+#poziom{display:none;margin:10px 0 0;padding:8px 12px;background:#2a2116;border:1px solid #6b4a2a;border-radius:8px;font-size:14px;align-items:center;gap:10px}
+#poziom span{flex:1}
+#poziom button{font:600 15px 'Barlow Condensed',sans-serif;color:var(--ink);background:#20242a;border:1px solid var(--line);border-radius:8px;min-height:36px;padding:0 12px}
+@media (orientation:portrait) and (max-width:700px){#poziom.pokaz{display:flex}}
 footer{margin-top:30px;color:var(--dim);font-size:13px;border-top:1px solid var(--line);padding-top:10px}
 </style>
 </head>
 <body>
 <div class="wrap">
+  <div id="poziom" role="note"><span id="poziomTxt">📱↻ Obróć telefon poziomo: model i przyciski zmieszczą się lepiej.</span><button id="poziomX" aria-label="Zamknij">✕</button></div>
   <div id="lista" class="ukryj">
     <header><div><h1 id="listaTytul">Teczki statków</h1><div class="sub" id="listaSub">Himiko</div></div></header>
     <div class="karty" id="karty"></div>
@@ -100,7 +105,9 @@ const KAT=[[/hangar|cargo hold/i,'#9aa3ad'],[/bridge|ops room|\bcic\b|helm/i,'#4
 const kol=n=>KAT.find(k=>k[0].test(n||''))[1];
 const ZAK=[['3d',T('🚀 Model 3D','🚀 3D model')],['wn',T('✂️ Wnętrze','✂️ Interior')],['dane',T('📋 Dane','📋 Data')],['zaloga',T('👥 Załoga','👥 Crew')],
   ['historia',T('📜 Historia','📜 History')],['galeria',T('🖼️ Galeria','🖼️ Gallery')]];
-if(PUB){document.documentElement.lang='en';$('duzeZamknij').textContent='Close'}
+if(PUB){document.documentElement.lang='en';$('duzeZamknij').textContent='Close';$('poziomTxt').textContent='📱↻ Best viewed in landscape: turn your phone sideways to see the whole model and all buttons.';$('poziomX').setAttribute('aria-label','Close')}
+{let z=false;try{z=sessionStorage.getItem('poziomX')==='1'}catch(e){} if(!z)$('poziom').classList.add('pokaz')}
+$('poziomX').onclick=()=>{$('poziom').classList.remove('pokaz');try{sessionStorage.setItem('poziomX','1')}catch(e){}};
 let teraz=null;
 
 function lista(){
