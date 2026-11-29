@@ -115,3 +115,4 @@ SHIP-HALLEY,naklejki_wyglad,decal band between the ring and the hangar on both s
 SHIP-HALLEY,swiatla_pierscienia,12 small red warning lights around the outer rim of the ring,Andrzej 29.11.2026 (czat Modele 3D): światła ostrzegawcze na krawędzi pierścienia (PROPOZYCJA liczby)
 SHIP-HALLEY,okna_podlogi,"4 small floor windows in the Viewing lounge (R1-L1, pomieszczenia.csv: okna na kosmos)",Andrzej 29.11.2026 (czat Modele 3D): kilka małych okien widokowych w podłodze jednej sali; położenie z kolejności pomieszczeń R1-L1 (PROPOZYCJA)
 SHIP-KITTIWAKE,flaga,US,"Andrzej 29.11.2026 (czat Modele 3D): Kittiwake = USS, flaga Stanów Zjednoczonych (reszta floty: flaga ONZ)"
+SHIP-HALLEY,napis_tarcza_dziob,Agni; small green heart below; centre of the front shield,"TYMCZASOWE, NIE zasada: Andrzej 29.11.2026 (czat Modele 3D), do pokazania koleżance; do usunięcia na jego słowo (usunąć ten wiersz)"
