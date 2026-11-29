@@ -10,7 +10,7 @@ SHIP-HALLEY,radiatory_wysiegnik_m,14,Andrzej 27.11.2026 (czat Modele 3D): fawory
 SHIP-HALLEY,kolor_radiatorow,#4a4f56,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,antena_maszt_m,12,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,antena_talerz_r_m,3.2,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
-SHIP-HALLEY,napis,"HALLEY; registration number below the name; toggle, default off; black letters on the hull ahead of the ring",Andrzej 27.11.2026 (czat Modele 3D): nazwa + numer ewidencyjny (nr_ewid z jednostki.csv) na kadłubie; bez własnej nazwy sam numer
+SHIP-HALLEY,napis,"UNS HALLEY; registration number below the name; toggle, default off; black letters on the hull ahead of the ring",Andrzej 27.11.2026 (czat Modele 3D): nazwa + numer ewidencyjny (nr_ewid z jednostki.csv) na kadłubie; bez własnej nazwy sam numer; przedrostek UNS (United Nations Ship) dla statków rządowych i ONZ z Ziemi: Andrzej 27.11.2026
 SHIP-HALLEY,linie_plyt,subtle,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,okna,ring only (quarters); bridge without windows (cameras),Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,swiatla_pozycyjne,"small red, green, white",Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
@@ -26,7 +26,7 @@ SHIP-TERN,swiatla_pozycyjne,"small red, green, white",Andrzej 27.11.2026 (czat M
 SHIP-TERN,kolor_zderzakow,#c7cbd0,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
 SHIP-TERN,kolor_wydechu,#9cc9ff,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
 SHIP-TERN,kolor_radiatorow,#4a4f56,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
-SHIP-TERN,napis,"TERN; registration number below the name; toggle, default off; black letters on the hull",Andrzej 27.11.2026 (czat Modele 3D): nazwa + numer ewidencyjny (nr_ewid z jednostki.csv) na kadłubie; bez własnej nazwy sam numer
+SHIP-TERN,napis,"UNS TERN; registration number below the name; toggle, default off; black letters on the hull",Andrzej 27.11.2026 (czat Modele 3D): nazwa + numer ewidencyjny (nr_ewid z jednostki.csv) na kadłubie; bez własnej nazwy sam numer; przedrostek UNS (United Nations Ship) dla statków rządowych i ONZ z Ziemi: Andrzej 27.11.2026
 SHIP-HALLEY-S1,kolor_kadluba,#aeb3ba,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
 SHIP-HALLEY-S1,material_kadluba,satin metal with panel plating (metallic sheen),"Andrzej 27.11.2026 (czat Modele 3D): ma wyglądać jak metal, nie zwykły szary (zmienia „matte metal”): cała flota jak Halley"
 SHIP-HALLEY-S1,linie_plyt,subtle,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
@@ -50,7 +50,7 @@ SHIP-KITTIWAKE,swiatla_pozycyjne,"small red, green, white",Andrzej 27.11.2026 (c
 SHIP-KITTIWAKE,kolor_zderzakow,#c7cbd0,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
 SHIP-KITTIWAKE,kolor_wydechu,#9cc9ff,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
 SHIP-KITTIWAKE,kolor_radiatorow,#4a4f56,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony: cała flota jak Halley
-SHIP-KITTIWAKE,napis,"KITTIWAKE; registration number below the name; toggle, default off; black letters on the hull",Andrzej 27.11.2026 (czat Modele 3D): nazwa + numer ewidencyjny (nr_ewid z jednostki.csv) na kadłubie; bez własnej nazwy sam numer
+SHIP-KITTIWAKE,napis,USS KITTIWAKE; registration number below the name; markings on by default; black letters on the hull,Andrzej 27.11.2026 (czat Modele 3D): nazwa + numer burtowy na kadłubie; Kittiwake = USS (US Navy): Andrzej 29.11.2026
 SHIP-TERN,maszt_sensorow,thin mast with a lidar dome and a small telescope,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-TERN,okna,small pilot windows at the front of the cabin,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-TERN,zderzak_nos,round plate Ø 4 m ahead of the cabin,"Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony (wymiar: PROPOZYCJA, Stocznia jeszcze nie podała)"
@@ -89,3 +89,29 @@ SHIP-HALLEY-S2,ramie_od_m,5,"Andrzej 27.11.2026 (czat Modele 3D): położenie z 
 SHIP-HALLEY-S2,ramie_do_m,14,"Andrzej 27.11.2026 (czat Modele 3D): położenie z opisu profilu Stoczni (plan_ksztalt.csv, profil: ładownia 4–16 m)"
 SHIP-HALLEY-S2,wrota_od_m,5,"Andrzej 27.11.2026 (czat Modele 3D): położenie z opisu profilu Stoczni (plan_ksztalt.csv, profil: ładownia 4–16 m)"
 SHIP-HALLEY-S2,wrota_do_m,15,"Andrzej 27.11.2026 (czat Modele 3D): położenie z opisu profilu Stoczni (plan_ksztalt.csv, profil: ładownia 4–16 m)"
+SHIP-HALLEY,rcs_wyglad,"2 blocks at each end (top and bottom), 4 small nozzles each","Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (urządzenia T1–T2 w C1, T3–T4 w C14)"
+SHIP-HALLEY,sluza_wyglad,round hatch Ø 3 m with a frame on the back,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (Airlock A w C4) (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,sluza_srednica_m,3,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,sluza_b_wyglad,small hatch next to the hangar doors,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (Airlock B w C10) (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,radar_wyglad,small dome on the rim of the bow shield (top),"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (radar dziobowy, oslony.csv) (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,laser_wyglad,"turret with a short barrel on the rim of the bow shield (bottom, opposite the radar)","Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (laser obrony bliskiej, oslony.csv) (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,lacze_laserowe_wyglad,small gimbal telescope on the back near the bow,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (Laser link w C1) (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,cewka_wyglad,dark band on the outside of the ring,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (cewka M1, oslony.csv) (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,rcs_wyglad,"blocks as on Halley, smaller (only at the stern: Thrusters in C11)","Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: jak Halley, w mniejszej skali"
+SHIP-KITTIWAKE,radar_wyglad,small dome on the rim of the bow shield (top),"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: jak Halley (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,laser_wyglad,turret with a short barrel on the rim of the bow shield (bottom),"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: jak Halley (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,lacze_laserowe_wyglad,small gimbal telescope on the back near the bow,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: jak Halley (Laser link w C1) (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,cewka_wyglad,dark hoops around the habitable section,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (cewka M1 wokół części mieszkalnej 32 m, oslony.csv) (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,cewka_od_m,11,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,cewka_do_m,31,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY-S1,zderzak_x_m,-0.15,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY-S1,zderzak_r_m,1.0,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: Ø 2 m (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY-S2,zderzak_x_m,-0.15,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY-S2,zderzak_r_m,1.0,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: Ø 2 m (wymiar i położenie: PROPOZYCJA)"
+SHIP-HALLEY,flaga,UN,Andrzej 29.11.2026 (czat Modele 3D): flaga ONZ (statki ONZ i rządowe; Kittiwake = USA)
+SHIP-HALLEY,loga,research_bureau;compact_of_charters;charter_bank;third_signature_assurance,"Andrzej 29.11.2026 (czat Modele 3D): loga zatwierdzone przez Andrzeja (grafika/*.svg, rysunek Claude)"
+SHIP-HALLEY,flagi_zalogi,yes,"Andrzej 29.11.2026 (czat Modele 3D): rząd małych flag krajów załogi (z numerów ludzi), jak na ISS"
+SHIP-HALLEY,naklejki_wyglad,decal band between the ring and the hangar on both sides; markings on by default,Andrzej 29.11.2026 (czat Modele 3D): układ PROPOZYCJA
+SHIP-HALLEY,swiatla_pierscienia,12 small red warning lights around the outer rim of the ring,Andrzej 29.11.2026 (czat Modele 3D): światła ostrzegawcze na krawędzi pierścienia (PROPOZYCJA liczby)
+SHIP-HALLEY,okna_podlogi,"4 small floor windows in the Viewing lounge (R1-L1, pomieszczenia.csv: okna na kosmos)",Andrzej 29.11.2026 (czat Modele 3D): kilka małych okien widokowych w podłodze jednej sali; położenie z kolejności pomieszczeń R1-L1 (PROPOZYCJA)
+SHIP-KITTIWAKE,flaga,US,"Andrzej 29.11.2026 (czat Modele 3D): Kittiwake = USS, flaga Stanów Zjednoczonych (reszta floty: flaga ONZ)"
