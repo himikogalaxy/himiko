@@ -394,73 +394,73 @@ IE-0003,"Personal sidearm, stunner",1,1220,on person,tak,before mission
 IE-0003,"Tea tin, real leaves",1,60,cabin chest,tak,before mission
 IE-0003,Rosary,1,50,on person,tak,before mission
 IE-0003,"Antique paper book, first edition",1,5460,cabin chest,tak,before mission
-GB-0008,Sketchbook and pencils,1,60,cabin chest,tak,before mission
-GB-0008,Slide rule,1,260,cabin chest,tak,before mission
-GB-0008,Prayer mat,1,130,cabin chest,tak,before mission
-GB-0008,"Chess set, travel",1,120,cabin chest,tak,before mission
-GB-0008,"Tea tin, real leaves",1,70,cabin chest,tak,before mission
-GB-0009,Paper notebook,1,10,cabin chest,tak,before mission
-GB-0009,Rare stamp album,1,4230,cabin chest,tak,before mission
-GB-0009,Paper field notebooks,1,20,cabin chest,tak,before mission
-GB-0009,"Tea tin, real leaves",1,70,cabin chest,tak,before mission
-GB-0009,Small speaker and music files,1,100,cabin chest,tak,before mission
-BD-0002,Paper notebook,1,10,cabin chest,tak,before mission
-BD-0002,Pocket telescope,1,710,cabin chest,tak,before mission
-BD-0002,Good boots,1,200,cabin chest,tak,before mission
-BD-0002,Slide rule,1,150,cabin chest,tak,before mission
-BD-0002,Personal tool roll,1,370,cabin chest,tak,before mission
-RU-0004,Paper novel,1,70,cabin chest,tak,before mission
-RU-0004,Paper field notebooks,1,10,cabin chest,tak,before mission
-RU-0004,Pocket telescope,1,260,cabin chest,tak,before mission
-RU-0004,Letter from home,1,0,cabin chest,tak,before mission
-RU-0004,Pearl earrings,1,1780,cabin chest,tak,before mission
-RU-0005,"Tea tin, real leaves",1,60,cabin chest,tak,before mission
-RU-0005,Slide rule,1,80,cabin chest,tak,before mission
-RU-0005,Family photo,1,20,cabin chest,tak,before mission
-RU-0005,Pocket telescope,1,510,cabin chest,tak,before mission
-DK-0003,Handwritten recipe book,1,20,cabin chest,tak,before mission
-DK-0003,Harmonica,1,100,cabin chest,tak,before mission
-DK-0003,Family photo,1,20,cabin chest,tak,before mission
-DK-0003,Old wristwatch of a parent,1,270,cabin chest,tak,before mission
-DK-0003,Small oil painting,1,7440,cabin chest,tak,before mission
-HU-0002,Harmonica,1,130,cabin chest,tak,before mission
-HU-0002,Gold necklace,1,3370,cabin chest,tak,before mission
-HU-0002,"Tea tin, real leaves",1,40,cabin chest,tak,before mission
-HU-0002,Family photo,1,10,cabin chest,tak,before mission
-HU-0002,"Chess set, travel",1,50,cabin chest,tak,before mission
-NG-0009,Slide rule,1,80,cabin chest,tak,before mission
-NG-0009,"Tea tin, real leaves",1,60,cabin chest,tak,before mission
-NG-0009,Pebble from a home beach,1,0,cabin chest,tak,before mission
-NG-0009,Parents’ wedding photo,1,0,cabin chest,tak,before mission
-NG-0009,Child’s drawing,1,0,cabin chest,tak,before mission
-PL-0009,Small oil painting,1,7440,cabin chest,tak,before mission
-PL-0009,Personal tool roll,1,360,cabin chest,tak,before mission
-PL-0009,Small speaker and music files,1,100,cabin chest,tak,before mission
-PL-0009,Knitted scarf,1,40,cabin chest,tak,before mission
-PL-0009,Pressed flower from Earth,1,0,cabin chest,tak,before mission
-JP-0004,Paper notebook,1,10,cabin chest,tak,before mission
-JP-0004,Pebble from a home beach,1,0,cabin chest,tak,before mission
-JP-0004,"Tea tin, real leaves",1,30,cabin chest,tak,before mission
-JP-0004,Harmonica,1,100,cabin chest,tak,before mission
-IE-0004,Good boots,1,290,cabin chest,tak,before mission
-IE-0004,Knitted scarf,1,30,cabin chest,tak,before mission
-IE-0004,"Chess set, travel",1,30,cabin chest,tak,before mission
-IE-0004,Slide rule,1,110,cabin chest,tak,before mission
-IE-0004,Paper field notebooks,1,20,cabin chest,tak,before mission
-KR-0003,Child’s drawing,1,0,cabin chest,tak,before mission
-KR-0003,"Chess set, travel",1,100,cabin chest,tak,before mission
-KR-0003,Harmonica,1,60,cabin chest,tak,before mission
-KR-0003,Letter from home,1,0,cabin chest,tak,before mission
-KR-0003,Knitted scarf,1,30,cabin chest,tak,before mission
-BD-0003,Good boots,1,350,cabin chest,tak,before mission
-BD-0003,Rosary,1,60,on person,tak,before mission
-BD-0003,Pebble from a home beach,1,0,cabin chest,tak,before mission
-BD-0003,"Personal sidearm, stunner",1,1060,on person,tak,before mission
-TW-0002,Good boots,1,290,cabin chest,tak,before mission
-TW-0002,Paper notebook,1,20,cabin chest,tak,before mission
-TW-0002,Handwritten recipe book,1,10,cabin chest,tak,before mission
-TW-0002,"Tea tin, real leaves",1,30,cabin chest,tak,before mission
-TW-0002,Letter from home,1,0,cabin chest,tak,before mission
+US-29674,Sketchbook and pencils,1,60,cabin chest,tak,before mission
+US-29674,Slide rule,1,260,cabin chest,tak,before mission
+US-29674,Prayer mat,1,130,cabin chest,tak,before mission
+US-29674,"Chess set, travel",1,120,cabin chest,tak,before mission
+US-29674,"Tea tin, real leaves",1,70,cabin chest,tak,before mission
+US-72505,Paper notebook,1,10,cabin chest,tak,before mission
+US-72505,Rare stamp album,1,4230,cabin chest,tak,before mission
+US-72505,Paper field notebooks,1,20,cabin chest,tak,before mission
+US-72505,"Tea tin, real leaves",1,70,cabin chest,tak,before mission
+US-72505,Small speaker and music files,1,100,cabin chest,tak,before mission
+US-32972,Paper notebook,1,10,cabin chest,tak,before mission
+US-32972,Pocket telescope,1,710,cabin chest,tak,before mission
+US-32972,Good boots,1,200,cabin chest,tak,before mission
+US-32972,Slide rule,1,150,cabin chest,tak,before mission
+US-32972,Personal tool roll,1,370,cabin chest,tak,before mission
+US-83486,Paper novel,1,70,cabin chest,tak,before mission
+US-83486,Paper field notebooks,1,10,cabin chest,tak,before mission
+US-83486,Pocket telescope,1,260,cabin chest,tak,before mission
+US-83486,Letter from home,1,0,cabin chest,tak,before mission
+US-83486,Pearl earrings,1,1780,cabin chest,tak,before mission
+US-12889,"Tea tin, real leaves",1,60,cabin chest,tak,before mission
+US-12889,Slide rule,1,80,cabin chest,tak,before mission
+US-12889,Family photo,1,20,cabin chest,tak,before mission
+US-12889,Pocket telescope,1,510,cabin chest,tak,before mission
+US-94216,Handwritten recipe book,1,20,cabin chest,tak,before mission
+US-94216,Harmonica,1,100,cabin chest,tak,before mission
+US-94216,Family photo,1,20,cabin chest,tak,before mission
+US-94216,Old wristwatch of a parent,1,270,cabin chest,tak,before mission
+US-94216,Small oil painting,1,7440,cabin chest,tak,before mission
+US-49572,Harmonica,1,130,cabin chest,tak,before mission
+US-49572,Gold necklace,1,3370,cabin chest,tak,before mission
+US-49572,"Tea tin, real leaves",1,40,cabin chest,tak,before mission
+US-49572,Family photo,1,10,cabin chest,tak,before mission
+US-49572,"Chess set, travel",1,50,cabin chest,tak,before mission
+US-49392,Slide rule,1,80,cabin chest,tak,before mission
+US-49392,"Tea tin, real leaves",1,60,cabin chest,tak,before mission
+US-49392,Pebble from a home beach,1,0,cabin chest,tak,before mission
+US-49392,Parents’ wedding photo,1,0,cabin chest,tak,before mission
+US-49392,Child’s drawing,1,0,cabin chest,tak,before mission
+US-27031,Small oil painting,1,7440,cabin chest,tak,before mission
+US-27031,Personal tool roll,1,360,cabin chest,tak,before mission
+US-27031,Small speaker and music files,1,100,cabin chest,tak,before mission
+US-27031,Knitted scarf,1,40,cabin chest,tak,before mission
+US-27031,Pressed flower from Earth,1,0,cabin chest,tak,before mission
+US-25662,Paper notebook,1,10,cabin chest,tak,before mission
+US-25662,Pebble from a home beach,1,0,cabin chest,tak,before mission
+US-25662,"Tea tin, real leaves",1,30,cabin chest,tak,before mission
+US-25662,Harmonica,1,100,cabin chest,tak,before mission
+US-69129,Good boots,1,290,cabin chest,tak,before mission
+US-69129,Knitted scarf,1,30,cabin chest,tak,before mission
+US-69129,"Chess set, travel",1,30,cabin chest,tak,before mission
+US-69129,Slide rule,1,110,cabin chest,tak,before mission
+US-69129,Paper field notebooks,1,20,cabin chest,tak,before mission
+US-38065,Child’s drawing,1,0,cabin chest,tak,before mission
+US-38065,"Chess set, travel",1,100,cabin chest,tak,before mission
+US-38065,Harmonica,1,60,cabin chest,tak,before mission
+US-38065,Letter from home,1,0,cabin chest,tak,before mission
+US-38065,Knitted scarf,1,30,cabin chest,tak,before mission
+US-98699,Good boots,1,350,cabin chest,tak,before mission
+US-98699,Rosary,1,60,on person,tak,before mission
+US-98699,Pebble from a home beach,1,0,cabin chest,tak,before mission
+US-98699,"Personal sidearm, stunner",1,1060,on person,tak,before mission
+US-70338,Good boots,1,290,cabin chest,tak,before mission
+US-70338,Paper notebook,1,20,cabin chest,tak,before mission
+US-70338,Handwritten recipe book,1,10,cabin chest,tak,before mission
+US-70338,"Tea tin, real leaves",1,30,cabin chest,tak,before mission
+US-70338,Letter from home,1,0,cabin chest,tak,before mission
 DE-0006,Paper novel,1,70,cabin chest,tak,before mission
 DE-0006,"Chess set, travel",1,80,cabin chest,tak,before mission
 DE-0006,Small speaker and music files,1,200,cabin chest,tak,before mission

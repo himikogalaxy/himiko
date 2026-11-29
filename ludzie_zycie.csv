@@ -79,20 +79,20 @@ MX-0002,Married,0,One alive,"Spanish, English, Portuguese",Christianity,Good,6,D
 RU-0003,Married,0,Both alive,"Russian, English",None,Good,6,Defense Bureau,the Seam,Cabin on Halley; house on Earth (RU),,6,normal,,Russian,Eastern European,,0,,0,0
 NG-0008,Single,1,Both dead,"English, Yoruba",Islam,Good,8,Defense Bureau,the Seam,Cabin on Halley; rented house on Earth (NG),ISL,8,frugal,,Nigerian,West African,,0,,0,0
 IE-0003,Partner,3,Both dead,"English, Irish, Russian",Christianity,Good,8,Defense Bureau,home country,Cabin on Halley; rented house on Earth (IE),CHR,8,lavish,,Irish,Western European,,0,,0,0
-GB-0008,Divorced,1,One alive,"English, Arabic",Buddhism,Migraines,6,Ship and crew,home country,Cabin on Kittiwake; flat on Earth (GB),BUD,6,lavish,,British,Western European,,0,,0,0
-GB-0009,Partner,2,Both alive,English,Islam,Migraines,8,Ship and crew,home country,Cabin on Kittiwake; house on Earth (GB),ISL,8,frugal,,British,Western European,,0,,0,0
-BD-0002,Married,1,One alive,"Bengali, English",Islam,Good,7,Ship and crew,family,Cabin on Kittiwake; house on Earth (BD),ISL,7,frugal,,Bangladeshi,South Asian,,0,,0,0
-RU-0004,Married,2,One alive,"Russian, English",None,Good,8,Ship and crew,family,Cabin on Kittiwake; rented house on Earth (RU),,8,lavish,,Russian,Eastern European,,0,,0,0
-RU-0005,Partner,1,Both alive,"Russian, English",Faith of Proof,Good,7,Ship and crew,own career,Cabin on Kittiwake; rented flat on Earth (RU),PRF,7,frugal,street chips,Russian,Eastern European,,0,,0,0
-DK-0003,Divorced,1,One alive,"Danish, English",Judaism,Migraines,6,Ship and crew,the Seam,Cabin on Kittiwake; rented house on Earth (DK),JUD,6,lavish,,Danish,Nordic,,0,,0,0
-HU-0002,Married,3,Both dead,"Hungarian, English","Private, not stated",Recovering from surgery,8,Ship and crew,own career,Cabin on Kittiwake; flat on Earth (HU),,8,frugal,,Hungarian,Central European,,0,,0,0
-NG-0009,Single,1,One alive,"English, Zulu",Houses of Silence (the Encompassing),"Hearing loss, left ear",6,Ship and crew,own career,Cabin on Kittiwake; rented flat on Earth (NG),SIL,6,normal,,Nigerian,West African,,0,,0,0
-PL-0009,Single,0,One alive,"Polish, English",None,Migraines,6,Defense Bureau,family,Cabin on Kittiwake; house on Earth (PL),,6,normal,,Polish,Central European,,0,,0,0
-JP-0004,Married,0,Both alive,"Japanese, English",Humanocentrism,Good,8,Defense Bureau,ship and crew,Cabin on Kittiwake; rented flat on Earth (JP),HUM,8,normal,street chips,Japanese,East Asian,,0,,0,0
-IE-0004,Married,0,Both alive,English,None,Good,7,Defense Bureau,home country,Cabin on Kittiwake; house on Earth (IE),,7,lavish,,Irish,Western European,,0,,0,0
-KR-0003,Married,1,Both alive,"Korean, English",None,Good,9,Defense Bureau,family,Cabin on Kittiwake; house on Earth (KR),,9,normal,,Korean,East Asian,,0,,0,0
-BD-0003,Single,0,Both alive,"Bengali, English",Christianity,Good,7,Defense Bureau,own career,Cabin on Kittiwake; rented house on Earth (BD),CHR,7,lavish,street chips,Bangladeshi,South Asian,,0,,0,0
-TW-0002,Married,0,One alive,"Mandarin, English",Faith of Proof,"Smoker, trying to quit",8,Defense Bureau,family,Cabin on Kittiwake; house on Earth (TW),PRF,8,lavish,,Taiwanese,East Asian,,0,,0,0
+US-29674,Divorced,1,One alive,English,Buddhism,Migraines,6,Ship and crew,home country,Cabin on Kittiwake; flat on Earth (US),BUD,6,lavish,,American,North American,,0,,0,0
+US-72505,Partner,2,Both alive,English,Islam,Migraines,8,Ship and crew,home country,Cabin on Kittiwake; house on Earth (US),ISL,8,frugal,,American,North American,,0,,0,0
+US-32972,Married,1,One alive,"English, Bengali",Islam,Good,7,Ship and crew,family,Cabin on Kittiwake; house on Earth (US),ISL,7,frugal,,American,North American,,0,,0,0
+US-83486,Married,2,One alive,English,None,Good,8,Ship and crew,family,Cabin on Kittiwake; rented house on Earth (US),,8,lavish,,American,North American,,0,,0,0
+US-12889,Partner,1,Both alive,English,Faith of Proof,Good,7,Ship and crew,own career,Cabin on Kittiwake; rented flat on Earth (US),PRF,7,frugal,street chips,American,North American,,0,,0,0
+US-94216,Divorced,1,One alive,"English, Japanese",Judaism,Migraines,6,Ship and crew,the Seam,Cabin on Kittiwake; rented house on Earth (US),JUD,6,lavish,,American,North American,,0,,0,0
+US-49572,Married,3,Both dead,English,"Private, not stated",Recovering from surgery,8,Ship and crew,own career,Cabin on Kittiwake; flat on Earth (US),,8,frugal,,American,North American,,0,,0,0
+US-49392,Single,1,One alive,"English, Danish",Houses of Silence (the Encompassing),"Hearing loss, left ear",6,Ship and crew,own career,Cabin on Kittiwake; rented flat on Earth (US),SIL,6,normal,,American,North American,,0,,0,0
+US-27031,Single,0,One alive,"English, Korean",None,Migraines,6,Defense Bureau,family,Cabin on Kittiwake; house on Earth (US),,6,normal,,American,North American,,0,,0,0
+US-25662,Married,0,Both alive,English,Humanocentrism,Good,8,Defense Bureau,ship and crew,Cabin on Kittiwake; rented flat on Earth (US),HUM,8,normal,street chips,American,North American,,0,,0,0
+US-69129,Married,0,Both alive,English,None,Good,7,Defense Bureau,home country,Cabin on Kittiwake; house on Earth (US),,7,lavish,,American,North American,,0,,0,0
+US-38065,Married,1,Both alive,"English, Portuguese",None,Good,9,Defense Bureau,family,Cabin on Kittiwake; house on Earth (US),,9,normal,,American,North American,,0,,0,0
+US-98699,Single,0,Both alive,English,Christianity,Good,7,Defense Bureau,own career,Cabin on Kittiwake; rented house on Earth (US),CHR,7,lavish,street chips,American,North American,,0,,0,0
+US-70338,Married,0,One alive,English,Faith of Proof,"Smoker, trying to quit",8,Defense Bureau,family,Cabin on Kittiwake; house on Earth (US),PRF,8,lavish,,American,North American,,0,,0,0
 DE-0006,Married,2,One alive,"German, English, Dutch","Private, not stated",Good,8,Ship and crew,ship and crew,Cabin on Halley; flat on Earth (DE),,8,frugal,,German,Central European,,0,,0,0
 KR-0004,Single,2,One alive,"Korean, English",Faith of Proof,Good,8,Ship and crew,own career,Cabin on Halley; rented flat on Earth (KR),PRF,8,normal,,Korean,East Asian,,0,,0,0
 GR-0002,Partner,0,Both alive,"Greek, English, Norwegian",Houses of Silence (the Encompassing),Recovering from surgery,8,Ship and crew,home country,Cabin on Halley; rented flat on Earth (GR),SIL,8,normal,,Greek,Southern European,,0,,0,0

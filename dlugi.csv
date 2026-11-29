@@ -63,12 +63,12 @@ MX-0002,consumer loan,4200,9.0,192
 RU-0003,mortgage,191900,4.0,1943
 GB-0003,student loan,36000,3.0,0
 NL-0001,student loan,42000,3.0,0
-GB-0008,mortgage,62800,4.0,636
-GB-0009,mortgage,80400,4.0,814
-DK-0003,modification debt,38100,6.0,1689
-IE-0004,mortgage,97400,4.0,590
-KR-0003,mortgage,149300,4.0,905
-TW-0002,mortgage,109400,4.0,1108
+US-29674,mortgage,62800,4.0,636
+US-72505,mortgage,80400,4.0,814
+US-94216,modification debt,38100,6.0,1689
+US-69129,mortgage,97400,4.0,590
+US-38065,mortgage,149300,4.0,905
+US-70338,mortgage,109400,4.0,1108
 DE-0006,mortgage,60300,4.0,365
 KR-0004,modification debt,34900,6.0,1062
 KR-0004,consumer loan,4200,9.0,134

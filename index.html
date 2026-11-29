@@ -54,11 +54,23 @@ th{position:sticky;top:0;background:var(--panel);font-size:.72rem;letter-spacing
 <p class="note">Od układu w dół: planety, okręty, ludzie, zwierzęta (kolumna „nadrzedna” w jednostki.csv). Kliknij nazwę, żeby otworzyć teczkę.</p>
 <div id="drz" class="drzewo"><p class="note">Ładowanie…</p></div>
 </section>
+<section class="teczka" aria-label="Kronika fabularna">
+<h2>📖 Kronika fabularna</h2>
+<p class="note">Wydarzenia ważne dla fabuły, wybrane przez silnik z dziennika (waga 🔴 3 przełomowe, 🟠 2 ważne, 🟡 1 tło). Materiał na kolejne księgi.</p>
+<form id="kf" onsubmit="return false"><select id="ks" aria-label="Statek"><option value="">wszystkie jednostki</option></select><input id="ko" type="search" placeholder="Osoba (numer albo nazwisko)…" aria-label="Osoba" autocomplete="off"><select id="kw" aria-label="Waga"></select><input id="ka" placeholder="od ATR (np. 0·300)" aria-label="Od ATR" style="flex:0 1 150px"><input id="kb" placeholder="do ATR (np. 1·100)" aria-label="Do ATR" style="flex:0 1 150px"></form>
+<div id="kt"><p class="note">Ładowanie…</p></div>
+</section>
+<section class="teczka" aria-label="Wątki">
+<h2>🧵 Wątki</h2>
+<p class="note">Zaczepy fabularne i to, co z nich wyrosło. Silnik zakłada wątek przy każdym zaczepie; zamyka Andrzej albo Mistrz Gry (python3 silnik.py --watek WAT-… --zamknij).</p>
+<form id="wf" onsubmit="return false"><select id="wsel" aria-label="Status"><option value="">wszystkie</option></select></form>
+<div id="wtab"><p class="note">Ładowanie…</p></div>
+</section>
 <h1>Ciepły Silnik Himiko</h1>
 <p class="sub">Ciepłe archiwum świata: rejestry w plikach, które prowadzi Claude. Gdy coś się rozjedzie z papierem, wygrywa papier.</p>
 <div class="bar">
 <select id="file" aria-label="Rejestr">
-<option value="ludzie.csv">Ludzie</option><option value="statki.csv">Statki</option><option value="frakcje.csv">Frakcje i państwa</option><option value="miejsca.csv">Miejsca</option><option value="technologie.csv">Technologie</option><option value="zasoby.csv">Zasoby i asteroidy</option><option value="zegar.csv">Zegar</option><option value="newsy.csv">Newsy</option><option value="numery.csv">Ostatnie numery</option><option value="ludzie_umiejetnosci.csv">Umiejętności ludzi</option><option value="ludzie_wyksztalcenie.csv">Wykształcenie ludzi</option><option value="umiejetnosci.csv">Katalog umiejętności</option><option value="konta.csv">Bank: konta</option><option value="ludzie_zycie.csv">Życie: rodzina, zdrowie, lojalność</option><option value="relacje.csv">Relacje między ludźmi</option><option value="religie.csv">Katalog religii</option><option value="dlugi.csv">Bank: długi</option><option value="zasady_ekonomii.csv">Zasady ekonomii</option><option value="krewni_ziemia.csv">Krewni na Ziemi</option><option value="ludzie_cialo.csv">Ciało: narodziny, implanty, modyfikacje</option><option value="ludzie_ulepszenia.csv">Ulepszenia ludzi</option><option value="ulepszenia.csv">Katalog ulepszeń</option><option value="stanowiska_bojowe.csv">Stanowiska bojowe</option><option value="lancuch_dowodzenia.csv">Łańcuch dowodzenia</option><option value="zapasy.csv">Zapasy statków</option><option value="zasady_zycia.csv">Zasady życia i walki</option><option value="ludzie_zaslugi.csv">Zasługi: misje, odznaczenia</option><option value="odznaczenia.csv">Katalog odznaczeń</option><option value="przedzialy.csv">Przedziały statków</option><option value="jednostki.csv">Rejestr jednostek</option><option value="zwierzeta.csv">Zwierzęta</option><option value="szablony.csv">Szablony okrętów</option><option value="szablony_obsada.csv">Szablony: obsada</option><option value="szablony_przedzialy.csv">Szablony: przedziały</option><option value="szablony_zapasy.csv">Szablony: zapasy</option>
+<option value="ludzie.csv">Ludzie</option><option value="statki.csv">Statki</option><option value="frakcje.csv">Frakcje i państwa</option><option value="miejsca.csv">Miejsca</option><option value="technologie.csv">Technologie</option><option value="zasoby.csv">Zasoby i asteroidy</option><option value="kronika.csv">Kronika fabularna</option><option value="numery_uniewaznione.csv">Numery unieważnione</option><option value="watki.csv">Wątki</option><option value="zegar.csv">Zegar</option><option value="newsy.csv">Newsy</option><option value="numery.csv">Ostatnie numery</option><option value="ludzie_umiejetnosci.csv">Umiejętności ludzi</option><option value="ludzie_wyksztalcenie.csv">Wykształcenie ludzi</option><option value="umiejetnosci.csv">Katalog umiejętności</option><option value="konta.csv">Bank: konta</option><option value="ludzie_zycie.csv">Życie: rodzina, zdrowie, lojalność</option><option value="relacje.csv">Relacje między ludźmi</option><option value="religie.csv">Katalog religii</option><option value="dlugi.csv">Bank: długi</option><option value="zasady_ekonomii.csv">Zasady ekonomii</option><option value="krewni_ziemia.csv">Krewni na Ziemi</option><option value="ludzie_cialo.csv">Ciało: narodziny, implanty, modyfikacje</option><option value="ludzie_ulepszenia.csv">Ulepszenia ludzi</option><option value="ulepszenia.csv">Katalog ulepszeń</option><option value="stanowiska_bojowe.csv">Stanowiska bojowe</option><option value="lancuch_dowodzenia.csv">Łańcuch dowodzenia</option><option value="zapasy.csv">Zapasy statków</option><option value="zasady_zycia.csv">Zasady życia i walki</option><option value="ludzie_zaslugi.csv">Zasługi: misje, odznaczenia</option><option value="odznaczenia.csv">Katalog odznaczeń</option><option value="przedzialy.csv">Przedziały statków</option><option value="jednostki.csv">Rejestr jednostek</option><option value="zwierzeta.csv">Zwierzęta</option><option value="szablony.csv">Szablony okrętów</option><option value="szablony_obsada.csv">Szablony: obsada</option><option value="szablony_przedzialy.csv">Szablony: przedziały</option><option value="szablony_zapasy.csv">Szablony: zapasy</option>
 </select>
 <input id="q" type="search" placeholder="Szukaj: nazwisko, numer, miejsce, status…" aria-label="Szukaj">
 <button type="button" id="lang" title="Język terminów: PL = English [polski], EN = English" aria-label="Przełącz język EN/PL">EN / PL</button>
@@ -103,11 +115,13 @@ const ik=id=>IKONA[String(id).split('-')[0]]||'📁';
 const lnk=(id,t)=>`<a href="#${encodeURIComponent(id)}">${esc(t||id)}</a>`;
 function tabH(rows,cols){if(!rows.length)return '<p class="note">brak</p>';return '<table class="mini"><thead><tr>'+cols.map(c=>'<th>'+esc(c[0])+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(c=>'<td>'+c[1](r)+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
 const ZYWI=new Set(['żyje','ranny','chory']);
+// numer burtowy (Andrzej 29.11.2026): „UNS Halley (UNS-SV-417)”, łódź „Shuttle 1 (UNS-SV-417/1)”; SHIP-0001 tylko w widoku technicznym
+const bnaz=j=>{const nb=(j&&j.numer_burtowy||'').trim();if(!nb)return j?j.nazwa:'';return nb.includes('/')?`${j.nazwa} (${nb})`:`${nb.split('-')[0]} ${j.nazwa} (${nb})`};
 async function teczkaJ(j){
  const [J,S,L,Z,PZ,ZP,LD,MZ,KW,SZP,PK,SZC]=await Promise.all(['jednostki.csv','statki.csv','ludzie.csv','zwierzeta.csv','przedzialy.csv','zapasy.csv','lancuch_dowodzenia.csv','mieszkania.csv','kwaterunek.csv','szalupy_przydzial.csv','plan_ksztalt.csv','szalupy_cwiczenia.csv'].map(csv));
  const id=j.numer;const sc=[];let x=j;while(x&&x.nadrzedna&&sc.length<20){x=J.find(y=>y.numer===x.nadrzedna);if(x)sc.unshift(x)}
- let h=`<h2>${ik(id)} ${esc(j.nazwa)} <span class="note">${esc(id)}${j.nr_ewid&&j.nr_ewid!==id?' · '+esc(j.nr_ewid):''}</span></h2>`;
- if(sc.length)h+=`<p class="note">📍 ${sc.map(y=>lnk(y.numer,y.nazwa)).join(' › ')} › <b>${esc(j.nazwa)}</b></p>`;
+ let h=`<h2>${ik(id)} ${esc(bnaz(j))} <span class="note">${esc(id)}${j.nr_ewid&&j.nr_ewid!==id?' · '+esc(j.nr_ewid):''}</span></h2>`;
+ if(sc.length)h+=`<p class="note">📍 ${sc.map(y=>lnk(y.numer,bnaz(y))).join(' › ')} › <b>${esc(bnaz(j))}</b></p>`;
  h+=sec('Dane jednostki',kv(j,new Set(['data_zmiany'])));
  const wl=J.find(y=>y.numer===j.wlasciciel);h+=sec('Właściciel',wl?ik(wl.numer)+' '+lnk(wl.numer,wl.nazwa):'<p>'+esc(j.wlasciciel||'brak')+'</p>');
  const s=S.find(y=>y.id===id);if(s)h+=sec('Lot i stan (statki.csv)',kv(s,new Set(['id','nazwa','data_zmiany'])));
@@ -136,14 +150,37 @@ async function teczkaJ(j){
  const zp=ZP.filter(r=>r.statek===id);if(zp.length||s)h+=sec('📦 Zapasy',tab(zp,['zasob','ilosc','jednostka','uwaga']));
  const zw=Z.filter(a=>a.statek===id);if(zw.length)h+=sec('🐾 Zwierzęta',zw.map(a=>`<p>${lnk(a.numer)} ${esc(a.imie||a.gatunek_pl)} <span class="note">${esc(a.gatunek_pl)}${a.liczba?' × '+esc(a.liczba):''}</span></p>`).join(''));
  if(s||j.numer.startsWith('STN-')){const md=dz.filter(y=>y.numer.startsWith('MOD-'));h+=sec('⚙️ Moduły',md.length?md.map(y=>`<p>${lnk(y.numer,y.nazwa)}</p>`).join(''):'<p class="note">brak</p>')}
+ {const [K,WL]=await Promise.all([csv('kronika.csv'),csv('watki.csv')]);const WT=Object.fromEntries(WL.map(w=>[w.id,w]));const k=K.filter(x=>(x.statek===id||(x.kto||'').split('; ').includes(id))&&+x.waga>=2).sort((p,q)=>atrK(q.data_atr)-atrK(p.data_atr));
+  if(k.length)h+=sec(`📖 Kronika fabularna (waga 2–3: ${k.length})`,kronTab(k.slice(0,50),WT));const w=WL.filter(w=>w.statek===id&&w.status!=='closed');if(w.length)h+=sec(`🧵 Wątki otwarte (${w.length})`,watTab(w))}
  $('tw').innerHTML=h}
+/* ---------- Kronika fabularna + wątki (29.11.2026) ---------- */
+const WAGA={'3':'🔴','2':'🟠','1':'🟡'};
+const atrK=t=>{const m=String(t||'').match(/(\d+)\s*[·.\-]\s*(\d+)/);return m?(+m[1])*1000+(+m[2]):null};
+function kronTab(rows,WT){if(!rows.length)return '<p class="note">brak</p>';
+ return '<table class="mini"><thead><tr><th>data</th><th></th><th>typ</th><th>jednostka</th><th>kto</th><th>co</th><th>wątek</th></tr></thead><tbody>'+rows.map(x=>{const t=x.tajne==='tak';
+  return `<tr${t?' class="tajne"':''}><td>${esc(x.data_atr)}</td><td>${WAGA[x.waga]||''}</td><td>${esc(x.typ)}</td><td>${x.statek?lnk(x.statek,x.statek.replace('SHIP-','')):''}</td><td>${(x.kto||'').split('; ').filter(Boolean).map(n=>lnk(n)).join(' ')}</td><td style="white-space:normal;min-width:260px">${esc(x.co)}${t?'<span class="badge">TAJNE</span>':''}</td><td>${x.watek?'🧵 '+esc(x.watek)+(WT&&WT[x.watek]?' <span class="note">'+esc(WT[x.watek].status)+'</span>':''):''}</td></tr>`}).join('')+'</tbody></table>'}
+function watTab(rows){if(!rows.length)return '<p class="note">brak</p>';
+ return '<table class="mini"><thead><tr><th>wątek</th><th>status</th><th>od → ostatnio</th><th>kto</th><th>tytuł</th><th>wpisy</th><th>notatka</th></tr></thead><tbody>'+rows.map(w=>{const t=w.tajne==='tak';
+  return `<tr${t?' class="tajne"':''}><td>🧵 ${esc(w.id)}</td><td>${esc(w.status)}</td><td>${esc(w.od_atr)} → ${esc(w.ostatni_atr)}</td><td>${(w.kogo_dotyczy||'').split('; ').filter(Boolean).map(n=>lnk(n)).join(' ')}</td><td style="white-space:normal;min-width:240px">${esc(w.tytul)}${t?'<span class="badge">TAJNE</span>':''}</td><td>${(w.kronika_nr||'').split('; ').filter(Boolean).length}</td><td style="white-space:normal">${esc(w.notatka||'')}</td></tr>`}).join('')+'</tbody></table>'}
+async function kronika(){
+ const [K,WL,L]=await Promise.all([csv('kronika.csv'),csv('watki.csv'),csv('ludzie.csv')]);const WT=Object.fromEntries(WL.map(w=>[w.id,w]));
+ const im=Object.fromEntries(L.map(p=>[p.numer,(p.imie+' '+p.nazwisko).toLowerCase()]));
+ const ks=$('ks');[...new Set(K.map(x=>x.statek).filter(Boolean))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v.replace('SHIP-','');ks.appendChild(o)});
+ const rys=()=>{const st=ks.value,os=$('ko').value.trim().toLowerCase(),wg=+$('kw').value,a=atrK($('ka').value),b=atrK($('kb').value);
+  const f=K.filter(x=>(!st||x.statek===st)&&(+x.waga>=wg)&&(a===null||atrK(x.data_atr)>=a)&&(b===null||atrK(x.data_atr)<=b)&&(!os||(x.kto||'').toLowerCase().split('; ').some(n=>n.includes(os)||(im[n.toUpperCase()]||'').includes(os))))
+   .sort((p,q)=>(atrK(q.data_atr)-atrK(p.data_atr))||(+q.nr-+p.nr));
+  $('kt').innerHTML=`<p class="note">wpisów: ${f.length} z ${K.length}</p>`+kronTab(f.slice(0,300),WT)+(f.length>300?'<p class="note">Pokazuję 300 najnowszych. Zawęź filtr.</p>':'')};
+ ['ks','kw'].forEach(i=>$(i).addEventListener('change',rys));['ko','ka','kb'].forEach(i=>$(i).addEventListener('input',rys));rys();
+ const ryw=()=>{const v=$('wsel').value;const f=WL.filter(w=>v==='otw'?w.status!=='closed':!v||w.status===v).sort((p,q)=>atrK(q.ostatni_atr)-atrK(p.ostatni_atr));$('wtab').innerHTML=`<p class="note">wątków: ${f.length} z ${WL.length}</p>`+watTab(f)};
+ $('wsel').addEventListener('change',ryw);ryw()}
+SLW_P.then(kronika);
 async function drzewo(){
  const [J,L,Z]=await Promise.all([csv('jednostki.csv'),csv('ludzie.csv'),csv('zwierzeta.csv')]);
  const wezel=(j,g)=>{const dz=g<20?J.filter(y=>y.nadrzedna===j.numer):[];const lu=L.filter(p=>p.statek===j.numer);const zw=Z.filter(a=>a.statek===j.numer);
   let w=dz.map(y=>wezel(y,g+1)).join('');
   if(lu.length)w+=`<li><details><summary>👥 ludzie (${lu.filter(p=>ZYWI.has(p.status)).length})</summary><ul>${lu.map(p=>`<li>${lnk(p.numer,p.numer+' '+p.imie+' '+p.nazwisko)} <span class="note">${esc(p.stopien||'')}</span></li>`).join('')}</ul></details></li>`;
   if(zw.length)w+=`<li><details><summary>🐾 zwierzęta (${zw.length})</summary><ul>${zw.map(a=>`<li>${lnk(a.numer,a.numer+' '+(a.imie||a.gatunek_pl))}</li>`).join('')}</ul></details></li>`;
-  const t=`${ik(j.numer)} ${lnk(j.numer,j.nazwa)} <span class="note">${esc(j.numer)}</span>`;
+  const t=`${ik(j.numer)} ${lnk(j.numer,bnaz(j))} <span class="note">${esc(j.numer)}</span>`;
   return w?`<li><details${dz.length?' open':''}><summary>${t}</summary><ul>${w}</ul></details></li>`:`<li>${t}</li>`};
  const korz=J.filter(j=>!j.nadrzedna||!J.some(y=>y.numer===j.nadrzedna));
  $('drz').innerHTML=korz.length?'<ul>'+korz.map(j=>wezel(j,0)).join('')+'</ul>':'<p class="note">brak jednostek</p>'}
@@ -152,7 +189,8 @@ async function teczka(q){
  const id=norm(q);$('tw').innerHTML='<p class="note">Ładowanie…</p>';
  const [L,Z,J]=await Promise.all([csv('ludzie.csv'),csv('zwierzeta.csv'),csv('jednostki.csv')]);
  const p=L.find(x=>x.numer===id), a=Z.find(x=>x.numer===id), j=J.find(x=>x.numer===id||x.nr_ewid===id);
- if(!p&&!a&&!j){$('tw').innerHTML=`<p class="blad">Brak takiej osoby ani jednostki w rejestrze: ${esc(id)}</p>`;return}
+ if(!p&&!a&&!j){const U=(await csv('numery_uniewaznione.csv')).find(x=>x.numer===id);   // numer unieważniony (Kittiwake USS, 29.11.2026)
+  $('tw').innerHTML=U?`<p class="blad">Numer ${esc(id)} (${esc(U.imie+' '+U.nazwisko)}) jest unieważniony: ${esc(U.uwaga)}.</p><p>➡️ ${lnk(U.nowy_numer)}</p>`:`<p class="blad">Brak takiej osoby ani jednostki w rejestrze: ${esc(id)}</p>`;return}
  if(j&&!p&&!a){try{if(location.hash!=='#'+j.numer)history.replaceState(null,'','#'+j.numer)}catch(e){};return teczkaJ(j)}
  try{if(location.hash!=='#'+id)history.replaceState(null,'','#'+id)}catch(e){}
  if(a){const LL=Object.fromEntries(L.map(x=>[x.numer,x.imie+' '+x.nazwisko]));
@@ -192,6 +230,8 @@ async function teczka(q){
  const za=my('ludzie_zaslugi.csv')[0];h+=sec('Zasługi',za?kv(za,new Set(['numer'])):'<p class="note">brak</p>');
  h+=sec('Kufer (przedmioty)',tab(my('przedmioty.csv'),['przedmiot','ilosc','wartosc_kr','gdzie','jawne'],x=>x.jawne==='nie'));
  if(konto){h+=sec('Konto jawne',kv({pracodawca:konto.pracodawca,pensja_brutto:kr(+konto.pensja_brutto),podatek:konto.podatek_proc+'%',koszty_zycia:kr(+konto.koszty_zycia),konto:kr(+konto.konto),oszczednosci:kr(+konto.oszczednosci),inwestycje:kr(+konto.inwestycje),nieruchomosc:konto.nieruchomosc,zamrozone:konto.zamrozone&&+konto.zamrozone?kr(+konto.zamrozone):''})+(dl.length?'<p><b>Długi</b></p>'+tab(dl,['rodzaj','kwota','oprocentowanie_roczne','rata_mies']):''))}
+ {const [K,WL]=await Promise.all([csv('kronika.csv'),csv('watki.csv')]);const WT=Object.fromEntries(WL.map(w=>[w.id,w]));const k=K.filter(x=>(x.kto||'').split('; ').includes(id)).sort((p,q)=>atrK(q.data_atr)-atrK(p.data_atr));
+  h+=sec(`📖 Kronika fabularna (${k.length})`,kronTab(k,WT));const w=WL.filter(w=>(w.kogo_dotyczy||'').split('; ').includes(id)||k.some(x=>x.watek===w.id));if(w.length)h+=sec(`🧵 Wątki (${w.length})`,watTab(w))}
  $('tw').innerHTML=h}
 $('tf').addEventListener('submit',e=>{e.preventDefault();const v=$('tq').value;if(v.trim())teczka(v)});
 function zHash(){const h=decodeURIComponent(location.hash.slice(1));if(/^[A-Za-z]+-[A-Za-z0-9-]+$/.test(h)){$('tq').value=h;teczka(h)}}

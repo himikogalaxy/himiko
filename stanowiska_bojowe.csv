@@ -79,20 +79,20 @@ MX-0002,C4 Armory and airlock A,Boarding defence,Corridors and airlocks
 RU-0003,C4 Armory and airlock A,Boarding defence,Corridors and airlocks
 NG-0008,C4 Armory and airlock A,Guard of the records,Archive
 IE-0003,C4 Armory and airlock A,Boarding defence,Corridors and airlocks
-GB-0008,C1 Bridge,Commanding officer,Bridge
-GB-0009,C1 Bridge,Helm,Bridge
-BD-0002,C1 Bridge,Navigation and sensors,Bridge
-RU-0004,C9 Reactor,Engine room crew,Engine room
-RU-0005,C11 Main drive,Engine room crew,Engine room
-DK-0003,C3 Medbay,Casualty station,Medbay
-HU-0002,C6 Cargo hold 1,Damage control party,Corridors and airlocks
-NG-0009,C2 Quarters and galley,Supply and stretcher party,Galley and quarters
-PL-0009,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
-JP-0004,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
-IE-0004,C4 Defence quarters and armory,Cargo hold guard,Cargo hold
-KR-0003,C4 Defence quarters and armory,Cargo hold guard,Cargo hold
-BD-0003,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
-TW-0002,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
+US-29674,C1 Bridge,Commanding officer,Bridge
+US-72505,C1 Bridge,Helm,Bridge
+US-32972,C1 Bridge,Navigation and sensors,Bridge
+US-83486,C9 Reactor,Engine room crew,Engine room
+US-12889,C11 Main drive,Engine room crew,Engine room
+US-94216,C3 Medbay,Casualty station,Medbay
+US-49572,C6 Cargo hold 1,Damage control party,Corridors and airlocks
+US-49392,C2 Quarters and galley,Supply and stretcher party,Galley and quarters
+US-27031,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
+US-25662,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
+US-69129,C4 Defence quarters and armory,Cargo hold guard,Cargo hold
+US-38065,C4 Defence quarters and armory,Cargo hold guard,Cargo hold
+US-98699,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
+US-70338,C4 Defence quarters and armory,Boarding defence,Corridors and airlocks
 DE-0006,H2 Hydroponics H2,Hydroponics damage control,Hydroponics
 KR-0004,C8 Hydroponics,Hydroponics damage control,Hydroponics
 GR-0002,H1 Hydroponics H1,Hydroponics damage control,Hydroponics
