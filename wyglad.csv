@@ -14,8 +14,9 @@ SHIP-HALLEY,napis,"UNS HALLEY; registration number below the name; toggle, defau
 SHIP-HALLEY,linie_plyt,subtle,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,okna,ring only (quarters); bridge without windows (cameras),Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,swiatla_pozycyjne,"small red, green, white",Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
-SHIP-HALLEY,szalupy_wyglad,"4 capsules outside the ring, 2 per half (R1: 1–2, R2: 3–4)",Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
-SHIP-HALLEY,szalupa_dlugosc_m,12,"Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony (długość szalupy: PROPOZYCJA, Stocznia jeszcze nie podała)"
+SHIP-HALLEY,szalupy_wyglad,"10 cylindrical lifeboats (Ø 4 × 11 m) moored on the bow-facing side wall of the ring at radius 54–58 m, tangential, behind the ring shield hoop: 5 on R1 (Lifeboats 1–5, upper half), 5 on R2 (Lifeboats 6–10, lower half)",Stocznia 30.11.2026 (ZATWIERDZONE przez Andrzeja); czat Modele 3D 30.11.2026
+SHIP-HALLEY,szalupa_dlugosc_m,11,Stocznia 30.11.2026 (ZATWIERDZONE przez Andrzeja); czat Modele 3D 30.11.2026
+SHIP-HALLEY,szalupa_srednica_m,4,Stocznia 30.11.2026 (ZATWIERDZONE przez Andrzeja); czat Modele 3D 30.11.2026
 SHIP-HALLEY,wrota_hangaru,outline of large doors on the side,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,dysza,dark nozzle ring visible in the stern centre,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-HALLEY,kolor_wydechu,#9cc9ff,Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
@@ -66,8 +67,9 @@ SHIP-KITTIWAKE,radiatory_liczba,2,Andrzej 27.11.2026 (czat Modele 3D): faworyt z
 SHIP-KITTIWAKE,radiatory_wysiegnik_m,8,"Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony (wymiar: PROPOZYCJA, Stocznia jeszcze nie podała)"
 SHIP-KITTIWAKE,antena_maszt_m,6,"Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony (wymiar: PROPOZYCJA, Stocznia jeszcze nie podała)"
 SHIP-KITTIWAKE,antena_talerz_r_m,1.6,"Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony (wymiar: PROPOZYCJA, Stocznia jeszcze nie podała)"
-SHIP-KITTIWAKE,kapsuly_wyglad,2 escape pods visible next to the quarters (C2),Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
-SHIP-KITTIWAKE,kapsula_dlugosc_m,5,"Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony (wymiar: PROPOZYCJA, Stocznia jeszcze nie podała)"
+SHIP-KITTIWAKE,kapsuly_wyglad,"3 escape pods (Ø 2.8 × 7 m) inside the hull on deck 4 (C2), on rails; outside only 3 round hatches in the hull side",Stocznia 30.11.2026 (ZATWIERDZONE przez Andrzeja); czat Modele 3D 30.11.2026
+SHIP-KITTIWAKE,kapsula_dlugosc_m,7,Stocznia 30.11.2026 (ZATWIERDZONE przez Andrzeja); czat Modele 3D 30.11.2026
+SHIP-KITTIWAKE,kapsula_srednica_m,2.8,Stocznia 30.11.2026 (ZATWIERDZONE przez Andrzeja); czat Modele 3D 30.11.2026
 SHIP-KITTIWAKE,kolnierz_dokujacy,visible docking ring on the side (C5),Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-KITTIWAKE,wrota_ladowni,outline of cargo doors (C6–C7),Andrzej 27.11.2026 (czat Modele 3D): faworyt zatwierdzony
 SHIP-TERN,maszt_od_m,0,"Andrzej 27.11.2026 (czat Modele 3D): położenie z opisu profilu Stoczni (plan_ksztalt.csv, profil: maszt sensorów 0–2 m)"
@@ -102,7 +104,7 @@ SHIP-KITTIWAKE,radar_wyglad,small dome on the rim of the bow shield (top),"Andrz
 SHIP-KITTIWAKE,laser_wyglad,turret with a short barrel on the rim of the bow shield (bottom),"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: jak Halley (wymiar i położenie: PROPOZYCJA)"
 SHIP-KITTIWAKE,lacze_laserowe_wyglad,small gimbal telescope on the back near the bow,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: jak Halley (Laser link w C1) (wymiar i położenie: PROPOZYCJA)"
 SHIP-KITTIWAKE,cewka_wyglad,dark hoops around the habitable section,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (cewka M1 wokół części mieszkalnej 32 m, oslony.csv) (wymiar i położenie: PROPOZYCJA)"
-SHIP-KITTIWAKE,cewka_od_m,11,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
+SHIP-KITTIWAKE,cewka_od_m,14,"Andrzej 30.11.2026 (czat Modele 3D): przesunięte z 11 na 14 m, żeby obręcz nie przechodziła przez włazy kapsuł (pokład 4, C2); wcześniej faworyt 27.11.2026"
 SHIP-KITTIWAKE,cewka_do_m,31,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
 SHIP-HALLEY-S1,zderzak_x_m,-0.15,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony (wymiar i położenie: PROPOZYCJA)"
 SHIP-HALLEY-S1,zderzak_r_m,1.0,"Andrzej 27.11.2026 (czat Modele 3D, paczka 3): faworyt zatwierdzony: Ø 2 m (wymiar i położenie: PROPOZYCJA)"
