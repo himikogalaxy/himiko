@@ -1,29 +1,29 @@
 statek,zasob,ilosc,jednostka,uwaga
-SHIP-HALLEY,food,360,days,to be confirmed
-SHIP-HALLEY,fresh food,30,days,to be confirmed
-SHIP-HALLEY,water (recycled),540,days,to be confirmed
+SHIP-HALLEY,food,358.964,days,to be confirmed
+SHIP-HALLEY,fresh food,29.258,days,to be confirmed
+SHIP-HALLEY,water (recycled),539,days,to be confirmed
 SHIP-HALLEY,air reserve,60,days,to be confirmed
-SHIP-HALLEY,fuel,100,%,"calculated from physics (manewry.csv, statki.csv)"
-SHIP-HALLEY,spare parts,80,%,to be confirmed
-SHIP-HALLEY,medical supplies,90,%,to be confirmed
+SHIP-HALLEY,fuel,96.126,%,"calculated from physics (manewry.csv, statki.csv)"
+SHIP-HALLEY,spare parts,79.933,%,to be confirmed
+SHIP-HALLEY,medical supplies,89.967,%,to be confirmed
 SHIP-HALLEY,food quality,7,1–10,affects morale
 SHIP-HALLEY,equipment condition,95,%,falls without parts
 SHIP-HALLEY,medbay beds,6,beds,capacity
-SHIP-HALLEY,crew cohesion,300,days together,from the first preparations; to be confirmed
-SHIP-HALLEY,animal feed,360,days,approved by Andrzej 16.11.2026; silnik.py uses 1 day per day (zasady_zycia.csv: zuzycie_karmy)
+SHIP-HALLEY,crew cohesion,301,days together,from the first preparations; to be confirmed
+SHIP-HALLEY,animal feed,359,days,approved by Andrzej 16.11.2026; silnik.py uses 1 day per day (zasady_zycia.csv: zuzycie_karmy)
 SHIP-KITTIWAKE,fuel,100,%,"calculated from physics (manewry.csv, statki.csv); refuelling in port via dostawy.csv"
-SHIP-KITTIWAKE,food,200,days,"template Supply Tender: courier, approx. 200 days for a full crew"
-SHIP-KITTIWAKE,fresh food,20,days,szablon; bez hydroponiki
+SHIP-KITTIWAKE,food,199.98,days,"template Supply Tender: courier, approx. 200 days for a full crew"
+SHIP-KITTIWAKE,fresh food,19.6,days,szablon; bez hydroponiki
 SHIP-KITTIWAKE,water (recycled),300,days,szablon
 SHIP-KITTIWAKE,air reserve,30,days,szablon
-SHIP-KITTIWAKE,spare parts,80,%,szablon
-SHIP-KITTIWAKE,medical supplies,90,%,szablon
+SHIP-KITTIWAKE,spare parts,79.933,%,szablon
+SHIP-KITTIWAKE,medical supplies,89.967,%,szablon
 SHIP-KITTIWAKE,food quality,7,1–10,affects morale
 SHIP-KITTIWAKE,equipment condition,95,%,falls without parts
 SHIP-KITTIWAKE,medbay beds,2,beds,capacity
-SHIP-KITTIWAKE,crew cohesion,0,days together,new crew from the creator
-SHIP-HALLEY,shield ice,1068.8,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-KITTIWAKE,shield ice,42.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-KITTIWAKE,crew cohesion,1,days together,new crew from the creator
+SHIP-HALLEY,shield ice,1068.723,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-KITTIWAKE,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-TERN,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.csv); full tanks at start: PROPOSAL for Andrzej to approve (Engine Rules 22.11.2026); depletes in flight (silnik.py --lot, manewry.csv), refuelled after return from the mother ship's hydrogen and oxygen stores"
 SHIP-HALLEY-S1,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.csv); full tanks at start: PROPOSAL for Andrzej to approve (Engine Rules 22.11.2026); depletes in flight (silnik.py --lot, manewry.csv), refuelled after return from the mother ship's hydrogen and oxygen stores"
 SHIP-HALLEY-S2,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.csv); full tanks at start: PROPOSAL for Andrzej to approve (Engine Rules 22.11.2026); depletes in flight (silnik.py --lot, manewry.csv), refuelled after return from the mother ship's hydrogen and oxygen stores"

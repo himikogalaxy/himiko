@@ -13,3 +13,4 @@ nr,data_ziemia,data_atr,statek,kto,co,waga,typ,tajne,dziennik_nr,watek
 13,2085-08-15,0·300 ATR,SHIP-HALLEY,SHIP-HALLEY; BR-0002; JP-0005,"Fernanda Ferreira (BR-0002), Shota Takahashi (JP-0005): nowi ludzie — 2 × ROLA-090 Warden of the Order, z niczego (tryb Boga, na słowo Andrzeja) (Halley)",2,new_people,nie,267,
 14,2085-08-15,0·300 ATR,SHIP-KITTIWAKE,SHIP-KITTIWAKE; EG-0002,"Mostafa Saleh (EG-0002): nowi ludzie — EG-0002: przydział archiwum / archiwum nie istnieje na SHIP-KITTIWAKE: do ustalenia; 1 × ROLA-053 Sealkeeper of the Order, z niczego (tryb Boga, na słowo Andrzeja) (Kittiwake)",2,new_people,nie,268,
 15,2085-08-15,0·300 ATR,SHIP-KITTIWAKE,EG-0002,Mostafa Saleh (EG-0002): BRAK MIESZKANIA na SHIP-KITTIWAKE dla EG-0002 (potrzeba: officer) (Kittiwake),2,hook,nie,283,WAT-0002
+16,2085-08-16,0·301 ATR,SHIP-HALLEY,SHIP-HALLEY,"Halley: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 90, szalup 4",1,drill,nie,332,
