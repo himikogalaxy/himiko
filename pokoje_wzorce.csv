@@ -78,8 +78,6 @@ life support,4,CO2 scrubbers,60,,,30,,
 life support,4,CO2 scrubbers,20,,,,29,small crew
 life support,5,Life support control,25,,,30,,
 life support,9,Life support stores,wypełnienie,,,,,
-lifeboat,1,Lifeboat bay,40,lifeboat,L1,,,
-lifeboat,2,Lifeboat bay,40,,L1,,,
 medbay,1,Medbay ward,100,medbay,L1,30,,
 medbay,1,Medbay,30,medbay,L1,,29,small crew
 medbay,2,Surgery,30,,L1,30,,
@@ -129,3 +127,5 @@ storm shelter,4,Storm shelter,pokład,,,,,"whole crew × approx. 1,5 m² + reser
 storm shelter,5,Ring bearing and spoke access,pokład,bearing,,,,lifts to the ring
 storm shelter,6,Shelter supplies,40,,,,,
 storm shelter,9,Water tanks,wypełnienie,water,,,,
+lifeboat,1,Lifeboat bay,szalupy,lifeboat,L1,,,"przedsionek: właz, skafandry, zbiórka; szalupa przycumowana z boku pierścienia w cieniu tarczy (Stocznia, Andrzej 30.11.2026)"
+escape pod,1,Escape pod bay,szalupy,escape pod,,,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
