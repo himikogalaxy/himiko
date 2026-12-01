@@ -230,6 +230,12 @@ async function teczka(q){
  const za=my('ludzie_zaslugi.csv')[0];h+=sec('Zasługi',za?kv(za,new Set(['numer'])):'<p class="note">brak</p>');
  h+=sec('Kufer (przedmioty)',tab(my('przedmioty.csv'),['przedmiot','ilosc','wartosc_kr','gdzie','jawne'],x=>x.jawne==='nie'));
  if(konto){h+=sec('Konto jawne',kv({pracodawca:konto.pracodawca,pensja_brutto:kr(+konto.pensja_brutto),podatek:konto.podatek_proc+'%',koszty_zycia:kr(+konto.koszty_zycia),konto:kr(+konto.konto),oszczednosci:kr(+konto.oszczednosci),inwestycje:kr(+konto.inwestycje),nieruchomosc:konto.nieruchomosc,zamrozone:konto.zamrozone&&+konto.zamrozone?kr(+konto.zamrozone):''})+(dl.length?'<p><b>Długi</b></p>'+tab(dl,['rodzaj','kwota','oprocentowanie_roczne','rata_mies']):''))}
+ {const [TL,AK,SZ]=await Promise.all([csv('ludzie_talenty.csv'),csv('ludzie_akcje.csv'),csv('szkolenia.csv')]);   // talenty i szkolenia (30.11.2026); ukryte = TAJNE
+  const t=TL.filter(x=>x.numer===id),a=AK.filter(x=>x.numer===id),z=SZ.filter(x=>x.osoba===id);
+  h+=sec(`🎯 Talents [talenty] (${t.length})`,(t.length?'<table class="mini"><thead><tr><th></th><th>umiejętność</th><th>skąd</th><th>od</th><th>sufit</th></tr></thead><tbody>'+t.map(x=>{const u=x.jawne!=='tak',sf=x.rodzaj==='talent'?10:Math.max(2,4-(+x.poglebienia||0));
+   return `<tr${u?' class="tajne"':''}><td>${x.rodzaj==='talent'?'⭐ talent':'🔻 anti-talent [przeciwtalent]'}</td><td>${esc(x.umiejetnosc)}</td><td>${esc(x.zrodlo)}</td><td>${esc(x.data_atr)}</td><td>${sf}${u?'<span class="badge">TAJNE</span>':''}</td></tr>`}).join('')+'</tbody></table>':'<p class="note">brak</p>')
+   +(a.length?'<p class="note">Akcje: '+a.map(x=>`${esc(x.umiejetnosc)} ${x.udane}✔/${x.nieudane}✘ (${x.umiejetnosc==='WORK'?'miesiące pracy':x.licznik+'/10 do rzutu'})`).join(' · ')+'</p>':'')
+   +(z.length?'<p><b>🎓 Szkolenia:</b> '+z.map(x=>`${esc(x.id)} ${esc(x.umiejetnosc)} → ${esc(x.poziom_docelowy)} (${esc(x.status)}, do ${esc(x.do_atr)}, uczy ${lnk(x.nauczyciel)})`).join('; ')+'</p>':''))}
  {const [K,WL]=await Promise.all([csv('kronika.csv'),csv('watki.csv')]);const WT=Object.fromEntries(WL.map(w=>[w.id,w]));const k=K.filter(x=>(x.kto||'').split('; ').includes(id)).sort((p,q)=>atrK(q.data_atr)-atrK(p.data_atr));
   h+=sec(`📖 Kronika fabularna (${k.length})`,kronTab(k,WT));const w=WL.filter(w=>(w.kogo_dotyczy||'').split('; ').includes(id)||k.some(x=>x.watek===w.id));if(w.length)h+=sec(`🧵 Wątki (${w.length})`,watTab(w))}
  $('tw').innerHTML=h}

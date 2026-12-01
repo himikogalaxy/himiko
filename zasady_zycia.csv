@@ -108,3 +108,12 @@ kwaterunek_przebudowa,teraz od ręki; w przyszłości praca mechaników,APPROVED
 szalupy_cwiczenia_dni,91,"evacuation drills every this many days on each unit with lifeboats (once a quarter; Andrzej 25.11.2026, Life Engine); effect of drilling in a crisis: later (Game Master, ship combat)"
 wrak_odzysk_eng_baza,0.5,"odzysk z wraku: mnożnik = baza + krok × poziom najlepszego ENG na pokładzie wyprawy (PROPOZYCJA, Andrzej 29.11.2026: ENG ma zwiększać odzysk)"
 wrak_odzysk_eng_krok,0.1,"odzysk z wraku: przyrost mnożnika na poziom ENG (5 = ×1,0; 8 = ×1,3; 1 = ×0,6; PROPOZYCJA)"
+szkolenie_nauczyciel_min,5,szkolenia: nauczyciel musi mieć poziom co najmniej 5 (i wyższy niż uczeń); niżej tylko odstępstwo decyzją Andrzeja (Andrzej 30.11.2026)
+szkolenie_min_wielkosc,medium,"szkolenia tylko na okręcie co najmniej tej wielkości z klasy (szablony.csv: wielkosc; skala craft < small < medium < large < capital); oba warunki naraz z szkolenie_min_zaloga (Andrzej 30.11.2026: liczy się i wielkość okrętu, i załogi; próg zatwierdzony: „Pasują”)"
+szkolenie_min_zaloga,30,szkolenia tylko przy załodze co najmniej tylu osób (bez asystentów); mniej = ludzie rosną tylko z akcji (Andrzej 30.11.2026: na Kittiwake z 14 osobami nie ma sensu szkolić; próg zatwierdzony: „Pasują”)
+asystent_na_zaloge,30,"asystenci (uczniowie okrętu, ponad etat): najwyżej 1 na tyle osób załogi, w górę (Andrzej 30.11.2026: 14 osób → 1, 90 osób → 3)"
+asystent_akcje_miesiac,2,asystent: udane akcje w fachu co 30 dni za naukę u opiekuna (PROPOZYCJA)
+asystent_opiekun_max,1,asystenci: najwyżej tylu asystentów na jednego opiekuna z fachu (PROPOZYCJA)
+asystent_wiek_od,12,asystenci: najmłodszy wiek (PROPOZYCJA)
+asystent_wiek_do,17,asystenci: najstarszy wiek (PROPOZYCJA); dorosły asystent trafia do puli gotowych do służby i czeka w kolejce na przydział (Andrzej 30.11.2026)
+centrum_rekrutacji,STN-41015,"centrum rekrutacji na Księżycu (Andrzej 30.11.2026): gotowi do służby lecą tam kurierem i czekają w kolejce; wakat na dowolnym okręcie bierze najpierw z kolejki (fach i dział jak w roli), dopiero potem nowy rekrut z Ziemi; wszystko idzie przez centrum, bez przerzutów okręt–okręt (na razie)"

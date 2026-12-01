@@ -4,7 +4,7 @@ AR,0001,random
 BANK,0001,seq
 BD,0003,random
 BR,0002,random
-CITY,0000,seq
+CITY,0000,random
 CL,0001,random
 CLR,0001,seq
 CN,0001,random
@@ -40,9 +40,9 @@ PART,0000,seq
 PE,0001,random
 PK,0003,random
 PL,0009,random
-PLAN,0001,seq
+PLAN,0001,random
 PY,0001,random
-ROCK,0000,seq
+ROCK,0000,random
 RU,0006,random
 SE,0002,random
 SEAL,0003,seq
@@ -50,8 +50,8 @@ SG,0001,random
 SHIP,0005,seq
 SN,0001,random
 SOLE,0000,seq
-STN,0000,seq
-SYS,0001,seq
+STN,0000,random
+SYS,0001,random
 TW,0002,random
 US,0000,random
 WAT,0002,seq
