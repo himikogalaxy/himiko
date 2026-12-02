@@ -1,5 +1,5 @@
 id,nazwa,typ,wlasciciel,zaloga_liczba,lokalizacja,cel,start_data,przylot_data,uszkodzenia,status,data_zmiany,odleglosc_od_ziemi_au,masa_sucha_t,masa_pelna_t,predkosc_spalin_kms
-SHIP-HALLEY,Halley,Long-Range Survey Vessel,UN + Compact of Charters,90,route to the Seam,"Szew (Szczelina): 75 AU od Ziemi, postój 100 km od Szwu",2085-08-15 (0·300 ATR),2085-09-19 (0·335 ATR),,w drodze do Szwu,2085-08-18,1.852,23409,49419,20000
+SHIP-HALLEY,Halley,Long-Range Survey Vessel,UN + Compact of Charters,90,route to the Seam,"Szew (Szczelina): 75 AU od Ziemi, postój 100 km od Szwu",2085-08-15 (0·300 ATR),2085-09-19 (0·335 ATR),,w drodze do Szwu,2085-08-19,2.894,23409,49419,20000
 SHIP-TERN,Tern,Survey craft,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,,11.24,14.10,4.41
 SHIP-HALLEY-S1,Shuttle 1,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,,25.57,40.23,4.41
 SHIP-HALLEY-S2,Shuttle 2,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,,25.57,40.23,4.41
