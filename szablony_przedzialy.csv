@@ -10,3 +10,21 @@ Supply Tender,C8,Life support,podtrzymanie życia,,,spine,Life support,71-76,15:
 Supply Tender,C9,Reactor,reaktor,,,spine,Engine room,77-86,17:Fusion reactor [reaktor fuzyjny]; 18:Radiators [radiatory],17:77-82; 18:83-86
 Supply Tender,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,87-94,19:Fuel tanks,19:87-94
 Supply Tender,C11,Main drive,napęd główny,,,spine,Engine room,95-100,20:Main drive [napęd]; 21:Thrusters [silniki manewrowe],20:95-98; 21:99-100
+Orbital Tug,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-15,1:Antenna; 2:Helm and navigation console; 3:Docking radar,1:01-05; 2:06-12; 3:13-15
+Orbital Tug,C2,Quarters and galley,kwatery i kambuz,,,spine,Galley and quarters,16-30,4:Crew quarters; 5:Galley and mess; 6:Air plant; 7:Water recycler,4:16-20; 5:21-23; 6:24-27; 7:28-30
+Orbital Tug,C3,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,31-38,8:Airlock; 9:Docking collar,8:31-34; 9:35-38
+Orbital Tug,C4,Cargo frame,rama ładunkowa,,,spine,Cargo hold,39-60,10:Cargo clamps; 11:Cryogenic cargo tanks,10:39-48; 11:49-60
+Orbital Tug,C5,Reactor,reaktor,,,spine,Engine room,61-80,12:Fusion reactor; 13:Radiators,12:61-72; 13:73-80
+Orbital Tug,C6,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,81-88,14:Fuel tanks,14:81-88
+Orbital Tug,C7,Main drive,napęd główny,,,spine,Engine room,89-100,15:Main drive; 16:Thrusters,15:89-96; 16:97-100
+Helium Tanker,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-08,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-04; 3:05-06; 4:07-08
+Helium Tanker,C2,Quarters and galley,kwatery i kambuz,,,spine,Galley and quarters,09-16,5:Crew quarters; 6:Galley and mess,5:09-13; 6:14-16
+Helium Tanker,C3,Medbay,izba chorych,,,spine,Medbay,17-19,"7:Medbay, 2 beds",7:17-19
+Helium Tanker,C4,Passenger quarters,kwatery pasażerów,,,spine,Corridors and airlocks,20-25,8:Passenger berths,8:20-25
+Helium Tanker,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,26-29,9:Airlock; 10:Docking collar,9:26-27; 10:28-29
+Helium Tanker,C6,Cargo tanks He-3 and deuterium,zbiorniki ładunku: hel-3 i deuter,,,spine,Cargo hold,30-59,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,11:30-52; 12:53-59
+Helium Tanker,C7,Cargo hold,ładownia,,,spine,Cargo hold,60-67,"13:Cargo, supplies",13:60-67
+Helium Tanker,C8,Life support,podtrzymanie życia,,,spine,Life support,68-73,14:Air plant; 15:Water recycler,14:68-70; 15:71-73
+Helium Tanker,C9,Reactor,reaktor,,,spine,Engine room,74-84,16:Fusion reactor; 17:Radiators,16:74-80; 17:81-84
+Helium Tanker,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,85-92,18:Fuel tanks,18:85-92
+Helium Tanker,C11,Main drive,napęd główny,,,spine,Engine room,93-100,19:Main drive; 20:Thrusters,19:93-98; 20:99-100

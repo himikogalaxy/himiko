@@ -29,3 +29,6 @@ SHIP-HALLEY-S1,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.cs
 SHIP-HALLEY-S2,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.csv); full tanks at start: PROPOSAL for Andrzej to approve (Engine Rules 22.11.2026); depletes in flight (silnik.py --lot, manewry.csv), refuelled after return from the mother ship's hydrogen and oxygen stores"
 SHIP-HALLEY,hydrogen,9.19,t,"starting stock: 2 full refuellings of Tern and both shuttles (2 × 32,18 t of propellant, O:F 6); topped up by the electrolyser from water above the drinking reserve; Andrzej's decision 22.11.2026 (amount: PROPOSAL)"
 SHIP-HALLEY,oxygen,55.17,t,starting stock: 2 full refuellings of Tern and both shuttles; from electrolysis; surplus to the air system; Andrzej's decision 22.11.2026 (amount: PROPOSAL)
+SHIP-NIULANG,shield ice [lód tarczy],42.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-ZHINU,shield ice [lód tarczy],42.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-SUIREN,shield ice [lód tarczy],87.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"

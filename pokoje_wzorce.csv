@@ -30,7 +30,7 @@ cargo,9,Cargo hold,wypełnienie,*,,,,
 crew quarters,1,Crew housing,mieszkania:Crew,crew quarters,,,,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
 crew quarters,2,Heads and showers,osoby:Crew:0.5,,,,,shared bathrooms for the single cabins
 crew quarters,3,Passenger berths [koje pasażerskie] ×5,30,,,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
-crew quarters,4,Sealkeeper's berth,6,,,,,"from the passenger pool, for the Sealkeeper in transit (Andrzej 23.11.2026)"
+crew quarters,4,Sealkeeper's berth,6,,,10,,"z puli pasażerskiej, dla Pieczętnika w drodze (Andrzej 23.11.2026); tylko od 10 osób (szafa zapisów Zakonu), Stocznia 05.12.2026"
 damage control,1,Damage control station,40,,,,,
 damage control,2,Repair locker,80,repair,,,,
 damage control,3,Hull patch store,80,patch,,,,
@@ -129,3 +129,4 @@ storm shelter,6,Shelter supplies,40,,,,,
 storm shelter,9,Water tanks,wypełnienie,water,,,,
 lifeboat,1,Lifeboat bay,szalupy,lifeboat,L1,,,"przedsionek: właz, skafandry, zbiórka; szalupa przycumowana z boku pierścienia w cieniu tarczy (Stocznia, Andrzej 30.11.2026)"
 escape pod,1,Escape pod bay,szalupy,escape pod,,,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+passenger quarters,1,Passenger berths ×7,42,passenger berths,,,,"kwatery pasażerów tankowca: razem z 5 koi przy kwaterach załogi = 12 pasażerów (Stocznia, Andrzej 05.12.2026)"

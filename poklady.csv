@@ -135,3 +135,90 @@ SHIP-KITTIWAKE,C10,39,Deck 39,121.6,,0.1 (thrust; 0 coasting),0,"Fuel tank level
 SHIP-KITTIWAKE,C11,40,Deck 40,124.8,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",20:Main drive
 SHIP-KITTIWAKE,C11,41,Deck 41,128,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",21:Thrusters
 SHIP-KITTIWAKE,C11,42,Deck 42,131.2,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+STN-60846,B1,B1-L1,Habitat North level 1,,,0.08,2560,Habitat North,1:Quarters North; 2:Refuges 1–2; 3:Air and water loop North
+STN-60846,B2,B2-L1,Habitat South level 1,,,0.08,2356,Habitat South,4:Quarters South; 5:Refuges 3–4; 6:Air and water loop South
+STN-60846,B3,B3-L1,Commons level 1,,,0.08,1670,Commons,7:Canteen and galley; 8:Clinic; 9:School; 10:Bank vault; 11:Order archive; 12:Refuge 5; 13:Hydroponics
+STN-60846,B4,B4-L1,Operations level 1,,,0.08,1460,Operations,14:Control room and comms; 15:Antenna; 16:Workshops; 17:Stores; 18:Refuge 6
+STN-60846,B5,B5-L1,Gas plant level 1,,,0.08,1330,Gas plant,19:He-3 purification column; 20:Cryogenic liquefier; 21:He-3 and deuterium tank farm
+STN-60846,B6,B6-L1,Power level 1,,,0.08,1660,Power,22:Fusion reactor 1; 23:Fusion reactor 2; 24:Radiators
+STN-60846,B7,B7-L1,Life support and ISRU level 1,,,0.08,800,Life support and ISRU,25:Ice mine and melter; 26:Water treatment; 27:Air plant; 28:Electrolyser
+STN-60846,B8,B8-L1,Landing field level 1,,,0.08,3400,Landing field,"29:Landing pads; 30:Lander hangar (Houtu, Tudi); 31:Propellant depot H2/O2"
+SHIP-NIULANG,C1,1,Deck 1 [Pokład 1],0,,0.3 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory],1:Antenna; 2:Helm and navigation console
+SHIP-NIULANG,C1,2,Deck 2 [Pokład 2],3.2,,0.3 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory],3:Docking radar
+SHIP-NIULANG,C2,3,Deck 3 [Pokład 3],6.4,,0.3 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz],4:Crew quarters; 5:Galley and mess; 6:Air plant
+SHIP-NIULANG,C2,4,Deck 4 [Pokład 4],9.6,,0.3 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz],7:Water recycler; 17:Escape pods 1–2
+SHIP-NIULANG,C3,5,Deck 5 [Pokład 5],12.8,,0.3 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący],8:Airlock
+SHIP-NIULANG,C3,6,Deck 6 [Pokład 6],16,,0.3 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący],9:Docking collar
+SHIP-NIULANG,C4,7,Deck 7 [Pokład 7],19.2,,0.3 (thrust; 0 coasting),193,Cargo frame [rama ładunkowa],10:Cargo clamps
+SHIP-NIULANG,C4,8,Deck 8 [Pokład 8],22.4,,0.3 (thrust; 0 coasting),193,Cargo frame [rama ładunkowa],11:Cryogenic cargo tanks
+SHIP-NIULANG,C5,9,Deck 9 [Pokład 9],25.6,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",12:Fusion reactor
+SHIP-NIULANG,C5,10,Deck 10 [Pokład 10],28.8,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",13:Radiators
+SHIP-NIULANG,C5,11,Deck 11 [Pokład 11],32,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-NIULANG,C6,12,Deck 12 [Pokład 12],35.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",14:Fuel tanks
+SHIP-NIULANG,C7,13,Deck 13 [Pokład 13],38.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",15:Main drive
+SHIP-NIULANG,C7,14,Deck 14 [Pokład 14],41.6,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",16:Thrusters
+SHIP-NIULANG,C7,15,Deck 15 [Pokład 15],44.8,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",
+SHIP-ZHINU,C1,1,Deck 1 [Pokład 1],0,,0.3 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory],1:Antenna; 2:Helm and navigation console
+SHIP-ZHINU,C1,2,Deck 2 [Pokład 2],3.2,,0.3 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory],3:Docking radar
+SHIP-ZHINU,C2,3,Deck 3 [Pokład 3],6.4,,0.3 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz],4:Crew quarters; 5:Galley and mess; 6:Air plant
+SHIP-ZHINU,C2,4,Deck 4 [Pokład 4],9.6,,0.3 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz],7:Water recycler; 17:Escape pods 1–2
+SHIP-ZHINU,C3,5,Deck 5 [Pokład 5],12.8,,0.3 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący],8:Airlock
+SHIP-ZHINU,C3,6,Deck 6 [Pokład 6],16,,0.3 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący],9:Docking collar
+SHIP-ZHINU,C4,7,Deck 7 [Pokład 7],19.2,,0.3 (thrust; 0 coasting),193,Cargo frame [rama ładunkowa],10:Cargo clamps
+SHIP-ZHINU,C4,8,Deck 8 [Pokład 8],22.4,,0.3 (thrust; 0 coasting),193,Cargo frame [rama ładunkowa],11:Cryogenic cargo tanks
+SHIP-ZHINU,C5,9,Deck 9 [Pokład 9],25.6,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",12:Fusion reactor
+SHIP-ZHINU,C5,10,Deck 10 [Pokład 10],28.8,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",13:Radiators
+SHIP-ZHINU,C5,11,Deck 11 [Pokład 11],32,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-ZHINU,C6,12,Deck 12 [Pokład 12],35.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",14:Fuel tanks
+SHIP-ZHINU,C7,13,Deck 13 [Pokład 13],38.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",15:Main drive
+SHIP-ZHINU,C7,14,Deck 14 [Pokład 14],41.6,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",16:Thrusters
+SHIP-ZHINU,C7,15,Deck 15 [Pokład 15],44.8,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",
+SHIP-SUIREN,C1,1,Deck 1 [Pokład 1],0,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],1:Antenna
+SHIP-SUIREN,C1,2,Deck 2 [Pokład 2],3.2,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],2:Laser link
+SHIP-SUIREN,C1,3,Deck 3 [Pokład 3],6.4,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],3:Helm and navigation console
+SHIP-SUIREN,C1,4,Deck 4 [Pokład 4],9.6,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],4:Captain's chair
+SHIP-SUIREN,C2,5,Deck 5 [Pokład 5],12.8,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],5:Crew quarters
+SHIP-SUIREN,C2,6,Deck 6 [Pokład 6],16,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],6:Galley and mess
+SHIP-SUIREN,C2,7,Deck 7 [Pokład 7],19.2,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],21:Escape pods 1–4
+SHIP-SUIREN,C2,8,Deck 8 [Pokład 8],22.4,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],
+SHIP-SUIREN,C3,9,Deck 9 [Pokład 9],25.6,,0.1 (thrust; 0 coasting),193,Medbay [izba chorych] — core deck [rdzeń],"7:Medbay, 2 beds"
+SHIP-SUIREN,C3,10,Deck 10 [Pokład 10],28.8,,0.1 (thrust; 0 coasting),193,Medbay [izba chorych] — core deck [rdzeń],
+SHIP-SUIREN,C4,11,Deck 11 [Pokład 11],32,,0.1 (thrust; 0 coasting),193,Passenger quarters [kwatery pasażerów] — core deck [rdzeń],8:Passenger berths
+SHIP-SUIREN,C4,12,Deck 12 [Pokład 12],35.2,,0.1 (thrust; 0 coasting),193,Passenger quarters [kwatery pasażerów] — core deck [rdzeń],
+SHIP-SUIREN,C4,13,Deck 13 [Pokład 13],38.4,,0.1 (thrust; 0 coasting),193,Passenger quarters [kwatery pasażerów] — core deck [rdzeń],
+SHIP-SUIREN,C5,14,Deck 14 [Pokład 14],41.6,,0.1 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący] — core deck [rdzeń],9:Airlock
+SHIP-SUIREN,C5,15,Deck 15 [Pokład 15],44.8,,0.1 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący] — core deck [rdzeń],10:Docking collar
+SHIP-SUIREN,C6,16,Deck 16 [Pokład 16],48,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],11:Cryogenic cargo tanks
+SHIP-SUIREN,C6,17,Deck 17 [Pokład 17],51.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,18,Deck 18 [Pokład 18],54.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,19,Deck 19 [Pokład 19],57.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,20,Deck 20 [Pokład 20],60.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,21,Deck 21 [Pokład 21],64,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,22,Deck 22 [Pokład 22],67.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,23,Deck 23 [Pokład 23],70.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],12:Cargo cryocoolers
+SHIP-SUIREN,C6,24,Deck 24 [Pokład 24],73.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,25,Deck 25 [Pokład 25],76.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,26,Deck 26 [Pokład 26],80,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,27,Deck 27 [Pokład 27],83.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,28,Deck 28 [Pokład 28],86.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,29,Deck 29 [Pokład 29],89.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C6,30,Deck 30 [Pokład 30],92.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
+SHIP-SUIREN,C7,31,Deck 31 [Pokład 31],96,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],"13:Cargo, supplies"
+SHIP-SUIREN,C7,32,Deck 32 [Pokład 32],99.2,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],
+SHIP-SUIREN,C7,33,Deck 33 [Pokład 33],102.4,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],
+SHIP-SUIREN,C7,34,Deck 34 [Pokład 34],105.6,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],
+SHIP-SUIREN,C8,35,Deck 35 [Pokład 35],108.8,,0.1 (thrust; 0 coasting),193,Life support [podtrzymanie życia] — core deck [rdzeń],14:Air plant
+SHIP-SUIREN,C8,36,Deck 36 [Pokład 36],112,,0.1 (thrust; 0 coasting),193,Life support [podtrzymanie życia] — core deck [rdzeń],15:Water recycler
+SHIP-SUIREN,C9,37,Deck 37 [Pokład 37],115.2,,0.1 (thrust; 0 coasting),444,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",16:Fusion reactor
+SHIP-SUIREN,C9,38,Deck 38 [Pokład 38],118.4,,0.1 (thrust; 0 coasting),444,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",17:Radiators
+SHIP-SUIREN,C9,39,Deck 39 [Pokład 39],121.6,,0.1 (thrust; 0 coasting),444,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-SUIREN,C10,40,Deck 40 [Pokład 40],124.8,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",18:Fuel tanks
+SHIP-SUIREN,C10,41,Deck 41 [Pokład 41],128,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-SUIREN,C10,42,Deck 42 [Pokład 42],131.2,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-SUIREN,C10,43,Deck 43 [Pokład 43],134.4,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-SUIREN,C10,44,Deck 44 [Pokład 44],137.6,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-SUIREN,C10,45,Deck 45 [Pokład 45],140.8,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-SUIREN,C10,46,Deck 46 [Pokład 46],144,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-SUIREN,C11,47,Deck 47 [Pokład 47],147.2,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",19:Main drive
+SHIP-SUIREN,C11,48,Deck 48 [Pokład 48],150.4,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",20:Thrusters
+SHIP-SUIREN,C11,49,Deck 49 [Pokład 49],153.6,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck [maszyneria, bez pokładu załogi]",

@@ -28,3 +28,36 @@ SHIP-KITTIWAKE,C8,Life support,podtrzymanie życia,44.8,51.2,spine,Life support,
 SHIP-KITTIWAKE,C9,Reactor,reaktor,51.2,60.8,spine,Engine room,77-86,17:Fusion reactor [reaktor fuzyjny]; 18:Radiators [radiatory],17:77-82; 18:83-86
 SHIP-KITTIWAKE,C10,Fuel tanks,zbiorniki paliwa,60.8,124.8,spine,Engine room,87-94,19:Fuel tanks,19:87-94
 SHIP-KITTIWAKE,C11,Main drive,napęd główny,124.8,134.4,spine,Engine room,95-100,20:Main drive [napęd]; 21:Thrusters [silniki manewrowe],20:95-98; 21:99-100
+STN-60846,B1,Habitat North,mieszkania północ,,,surface,Habitat North,01-14,1:Quarters North; 2:Refuges 1–2; 3:Air and water loop North,1:01-08; 2:09-11; 3:12-14
+STN-60846,B2,Habitat South,mieszkania południe,,,surface,Habitat South,15-28,4:Quarters South; 5:Refuges 3–4; 6:Air and water loop South,4:15-22; 5:23-25; 6:26-28
+STN-60846,B3,Commons,część wspólna,,,surface,Commons,29-42,7:Canteen and galley; 8:Clinic; 9:School; 10:Bank vault; 11:Order archive; 12:Refuge 5; 13:Hydroponics,7:29-31; 8:32-33; 9:34-34; 10:35-35; 11:36-36; 12:37-38; 13:39-42
+STN-60846,B4,Operations,operacje,,,surface,Operations,43-56,14:Control room and comms; 15:Antenna; 16:Workshops; 17:Stores; 18:Refuge 6,14:43-46; 15:47-48; 16:49-51; 17:52-54; 18:55-56
+STN-60846,B5,Gas plant,przerób gazu,,,surface,Gas plant,57-70,19:He-3 purification column; 20:Cryogenic liquefier; 21:He-3 and deuterium tank farm,19:57-61; 20:62-65; 21:66-70
+STN-60846,B6,Power,energia,,,surface,Power,71-82,22:Fusion reactor 1; 23:Fusion reactor 2; 24:Radiators,22:71-75; 23:76-80; 24:81-82
+STN-60846,B7,Life support and ISRU,podtrzymanie życia i wydobycie lodu,,,surface,Life support and ISRU,83-92,25:Ice mine and melter; 26:Water treatment; 27:Air plant; 28:Electrolyser,25:83-85; 26:86-87; 27:88-90; 28:91-92
+STN-60846,B8,Landing field,lądowisko,,,surface,Landing field,93-00,29:Landing pads; 30:Lander hangar; 31:Propellant depot H2/O2,29:93-95; 30:96-98; 31:99-00
+SHIP-NIULANG,C1,Bridge and sensors,mostek i sensory,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Helm and navigation console; 3:Docking radar,1:01-05; 2:06-12; 3:13-15
+SHIP-NIULANG,C2,Quarters and galley,kwatery i kambuz,6.4,12.8,spine,Galley and quarters,16-30,4:Crew quarters; 5:Galley and mess; 6:Air plant; 7:Water recycler; 17:Escape pods 1–2,4:16-18; 17:19-20; 5:21-23; 6:24-27; 7:28-30
+SHIP-NIULANG,C3,Airlock and docking collar,śluza i kołnierz dokujący,12.8,19.2,spine,Corridors and airlocks,31-38,8:Airlock; 9:Docking collar,8:31-34; 9:35-38
+SHIP-NIULANG,C4,Cargo frame,rama ładunkowa,19.2,25.6,spine,Cargo hold,39-60,10:Cargo clamps; 11:Cryogenic cargo tanks,10:39-48; 11:49-60
+SHIP-NIULANG,C5,Reactor,reaktor,25.6,35.2,spine,Engine room,61-80,12:Fusion reactor; 13:Radiators,12:61-72; 13:73-80
+SHIP-NIULANG,C6,Fuel tanks,zbiorniki paliwa,35.2,38.4,spine,Engine room,81-88,14:Fuel tanks,14:81-88
+SHIP-NIULANG,C7,Main drive,napęd główny,38.4,48,spine,Engine room,89-100,15:Main drive; 16:Thrusters,15:89-96; 16:97-100
+SHIP-ZHINU,C1,Bridge and sensors,mostek i sensory,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Helm and navigation console; 3:Docking radar,1:01-05; 2:06-12; 3:13-15
+SHIP-ZHINU,C2,Quarters and galley,kwatery i kambuz,6.4,12.8,spine,Galley and quarters,16-30,4:Crew quarters; 5:Galley and mess; 6:Air plant; 7:Water recycler; 17:Escape pods 1–2,4:16-18; 17:19-20; 5:21-23; 6:24-27; 7:28-30
+SHIP-ZHINU,C3,Airlock and docking collar,śluza i kołnierz dokujący,12.8,19.2,spine,Corridors and airlocks,31-38,8:Airlock; 9:Docking collar,8:31-34; 9:35-38
+SHIP-ZHINU,C4,Cargo frame,rama ładunkowa,19.2,25.6,spine,Cargo hold,39-60,10:Cargo clamps; 11:Cryogenic cargo tanks,10:39-48; 11:49-60
+SHIP-ZHINU,C5,Reactor,reaktor,25.6,35.2,spine,Engine room,61-80,12:Fusion reactor; 13:Radiators,12:61-72; 13:73-80
+SHIP-ZHINU,C6,Fuel tanks,zbiorniki paliwa,35.2,38.4,spine,Engine room,81-88,14:Fuel tanks,14:81-88
+SHIP-ZHINU,C7,Main drive,napęd główny,38.4,48,spine,Engine room,89-100,15:Main drive; 16:Thrusters,15:89-96; 16:97-100
+SHIP-SUIREN,C1,Bridge and sensors,mostek i sensory,0,12.8,spine,Bridge,01-08,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-04; 3:05-06; 4:07-08
+SHIP-SUIREN,C2,Quarters and galley,kwatery i kambuz,12.8,25.6,spine,Galley and quarters,09-16,5:Crew quarters; 6:Galley and mess; 21:Escape pods 1–4,5:9-11; 21:12-13; 6:14-16
+SHIP-SUIREN,C3,Medbay,izba chorych,25.6,32,spine,Medbay,17-19,"7:Medbay, 2 beds",7:17-19
+SHIP-SUIREN,C4,Passenger quarters,kwatery pasażerów,32,41.6,spine,Corridors and airlocks,20-25,8:Passenger berths,8:20-25
+SHIP-SUIREN,C5,Airlock and docking collar,śluza i kołnierz dokujący,41.6,48,spine,Corridors and airlocks,26-29,9:Airlock; 10:Docking collar,9:26-27; 10:28-29
+SHIP-SUIREN,C6,Cargo tanks He-3 and deuterium,zbiorniki ładunku: hel-3 i deuter,48,96,spine,Cargo hold,30-59,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,11:30-52; 12:53-59
+SHIP-SUIREN,C7,Cargo hold,ładownia,96,108.8,spine,Cargo hold,60-67,"13:Cargo, supplies",13:60-67
+SHIP-SUIREN,C8,Life support,podtrzymanie życia,108.8,115.2,spine,Life support,68-73,14:Air plant; 15:Water recycler,14:68-70; 15:71-73
+SHIP-SUIREN,C9,Reactor,reaktor,115.2,124.8,spine,Engine room,74-84,16:Fusion reactor; 17:Radiators,16:74-80; 17:81-84
+SHIP-SUIREN,C10,Fuel tanks,zbiorniki paliwa,124.8,147.2,spine,Engine room,85-92,18:Fuel tanks,18:85-92
+SHIP-SUIREN,C11,Main drive,napęd główny,147.2,156.8,spine,Engine room,93-100,19:Main drive; 20:Thrusters,19:93-98; 20:99-100

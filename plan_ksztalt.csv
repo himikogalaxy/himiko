@@ -111,3 +111,208 @@ SHIP-KITTIWAKE,szalupy_liczba,3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.20
 SHIP-KITTIWAKE,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
 SHIP-KITTIWAKE,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
 SHIP-KITTIWAKE,szalupy_masa_t,16.7,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
+STN-60846,profil,surface base,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+STN-60846,miejsce,"Ruach Planitia, Monad Regio, Triton",Baza_Tryton_decyzje.md
+STN-60846,ciazenie_ms2,0.78,Tryton (stan wiedzy 2026)
+STN-60846,temperatura_c,-235,Tryton (stan wiedzy 2026)
+STN-60846,oslona,3 m water ice cover (~300 g/cm²) over all habitat modules,zatwierdzone przez Andrzeja 05.12.2026 (Stocznia): lód wodny z wydobycia na miejscu
+STN-60846,fundament,modules on insulated pillars above nitrogen ice,zatwierdzone przez Andrzeja 05.12.2026: ciepło budynków roztapiałoby lód azotowy (−235 °C)
+STN-60846,reaktory,"2 × 20 MW D-He3 fusion (one is enough, second is reserve)",zatwierdzone przez Andrzeja 05.12.2026
+STN-60846,energia_mw,40,zatwierdzone przez Andrzeja 05.12.2026
+STN-60846,uklad,"8 sectors around the Commons, joined by tunnels under the ice; gas plant, power and landing field away from housing",Stocznia 05.12.2026
+STN-60846,pojemnosc,299,zatwierdzone przez Andrzeja 05.12.2026 (250 mieszkańców + rezerwa)
+STN-60846,szalupy_liczba,6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
+STN-60846,szalupa_miejsca,50,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
+STN-60846,szalupa_nazwa,Refuge,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
+STN-60846,szalupy_masa_t,0.0,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
+SHIP-BIFANG,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
+SHIP-BIFANG,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-BIFANG,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-BIFANG,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-BIFANG,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-BIFANG,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
+SHIP-ZHUQUE,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-ZHUQUE,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-ZHUQUE,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-ZHUQUE,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-ZHUQUE,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHUQUE,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
+SHIP-JINGWEI,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-JINGWEI,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-JINGWEI,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-JINGWEI,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-JINGWEI,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-JINGWEI,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
+SHIP-FENGHUANG,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-FENGHUANG,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-FENGHUANG,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-FENGHUANG,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
+SHIP-FENGHUANG,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-FENGHUANG,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-NIULANG,ciag,0.3 g,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-ZHINU,ciag,0.3 g,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,dlugosc_m,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,srednica_m,8,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,masa_konstrukcji_t,40,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,miejsca,12,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,zapasy_dni,3,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,ladunek_t,50,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,delta_v_ms,2670,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,ciag_kn,600,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,rola,Surface lander (Triton orbit ↔ Lassell Station),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,wyposazenie,Landing legs; cargo bay 50 t; 2 crew seats + 10 passenger seats; airlock,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,oslony,Whipple bumper; drinking water around the seats as storm shelter,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,dlugosc_m,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,srednica_m,8,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,masa_konstrukcji_t,40,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,miejsca,12,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,zapasy_dni,3,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,ladunek_t,50,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,delta_v_ms,2670,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,ciag_kn,600,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,rola,Surface lander (Triton orbit ↔ Lassell Station),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,wyposazenie,Landing legs; cargo bay 50 t; 2 crew seats + 10 passenger seats; airlock,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,oslony,Whipple bumper; drinking water around the seats as storm shelter,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-SUIREN,ciag,0.1 g,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-BIFANG,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
+SHIP-BIFANG,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
+SHIP-BIFANG,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
+SHIP-BIFANG,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
+SHIP-ZHUQUE,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
+SHIP-ZHUQUE,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
+SHIP-ZHUQUE,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
+SHIP-ZHUQUE,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
+SHIP-JINGWEI,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
+SHIP-JINGWEI,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
+SHIP-JINGWEI,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
+SHIP-JINGWEI,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
+SHIP-FENGHUANG,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
+SHIP-FENGHUANG,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
+SHIP-FENGHUANG,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
+SHIP-FENGHUANG,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,paliwo_t,76.00,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,zbiorniki_m3,231.5,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,przyspieszenie_g,0.37,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,paliwo_t,76.00,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,zbiorniki_m3,231.5,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,przyspieszenie_g,0.37,craft.py (Stocznia 22.11.2026)
+SHIP-NIULANG,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,zbiorniki_przedzialy,C6,poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,zbiorniki_przedzialy,C6,poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,kadlub_r_m,12.00,poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,zbiorniki_m3,3326,poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,zbiorniki_przedzialy,C10,poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,szalupy_liczba,2,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-NIULANG,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-NIULANG,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-NIULANG,szalupy_masa_t,11.1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-ZHINU,szalupy_liczba,2,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-ZHINU,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-ZHINU,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-ZHINU,szalupy_masa_t,11.1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
+SHIP-SUIREN,szalupy_liczba,4,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
+SHIP-SUIREN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
+SHIP-SUIREN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
+SHIP-SUIREN,szalupy_masa_t,22.3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
+SHIP-BIFANG,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-BIFANG,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-BIFANG,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-BIFANG,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-BIFANG,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-ZHUQUE,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-ZHUQUE,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-ZHUQUE,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-ZHUQUE,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-ZHUQUE,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-JINGWEI,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-JINGWEI,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-JINGWEI,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-JINGWEI,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-JINGWEI,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-FENGHUANG,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-FENGHUANG,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-FENGHUANG,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-FENGHUANG,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-FENGHUANG,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
+SHIP-HOUTU,lot_czesci_kg_dzien,1.95,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-HOUTU,wrak_czesci_t,0.53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-HOUTU,naprawa_kg_lekkie,13,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-HOUTU,naprawa_kg_ciezkie,53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-HOUTU,naprawa_kg_zniszczone,133,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-TUDI,lot_czesci_kg_dzien,1.95,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-TUDI,wrak_czesci_t,0.53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-TUDI,naprawa_kg_lekkie,13,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-TUDI,naprawa_kg_ciezkie,53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+SHIP-TUDI,naprawa_kg_zniszczone,133,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"

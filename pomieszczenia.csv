@@ -184,6 +184,188 @@ SHIP-HALLEY,H2,55,1,Grow deck,171,45:Grow racks H2 [regały uprawne H2]; 46:Grow
 SHIP-HALLEY,H2,56,1,Grow deck,171,45:Grow racks H2 [regały uprawne H2]; 46:Grow lights H2 [lampy wzrostowe H2],,
 SHIP-HALLEY,H2,57,1,Grow deck,171,45:Grow racks H2 [regały uprawne H2]; 46:Grow lights H2 [lampy wzrostowe H2],,
 SHIP-HALLEY,H2,58,1,Grow deck,171,45:Grow racks H2 [regały uprawne H2]; 46:Grow lights H2 [lampy wzrostowe H2],,
+STN-60846,B1,B1-L1,1,Chairman's quarters ×1,24,1:Quarters North,1,"pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B1,B1-L1,2,Officer's cabins ×10,160,1:Quarters North,10,"kierownictwo, lekarz, bank, Zakon; pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B1,B1-L1,3,Single cabins ×70,840,1:Quarters North,70,"pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B1,B1-L1,4,Couple's flats ×15,360,1:Quarters North,30,"pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B1,B1-L1,5,Family flats ×5,180,1:Quarters North,20,"rodziny z dziećmi; pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B1,B1-L1,6,"Family flats, reserve ×6",216,,,na wzrost bazy
+STN-60846,B1,B1-L1,7,Heads and showers North,60,,,
+STN-60846,B1,B1-L1,8,Laundry North,20,,,
+STN-60846,B1,B1-L1,9,Refuges 1–2,240,2:Refuges 1–2,,"schron 50 osób × 30 dni, 120 m², osobna śluza"
+STN-60846,B1,B1-L1,10,Air and water loop North,60,3:Air and water loop North,,
+STN-60846,B1,B1-L1,11,Corridors and airlocks North,400,,,tunele pod lodem
+STN-60846,B2,B2-L1,1,Single cabins ×70,840,4:Quarters South,70,"pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B2,B2-L1,2,Couple's flats ×15,360,4:Quarters South,30,"pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B2,B2-L1,3,Family flats ×5,180,4:Quarters South,20,"rodziny z dziećmi; pojedyncza 12 m², para 24 m², kierownictwo 16 m², prezes 24 m², rodzina 36 m² (Andrzej 05.12.2026)"
+STN-60846,B2,B2-L1,4,"Family flats, reserve ×6",216,,,na wzrost bazy
+STN-60846,B2,B2-L1,5,Heads and showers South,60,,,
+STN-60846,B2,B2-L1,6,Laundry South,20,,,
+STN-60846,B2,B2-L1,7,Refuges 3–4,240,5:Refuges 3–4,,"schron 50 osób × 30 dni, 120 m², osobna śluza"
+STN-60846,B2,B2-L1,8,Air and water loop South,60,6:Air and water loop South,,
+STN-60846,B2,B2-L1,9,Corridors and airlocks South,380,,,tunele pod lodem
+STN-60846,B3,B3-L1,1,Canteen and galley,300,7:Canteen and galley,,kantyna = firma w silniku (Andrzej 05.12.2026)
+STN-60846,B3,B3-L1,2,Company store,80,,,sklep firmowy = firma w silniku (Andrzej 05.12.2026)
+STN-60846,B3,B3-L1,3,"Clinic, 4 beds",120,8:Clinic,,
+STN-60846,B3,B3-L1,4,School,90,9:School,,dzieci mieszkańców
+STN-60846,B3,B3-L1,5,Charter Bank branch,40,10:Bank vault,,oddział 2–3 osoby (Andrzej 05.12.2026)
+STN-60846,B3,B3-L1,6,Order house: archive and Records locker,40,11:Order archive,,"mały dom Zakonu: kopia księgi, karty z trzema podpisami (Andrzej 05.12.2026)"
+STN-60846,B3,B3-L1,7,Order house: office,20,,,
+STN-60846,B3,B3-L1,8,Quiet room and shrine,40,,,kapliczki i cisza (różne wyznania)
+STN-60846,B3,B3-L1,9,Gym,120,,,"niska grawitacja 0,08 g: ćwiczenia codziennie"
+STN-60846,B3,B3-L1,10,Hydroponics,400,13:Hydroponics,,świeże warzywa; reszta żywności z Ziemi tankowcem
+STN-60846,B3,B3-L1,11,Refuge 5,120,12:Refuge 5,,schron 50 osób × 30 dni
+STN-60846,B3,B3-L1,12,Corridors and airlocks Commons,300,,,
+STN-60846,B4,B4-L1,1,Control room and comms,80,14:Control room and comms,,łączność z Ziemią: ok. 4 h w jedną stronę
+STN-60846,B4,B4-L1,2,Antenna field,60,15:Antenna,,na powierzchni
+STN-60846,B4,B4-L1,3,Workshops,300,16:Workshops,,
+STN-60846,B4,B4-L1,4,Rover garage,200,,,łaziki na powierzchnię
+STN-60846,B4,B4-L1,5,Stores and spare parts,400,17:Stores,,
+STN-60846,B4,B4-L1,6,Zhao Helium offices,100,,,
+STN-60846,B4,B4-L1,7,Refuge 6,120,18:Refuge 6,,schron 50 osób × 30 dni
+STN-60846,B4,B4-L1,8,Corridors and airlocks Operations,200,,,
+STN-60846,B5,B5-L1,1,He-3 purification column,400,19:He-3 purification column,,oczyszczanie helu-3 i deuteru ze zbieraczy (kriogeniczna destylacja)
+STN-60846,B5,B5-L1,2,Cryogenic liquefier,300,20:Cryogenic liquefier,,
+STN-60846,B5,B5-L1,3,Tank farm He-3 and deuterium,600,21:He-3 and deuterium tank farm,,zakopane zbiorniki kriogeniczne
+STN-60846,B5,B5-L1,4,Gas plant control booth,30,,,
+STN-60846,B6,B6-L1,1,"Fusion reactor 1, 20 MW",400,22:Fusion reactor 1,,D-He3 na własnym paliwie
+STN-60846,B6,B6-L1,2,"Fusion reactor 2, 20 MW",400,23:Fusion reactor 2,,zapas: jeden reaktor wystarcza
+STN-60846,B6,B6-L1,3,Radiator field,800,24:Radiators,,"na powierzchni, z dala od mieszkań"
+STN-60846,B6,B6-L1,4,Switchgear,60,,,
+STN-60846,B7,B7-L1,1,Ice mine and melter,300,25:Ice mine and melter,,"lód wodny spod azotu: woda, tlen, osłona"
+STN-60846,B7,B7-L1,2,Water treatment,150,26:Water treatment,,
+STN-60846,B7,B7-L1,3,Air plant,150,27:Air plant,,azot z atmosfery Trytona + tlen z elektrolizy
+STN-60846,B7,B7-L1,4,Electrolyser,200,28:Electrolyser,,wodór i tlen: oddech i paliwo lądowników
+STN-60846,B8,B8-L1,1,Landing pads ×2,1800,29:Landing pads,,"na powierzchni, z dala od mieszkań"
+STN-60846,B8,B8-L1,2,Lander hangar,1200,30:Lander hangar,,2 lądowniki
+STN-60846,B8,B8-L1,3,Propellant depot H2/O2,200,31:Propellant depot H2/O2,,
+STN-60846,B8,B8-L1,4,Cargo terminal,200,,,
+SHIP-NIULANG,C1,1,1,Bridge,60,2:Helm and navigation console; 3:Docking radar,,small crew
+SHIP-NIULANG,C1,1,2,Heads,8,,,
+SHIP-NIULANG,C1,1,3,Bridge electronics,20,,,small crew
+SHIP-NIULANG,C1,1,4,Sensor room,40,1:Antenna,,small crew
+SHIP-NIULANG,C1,1,5,Bridge stores,43,,,
+SHIP-NIULANG,C1,2,1,Bridge stores,171,,,
+SHIP-NIULANG,C2,3,1,Galley,15,5:Galley and mess; 6:Air plant; 7:Water recycler,,small crew
+SHIP-NIULANG,C2,3,2,Mess,8,,,half the crew at a time
+SHIP-NIULANG,C2,3,3,Gym,15,,,small crew
+SHIP-NIULANG,C2,3,4,Laundry,15,,,
+SHIP-NIULANG,C2,3,5,Captain's quarters [kwatera kapitana] ×1,24,4:Crew quarters,1,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-NIULANG,C2,3,6,Officer's cabins [kajuty oficerskie] ×1,16,4:Crew quarters,1,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-NIULANG,C2,3,7,Single cabins [kajuty pojedyncze] ×2,24,4:Crew quarters,2,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-NIULANG,C2,3,8,Heads and showers,8,,,shared bathrooms for the single cabins
+SHIP-NIULANG,C2,3,9,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
+SHIP-NIULANG,C2,3,10,Stores and equipment [magazyn i sprzęt],16,,,
+SHIP-NIULANG,C2,4,1,Escape pod bay,40,17:Escape pods 1–2,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-NIULANG,C2,4,2,Stores and equipment [magazyn i sprzęt],131,,,
+SHIP-NIULANG,C3,5,1,Airlock,40,8:Airlock; 9:Docking collar,,
+SHIP-NIULANG,C3,5,2,Suit room,20,,,small crew
+SHIP-NIULANG,C3,5,3,Stores and equipment [magazyn i sprzęt],111,,,
+SHIP-NIULANG,C3,6,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-NIULANG,C4,7,1,Cargo hold,171,10:Cargo clamps; 11:Cryogenic cargo tanks,,
+SHIP-NIULANG,C4,8,1,Cargo hold,171,10:Cargo clamps; 11:Cryogenic cargo tanks,,
+SHIP-NIULANG,C5,9,1,Reactor control room,20,,,small crew
+SHIP-NIULANG,C5,9,2,Coolant and power,144,,,
+SHIP-NIULANG,C5,10,1,Reactor vessel,164,12:Fusion reactor,,
+SHIP-NIULANG,C5,11,1,Radiator pumps,40,13:Radiators,,small crew
+SHIP-NIULANG,C5,11,2,Power distribution,40,,,small crew
+SHIP-NIULANG,C5,11,3,Coolant and power,84,,,
+SHIP-ZHINU,C1,1,1,Bridge,60,2:Helm and navigation console; 3:Docking radar,,small crew
+SHIP-ZHINU,C1,1,2,Heads,8,,,
+SHIP-ZHINU,C1,1,3,Bridge electronics,20,,,small crew
+SHIP-ZHINU,C1,1,4,Sensor room,40,1:Antenna,,small crew
+SHIP-ZHINU,C1,1,5,Bridge stores,43,,,
+SHIP-ZHINU,C1,2,1,Bridge stores,171,,,
+SHIP-ZHINU,C2,3,1,Galley,15,5:Galley and mess; 6:Air plant; 7:Water recycler,,small crew
+SHIP-ZHINU,C2,3,2,Mess,8,,,half the crew at a time
+SHIP-ZHINU,C2,3,3,Gym,15,,,small crew
+SHIP-ZHINU,C2,3,4,Laundry,15,,,
+SHIP-ZHINU,C2,3,5,Captain's quarters [kwatera kapitana] ×1,24,4:Crew quarters,1,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-ZHINU,C2,3,6,Officer's cabins [kajuty oficerskie] ×1,16,4:Crew quarters,1,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-ZHINU,C2,3,7,Single cabins [kajuty pojedyncze] ×2,24,4:Crew quarters,2,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-ZHINU,C2,3,8,Heads and showers,8,,,shared bathrooms for the single cabins
+SHIP-ZHINU,C2,3,9,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
+SHIP-ZHINU,C2,3,10,Stores and equipment [magazyn i sprzęt],16,,,
+SHIP-ZHINU,C2,4,1,Escape pod bay,40,17:Escape pods 1–2,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-ZHINU,C2,4,2,Stores and equipment [magazyn i sprzęt],131,,,
+SHIP-ZHINU,C3,5,1,Airlock,40,8:Airlock; 9:Docking collar,,
+SHIP-ZHINU,C3,5,2,Suit room,20,,,small crew
+SHIP-ZHINU,C3,5,3,Stores and equipment [magazyn i sprzęt],111,,,
+SHIP-ZHINU,C3,6,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-ZHINU,C4,7,1,Cargo hold,171,10:Cargo clamps; 11:Cryogenic cargo tanks,,
+SHIP-ZHINU,C4,8,1,Cargo hold,171,10:Cargo clamps; 11:Cryogenic cargo tanks,,
+SHIP-ZHINU,C5,9,1,Reactor control room,20,,,small crew
+SHIP-ZHINU,C5,9,2,Coolant and power,144,,,
+SHIP-ZHINU,C5,10,1,Reactor vessel,164,12:Fusion reactor,,
+SHIP-ZHINU,C5,11,1,Radiator pumps,40,13:Radiators,,small crew
+SHIP-ZHINU,C5,11,2,Power distribution,40,,,small crew
+SHIP-ZHINU,C5,11,3,Coolant and power,84,,,
+SHIP-SUIREN,C1,1,1,Bridge,60,3:Helm and navigation console; 4:Captain's chair,,small crew
+SHIP-SUIREN,C1,1,2,Captain's day room,25,,,
+SHIP-SUIREN,C1,1,3,Heads,8,,,
+SHIP-SUIREN,C1,1,4,Bridge electronics,20,,,small crew
+SHIP-SUIREN,C1,1,5,Record cabinet,4,,,"Order, records locker tier (10–49 people); from 50 a vault in the Archive compartment; from 500 the House of the Order = a separate facility (Andrzej 23.11.2026)"
+SHIP-SUIREN,C1,1,6,Sensor room,40,1:Antenna; 2:Laser link,,small crew
+SHIP-SUIREN,C1,2,1,Bridge stores,171,,,
+SHIP-SUIREN,C1,3,1,Bridge stores,171,,,
+SHIP-SUIREN,C1,4,1,Bridge stores,171,,,
+SHIP-SUIREN,C2,5,1,Galley,15,6:Galley and mess,,small crew
+SHIP-SUIREN,C2,5,2,Mess,12,,,half the crew at a time
+SHIP-SUIREN,C2,5,3,Gym,15,,,small crew
+SHIP-SUIREN,C2,5,4,Laundry,15,,,
+SHIP-SUIREN,C2,5,5,Captain's quarters [kwatera kapitana] ×1,24,5:Crew quarters,1,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-SUIREN,C2,5,6,Officer's cabins [kajuty oficerskie] ×3,48,5:Crew quarters,3,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-SUIREN,C2,5,7,Stores and equipment [magazyn i sprzęt],42,,,
+SHIP-SUIREN,C2,6,1,Single cabins [kajuty pojedyncze] ×8,96,5:Crew quarters,8,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
+SHIP-SUIREN,C2,6,2,Heads and showers,8,,,shared bathrooms for the single cabins
+SHIP-SUIREN,C2,6,3,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
+SHIP-SUIREN,C2,6,4,Sealkeeper's berth,6,,,"z puli pasażerskiej, dla Pieczętnika w drodze (Andrzej 23.11.2026); tylko od 10 osób (szafa zapisów Zakonu), Stocznia 05.12.2026"
+SHIP-SUIREN,C2,6,5,Stores and equipment [magazyn i sprzęt],31,,,
+SHIP-SUIREN,C2,7,1,Escape pod bay,60,21:Escape pods 1–3,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-SUIREN,C2,7,2,Stores and equipment [magazyn i sprzęt],111,,,
+SHIP-SUIREN,C2,8,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-SUIREN,C3,9,1,Medbay,30,"7:Medbay, 2 beds",,small crew
+SHIP-SUIREN,C3,9,2,Pharmacy,15,,,
+SHIP-SUIREN,C3,9,3,Stores and equipment [magazyn i sprzęt],126,,,
+SHIP-SUIREN,C3,10,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-SUIREN,C4,11,1,Passenger berths ×7,42,8:Passenger berths,,"kwatery pasażerów tankowca: razem z 5 koi przy kwaterach załogi = 12 pasażerów (Stocznia, Andrzej 05.12.2026)"
+SHIP-SUIREN,C4,11,2,Stores and equipment [magazyn i sprzęt],129,,,
+SHIP-SUIREN,C4,12,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-SUIREN,C4,13,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-SUIREN,C5,14,1,Airlock,40,9:Airlock; 10:Docking collar,,
+SHIP-SUIREN,C5,14,2,Suit room,20,,,small crew
+SHIP-SUIREN,C5,14,3,Stores and equipment [magazyn i sprzęt],111,,,
+SHIP-SUIREN,C5,15,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-SUIREN,C6,16,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,17,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,18,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,19,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,20,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,21,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,22,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,23,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,24,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,25,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,26,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,27,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,28,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,29,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C6,30,1,Cargo hold,171,11:Cryogenic cargo tanks; 12:Cargo cryocoolers,,
+SHIP-SUIREN,C7,31,1,Cargo hold,171,"13:Cargo, supplies",,
+SHIP-SUIREN,C7,32,1,Cargo hold,171,"13:Cargo, supplies",,
+SHIP-SUIREN,C7,33,1,Cargo hold,171,"13:Cargo, supplies",,
+SHIP-SUIREN,C7,34,1,Cargo hold,171,"13:Cargo, supplies",,
+SHIP-SUIREN,C8,35,1,Air plant,60,14:Air plant,,small crew
+SHIP-SUIREN,C8,35,2,Water recycler,60,15:Water recycler,,small crew
+SHIP-SUIREN,C8,35,3,Waste processing,30,,,small crew
+SHIP-SUIREN,C8,35,4,CO2 scrubbers,20,,,small crew
+SHIP-SUIREN,C8,36,1,Life support stores,171,,,
+SHIP-SUIREN,C9,37,1,Reactor control room,20,,,small crew
+SHIP-SUIREN,C9,37,2,Coolant and power,357,,,
+SHIP-SUIREN,C9,38,1,Reactor vessel,377,16:Fusion reactor,,
+SHIP-SUIREN,C9,39,1,Radiator pumps,40,17:Radiators,,small crew
+SHIP-SUIREN,C9,39,2,Power distribution,40,,,small crew
+SHIP-SUIREN,C9,39,3,Coolant and power,297,,,
 SHIP-KITTIWAKE,C1,1,1,Bridge,60,3:Helm and navigation console [konsola steru i nawigacji]; 4:Captain's chair [stanowisko dowódcy],,small crew
 SHIP-KITTIWAKE,C1,1,2,Captain's day room,25,,,
 SHIP-KITTIWAKE,C1,1,3,Heads,8,,,
