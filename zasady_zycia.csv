@@ -117,3 +117,18 @@ asystent_opiekun_max,1,asystenci: najwyżej tylu asystentów na jednego opiekuna
 asystent_wiek_od,12,asystenci: najmłodszy wiek (PROPOZYCJA)
 asystent_wiek_do,17,asystenci: najstarszy wiek (PROPOZYCJA); dorosły asystent trafia do puli gotowych do służby i czeka w kolejce na przydział (Andrzej 30.11.2026)
 centrum_rekrutacji,STN-41015,"centrum rekrutacji na Księżycu (Andrzej 30.11.2026): gotowi do służby lecą tam kurierem i czekają w kolejce; wakat na dowolnym okręcie bierze najpierw z kolejki (fach i dział jak w roli), dopiero potem nowy rekrut z Ziemi; wszystko idzie przez centrum, bez przerzutów okręt–okręt (na razie)"
+hydroponika_pokrycie_STN-60846,0.04,"Lassell Station: hydroponika 400 m² (sektor B3) na ok. 225 osób = ok. 1,8 m² na osobę; ta sama miara co Halley (ok. 45 m² na osobę = pełne pokrycie) i NASA (40–50 m² upraw na osobę, Wheeler 2021); razy stan sprzętu/100 (Andrzej 05.12.2026, zgłoszenie czatu Stocznia)"
+archiwum_szczebel_STN-60846,"Vault, small house",ZATWIERDZONE przez Andrzeja 05.12.2026: Lassell Station ma mały dom Zakonu (archiwista i 2 wartowników) zamiast pełnego skarbca; obsada w archiwa_obsada.csv; szczebel z reguły wygrywa z progami ludzi
+warta_obsada_STN-60846,1;1,ZATWIERDZONE przez Andrzeja 05.12.2026: mały dom Zakonu w Lassell: dwie zmiany po jednym Wartowniku (pełny skarbiec: warta_obsada 2;2)
+woda_isru_STN-60846,10,"Zasady silnika 05.12.2026 (do potwierdzenia przez Andrzeja): topialnia lodu Trytona (B7 Ice mine and melter) dolewa 10 dni wody na dzień (ok. 8 t: 225 osób × 3,5 kg × 10) × stan sprzętu; wydajności topialni Stocznia nie podała (nie mam tej danej), liczba tak dobrana, żeby woda nie była problemem bez awarii; woda dla elektrolizera (tankowanie lądowników) też stąd"
+woda_isru_max_STN-60846,600,"Zasady silnika 05.12.2026: topialnia dolewa wodę do 600 dni (zapas startowy Lassell Station, szablony_zapasy.csv); kurier wody nie wozi"
+leki_na_chorego_dziennie_STN-60846,0.12,"Zasady silnika 05.12.2026 (do potwierdzenia jak reguła ogólna): 100 % środków medycznych bazy to zapas na 225 osób, ok. 2,5 × Halleya (90), więc chory zjada 0,3 × 90 / 225 ≈ 0,12 % dziennie; bez tego podgląd 90 dni: 90 → 56 %"
+zywy_swiat_od,2085-09-01,ZATWIERDZONE (mechanizm) przez Andrzeja 05.12.2026 (Mistrz Gry): żywy świat w kroku czasu od 1. dnia następnego miesiąca; rzut 1. dnia każdego miesiąca ziemskiego (zywy_swiat.py)
+przybysz_rola_trader,ROLA-091,żywy świat: rola przybysza typu trader (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_carrier,ROLA-092,żywy świat: rola przybysza typu carrier (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_prospector,ROLA-094,żywy świat: rola przybysza typu prospector (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_mercenary,ROLA-095,żywy świat: rola przybysza typu mercenary (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_journalist,ROLA-096,żywy świat: rola przybysza typu journalist (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_bounty_hunter,ROLA-097,żywy świat: rola przybysza typu bounty hunter (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_small_firm,ROLA-098,żywy świat: rola przybysza typu small firm (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_corporation,ROLA-099,żywy świat: rola przybysza typu corporation (role.csv); Zasady silnika 05.12.2026

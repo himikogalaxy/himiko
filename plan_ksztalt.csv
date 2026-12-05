@@ -257,19 +257,19 @@ SHIP-TUDI,zbiorniki_m3,283.7,craft.py (Stocznia 22.11.2026)
 SHIP-TUDI,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
 SHIP-TUDI,przyspieszenie_g,0.33,craft.py (Stocznia 22.11.2026)
 SHIP-NIULANG,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-NIULANG,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
 SHIP-NIULANG,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
 SHIP-NIULANG,zbiorniki_przedzialy,C6,poklady.py (Stocznia 19.11.2026)
 SHIP-NIULANG,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
 SHIP-NIULANG,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
 SHIP-ZHINU,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-ZHINU,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
 SHIP-ZHINU,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
 SHIP-ZHINU,zbiorniki_przedzialy,C6,poklady.py (Stocznia 19.11.2026)
 SHIP-ZHINU,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
 SHIP-ZHINU,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
 SHIP-SUIREN,kadlub_r_m,12.00,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-SUIREN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
 SHIP-SUIREN,zbiorniki_m3,3326,poklady.py (Stocznia 19.11.2026)
 SHIP-SUIREN,zbiorniki_przedzialy,C10,poklady.py (Stocznia 19.11.2026)
 SHIP-SUIREN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
@@ -319,3 +319,113 @@ SHIP-TUDI,naprawa_kg_zniszczone,133,"Stocznia 05.12.2026: model czesci.py (ISS 3
 STN-60846,elektrolizer_kw,2000,"Stocznia 05.12.2026: elektrolizer B7 (2 MW z 40 MW reaktorów), ok. 870 kg wodoru na dobę; woda z lodu wodnego Trytona"
 STN-60846,magazyn_h2_t,53.20,Stocznia 05.12.2026: 2 pełne tankowania obu lądowników (jak Halley)
 STN-60846,magazyn_o2_t,319.32,Stocznia 05.12.2026: 2 pełne tankowania obu lądowników
+SHIP-NIULANG,ladunek_t,70,kreator z szablonu Orbital Tug (szablony.csv ladunek_t)
+SHIP-ZHINU,ladunek_t,70,kreator z szablonu Orbital Tug (szablony.csv ladunek_t)
+SHIP-SUIREN,ladunek_t,1500,kreator z szablonu Helium Tanker (szablony.csv ladunek_t)
+STN-60846,wydobycie_he3_t_rok,1200,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Ekonomia galaktyki): ZASTĘPUJE 4 000 t/rok ze Stoczni (stałe niedobory paliwa, fabularnie lepiej); 4 zbieracze × ok. 15 lotów/rok × 20 t"
+STN-60846,wydobycie_deuter_t_rok,780,Ekonomia galaktyki 05.12.2026: 4 zbieracze × 15 lotów × 13 t deuteru
+SHIP-BIFANG,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
+SHIP-ZHUQUE,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
+SHIP-JINGWEI,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
+SHIP-FENGHUANG,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
+SHIP-HONGYUN,ladunek_t,300,kreator z szablonu Light Freighter (szablony.csv ladunek_t)
+SHIP-HONGYUN,ciag,0.05 g,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
+SHIP-HONGYUN,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
+SHIP-HONGYUN,naped,DD,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
+SHIP-HONGYUN,paliwo_produkt,deuterium,kreator z szablonu Light Freighter (szablony_ksztalt.csv; produkty.csv)
+SHIP-HONGYUN,paliwo_m3_t,6.16,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
+SHIP-HONGYUN,kwatery_dodatkowe_m2,0,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 1 × 20 m² dla ok. 3 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
+SHIP-HONGYUN,wariant,Mid-life,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-HONGYUN,producent,Tianshan Orbital Works,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-HONGYUN,rok_budowy,2074,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-HONGYUN,awarie_mnoznik,1.2,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-HONGYUN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
+SHIP-HONGYUN,zbiorniki_m3,1863,poklady.py (Stocznia 19.11.2026)
+SHIP-HONGYUN,zbiorniki_przedzialy,C8,poklady.py (Stocznia 19.11.2026)
+SHIP-HONGYUN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-HONGYUN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-HONGYUN,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-HONGYUN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-HONGYUN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-HONGYUN,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-MERIDIAN,ladunek_t,100,kreator z szablonu Passenger Packet (szablony.csv ladunek_t)
+SHIP-MERIDIAN,ciag,0.1 g,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
+SHIP-MERIDIAN,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
+SHIP-MERIDIAN,naped,DD,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
+SHIP-MERIDIAN,paliwo_produkt,deuterium,kreator z szablonu Passenger Packet (szablony_ksztalt.csv; produkty.csv)
+SHIP-MERIDIAN,paliwo_m3_t,6.16,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
+SHIP-MERIDIAN,kwatery_dodatkowe_m2,100,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 6 × 20 m² dla ok. 48 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
+SHIP-MERIDIAN,wariant,Mid-life,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERIDIAN,producent,Meridian Yards,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERIDIAN,rok_budowy,2079,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERIDIAN,awarie_mnoznik,1.2,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERIDIAN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
+SHIP-MERIDIAN,zbiorniki_m3,2765,poklady.py (Stocznia 19.11.2026)
+SHIP-MERIDIAN,zbiorniki_przedzialy,C9,poklady.py (Stocznia 19.11.2026)
+SHIP-MERIDIAN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-MERIDIAN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-MERIDIAN,szalupy_liczba,6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
+SHIP-MERIDIAN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
+SHIP-MERIDIAN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
+SHIP-MERIDIAN,szalupy_masa_t,33.4,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
+SHIP-STONECHAT,ladunek_t,55,kreator z szablonu Prospector (szablony.csv ladunek_t)
+SHIP-STONECHAT,ciag,0.05 g,"kreator z szablonu Prospector (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
+SHIP-STONECHAT,kadlub_r_m,7.00,poklady.py (Stocznia 19.11.2026)
+SHIP-STONECHAT,naped,DD,"kreator z szablonu Prospector (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
+SHIP-STONECHAT,paliwo_produkt,deuterium,kreator z szablonu Prospector (szablony_ksztalt.csv; produkty.csv)
+SHIP-STONECHAT,paliwo_m3_t,6.16,"kreator z szablonu Prospector (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
+SHIP-STONECHAT,kwatery_dodatkowe_m2,0,"kreator z szablonu Prospector (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 1 × 20 m² dla ok. 3 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
+SHIP-STONECHAT,ladowanie,small bodies,"kreator z szablonu Prospector (szablony_ksztalt.csv; ląduje sam na ciałach o małym ciążeniu (Nereida ok. 0,07 m/s²); Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
+SHIP-STONECHAT,wariant,"Old hull, refitted","kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-STONECHAT,producent,Sagan Dock Cooperative,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-STONECHAT,przerobka,Ceres Salvage & Refit,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-STONECHAT,rok_budowy,2050,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-STONECHAT,awarie_mnoznik,1.6,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-STONECHAT,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
+SHIP-STONECHAT,zbiorniki_m3,637,poklady.py (Stocznia 19.11.2026)
+SHIP-STONECHAT,zbiorniki_przedzialy,C9,poklady.py (Stocznia 19.11.2026)
+SHIP-STONECHAT,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-STONECHAT,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-STONECHAT,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-STONECHAT,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-STONECHAT,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-STONECHAT,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
+SHIP-MERLIN,ladunek_t,10,kreator z szablonu Fast Courier (szablony.csv ladunek_t)
+SHIP-MERLIN,ciag,0.3 g,"kreator z szablonu Fast Courier (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
+SHIP-MERLIN,kadlub_r_m,7.00,poklady.py (Stocznia 19.11.2026)
+SHIP-MERLIN,naped,DHe3,"kreator z szablonu Fast Courier (szablony_ksztalt.csv; kanon: napęd fuzyjny 20 000 km/s (Halley, Aquitania))"
+SHIP-MERLIN,paliwo_produkt,fusion_pellets,kreator z szablonu Fast Courier (szablony_ksztalt.csv; produkty.csv)
+SHIP-MERLIN,kwatery_dodatkowe_m2,0,"kreator z szablonu Fast Courier (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 1 × 20 m² dla ok. 8 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
+SHIP-MERLIN,wariant,New build,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERLIN,producent,Meridian Yards,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERLIN,rok_budowy,2083,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERLIN,awarie_mnoznik,1,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-MERLIN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
+SHIP-MERLIN,zbiorniki_m3,1829,poklady.py (Stocznia 19.11.2026)
+SHIP-MERLIN,zbiorniki_przedzialy,C8,poklady.py (Stocznia 19.11.2026)
+SHIP-MERLIN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-MERLIN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-MERLIN,szalupy_liczba,2,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
+SHIP-MERLIN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
+SHIP-MERLIN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
+SHIP-MERLIN,szalupy_masa_t,11.1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
+SHIP-VIGIL,ladunek_t,20,kreator z szablonu Patrol Cutter (szablony.csv ladunek_t)
+SHIP-VIGIL,ciag,0.2 g,"kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
+SHIP-VIGIL,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
+SHIP-VIGIL,naped,DHe3,"kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; kanon: napęd fuzyjny 20 000 km/s (Halley, Aquitania))"
+SHIP-VIGIL,paliwo_produkt,fusion_pellets,kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; produkty.csv)
+SHIP-VIGIL,kwatery_dodatkowe_m2,20,"kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 2 × 20 m² dla ok. 11 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
+SHIP-VIGIL,uzbrojenie,nie mam tej danej,kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; decyzja czatu Walka statków)
+SHIP-VIGIL,wariant,New build,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VIGIL,producent,Okada–Reyes Shipbuilding,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VIGIL,rok_budowy,2083,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VIGIL,awarie_mnoznik,1,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VIGIL,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
+SHIP-VIGIL,zbiorniki_m3,2688,poklady.py (Stocznia 19.11.2026)
+SHIP-VIGIL,zbiorniki_przedzialy,C9,poklady.py (Stocznia 19.11.2026)
+SHIP-VIGIL,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-VIGIL,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-VIGIL,szalupy_liczba,3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
+SHIP-VIGIL,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
+SHIP-VIGIL,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
+SHIP-VIGIL,szalupy_masa_t,16.7,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"

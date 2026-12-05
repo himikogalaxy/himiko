@@ -1,0 +1,4 @@
+klucz,wzor,szablon,produkt,zrodlo
+fracht_suiren_kr_kg,fracht,Helium Tanker,,"cena frachtu tankowcem Suiren dla cudzego ładunku (z marżą i obłożeniem, jak inne statki); Andrzej 05.12.2026"
+koszyk_luksus_fracht_kr_kg_STN-60846,fracht,Helium Tanker,,sklep Lassell kupuje przewóz luksusu u Zhao Helium po cenie frachtu Suiren; Andrzej 05.12.2026
+cena_he3_STN-60846,cena_ziemi_minus_koszt,Helium Tanker,helium_3,"hel-3 u źródła = cena Ziemi − koszt własny przewozu Suiren (bez marży: własny tankowiec, jak ropa); Andrzej 05.12.2026"

@@ -10,3 +10,145 @@ Supply Tender,food quality,7,1–10,affects morale
 Supply Tender,equipment condition,95,%,falls without parts
 Supply Tender,medbay beds,2,beds,capacity
 Supply Tender,crew cohesion,0,days together,new crew from the creator
+Lassell Station,food,400,days,"baza: kurier (tankowiec Suiren) ok. 1,8 kursu na rok, zapas na ponad pół roku z rezerwą"
+Lassell Station,fresh food,30,days,hydroponika 400 m² (sektor B3)
+Lassell Station,water (recycled),600,days,"woda z lodu Trytona (ISRU, B7)"
+Lassell Station,air reserve,60,days,tlen z elektrolizy (B7)
+Lassell Station,spare parts,80,%,szablon bazy
+Lassell Station,medical supplies,90,%,szablon bazy
+Lassell Station,food quality,6,1–10,miasteczko górnicze; wpływa na morale
+Lassell Station,equipment condition,90,%,falls without parts
+Lassell Station,medbay beds,4,beds,"ambulatorium 4 łóżka (Stocznia, B3)"
+Lassell Station,crew cohesion,3000,days together,baza od 2074
+Helium Tanker,food,200,days,"jak Supply Tender (kurier); szablon Supply Tender: kurier, ok. 200 dni dla pełnej załogi (Zasady silnika 05.12.2026)"
+Helium Tanker,fresh food,20,days,jak Supply Tender (kurier); szablon; bez hydroponiki (Zasady silnika 05.12.2026)
+Helium Tanker,water (recycled),300,days,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
+Helium Tanker,air reserve,30,days,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
+Helium Tanker,fuel,100,%,"liczone z fizyki (manewry.csv, statki.csv) (Zasady silnika 05.12.2026)"
+Helium Tanker,spare parts,80,%,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
+Helium Tanker,medical supplies,90,%,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
+Helium Tanker,food quality,7,1–10,jak Supply Tender (kurier); wpływa na morale (Zasady silnika 05.12.2026)
+Helium Tanker,equipment condition,95,%,jak Supply Tender (kurier); spada bez części (Zasady silnika 05.12.2026)
+Helium Tanker,medbay beds,2,beds,jak Supply Tender (kurier); pojemność (Zasady silnika 05.12.2026)
+Helium Tanker,crew cohesion,0,days together,jak Supply Tender (kurier); nowa załoga z kreatora (Zasady silnika 05.12.2026)
+Light Freighter,food,120,days,szablon Light Freighter: dla pełnej załogi i pasażerów
+Light Freighter,fresh food,20,days,szablon; bez hydroponiki
+Light Freighter,water (recycled),300,days,szablon
+Light Freighter,air reserve,30,days,szablon
+Light Freighter,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Light Freighter,spare parts,60,%,"szablon; tania klasa, magazyn części skromny (PROPOZYCJA)"
+Light Freighter,medical supplies,90,%,szablon
+Light Freighter,food quality,5,1–10,affects morale
+Light Freighter,equipment condition,80,%,falls without parts
+Light Freighter,medbay beds,2,beds,capacity
+Light Freighter,crew cohesion,0,days together,new crew from the creator
+Passenger Packet,food,150,days,szablon Passenger Packet: dla pełnej załogi i pasażerów
+Passenger Packet,fresh food,20,days,szablon; bez hydroponiki
+Passenger Packet,water (recycled),300,days,szablon
+Passenger Packet,air reserve,30,days,szablon
+Passenger Packet,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Passenger Packet,spare parts,80,%,szablon
+Passenger Packet,medical supplies,90,%,szablon
+Passenger Packet,food quality,7,1–10,affects morale
+Passenger Packet,equipment condition,95,%,falls without parts
+Passenger Packet,medbay beds,6,beds,capacity
+Passenger Packet,crew cohesion,0,days together,new crew from the creator
+Prospector,food,180,days,szablon Prospector: dla pełnej załogi i pasażerów
+Prospector,fresh food,20,days,szablon; bez hydroponiki
+Prospector,water (recycled),300,days,szablon
+Prospector,air reserve,30,days,szablon
+Prospector,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Prospector,spare parts,80,%,szablon
+Prospector,medical supplies,90,%,szablon
+Prospector,food quality,5,1–10,affects morale
+Prospector,equipment condition,95,%,falls without parts
+Prospector,medbay beds,2,beds,capacity
+Prospector,crew cohesion,0,days together,new crew from the creator
+Fast Courier,food,90,days,szablon Fast Courier: dla pełnej załogi i pasażerów
+Fast Courier,fresh food,20,days,szablon; bez hydroponiki
+Fast Courier,water (recycled),300,days,szablon
+Fast Courier,air reserve,30,days,szablon
+Fast Courier,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Fast Courier,spare parts,80,%,szablon
+Fast Courier,medical supplies,90,%,szablon
+Fast Courier,food quality,9,1–10,affects morale
+Fast Courier,equipment condition,95,%,falls without parts
+Fast Courier,medbay beds,2,beds,capacity
+Fast Courier,crew cohesion,0,days together,new crew from the creator
+Patrol Cutter,food,120,days,szablon Patrol Cutter: dla pełnej załogi i pasażerów
+Patrol Cutter,fresh food,20,days,szablon; bez hydroponiki
+Patrol Cutter,water (recycled),300,days,szablon
+Patrol Cutter,air reserve,30,days,szablon
+Patrol Cutter,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Patrol Cutter,spare parts,80,%,szablon
+Patrol Cutter,medical supplies,90,%,szablon
+Patrol Cutter,food quality,7,1–10,affects morale
+Patrol Cutter,equipment condition,95,%,falls without parts
+Patrol Cutter,medbay beds,2,beds,capacity
+Patrol Cutter,crew cohesion,0,days together,new crew from the creator
+Nuclear Hauler,food,300,days,szablon Nuclear Hauler: dla pełnej załogi i pasażerów
+Nuclear Hauler,fresh food,20,days,szablon; bez hydroponiki
+Nuclear Hauler,water (recycled),300,days,szablon
+Nuclear Hauler,air reserve,30,days,szablon
+Nuclear Hauler,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Nuclear Hauler,spare parts,80,%,szablon
+Nuclear Hauler,medical supplies,90,%,szablon
+Nuclear Hauler,food quality,5,1–10,affects morale
+Nuclear Hauler,equipment condition,95,%,falls without parts
+Nuclear Hauler,medbay beds,2,beds,capacity
+Nuclear Hauler,crew cohesion,0,days together,new crew from the creator
+Electric Barge,food,400,days,szablon Electric Barge: dla pełnej załogi i pasażerów
+Electric Barge,fresh food,20,days,szablon; bez hydroponiki
+Electric Barge,water (recycled),300,days,szablon
+Electric Barge,air reserve,30,days,szablon
+Electric Barge,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Electric Barge,spare parts,60,%,"szablon; tania klasa, magazyn części skromny (PROPOZYCJA)"
+Electric Barge,medical supplies,90,%,szablon
+Electric Barge,food quality,5,1–10,affects morale
+Electric Barge,equipment condition,80,%,falls without parts
+Electric Barge,medbay beds,2,beds,capacity
+Electric Barge,crew cohesion,0,days together,new crew from the creator
+Slow Freighter,food,250,days,szablon Slow Freighter: dla pełnej załogi i pasażerów
+Slow Freighter,fresh food,20,days,szablon; bez hydroponiki
+Slow Freighter,water (recycled),300,days,szablon
+Slow Freighter,air reserve,30,days,szablon
+Slow Freighter,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Slow Freighter,spare parts,60,%,"szablon; tania klasa, magazyn części skromny (PROPOZYCJA)"
+Slow Freighter,medical supplies,90,%,szablon
+Slow Freighter,food quality,4,1–10,affects morale
+Slow Freighter,equipment condition,80,%,falls without parts
+Slow Freighter,medbay beds,6,beds,capacity
+Slow Freighter,crew cohesion,0,days together,new crew from the creator
+Charter Freighter,food,250,days,szablon Charter Freighter: dla pełnej załogi i pasażerów
+Charter Freighter,fresh food,20,days,szablon; bez hydroponiki
+Charter Freighter,water (recycled),300,days,szablon
+Charter Freighter,air reserve,30,days,szablon
+Charter Freighter,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Charter Freighter,spare parts,80,%,szablon
+Charter Freighter,medical supplies,90,%,szablon
+Charter Freighter,food quality,7,1–10,affects morale
+Charter Freighter,equipment condition,95,%,falls without parts
+Charter Freighter,medbay beds,6,beds,capacity
+Charter Freighter,crew cohesion,0,days together,new crew from the creator
+Colony Freighter,food,400,days,szablon Colony Freighter: dla pełnej załogi i pasażerów
+Colony Freighter,fresh food,30,days,szablon; bez hydroponiki
+Colony Freighter,water (recycled),300,days,szablon
+Colony Freighter,air reserve,30,days,szablon
+Colony Freighter,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Colony Freighter,spare parts,80,%,szablon
+Colony Freighter,medical supplies,90,%,szablon
+Colony Freighter,food quality,7,1–10,affects morale
+Colony Freighter,equipment condition,95,%,falls without parts
+Colony Freighter,medbay beds,6,beds,capacity
+Colony Freighter,crew cohesion,0,days together,new crew from the creator
+Liner,food,120,days,szablon Liner: dla pełnej załogi i pasażerów
+Liner,fresh food,30,days,szablon; bez hydroponiki
+Liner,water (recycled),300,days,szablon
+Liner,air reserve,30,days,szablon
+Liner,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Liner,spare parts,80,%,szablon
+Liner,medical supplies,90,%,szablon
+Liner,food quality,9,1–10,affects morale
+Liner,equipment condition,95,%,falls without parts
+Liner,medbay beds,6,beds,capacity
+Liner,crew cohesion,0,days together,new crew from the creator

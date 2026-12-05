@@ -82,3 +82,5 @@ naprawa_kg_zniszczone,30,kg,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIE
 schron_miejsca,50,osoby,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Stocznia): Refuge [schron] bazy na powierzchni, 30 dni zapasów, osobna śluza; min. 2 schrony w osobnych sekcjach, z dala od przerobu gazu"
 schron_m2,120,m²,"Stocznia 05.12.2026: 50 koi piętrowych + zapasy na 30 dni (tlen, woda, jedzenie, LiOH) + śluza"
 schron_dni,30,dni,ZATWIERDZONE przez Andrzeja 05.12.2026
+kwatery_stale_m2,80,m2,"stałe pomieszczenia przy kwaterach załogi niezależne od liczby osób: 5 koi pasażerskich (30 m²), koja Pieczętnika (6), stanowisko kapsuł ratunkowych (20), łazienki (ok. 24); tylko nowe statki z kreatora (Stocznia 05.12.2026, katalog statków cywilnych)"
+upakowanie,0.85,ułamek,"część pokładu, którą da się realnie zapełnić pokojami (reszta: kształt, szyb, nieregularne resztki); tylko przy liczeniu długości przedziałów nowych statków z kreatora (Stocznia 05.12.2026)"

@@ -28,3 +28,115 @@ Helium Tanker,C8,Life support,podtrzymanie życia,,,spine,Life support,68-73,14:
 Helium Tanker,C9,Reactor,reaktor,,,spine,Engine room,74-84,16:Fusion reactor; 17:Radiators,16:74-80; 17:81-84
 Helium Tanker,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,85-92,18:Fuel tanks,18:85-92
 Helium Tanker,C11,Main drive,napęd główny,,,spine,Engine room,93-100,19:Main drive; 20:Thrusters,19:93-98; 20:99-100
+Light Freighter,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+Light Freighter,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess,5:16-21; 6:22-28
+Light Freighter,C3,Medbay,izba chorych,,,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+Light Freighter,C4,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+Light Freighter,C5,Cargo hold,ładownia,,,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+Light Freighter,C6,Life support,podtrzymanie życia,,,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+Light Freighter,C7,Reactor,reaktor,,,spine,Engine room,65-79,"14:Fusion reactor, D-D, heavy neutron shield; 15:Radiators",14:65-71; 15:72-79
+Light Freighter,C8,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+Light Freighter,C9,Main drive,napęd główny,,,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+Passenger Packet,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+Passenger Packet,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess,5:14-19; 6:20-25
+Passenger Packet,C3,Medbay,izba chorych,,,spine,Medbay,26-31,"7:Medbay, 6 beds",7:26-31
+Passenger Packet,C4,Passenger berths deck,pokład pasażerski,,,spine,Corridors and airlocks,32-42,8:Packet cabins,8:32-42
+Passenger Packet,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,43-48,9:Airlock; 10:Docking collar,9:43-45; 10:46-48
+Passenger Packet,C6,Cargo hold,ładownia,,,spine,Cargo hold,49-61,11:Cargo; 12:Cargo crane,11:49-54; 12:55-61
+Passenger Packet,C7,Life support,podtrzymanie życia,,,spine,Life support,62-69,13:Air plant; 14:Water recycler,13:62-65; 14:66-69
+Passenger Packet,C8,Reactor,reaktor,,,spine,Engine room,70-82,"15:Fusion reactor, D-D, heavy neutron shield; 16:Radiators",15:70-75; 16:76-82
+Passenger Packet,C9,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,83-92,17:Fuel tanks,17:83-92
+Passenger Packet,C10,Main drive,napęd główny,,,spine,Engine room,93-100,"18:Main drive, fusion; 19:Thrusters",18:93-96; 19:97-100
+Prospector,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+Prospector,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess,5:14-19; 6:20-25
+Prospector,C3,Medbay,izba chorych,,,spine,Medbay,26-29,"7:Medbay, 2 beds",7:26-29
+Prospector,C4,Survey bay,pokład poszukiwawczy,,,spine,Cargo hold,30-40,8:Drill rig; 9:Robotic arm; 10:Probe rack; 11:Assay bench,8:30-31; 9:32-34; 10:35-37; 11:38-40
+Prospector,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,41-47,12:Airlock; 13:Docking collar,12:41-43; 13:44-47
+Prospector,C6,Cargo hold,ładownia,,,spine,Cargo hold,48-60,14:Cargo; 15:Cargo crane,14:48-53; 15:54-60
+Prospector,C7,Life support,podtrzymanie życia,,,spine,Life support,61-68,16:Air plant; 17:Water recycler,16:61-64; 17:65-68
+Prospector,C8,Reactor,reaktor,,,spine,Engine room,69-81,"18:Fusion reactor, D-D, heavy neutron shield; 19:Radiators",18:69-74; 19:75-81
+Prospector,C9,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,82-92,20:Fuel tanks,20:82-92
+Prospector,C10,Main drive,napęd główny,,,spine,Engine room,93-100,"21:Main drive, fusion; 22:Thrusters; 23:Landing legs",21:93-94; 22:95-97; 23:98-100
+Fast Courier,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+Fast Courier,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess,5:16-21; 6:22-28
+Fast Courier,C3,Medbay,izba chorych,,,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+Fast Courier,C4,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+Fast Courier,C5,Cargo hold,ładownia,,,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+Fast Courier,C6,Life support,podtrzymanie życia,,,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+Fast Courier,C7,Reactor,reaktor,,,spine,Engine room,65-79,"14:Fusion reactor, D-He3; 15:Radiators",14:65-71; 15:72-79
+Fast Courier,C8,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+Fast Courier,C9,Main drive,napęd główny,,,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+Patrol Cutter,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-14,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-10; 4:11-14
+Patrol Cutter,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,15-26,5:Crew quarters; 6:Galley and mess,5:15-20; 6:21-26
+Patrol Cutter,C3,Medbay,izba chorych,,,spine,Medbay,27-30,"7:Medbay, 2 beds",7:27-30
+Patrol Cutter,C4,Security deck and weapons bay,kwatery ochrony i stanowiska uzbrojenia,,,spine,Corridors and airlocks,31-39,"8:Armory; 9:Hardpoints, empty",8:31-34; 9:35-39
+Patrol Cutter,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,40-46,10:Airlock; 11:Docking collar,10:40-42; 11:43-46
+Patrol Cutter,C6,Cargo hold,ładownia,,,spine,Cargo hold,47-59,12:Cargo; 13:Cargo crane,12:47-52; 13:53-59
+Patrol Cutter,C7,Life support,podtrzymanie życia,,,spine,Life support,60-68,14:Air plant; 15:Water recycler,14:60-63; 15:64-68
+Patrol Cutter,C8,Reactor,reaktor,,,spine,Engine room,69-81,"16:Fusion reactor, D-He3; 17:Radiators",16:69-74; 17:75-81
+Patrol Cutter,C9,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,82-92,18:Fuel tanks,18:82-92
+Patrol Cutter,C10,Main drive,napęd główny,,,spine,Engine room,93-100,"19:Main drive, fusion; 20:Thrusters",19:93-96; 20:97-100
+Nuclear Hauler,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+Nuclear Hauler,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess,5:14-19; 6:20-25
+Nuclear Hauler,C3,Medbay,izba chorych,,,spine,Medbay,26-29,"7:Medbay, 2 beds",7:26-29
+Nuclear Hauler,C4,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,30-35,8:Airlock; 9:Docking collar,8:30-32; 9:33-35
+Nuclear Hauler,C5,Cargo hold 1,ładownia 1,,,spine,Cargo hold,36-48,10:Cargo; 11:Cargo crane,10:36-41; 11:42-48
+Nuclear Hauler,C6,Cargo hold 2,ładownia 2,,,spine,Cargo hold,49-61,12:Cargo,12:49-61
+Nuclear Hauler,C7,Life support,podtrzymanie życia,,,spine,Life support,62-69,13:Air plant; 14:Water recycler,13:62-65; 14:66-69
+Nuclear Hauler,C8,Reactor,reaktor,,,spine,Engine room,70-82,"15:Fission reactor, nuclear thermal core; 16:Radiators",15:70-75; 16:76-82
+Nuclear Hauler,C9,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,83-92,17:Fuel tanks,17:83-92
+Nuclear Hauler,C10,Main drive,napęd główny,,,spine,Engine room,93-100,"18:Main drive, nuclear thermal rocket; 19:Thrusters",18:93-96; 19:97-100
+Electric Barge,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+Electric Barge,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess,5:14-19; 6:20-25
+Electric Barge,C3,Medbay,izba chorych,,,spine,Medbay,26-29,"7:Medbay, 2 beds",7:26-29
+Electric Barge,C4,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,30-35,8:Airlock; 9:Docking collar,8:30-32; 9:33-35
+Electric Barge,C5,Cargo hold 1,ładownia 1,,,spine,Cargo hold,36-48,10:Cargo; 11:Cargo crane,10:36-41; 11:42-48
+Electric Barge,C6,Cargo hold 2,ładownia 2,,,spine,Cargo hold,49-61,12:Cargo,12:49-61
+Electric Barge,C7,Life support,podtrzymanie życia,,,spine,Life support,62-69,13:Air plant; 14:Water recycler,13:62-65; 14:66-69
+Electric Barge,C8,Reactor,reaktor,,,spine,Engine room,70-82,"15:Fission reactor, power plant; 16:Radiators",15:70-75; 16:76-82
+Electric Barge,C9,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,83-92,17:Fuel tanks,17:83-92
+Electric Barge,C10,Main drive,napęd główny,,,spine,Engine room,93-100,"18:Main drive, plasma thrusters; 19:Thrusters",18:93-96; 19:97-100
+Slow Freighter,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-11,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-11
+Slow Freighter,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,12-22,5:Crew quarters; 6:Galley and mess,5:12-16; 6:17-22
+Slow Freighter,C3,Medbay,izba chorych,,,spine,Medbay,23-28,"7:Medbay, 6 beds",7:23-28
+Slow Freighter,C4,Slow berths deck,Koje Powolnego Snu,,,spine,Corridors and airlocks,29-37,8:Slow berths,8:29-37
+Slow Freighter,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,38-43,9:Airlock; 10:Docking collar,9:38-40; 10:41-43
+Slow Freighter,C6,Cargo hold 1,ładownia 1,,,spine,Cargo hold,44-54,11:Cargo; 12:Cargo crane,11:44-48; 12:49-54
+Slow Freighter,C7,Cargo hold 2,ładownia 2,,,spine,Cargo hold,55-66,13:Cargo,13:55-66
+Slow Freighter,C8,Life support,podtrzymanie życia,,,spine,Life support,67-72,14:Air plant; 15:Water recycler,14:67-69; 15:70-72
+Slow Freighter,C9,Reactor,reaktor,,,spine,Engine room,73-84,"16:Fusion reactor, D-D, heavy neutron shield; 17:Radiators",16:73-78; 17:79-84
+Slow Freighter,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,85-93,18:Fuel tanks,18:85-93
+Slow Freighter,C11,Main drive,napęd główny,,,spine,Engine room,94-100,"19:Main drive, fusion; 20:Thrusters",19:94-96; 20:97-100
+Charter Freighter,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-11,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-11
+Charter Freighter,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,12-22,5:Crew quarters; 6:Galley and mess,5:12-16; 6:17-22
+Charter Freighter,C3,Medbay,izba chorych,,,spine,Medbay,23-28,"7:Medbay, 6 beds",7:23-28
+Charter Freighter,C4,Passenger berths deck,pokład pasażerski,,,spine,Corridors and airlocks,29-37,8:Charter cabins,8:29-37
+Charter Freighter,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,38-43,9:Airlock; 10:Docking collar,9:38-40; 10:41-43
+Charter Freighter,C6,Cargo hold 1,ładownia 1,,,spine,Cargo hold,44-54,11:Cargo; 12:Cargo crane,11:44-48; 12:49-54
+Charter Freighter,C7,Cargo hold 2,ładownia 2,,,spine,Cargo hold,55-66,13:Cargo,13:55-66
+Charter Freighter,C8,Life support,podtrzymanie życia,,,spine,Life support,67-72,14:Air plant; 15:Water recycler,14:67-69; 15:70-72
+Charter Freighter,C9,Reactor,reaktor,,,spine,Engine room,73-84,"16:Fusion reactor, D-D, heavy neutron shield; 17:Radiators",16:73-78; 17:79-84
+Charter Freighter,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,85-93,18:Fuel tanks,18:85-93
+Charter Freighter,C11,Main drive,napęd główny,,,spine,Engine room,94-100,"19:Main drive, fusion; 20:Thrusters",19:94-96; 20:97-100
+Colony Freighter,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-11,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-11
+Colony Freighter,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,12-22,5:Crew quarters; 6:Galley and mess,5:12-16; 6:17-22
+Colony Freighter,C3,Medbay,izba chorych,,,spine,Medbay,23-28,"7:Medbay, 6 beds",7:23-28
+Colony Freighter,C4,Colonist berths deck,pokład pasażerski,,,spine,Corridors and airlocks,29-37,8:Colonist berths,8:29-37
+Colony Freighter,C5,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,38-43,9:Airlock; 10:Docking collar,9:38-40; 10:41-43
+Colony Freighter,C6,Cargo hold 1,ładownia 1,,,spine,Cargo hold,44-54,11:Cargo; 12:Cargo crane,11:44-48; 12:49-54
+Colony Freighter,C7,Cargo hold 2,ładownia 2,,,spine,Cargo hold,55-66,13:Cargo,13:55-66
+Colony Freighter,C8,Life support,podtrzymanie życia,,,spine,Life support,67-72,14:Air plant; 15:Water recycler,14:67-69; 15:70-72
+Colony Freighter,C9,Reactor,reaktor,,,spine,Engine room,73-84,"16:Fusion reactor, D-He3; 17:Radiators",16:73-78; 17:79-84
+Colony Freighter,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,85-93,18:Fuel tanks,18:85-93
+Colony Freighter,C11,Main drive,napęd główny,,,spine,Engine room,94-100,"19:Main drive, fusion; 20:Thrusters",19:94-96; 20:97-100
+Liner,C1,Bridge and sensors,mostek i sensory,,,spine,Bridge,01-12,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-12
+Liner,C2,Crew quarters and galley,kwatery załogi i kambuz,,,spine,Galley and quarters,13-23,5:Crew quarters; 6:Galley and mess,5:13-17; 6:18-23
+Liner,C3,Medbay,izba chorych,,,spine,Medbay,24-29,"7:Medbay, 6 beds",7:24-29
+Liner,C4,Passenger staterooms deck,pokład pasażerski,,,spine,Corridors and airlocks,30-39,8:Liner staterooms,8:30-39
+Liner,C5,Passenger lounge and dining,salon i jadalnia pasażerów,,,spine,Galley and quarters,40-45,9:Liner lounge,9:40-45
+Liner,C6,Airlock and docking collar,śluza i kołnierz dokujący,,,spine,Corridors and airlocks,46-51,10:Airlock; 11:Docking collar,10:46-48; 11:49-51
+Liner,C7,Cargo hold,ładownia,,,spine,Cargo hold,52-63,12:Cargo; 13:Cargo crane,12:52-57; 13:58-63
+Liner,C8,Life support,podtrzymanie życia,,,spine,Life support,64-71,14:Air plant; 15:Water recycler,14:64-67; 15:68-71
+Liner,C9,Reactor,reaktor,,,spine,Engine room,72-83,"16:Fusion reactor, D-He3; 17:Radiators",16:72-77; 17:78-83
+Liner,C10,Fuel tanks,zbiorniki paliwa,,,spine,Engine room,84-93,18:Fuel tanks,18:84-93
+Liner,C11,Main drive,napęd główny,,,spine,Engine room,94-100,"19:Main drive, fusion; 20:Thrusters",19:94-96; 20:97-100

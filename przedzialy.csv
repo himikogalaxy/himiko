@@ -61,3 +61,51 @@ SHIP-SUIREN,C8,Life support,podtrzymanie życia,108.8,115.2,spine,Life support,6
 SHIP-SUIREN,C9,Reactor,reaktor,115.2,124.8,spine,Engine room,74-84,16:Fusion reactor; 17:Radiators,16:74-80; 17:81-84
 SHIP-SUIREN,C10,Fuel tanks,zbiorniki paliwa,124.8,147.2,spine,Engine room,85-92,18:Fuel tanks,18:85-92
 SHIP-SUIREN,C11,Main drive,napęd główny,147.2,156.8,spine,Engine room,93-100,19:Main drive; 20:Thrusters,19:93-98; 20:99-100
+SHIP-HONGYUN,C1,Bridge and sensors,mostek i sensory,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-HONGYUN,C2,Crew quarters and galley,kwatery załogi i kambuz,6.4,12.8,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pod 1,5:16-21; 6:22-26; 19:27-28
+SHIP-HONGYUN,C3,Medbay,izba chorych,12.8,19.2,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-HONGYUN,C4,Airlock and docking collar,śluza i kołnierz dokujący,19.2,25.6,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-HONGYUN,C5,Cargo hold,ładownia,25.6,32,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-HONGYUN,C6,Life support,podtrzymanie życia,32,38.4,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-HONGYUN,C7,Reactor,reaktor,38.4,48,spine,Engine room,65-79,"14:Fusion reactor, D-D, heavy neutron shield; 15:Radiators",14:65-71; 15:72-79
+SHIP-HONGYUN,C8,Fuel tanks,zbiorniki paliwa,48,57.6,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-HONGYUN,C9,Main drive,napęd główny,57.6,67.2,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-MERIDIAN,C1,Bridge and sensors,mostek i sensory,0,6.4,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+SHIP-MERIDIAN,C2,Crew quarters and galley,kwatery załogi i kambuz,6.4,16,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess; 20:Escape pods 1–6,5:14-17; 20:18-19; 6:20-25
+SHIP-MERIDIAN,C3,Medbay,izba chorych,16,22.4,spine,Medbay,26-31,"7:Medbay, 6 beds",7:26-31
+SHIP-MERIDIAN,C4,Passenger berths deck,pokład pasażerski,22.4,28.8,spine,Corridors and airlocks,32-42,8:Packet cabins,8:32-42
+SHIP-MERIDIAN,C5,Airlock and docking collar,śluza i kołnierz dokujący,28.8,35.2,spine,Corridors and airlocks,43-48,9:Airlock; 10:Docking collar,9:43-45; 10:46-48
+SHIP-MERIDIAN,C6,Cargo hold,ładownia,35.2,41.6,spine,Cargo hold,49-61,11:Cargo; 12:Cargo crane,11:49-54; 12:55-61
+SHIP-MERIDIAN,C7,Life support,podtrzymanie życia,41.6,48,spine,Life support,62-69,13:Air plant; 14:Water recycler,13:62-65; 14:66-69
+SHIP-MERIDIAN,C8,Reactor,reaktor,48,57.6,spine,Engine room,70-82,"15:Fusion reactor, D-D, heavy neutron shield; 16:Radiators",15:70-75; 16:76-82
+SHIP-MERIDIAN,C9,Fuel tanks,zbiorniki paliwa,57.6,73.6,spine,Engine room,83-92,17:Fuel tanks,17:83-92
+SHIP-MERIDIAN,C10,Main drive,napęd główny,73.6,83.2,spine,Engine room,93-100,"18:Main drive, fusion; 19:Thrusters",18:93-96; 19:97-100
+SHIP-STONECHAT,C1,Bridge and sensors,mostek i sensory,0,9.6,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+SHIP-STONECHAT,C2,Crew quarters and galley,kwatery załogi i kambuz,9.6,16,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess; 24:Escape pod 1,5:14-17; 24:18-19; 6:20-25
+SHIP-STONECHAT,C3,Medbay,izba chorych,16,22.4,spine,Medbay,26-29,"7:Medbay, 2 beds",7:26-29
+SHIP-STONECHAT,C4,Survey bay,pokład poszukiwawczy,22.4,28.8,spine,Cargo hold,30-40,8:Drill rig; 9:Robotic arm; 10:Probe rack; 11:Assay bench,8:30-31; 9:32-34; 10:35-37; 11:38-40
+SHIP-STONECHAT,C5,Airlock and docking collar,śluza i kołnierz dokujący,28.8,35.2,spine,Corridors and airlocks,41-47,12:Airlock; 13:Docking collar,12:41-43; 13:44-47
+SHIP-STONECHAT,C6,Cargo hold,ładownia,35.2,41.6,spine,Cargo hold,48-60,14:Cargo; 15:Cargo crane,14:48-53; 15:54-60
+SHIP-STONECHAT,C7,Life support,podtrzymanie życia,41.6,48,spine,Life support,61-68,16:Air plant; 17:Water recycler,16:61-64; 17:65-68
+SHIP-STONECHAT,C8,Reactor,reaktor,48,57.6,spine,Engine room,69-81,"18:Fusion reactor, D-D, heavy neutron shield; 19:Radiators",18:69-74; 19:75-81
+SHIP-STONECHAT,C9,Fuel tanks,zbiorniki paliwa,57.6,64,spine,Engine room,82-92,20:Fuel tanks,20:82-92
+SHIP-STONECHAT,C10,Main drive,napęd główny,64,73.6,spine,Engine room,93-100,"21:Main drive, fusion; 22:Thrusters; 23:Landing legs",21:93-94; 22:95-97; 23:98-100
+SHIP-MERLIN,C1,Bridge and sensors,mostek i sensory,0,9.6,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-MERLIN,C2,Crew quarters and galley,kwatery załogi i kambuz,9.6,16,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pods 1–2,5:16-21; 6:22-26; 19:27-28
+SHIP-MERLIN,C3,Medbay,izba chorych,16,22.4,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-MERLIN,C4,Airlock and docking collar,śluza i kołnierz dokujący,22.4,28.8,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-MERLIN,C5,Cargo hold,ładownia,28.8,35.2,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-MERLIN,C6,Life support,podtrzymanie życia,35.2,41.6,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-MERLIN,C7,Reactor,reaktor,41.6,51.2,spine,Engine room,65-79,"14:Fusion reactor, D-He3; 15:Radiators",14:65-71; 15:72-79
+SHIP-MERLIN,C8,Fuel tanks,zbiorniki paliwa,51.2,64,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-MERLIN,C9,Main drive,napęd główny,64,73.6,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-VIGIL,C1,Bridge and sensors,mostek i sensory,0,6.4,spine,Bridge,01-14,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-10; 4:11-14
+SHIP-VIGIL,C2,Crew quarters and galley,kwatery załogi i kambuz,6.4,12.8,spine,Galley and quarters,15-26,5:Crew quarters; 6:Galley and mess; 21:Escape pods 1–3,5:15-18; 21:19-20; 6:21-26
+SHIP-VIGIL,C3,Medbay,izba chorych,12.8,19.2,spine,Medbay,27-30,"7:Medbay, 2 beds",7:27-30
+SHIP-VIGIL,C4,Security deck and weapons bay,kwatery ochrony i stanowiska uzbrojenia,19.2,25.6,spine,Corridors and airlocks,31-39,"8:Armory; 9:Hardpoints, empty",8:31-34; 9:35-39
+SHIP-VIGIL,C5,Airlock and docking collar,śluza i kołnierz dokujący,25.6,32,spine,Corridors and airlocks,40-46,10:Airlock; 11:Docking collar,10:40-42; 11:43-46
+SHIP-VIGIL,C6,Cargo hold,ładownia,32,38.4,spine,Cargo hold,47-59,12:Cargo; 13:Cargo crane,12:47-52; 13:53-59
+SHIP-VIGIL,C7,Life support,podtrzymanie życia,38.4,44.8,spine,Life support,60-68,14:Air plant; 15:Water recycler,14:60-63; 15:64-68
+SHIP-VIGIL,C8,Reactor,reaktor,44.8,54.4,spine,Engine room,69-81,"16:Fusion reactor, D-He3; 17:Radiators",16:69-74; 17:75-81
+SHIP-VIGIL,C9,Fuel tanks,zbiorniki paliwa,54.4,70.4,spine,Engine room,82-92,18:Fuel tanks,18:82-92
+SHIP-VIGIL,C10,Main drive,napęd główny,70.4,80,spine,Engine room,93-100,"19:Main drive, fusion; 20:Thrusters",19:93-96; 20:97-100

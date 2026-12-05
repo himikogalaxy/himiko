@@ -130,3 +130,36 @@ storm shelter,9,Water tanks,wypełnienie,water,,,,
 lifeboat,1,Lifeboat bay,szalupy,lifeboat,L1,,,"przedsionek: właz, skafandry, zbiórka; szalupa przycumowana z boku pierścienia w cieniu tarczy (Stocznia, Andrzej 30.11.2026)"
 escape pod,1,Escape pod bay,szalupy,escape pod,,,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
 passenger quarters,1,Passenger berths ×7,42,passenger berths,,,,"kwatery pasażerów tankowca: razem z 5 koi przy kwaterach załogi = 12 pasażerów (Stocznia, Andrzej 05.12.2026)"
+packet cabins,1,Passenger berths ×11,66,packet cabins,,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+packet cabins,2,Passenger berths ×11,66,,,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+packet cabins,3,Passenger berths ×11,66,,,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+packet cabins,4,Passenger berths ×2,12,,,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+packet cabins,7,Heads and showers,17,,,,,
+slow berths,1,Slow berths ×23,69,slow berths,,,,"Slow Freighter (Long Patience): razem 28 miejsc, 3 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+slow berths,2,Slow berths ×5,15,,,,,"Slow Freighter (Long Patience): razem 28 miejsc, 3 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+slow berths,7,Heads and showers,14,,,,,
+slow berths,8,Slow-berth monitoring station,15,,,,,kanon: ryzyko 1:400
+charter cabins,1,Passenger berths ×11,66,charter cabins,,,,"Charter Freighter (Pelagia): razem 12 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+charter cabins,2,Passenger berths ×1,6,,,,,"Charter Freighter (Pelagia): razem 12 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+charter cabins,7,Heads and showers,8,,,,,
+colonist berths,1,Colonist berths ×14,70,colonist berths,,,,"Colony Freighter (Calder/Hesper/Dovetail): razem 80 miejsc, 5 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+colonist berths,2,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): razem 80 miejsc, 5 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+colonist berths,3,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): razem 80 miejsc, 5 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+colonist berths,4,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): razem 80 miejsc, 5 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+colonist berths,5,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): razem 80 miejsc, 5 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+colonist berths,6,Colonist berths ×10,50,,,,,"Colony Freighter (Calder/Hesper/Dovetail): razem 80 miejsc, 5 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+colonist berths,7,Heads and showers,40,,,,,
+liner staterooms,1,"Passenger staterooms, berths ×5",60,liner staterooms,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,2,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,3,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,4,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,5,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,6,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,7,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,8,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,9,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,10,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,11,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): razem 55 miejsc, 12 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+liner staterooms,7,Heads and showers,27,,,,,
+liner lounge,1,Passenger lounge,100,,,,,liniowiec dla bogaczy
+liner lounge,2,Dining room,80,,,,,

@@ -40,7 +40,7 @@ GB-0002,Research Bureau,11080,20,550,27320,179180,0,Cabin on Halley; house on Ea
 GB-0003,Research Bureau,1790,20,0,0,0,0,Cabin on Halley; family home on Earth (GB),0,savings,0,0,BANK-0001
 NL-0001,Research Bureau,1790,20,0,3350,8250,0,Cabin on Halley; family home on Earth (NL),0,savings,0,0,BANK-0001
 ES-0002,Research Bureau,12010,20,200,31320,246280,0,Cabin on Halley; flat on Earth (ES),128000,savings,0,0,BANK-0001
-NO-0002,Halley mission (UN + Compact of Charters),19890,20,300,47880,138120,0,Cabin on Halley; house on Earth (NO),215000,savings,0,0,BANK-0001
+NO-0002,Halley mission (UN + Compact of Charters),20990,20,300,47880,138120,0,Cabin on Halley; house on Earth (NO),215000,savings,0,0,BANK-0001
 NG-0006,Halley mission (UN + Compact of Charters),16800,20,800,31260,5440,0,Cabin on Halley; house on Earth (NG),190000,savings,0,0,BANK-0001
 GB-0004,Halley mission (UN + Compact of Charters),10720,20,300,16160,38840,0,Cabin on Halley; house on Earth (GB),212000,savings,0,0,BANK-0001
 PL-0004,Halley mission (UN + Compact of Charters),13030,20,450,45470,89530,0,Cabin on Halley; flat on Earth (PL),207000,savings,0,0,BANK-0001
@@ -79,7 +79,7 @@ MX-0002,Defense Bureau,8570,20,800,26430,37770,0,Cabin on Halley; rented house o
 RU-0003,Defense Bureau,6680,20,300,21580,38320,0,Cabin on Halley; house on Earth (RU),325000,savings,0,0,BANK-0001
 NG-0008,Defense Bureau,5640,20,1050,6870,6130,0,Cabin on Halley; rented house on Earth (NG),0,savings,0,0,BANK-0001
 IE-0003,Defense Bureau,4600,20,1550,3950,10050,0,Cabin on Halley; rented house on Earth (IE),0,savings,0,0,BANK-0001
-US-29674,Kittiwake (US Navy),19190,20,200,50820,2020,0,Cabin on Kittiwake; flat on Earth (US),106000,savings,0,0,BANK-0001
+US-29674,Kittiwake (US Navy),14920,20,200,50820,2020,0,Cabin on Kittiwake; flat on Earth (US),106000,savings,0,0,BANK-0001
 US-72505,Kittiwake (US Navy),14610,20,800,17640,114950,0,Cabin on Kittiwake; house on Earth (US),192000,savings,0,0,BANK-0001
 US-32972,Kittiwake (US Navy),12320,20,300,23850,112760,0,Cabin on Kittiwake; house on Earth (US),411000,savings,0,0,BANK-0001
 US-83486,Kittiwake (US Navy),8040,20,1300,15130,5550,0,Cabin on Kittiwake; rented house on Earth (US),0,savings,0,0,BANK-0001
@@ -104,3 +104,283 @@ HU-0003,Order,6260,20,800,15040,10790,0,Cabin on Halley; house on Earth (HU),261
 BR-0002,Order,4720,20,500,11830,5910,0,Cabin on Halley; rented flat on Earth (BR),0,savings,0,0,BANK-0001
 JP-0005,Order,4720,20,800,13590,2150,0,Cabin on Halley; rented house on Earth (JP),0,savings,0,0,BANK-0001
 EG-0002,Kittiwake (UN + Compact of Charters),12790,20,500,37140,6890,0,Cabin on Kittiwake; rented flat on Earth (EG),0,savings,0,0,BANK-0001
+CN-25739,Lassell Station (Zhao Helium Corporation),30890,20,800,51890,7660,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CN-49505,Lassell Station (Zhao Helium Corporation),22680,20,200,46900,4210,0,Quarters at Lassell Station; flat on Earth (CN),221000,savings,0,0,BANK-0002
+PL-44189,Lassell Station (Zhao Helium Corporation),19860,20,550,21280,0,0,Quarters at Lassell Station; house on Earth (PL),375000,savings,0,0,BANK-0002
+US-16923,Lassell Station (Zhao Helium Corporation),19970,20,800,27380,17700,0,Quarters at Lassell Station; rented house on Earth (US),0,savings,0,0,BANK-0002
+PE-18112,Lassell Station (Zhao Helium Corporation),19240,20,450,37740,2990,0,Quarters at Lassell Station; flat on Earth (PE),90000,savings,0,0,BANK-0002
+BD-49149,Lassell Station (Zhao Helium Corporation),17840,20,1050,51780,165210,0,Quarters at Lassell Station; house on Earth (BD),340000,savings,0,0,BANK-0002
+BD-29025,Lassell Station (Zhao Helium Corporation),19710,20,200,15500,4990,0,Quarters at Lassell Station; flat on Earth (BD),111000,savings,0,0,BANK-0002
+RU-67965,Lassell Station (Zhao Helium Corporation),18770,20,1000,54340,55750,0,Quarters at Lassell Station; rented flat on Earth (RU),0,savings,0,0,BANK-0002
+CN-53695,Lassell Station (Zhao Helium Corporation),19080,20,1050,13910,7140,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CN-19153,Lassell Station (Zhao Helium Corporation),20280,20,550,10470,159490,0,Quarters at Lassell Station; house on Earth (CN),400000,savings,0,0,BANK-0002
+KR-12271,Lassell Station (Zhao Helium Corporation),7440,20,450,7800,255770,0,Quarters at Lassell Station; flat on Earth (KR),145000,savings,0,0,BANK-0002
+CN-27990,Lassell Station (Zhao Helium Corporation),8060,20,800,9960,130670,0,Quarters at Lassell Station; house on Earth (CN),214000,savings,0,0,BANK-0002
+CN-59729,Lassell Station (Zhao Helium Corporation),8370,20,550,4510,0,0,Quarters at Lassell Station; house on Earth (CN),419000,savings,0,0,BANK-0002
+CN-98760,Lassell Station (Zhao Helium Corporation),8450,20,700,21420,26590,0,Quarters at Lassell Station; flat on Earth (CN),144000,savings,0,0,BANK-0002
+CN-45363,Lassell Station (Zhao Helium Corporation),8760,20,550,6640,56080,0,Quarters at Lassell Station; house on Earth (CN),419000,savings,0,0,BANK-0002
+CN-99634,Lassell Station (Zhao Helium Corporation),8370,20,750,4400,6860,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+IE-30922,Lassell Station (Zhao Helium Corporation),8680,20,700,5650,10780,0,Quarters at Lassell Station; flat on Earth (IE),234000,savings,0,0,BANK-0002
+CN-75425,Lassell Station (Zhao Helium Corporation),9360,20,800,21840,8920,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+HR-79580,Lassell Station (Zhao Helium Corporation),7510,20,450,17590,30700,0,Quarters at Lassell Station; flat on Earth (HR),188000,savings,0,0,BANK-0002
+TW-20069,Lassell Station (Zhao Helium Corporation),9360,20,300,8900,243680,0,Quarters at Lassell Station; house on Earth (TW),317000,savings,0,0,BANK-0002
+CN-70166,Lassell Station (Zhao Helium Corporation),8610,20,550,18830,2430,0,Quarters at Lassell Station; house on Earth (CN),208000,savings,0,0,BANK-0002
+IE-10648,Lassell Station (Zhao Helium Corporation),7670,20,550,19210,386700,0,Quarters at Lassell Station; house on Earth (IE),402000,savings,0,0,BANK-0002
+CN-78736,Lassell Station (Zhao Helium Corporation),9230,20,550,24470,149560,0,Quarters at Lassell Station; house on Earth (CN),400000,savings,0,0,BANK-0002
+GR-26555,Lassell Station (Zhao Helium Corporation),7280,20,450,4130,17820,0,Quarters at Lassell Station; flat on Earth (GR),113000,savings,0,0,BANK-0002
+GH-25400,Lassell Station (Zhao Helium Corporation),9310,20,1300,5900,0,0,Quarters at Lassell Station; rented house on Earth (GH),0,savings,0,0,BANK-0002
+SG-11603,Lassell Station (Zhao Helium Corporation),9460,20,300,14710,12360,0,Quarters at Lassell Station; house on Earth (SG),235000,savings,0,0,BANK-0002
+KR-63400,Lassell Station (Zhao Helium Corporation),8450,20,1300,14020,4820,0,Quarters at Lassell Station; rented house on Earth (KR),0,savings,0,0,BANK-0002
+IT-43083,Lassell Station (Zhao Helium Corporation),9360,20,550,20620,24520,0,Quarters at Lassell Station; house on Earth (IT),238000,savings,0,0,BANK-0002
+ZA-20150,Lassell Station (Zhao Helium Corporation),8530,20,300,13300,111580,0,Quarters at Lassell Station; house on Earth (ZA),371000,savings,0,0,BANK-0002
+JO-95787,Lassell Station (Zhao Helium Corporation),7280,20,1550,17930,19240,0,Quarters at Lassell Station; rented house on Earth (JO),0,savings,0,0,BANK-0002
+US-27502,Lassell Station (Zhao Helium Corporation),9000,20,800,14300,10360,0,Quarters at Lassell Station; house on Earth (US),206000,savings,0,0,BANK-0002
+CN-83756,Lassell Station (Zhao Helium Corporation),8370,20,1050,6410,183290,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CN-91846,Lassell Station (Zhao Helium Corporation),9310,20,200,6130,13400,0,Quarters at Lassell Station; flat on Earth (CN),102000,savings,0,0,BANK-0002
+CN-88896,Lassell Station (Zhao Helium Corporation),8370,20,1050,4810,3090,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+PK-72231,Lassell Station (Zhao Helium Corporation),8840,20,700,22250,105950,0,Quarters at Lassell Station; flat on Earth (PK),202000,savings,0,0,BANK-0002
+CN-65703,Lassell Station (Zhao Helium Corporation),7590,20,750,13390,3310,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-71834,Lassell Station (Zhao Helium Corporation),9670,20,450,4910,42810,0,Quarters at Lassell Station; flat on Earth (CN),99000,savings,0,0,BANK-0002
+GB-41370,Lassell Station (Zhao Helium Corporation),7280,20,300,17390,0,0,Quarters at Lassell Station; house on Earth (GB),409000,savings,0,0,BANK-0002
+CN-70958,Lassell Station (Zhao Helium Corporation),10660,20,550,17660,198050,0,Quarters at Lassell Station; house on Earth (CN),209000,savings,0,0,BANK-0002
+JP-73656,Lassell Station (Zhao Helium Corporation),10860,20,200,25220,75000,0,Quarters at Lassell Station; flat on Earth (JP),119000,savings,0,0,BANK-0002
+SG-99231,Lassell Station (Zhao Helium Corporation),11830,20,550,19660,5380,0,Quarters at Lassell Station; house on Earth (SG),380000,savings,0,0,BANK-0002
+TW-33679,Lassell Station (Zhao Helium Corporation),12280,20,300,26080,4560,0,Quarters at Lassell Station; house on Earth (TW),307000,savings,0,0,BANK-0002
+CO-18687,Lassell Station (Zhao Helium Corporation),10560,20,300,18380,48510,0,Quarters at Lassell Station; house on Earth (CO),183000,savings,0,0,BANK-0002
+CN-82194,Lassell Station (Zhao Helium Corporation),14310,20,1050,7590,27700,0,Quarters at Lassell Station; house on Earth (CN),332000,savings,0,0,BANK-0002
+CN-75954,Lassell Station (Zhao Helium Corporation),14200,20,200,12140,48350,0,Quarters at Lassell Station; flat on Earth (CN),193000,savings,0,0,BANK-0002
+SN-93111,Lassell Station (Zhao Helium Corporation),8060,20,950,22090,133640,0,Quarters at Lassell Station; flat on Earth (SN),147000,savings,0,0,BANK-0002
+CN-78778,Lassell Station (Zhao Helium Corporation),7900,20,1050,10410,8860,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+LB-15080,Lassell Station (Zhao Helium Corporation),9310,20,500,7070,3330,0,Quarters at Lassell Station; rented flat on Earth (LB),0,savings,0,0,BANK-0002
+LB-50418,Lassell Station (Zhao Helium Corporation),8290,20,700,21440,17960,0,Quarters at Lassell Station; flat on Earth (LB),125000,savings,0,0,BANK-0002
+CL-62574,Lassell Station (Zhao Helium Corporation),8450,20,800,24170,4760,0,Quarters at Lassell Station; house on Earth (CL),289000,savings,0,0,BANK-0002
+CN-74765,Lassell Station (Zhao Helium Corporation),9520,20,450,24590,293430,0,Quarters at Lassell Station; flat on Earth (CN),125000,savings,0,0,BANK-0002
+CN-52690,Lassell Station (Zhao Helium Corporation),8680,20,750,15080,8290,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+EG-63312,Lassell Station (Zhao Helium Corporation),8920,20,200,12310,6730,0,Quarters at Lassell Station; flat on Earth (EG),225000,savings,0,0,BANK-0002
+CN-36891,Lassell Station (Zhao Helium Corporation),9390,20,500,5920,2380,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-68941,Lassell Station (Zhao Helium Corporation),7440,20,750,5810,10220,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-46067,Lassell Station (Zhao Helium Corporation),8140,20,800,13710,2050,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+PY-65377,Lassell Station (Zhao Helium Corporation),7900,20,750,12700,253880,0,Quarters at Lassell Station; rented flat on Earth (PY),0,savings,0,0,BANK-0002
+GR-38590,Lassell Station (Zhao Helium Corporation),9150,20,300,14000,0,0,Quarters at Lassell Station; house on Earth (GR),331000,savings,0,0,BANK-0002
+CN-42014,Lassell Station (Zhao Helium Corporation),8530,20,700,21980,5310,0,Quarters at Lassell Station; flat on Earth (CN),214000,savings,0,0,BANK-0002
+CN-98826,Lassell Station (Zhao Helium Corporation),9360,20,500,26460,16160,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+ZA-87500,Lassell Station (Zhao Helium Corporation),8370,20,750,17510,0,0,Quarters at Lassell Station; rented flat on Earth (ZA),0,savings,0,0,BANK-0002
+CN-24688,Lassell Station (Zhao Helium Corporation),8760,20,750,16690,0,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+DK-97277,Lassell Station (Zhao Helium Corporation),9230,20,200,8900,77940,0,Quarters at Lassell Station; flat on Earth (DK),181000,savings,0,0,BANK-0002
+KR-75781,Lassell Station (Zhao Helium Corporation),11730,20,700,18970,31130,0,Quarters at Lassell Station; flat on Earth (KR),132000,savings,0,0,BANK-0002
+BD-74945,Lassell Station (Zhao Helium Corporation),11340,20,500,22810,12040,0,Quarters at Lassell Station; rented flat on Earth (BD),0,savings,0,0,BANK-0002
+CN-69152,Lassell Station (Zhao Helium Corporation),11540,20,450,18130,0,0,Quarters at Lassell Station; flat on Earth (CN),218000,savings,0,0,BANK-0002
+CN-95788,Lassell Station (Zhao Helium Corporation),12220,20,450,32770,0,0,Quarters at Lassell Station; flat on Earth (CN),153000,savings,0,0,BANK-0002
+PE-34898,Lassell Station (Zhao Helium Corporation),9980,20,800,18390,3880,0,Quarters at Lassell Station; house on Earth (PE),246000,savings,0,0,BANK-0002
+SE-67356,Lassell Station (Zhao Helium Corporation),11730,20,450,17120,162520,0,Quarters at Lassell Station; flat on Earth (SE),164000,savings,0,0,BANK-0002
+GR-81989,Lassell Station (Zhao Helium Corporation),11340,20,1050,15260,163720,0,Quarters at Lassell Station; rented house on Earth (GR),0,savings,0,0,BANK-0002
+SE-59650,Lassell Station (Zhao Helium Corporation),11900,20,1050,19700,0,0,Quarters at Lassell Station; rented house on Earth (SE),0,savings,0,0,BANK-0002
+IT-52050,Lassell Station (Zhao Helium Corporation),10460,20,950,8310,106290,0,Quarters at Lassell Station; flat on Earth (IT),219000,savings,0,0,BANK-0002
+US-48270,Lassell Station (Zhao Helium Corporation),12280,20,200,25310,45180,0,Quarters at Lassell Station; flat on Earth (US),91000,savings,0,0,BANK-0002
+CN-78243,Lassell Station (Zhao Helium Corporation),13380,20,200,20800,45290,0,Quarters at Lassell Station; flat on Earth (CN),129000,savings,0,0,BANK-0002
+IE-28042,Lassell Station (Zhao Helium Corporation),13490,20,500,11590,67900,0,Quarters at Lassell Station; rented flat on Earth (IE),0,savings,0,0,BANK-0002
+CN-33586,Lassell Station (Zhao Helium Corporation),8840,20,750,26370,3710,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+HR-86417,Lassell Station (Zhao Helium Corporation),9390,20,300,4750,0,0,Quarters at Lassell Station; house on Earth (HR),234000,savings,0,0,BANK-0002
+SG-24282,Lassell Station (Zhao Helium Corporation),8680,20,700,17340,10400,0,Quarters at Lassell Station; flat on Earth (SG),190000,savings,0,0,BANK-0002
+TW-48426,Lassell Station (Zhao Helium Corporation),8450,20,450,10430,395660,0,Quarters at Lassell Station; flat on Earth (TW),136000,savings,0,0,BANK-0002
+JO-33641,Lassell Station (Zhao Helium Corporation),9460,20,450,8020,7100,0,Quarters at Lassell Station; flat on Earth (JO),195000,savings,0,0,BANK-0002
+CN-71223,Lassell Station (Zhao Helium Corporation),8370,20,500,19020,32610,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+JP-33304,Lassell Station (Zhao Helium Corporation),8760,20,800,7360,0,0,Quarters at Lassell Station; house on Earth (JP),415000,savings,0,0,BANK-0002
+TW-85187,Lassell Station (Zhao Helium Corporation),9460,20,1050,20410,16520,0,Quarters at Lassell Station; rented house on Earth (TW),0,savings,0,0,BANK-0002
+CN-10923,Lassell Station (Zhao Helium Corporation),8530,20,800,19470,2630,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CZ-37840,Lassell Station (Zhao Helium Corporation),9460,20,550,11860,3380,0,Quarters at Lassell Station; house on Earth (CZ),294000,savings,0,0,BANK-0002
+DK-18059,Lassell Station (Zhao Helium Corporation),8290,20,450,10040,2460,0,Quarters at Lassell Station; flat on Earth (DK),233000,savings,0,0,BANK-0002
+ES-81127,Lassell Station (Zhao Helium Corporation),7280,20,550,19020,361690,0,Quarters at Lassell Station; house on Earth (ES),211000,savings,0,0,BANK-0002
+PY-71262,Lassell Station (Zhao Helium Corporation),9000,20,450,15350,6120,0,Quarters at Lassell Station; flat on Earth (PY),98000,savings,0,0,BANK-0002
+CN-82345,Lassell Station (Zhao Helium Corporation),9000,20,200,15240,4200,0,Quarters at Lassell Station; flat on Earth (CN),194000,savings,0,0,BANK-0002
+EG-59945,Lassell Station (Zhao Helium Corporation),9230,20,800,24370,280310,0,Quarters at Lassell Station; rented house on Earth (EG),0,savings,0,0,BANK-0002
+CZ-36602,Lassell Station (Zhao Helium Corporation),8220,20,200,21900,74380,0,Quarters at Lassell Station; flat on Earth (CZ),180000,savings,0,0,BANK-0002
+DK-53909,Lassell Station (Zhao Helium Corporation),10560,20,1050,25330,11940,0,Quarters at Lassell Station; house on Earth (DK),219000,savings,0,0,BANK-0002
+IT-15213,Lassell Station (Zhao Helium Corporation),10170,20,800,5630,279780,0,Quarters at Lassell Station; house on Earth (IT),348000,savings,0,0,BANK-0002
+CN-19468,Lassell Station (Zhao Helium Corporation),11440,20,1000,9480,63520,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-15665,Lassell Station (Zhao Helium Corporation),14740,20,500,27420,89950,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-91518,Lassell Station (Zhao Helium Corporation),7670,20,700,18480,66170,0,Quarters at Lassell Station; flat on Earth (CN),193000,savings,0,0,BANK-0002
+GB-22262,Lassell Station (Zhao Helium Corporation),7510,20,700,11990,59830,0,Quarters at Lassell Station; flat on Earth (GB),177000,savings,0,0,BANK-0002
+KR-27783,Lassell Station (Zhao Helium Corporation),9460,20,800,13940,2330,0,Quarters at Lassell Station; rented house on Earth (KR),0,savings,0,0,BANK-0002
+CN-12825,Lassell Station (Zhao Helium Corporation),9310,20,500,19480,137640,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+ZA-63879,Lassell Station (Zhao Helium Corporation),7980,20,800,16360,2520,0,Quarters at Lassell Station; house on Earth (ZA),302000,savings,0,0,BANK-0002
+CN-67949,Lassell Station (Zhao Helium Corporation),7750,20,500,19440,8380,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-87181,Lassell Station (Zhao Helium Corporation),9150,20,450,18000,9840,0,Quarters at Lassell Station; flat on Earth (CN),178000,savings,0,0,BANK-0002
+EE-40868,Lassell Station (Zhao Helium Corporation),8920,20,750,4870,22570,0,Quarters at Lassell Station; rented flat on Earth (EE),0,savings,0,0,BANK-0002
+CN-14044,Lassell Station (Zhao Helium Corporation),9390,20,1050,21470,9380,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+SN-21980,Lassell Station (Zhao Helium Corporation),7280,20,750,11210,0,0,Quarters at Lassell Station; rented flat on Earth (SN),0,savings,0,0,BANK-0002
+CO-49488,Lassell Station (Zhao Helium Corporation),11730,20,1050,19440,45070,0,Quarters at Lassell Station; rented house on Earth (CO),0,savings,0,0,BANK-0002
+PK-42728,Lassell Station (Zhao Helium Corporation),10080,20,1050,21950,169240,0,Quarters at Lassell Station; rented house on Earth (PK),0,savings,0,0,BANK-0002
+CN-42563,Lassell Station (Zhao Helium Corporation),10660,20,1000,13030,190860,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+DK-35349,Lassell Station (Zhao Helium Corporation),12480,20,200,15270,7530,0,Quarters at Lassell Station; flat on Earth (DK),229000,savings,0,0,BANK-0002
+CN-18647,Lassell Station (Zhao Helium Corporation),13260,20,550,16590,8620,0,Quarters at Lassell Station; house on Earth (CN),347000,savings,0,0,BANK-0002
+DK-96752,Lassell Station (Zhao Helium Corporation),8060,20,750,23430,2160,0,Quarters at Lassell Station; rented flat on Earth (DK),0,savings,0,0,BANK-0002
+RU-32155,Lassell Station (Zhao Helium Corporation),8450,20,800,12450,6070,0,Quarters at Lassell Station; house on Earth (RU),225000,savings,0,0,BANK-0002
+BD-44662,Lassell Station (Zhao Helium Corporation),7750,20,700,17850,0,0,Quarters at Lassell Station; flat on Earth (BD),116000,savings,0,0,BANK-0002
+PK-70646,Lassell Station (Zhao Helium Corporation),9230,20,800,22200,0,0,Quarters at Lassell Station; house on Earth (PK),233000,savings,0,0,BANK-0002
+CN-14646,Lassell Station (Zhao Helium Corporation),9360,20,500,19750,13420,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+PK-34229,Lassell Station (Zhao Helium Corporation),7510,20,200,6430,155210,0,Quarters at Lassell Station; flat on Earth (PK),122000,savings,0,0,BANK-0002
+DK-91071,Lassell Station (Zhao Helium Corporation),8680,20,750,7580,310650,0,Quarters at Lassell Station; rented flat on Earth (DK),0,savings,0,0,BANK-0002
+SG-15616,Lassell Station (Zhao Helium Corporation),9310,20,450,12690,2560,0,Quarters at Lassell Station; flat on Earth (SG),131000,savings,0,0,BANK-0002
+TW-32760,Lassell Station (Zhao Helium Corporation),9360,20,200,6680,73010,0,Quarters at Lassell Station; flat on Earth (TW),233000,savings,0,0,BANK-0002
+CN-76819,Lassell Station (Zhao Helium Corporation),9070,20,700,21930,3070,0,Quarters at Lassell Station; flat on Earth (CN),192000,savings,0,0,BANK-0002
+BD-78028,Lassell Station (Zhao Helium Corporation),9980,20,700,10790,19160,0,Quarters at Lassell Station; flat on Earth (BD),221000,savings,0,0,BANK-0002
+CN-91854,Lassell Station (Zhao Helium Corporation),11440,20,800,6520,0,0,Quarters at Lassell Station; house on Earth (CN),327000,savings,0,0,BANK-0002
+SN-81509,Lassell Station (Zhao Helium Corporation),10560,20,300,7160,29590,0,Quarters at Lassell Station; house on Earth (SN),299000,savings,0,0,BANK-0002
+GB-28219,Lassell Station (Zhao Helium Corporation),14740,20,800,32770,2010,0,Quarters at Lassell Station; rented house on Earth (GB),0,savings,0,0,BANK-0002
+CN-17063,Lassell Station (Zhao Helium Corporation),13380,20,800,25710,3590,0,Quarters at Lassell Station; house on Earth (CN),227000,savings,0,0,BANK-0002
+CN-76339,Lassell Station (Zhao Helium Corporation),9670,20,750,13460,6200,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+EG-28842,Lassell Station (Zhao Helium Corporation),7510,20,450,18630,23190,0,Quarters at Lassell Station; flat on Earth (EG),212000,savings,0,0,BANK-0002
+CZ-16261,Lassell Station (Zhao Helium Corporation),7280,20,450,16760,17100,0,Quarters at Lassell Station; flat on Earth (CZ),213000,savings,0,0,BANK-0002
+DE-66892,Lassell Station (Zhao Helium Corporation),11730,20,550,25870,64070,0,Quarters at Lassell Station; house on Earth (DE),217000,savings,0,0,BANK-0002
+TW-34689,Lassell Station (Zhao Helium Corporation),9670,20,300,16150,4800,0,Quarters at Lassell Station; house on Earth (TW),181000,savings,0,0,BANK-0002
+CN-91975,Lassell Station (Zhao Helium Corporation),9670,20,750,25740,24290,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+HU-60502,Lassell Station (Zhao Helium Corporation),9310,20,300,5390,20720,0,Quarters at Lassell Station; house on Earth (HU),410000,savings,0,0,BANK-0002
+CN-32560,Lassell Station (Zhao Helium Corporation),8450,20,1300,17590,98140,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+SG-63453,Lassell Station (Zhao Helium Corporation),9310,20,450,18310,52000,0,Quarters at Lassell Station; flat on Earth (SG),217000,savings,0,0,BANK-0002
+PK-65326,Lassell Station (Zhao Helium Corporation),9000,20,450,7180,54340,0,Quarters at Lassell Station; flat on Earth (PK),228000,savings,0,0,BANK-0002
+CN-36440,Lassell Station (Zhao Helium Corporation),8140,20,450,10130,7360,0,Quarters at Lassell Station; flat on Earth (CN),238000,savings,0,0,BANK-0002
+ZA-37344,Lassell Station (Zhao Helium Corporation),7830,20,1050,14620,19090,0,Quarters at Lassell Station; house on Earth (ZA),386000,savings,0,0,BANK-0002
+CN-38789,Lassell Station (Zhao Helium Corporation),9150,20,200,15020,197140,0,Quarters at Lassell Station; flat on Earth (CN),221000,savings,0,0,BANK-0002
+IL-19694,Lassell Station (Zhao Helium Corporation),7280,20,300,8510,57010,0,Quarters at Lassell Station; house on Earth (IL),369000,savings,0,0,BANK-0002
+MX-46084,Lassell Station (Zhao Helium Corporation),9310,20,750,17630,4280,0,Quarters at Lassell Station; rented flat on Earth (MX),0,savings,0,0,BANK-0002
+PL-18090,Lassell Station (Zhao Helium Corporation),9670,20,550,25440,47140,0,Quarters at Lassell Station; house on Earth (PL),306000,savings,0,0,BANK-0002
+ES-72653,Lassell Station (Zhao Helium Corporation),8920,20,550,11690,4180,0,Quarters at Lassell Station; house on Earth (ES),297000,savings,0,0,BANK-0002
+BD-26817,Lassell Station (Zhao Helium Corporation),9310,20,200,6690,0,0,Quarters at Lassell Station; flat on Earth (BD),207000,savings,0,0,BANK-0002
+TW-64225,Lassell Station (Zhao Helium Corporation),8450,20,550,11000,2630,0,Quarters at Lassell Station; house on Earth (TW),253000,savings,0,0,BANK-0002
+CN-84733,Lassell Station (Zhao Helium Corporation),9670,20,200,7080,160350,0,Quarters at Lassell Station; flat on Earth (CN),174000,savings,0,0,BANK-0002
+KR-49877,Lassell Station (Zhao Helium Corporation),9070,20,750,23400,6120,0,Quarters at Lassell Station; rented flat on Earth (KR),0,savings,0,0,BANK-0002
+CN-54235,Lassell Station (Zhao Helium Corporation),10760,20,500,7770,373310,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+US-93747,Lassell Station (Zhao Helium Corporation),12560,20,700,23560,399660,0,Quarters at Lassell Station; flat on Earth (US),237000,savings,0,0,BANK-0002
+GR-64800,Lassell Station (Zhao Helium Corporation),14510,20,750,29700,33880,0,Quarters at Lassell Station; rented flat on Earth (GR),0,savings,0,0,BANK-0002
+KR-53687,Lassell Station (Zhao Helium Corporation),8840,20,500,11270,392510,0,Quarters at Lassell Station; rented flat on Earth (KR),0,savings,0,0,BANK-0002
+CN-62110,Lassell Station (Zhao Helium Corporation),7590,20,550,7080,2360,0,Quarters at Lassell Station; house on Earth (CN),256000,savings,0,0,BANK-0002
+CN-41489,Lassell Station (Zhao Helium Corporation),9670,20,200,13430,36930,0,Quarters at Lassell Station; flat on Earth (CN),95000,savings,0,0,BANK-0002
+CN-57389,Lassell Station (Zhao Helium Corporation),9670,20,200,19500,79120,0,Quarters at Lassell Station; flat on Earth (CN),167000,savings,0,0,BANK-0002
+CN-55029,Lassell Station (Zhao Helium Corporation),7750,20,300,22880,36220,0,Quarters at Lassell Station; house on Earth (CN),403000,savings,0,0,BANK-0002
+CN-42896,Lassell Station (Zhao Helium Corporation),9670,20,300,13110,278230,0,Quarters at Lassell Station; house on Earth (CN),373000,savings,0,0,BANK-0002
+CN-44779,Lassell Station (Zhao Helium Corporation),7900,20,950,16750,11810,0,Quarters at Lassell Station; flat on Earth (CN),107000,savings,0,0,BANK-0002
+US-93540,Lassell Station (Zhao Helium Corporation),7510,20,450,21190,150270,0,Quarters at Lassell Station; flat on Earth (US),211000,savings,0,0,BANK-0002
+CN-61147,Lassell Station (Zhao Helium Corporation),9620,20,750,18430,221930,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-16456,Lassell Station (Zhao Helium Corporation),8610,20,450,7370,0,0,Quarters at Lassell Station; flat on Earth (CN),159000,savings,0,0,BANK-0002
+CN-12951,Lassell Station (Zhao Helium Corporation),8840,20,800,11620,130680,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+IE-26577,Lassell Station (Zhao Helium Corporation),8530,20,550,7050,2080,0,Quarters at Lassell Station; house on Earth (IE),272000,savings,0,0,BANK-0002
+CN-33056,Lassell Station (Zhao Helium Corporation),7510,20,300,20640,186520,0,Quarters at Lassell Station; house on Earth (CN),319000,savings,0,0,BANK-0002
+JO-63878,Lassell Station (Zhao Helium Corporation),7750,20,200,4990,18700,0,Quarters at Lassell Station; flat on Earth (JO),201000,savings,0,0,BANK-0002
+CN-26996,Lassell Station (Zhao Helium Corporation),14660,20,300,16120,2740,0,Quarters at Lassell Station; house on Earth (CN),208000,savings,0,0,BANK-0002
+KR-69815,Lassell Station (Zhao Helium Corporation),12680,20,500,22710,4670,0,Quarters at Lassell Station; rented flat on Earth (KR),0,savings,0,0,BANK-0002
+RU-51047,Lassell Station (Zhao Helium Corporation),10270,20,1050,25890,0,0,Quarters at Lassell Station; rented house on Earth (RU),0,savings,0,0,BANK-0002
+PL-37324,Lassell Station (Zhao Helium Corporation),11830,20,500,17960,5680,0,Quarters at Lassell Station; rented flat on Earth (PL),0,savings,0,0,BANK-0002
+CN-55647,Lassell Station (Zhao Helium Corporation),10660,20,550,30480,16720,0,Quarters at Lassell Station; house on Earth (CN),200000,savings,0,0,BANK-0002
+NL-47411,Lassell Station (Zhao Helium Corporation),12280,20,1300,9630,53000,0,Quarters at Lassell Station; rented house on Earth (NL),0,savings,0,0,BANK-0002
+BR-34502,Lassell Station (Zhao Helium Corporation),9490,20,200,21510,2940,0,Quarters at Lassell Station; flat on Earth (BR),110000,savings,0,0,BANK-0002
+CN-19718,Lassell Canteen (CORP-0004),13140,20,450,20790,95980,0,Quarters at Lassell Station; flat on Earth (CN),112000,savings,0,0,BANK-0002
+CN-57598,Lassell Canteen (CORP-0004),8530,20,1050,7650,388300,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CN-17013,Lassell Canteen (CORP-0004),9620,20,300,18390,89960,0,Quarters at Lassell Station; house on Earth (CN),403000,savings,0,0,BANK-0002
+CN-39576,Lassell Canteen (CORP-0004),8220,20,500,17380,42800,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+BD-94942,Lassell Canteen (CORP-0004),8140,20,1300,15500,63830,0,Quarters at Lassell Station; rented house on Earth (BD),0,savings,0,0,BANK-0002
+BD-68851,Lassell Canteen (CORP-0004),7280,20,800,15170,194030,0,Quarters at Lassell Station; rented house on Earth (BD),0,savings,0,0,BANK-0002
+PK-73413,Lassell Company Store (CORP-0005),12280,20,300,17870,7250,0,Quarters at Lassell Station; house on Earth (PK),402000,savings,0,0,BANK-0002
+CN-12959,Lassell Company Store (CORP-0005),9520,20,300,20300,39420,0,Quarters at Lassell Station; house on Earth (CN),340000,savings,0,0,BANK-0002
+PK-90821,Lassell Company Store (CORP-0005),9390,20,300,27060,0,0,Quarters at Lassell Station; house on Earth (PK),258000,savings,0,0,BANK-0002
+IL-63162,Charter Bank (BANK-0001),13490,20,750,16900,221730,0,Quarters at Lassell Station; rented flat on Earth (IL),0,savings,0,0,BANK-0002
+KR-46950,Charter Bank (BANK-0001),8060,20,700,9490,2300,0,Quarters at Lassell Station; flat on Earth (KR),202000,savings,0,0,BANK-0002
+SE-55882,Charter Bank (BANK-0001),8290,20,500,24190,14300,0,Quarters at Lassell Station; rented flat on Earth (SE),0,savings,0,0,BANK-0002
+IL-58436,Lassell Station (Zhao Helium Corporation),7830,20,550,5480,25450,0,Quarters at Lassell Station; house on Earth (IL),273000,savings,0,0,BANK-0002
+EE-46849,Lassell Station (Zhao Helium Corporation),9230,20,550,7350,3220,0,Quarters at Lassell Station; house on Earth (EE),239000,savings,0,0,BANK-0002
+HR-13740,Lassell Station (Zhao Helium Corporation),8140,20,200,11050,2390,0,Quarters at Lassell Station; flat on Earth (HR),110000,savings,0,0,BANK-0002
+AR-89224,Lassell Station (Zhao Helium Corporation),8450,20,750,22690,76540,0,Quarters at Lassell Station; rented flat on Earth (AR),0,savings,0,0,BANK-0002
+GB-72208,Lassell Station (Zhao Helium Corporation),9150,20,1050,21030,115610,0,Quarters at Lassell Station; rented house on Earth (GB),0,savings,0,0,BANK-0002
+DK-45329,Lassell Station (Zhao Helium Corporation),14430,20,450,37980,10520,0,Quarters at Lassell Station; flat on Earth (DK),223000,savings,0,0,BANK-0002
+CN-11959,Lassell Station (Zhao Helium Corporation),7590,20,800,15570,185290,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CN-81308,Lassell Station (Zhao Helium Corporation),8760,20,200,16740,60870,0,Quarters at Lassell Station; flat on Earth (CN),120000,savings,0,0,BANK-0002
+SN-39685,Lassell Station (Zhao Helium Corporation),8680,20,200,10360,2540,0,Quarters at Lassell Station; flat on Earth (SN),177000,savings,0,0,BANK-0002
+CN-63274,Lassell Station (Zhao Helium Corporation),11830,20,800,12320,81440,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+KR-86261,Lassell Station (Zhao Helium Corporation),7900,20,550,12050,7590,0,Quarters at Lassell Station; house on Earth (KR),408000,savings,0,0,BANK-0002
+ZA-47021,Lassell Station (Zhao Helium Corporation),9390,20,500,15040,2480,0,Quarters at Lassell Station; rented flat on Earth (ZA),0,savings,0,0,BANK-0002
+SG-57217,Lassell Station (Zhao Helium Corporation),7590,20,1050,13410,8630,0,Quarters at Lassell Station; rented house on Earth (SG),0,savings,0,0,BANK-0002
+GB-17928,Lassell Station (Zhao Helium Corporation),12090,20,200,20320,83470,0,Quarters at Lassell Station; flat on Earth (GB),209000,savings,0,0,BANK-0002
+CN-18400,Lassell Station (Zhao Helium Corporation),9070,20,800,8640,357190,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+GH-91828,Lassell Station (Zhao Helium Corporation),9360,20,750,9790,76090,0,Quarters at Lassell Station; rented flat on Earth (GH),0,savings,0,0,BANK-0002
+DE-91590,Lassell Station (Zhao Helium Corporation),9360,20,300,27060,10610,0,Quarters at Lassell Station; house on Earth (DE),389000,savings,0,0,BANK-0002
+CN-49315,Lassell Station (Zhao Helium Corporation),9360,20,500,25570,167150,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+CN-82517,Lassell Station (Zhao Helium Corporation),8060,20,700,10340,36300,0,Quarters at Lassell Station; flat on Earth (CN),114000,savings,0,0,BANK-0002
+CN-98971,Lassell Station (Zhao Helium Corporation),9230,20,550,25400,0,0,Quarters at Lassell Station; house on Earth (CN),349000,savings,0,0,BANK-0002
+JP-75976,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+JP-91047,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+RU-90408,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+RU-22987,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+IE-98492,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+IE-99993,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+IE-91781,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+IE-82934,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+KR-84268,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+KR-85118,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-23024,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-60257,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-30647,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-72931,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+IT-39434,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+IT-43341,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-82036,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-57963,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-31835,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-12921,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+CN-35435,Lassell Station (Zhao Helium Corporation),14430,20,200,32190,105960,0,Quarters at Lassell Station; flat on Earth (CN),236000,savings,0,0,BANK-0002
+CN-35547,Lassell Station (Zhao Helium Corporation),5640,20,500,10250,35020,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+BD-24729,Lassell Station (Zhao Helium Corporation),5690,20,200,15540,9740,0,Quarters at Lassell Station; flat on Earth (BD),169000,savings,0,0,BANK-0002
+BD-42720,Niulang (Zhao Helium Corporation),17470,20,200,58410,29990,0,Cabin on Niulang; flat on Earth (BD),231000,savings,0,0,BANK-0002
+CN-17083,Niulang (Zhao Helium Corporation),10560,20,300,24750,3580,0,Cabin on Niulang; house on Earth (CN),376000,savings,0,0,BANK-0002
+JO-80662,Niulang (Zhao Helium Corporation),9160,20,200,19760,8850,0,Cabin on Niulang; flat on Earth (JO),199000,savings,0,0,BANK-0002
+CN-36543,Niulang (Zhao Helium Corporation),6340,20,1000,10210,9680,0,Cabin on Niulang; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+DE-85475,Zhinü (Zhao Helium Corporation),17200,20,550,36080,199580,0,Cabin on Zhinü; house on Earth (DE),414000,savings,0,0,BANK-0002
+BD-18151,Zhinü (Zhao Helium Corporation),10560,20,1050,18750,8870,0,Cabin on Zhinü; rented house on Earth (BD),0,savings,0,0,BANK-0002
+CN-62927,Zhinü (Zhao Helium Corporation),8800,20,1300,11910,90250,0,Cabin on Zhinü; rented house on Earth (CN),0,savings,0,0,BANK-0002
+CN-83158,Zhinü (Zhao Helium Corporation),6050,20,500,13410,0,0,Cabin on Zhinü; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+BR-24423,Houtu (Zhao Helium Corporation),13840,20,300,21530,175940,0,Cabin on Houtu; house on Earth (BR),222000,savings,0,0,BANK-0002
+CN-10987,Houtu (Zhao Helium Corporation),10650,20,1050,30310,130960,0,Cabin on Houtu; rented house on Earth (CN),0,savings,0,0,BANK-0002
+IE-10278,Tudi (Zhao Helium Corporation),13030,20,300,31730,4340,0,Cabin on Tudi; house on Earth (IE),346000,savings,0,0,BANK-0002
+CN-40659,Tudi (Zhao Helium Corporation),10300,20,700,28610,2480,0,Cabin on Tudi; flat on Earth (CN),129000,savings,0,0,BANK-0002
+CN-78668,Suiren (Zhao Helium Corporation),19710,20,300,56360,67150,0,Cabin on Suiren; house on Earth (CN),243000,savings,0,0,BANK-0002
+DE-80616,Suiren (Zhao Helium Corporation),17840,20,550,15190,0,0,Cabin on Suiren; house on Earth (DE),208000,savings,0,0,BANK-0002
+CN-42050,Suiren (Zhao Helium Corporation),14200,20,500,39080,4170,0,Cabin on Suiren; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+KR-30029,Suiren (Zhao Helium Corporation),10650,20,300,20580,17120,0,Cabin on Suiren; house on Earth (KR),294000,savings,0,0,BANK-0002
+CN-57340,Suiren (Zhao Helium Corporation),10650,20,750,6950,35200,0,Cabin on Suiren; rented flat on Earth (CN),0,savings,0,0,BANK-0002
+GR-71486,Suiren (Zhao Helium Corporation),8630,20,300,7290,12350,0,Cabin on Suiren; house on Earth (GR),235000,savings,0,0,BANK-0002
+SE-83034,Suiren (Zhao Helium Corporation),9330,20,300,11240,4700,0,Cabin on Suiren; house on Earth (SE),294000,savings,0,0,BANK-0002
+GH-80912,Suiren (Zhao Helium Corporation),9590,20,200,7890,13980,0,Cabin on Suiren; flat on Earth (GH),141000,savings,0,0,BANK-0002
+ZA-32736,Suiren (Zhao Helium Corporation),9680,20,800,16510,62910,0,Cabin on Suiren; house on Earth (ZA),328000,savings,0,0,BANK-0002
+CN-53178,Suiren (Zhao Helium Corporation),6040,20,1050,8530,30310,0,Cabin on Suiren; house on Earth (CN),340000,savings,0,0,BANK-0002
+CN-92076,Suiren (Zhao Helium Corporation),5520,20,1050,10000,12500,0,Cabin on Suiren; rented house on Earth (CN),0,savings,0,0,BANK-0002
+SG-76735,Suiren (Zhao Helium Corporation),5580,20,450,15050,48420,0,Cabin on Suiren; flat on Earth (SG),147000,savings,0,0,BANK-0002
+PL-10808,Suiren (Zhao Helium Corporation),14200,20,300,42370,13120,0,Cabin on Suiren; house on Earth (PL),301000,savings,0,0,
+CN-49247,Hongyun (SOLE-0001),14920,20,300,37030,2040,0,Cabin on Hongyun; house on Earth (CN),242000,savings,0,0,
+TW-25079,Hongyun (SOLE-0001),6900,20,1050,6210,73380,0,Cabin on Hongyun; rented house on Earth (TW),0,savings,0,0,
+CN-13099,Hongyun (SOLE-0001),6160,20,450,6280,90540,0,Cabin on Hongyun; flat on Earth (CN),149000,savings,0,0,
+CN-67133,Meridian (SOLE-0002),16640,20,700,35670,62900,0,Cabin on Meridian; flat on Earth (CN),109000,savings,0,0,
+EG-49452,Meridian (SOLE-0002),17370,20,200,45530,0,0,Cabin on Meridian; flat on Earth (EG),177000,savings,0,0,
+CN-45638,Meridian (SOLE-0002),11310,20,550,8710,3110,0,Cabin on Meridian; house on Earth (CN),297000,savings,0,0,
+AR-54198,Meridian (SOLE-0002),9100,20,1050,7240,0,0,Cabin on Meridian; rented house on Earth (AR),0,savings,0,0,
+HR-48233,Meridian (SOLE-0002),9070,20,300,26140,12490,0,Cabin on Meridian; house on Earth (HR),193000,savings,0,0,
+SG-99830,Meridian (SOLE-0002),8920,20,200,13050,4230,0,Cabin on Meridian; flat on Earth (SG),172000,savings,0,0,
+BD-73837,Meridian (SOLE-0002),4890,20,1050,3880,8500,0,Cabin on Meridian; rented house on Earth (BD),0,savings,0,0,
+PL-81752,Meridian (SOLE-0002),6010,20,200,10440,308470,0,Cabin on Meridian; flat on Earth (PL),226000,savings,0,0,
+CN-16857,Stonechat (SOLE-0003),12630,20,500,6790,300950,0,Cabin on Stonechat; rented flat on Earth (CN),0,savings,0,0,
+CN-14524,Stonechat (SOLE-0003),9270,20,1050,25810,178730,0,Cabin on Stonechat; rented house on Earth (CN),0,savings,0,0,
+PK-80144,Stonechat (SOLE-0003),8220,20,800,21320,0,0,Cabin on Stonechat; house on Earth (PK),284000,savings,0,0,
+CO-86875,Merlin (CORP-0007),14920,20,200,13340,101910,0,Cabin on Merlin; flat on Earth (CO),229000,savings,0,0,
+DK-89755,Merlin (CORP-0007),11540,20,1050,26880,3780,0,Cabin on Merlin; rented house on Earth (DK),0,savings,0,0,
+SG-59067,Merlin (CORP-0007),8390,20,200,19120,140450,0,Cabin on Merlin; flat on Earth (SG),167000,savings,0,0,
+ES-19335,Merlin (CORP-0007),6120,20,450,11130,0,0,Cabin on Merlin; flat on Earth (ES),199000,savings,0,0,
+SG-18342,Lassell Station (Zhao Helium Corporation),0,20,800,0,2230,0,Quarters at Lassell Station; house on Earth (SG),234000,savings,0,0,BANK-0001
+HU-60163,Vigil (SOLE-0004),13060,20,800,20210,6700,0,Cabin on Vigil; rented house on Earth (HU),0,savings,0,0,
+KR-93650,Vigil (SOLE-0004),17370,20,450,35680,0,0,Cabin on Vigil; flat on Earth (KR),141000,savings,0,0,
+CN-78036,Vigil (SOLE-0004),12010,20,1050,14780,19330,0,Cabin on Vigil; rented house on Earth (CN),0,savings,0,0,
+SG-33068,Vigil (SOLE-0004),7960,20,750,23310,30840,0,Cabin on Vigil; rented flat on Earth (SG),0,savings,0,0,
+CN-27551,Vigil (SOLE-0004),9590,20,500,24930,7970,0,Cabin on Vigil; rented flat on Earth (CN),0,savings,0,0,
+CO-26207,Vigil (SOLE-0004),9270,20,300,11980,90930,0,Cabin on Vigil; house on Earth (CO),274000,savings,0,0,
+CN-56384,Vigil (SOLE-0004),7780,20,550,6080,13830,0,Cabin on Vigil; house on Earth (CN),351000,savings,0,0,
+CN-61164,Vigil (SOLE-0004),7170,20,300,21320,0,0,Cabin on Vigil; house on Earth (CN),261000,savings,0,0,
+CZ-15711,Vigil (SOLE-0004),5300,20,1550,14140,113350,0,Cabin on Vigil; rented house on Earth (CZ),0,savings,0,0,
+CN-10245,Vigil (SOLE-0004),5540,20,300,6940,320800,0,Cabin on Vigil; house on Earth (CN),306000,savings,0,0,
+MX-50854,Vigil (SOLE-0004),12010,20,500,14590,70090,0,Cabin on Vigil; rented flat on Earth (MX),0,savings,0,0,

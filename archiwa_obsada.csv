@@ -7,7 +7,6 @@ House,,Copyist,4,proposed numbers; role to be created when the first House is fo
 House,ROLA-088,Watch leader,1,propozycja liczb,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 House,ROLA-089,Senior warden,2,propozycja liczb,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 House,ROLA-090,Warden,6,proposed numbers (including the watch leader: watch leader + 8),"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
-House,,Unpicker [prujący] (ukryty),2,proposed numbers; private version only; role to be created when the first House is founded,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 Vault,ROLA-052,Chronicler,1,from 50 people; Halley standard,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 Vault,ROLA-087,Archivist,1,trzeci klucz,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 Vault,ROLA-053,Sealkeeper,1,issues the stunners; the Wardens are subordinate to this post,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
@@ -15,3 +14,5 @@ Vault,ROLA-088,Watch leader,1,"two shifts of two (one inside, one outside)","Mis
 Vault,ROLA-089,Senior warden,1,,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 Vault,ROLA-090,Warden,2,,"Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
 Records locker,ROLA-053,Sealkeeper,1,"from 10 people; opens alone, with a witness present","Mistrz Gry 23.11.2026, decyzja Andrzeja (ochrona archiwów Zakonu)"
+"Vault, small house",ROLA-087,Archivist,1,mały dom Zakonu na odległej bazie: jedyny klucz na miejscu; skarbca nie otworzy (Ugoda o Zapisach: trzy klucze) = zaczep,"Zasady silnika 05.12.2026, decyzja Andrzeja (mały dom Zakonu w Lassell: archiwista i 2 wartowników)"
+"Vault, small house",ROLA-090,Warden,2,dwie zmiany po jednym (warta_obsada_<jednostka> 1;1),"Zasady silnika 05.12.2026, decyzja Andrzeja (mały dom Zakonu w Lassell: archiwista i 2 wartowników)"

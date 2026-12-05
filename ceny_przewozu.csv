@@ -1,0 +1,12 @@
+szablon,paliwo_produkt,paliwo_kurs_t,koszt_kursu_kr,koszt_kr_kg,bilet_kabina_kr,bilet_koja_kr,bilet_sen_kr,fracht_kr_kg,zrodlo
+Liner,fusion_pellets,3192.2,46499700000,95875.7,719100000,287600000,,143813.5,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Colony Freighter,fusion_pellets,2238.3,32627900000,19537.7,,58600000,,29306.5,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Fast Courier,fusion_pellets,72.9,1061900000,58997.0,,177000000,,88495.4,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Passenger Packet,deuterium,322.2,1106700000,6148.4,,18400000,,9222.6,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Charter Freighter,deuterium,1261.7,4318400000,2815.1,,8400000,,4222.7,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Slow Freighter,deuterium,721.0,2503800000,3023.9,,,4500000,4535.8,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Light Freighter,deuterium,177.1,606300000,2021.1,,,,3031.7,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Prospector,deuterium,44.3,152500000,3049.1,,,,4573.6,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Nuclear Hauler,hydrogen,1089.6,5700000,11.4,,,,17.2,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Electric Barge,argon,1262.8,11900000,5.9,,,,8.9,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Helium Tanker,fusion_pellets,186.6,2751200000,1805.2,,5400000,,2707.9,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
