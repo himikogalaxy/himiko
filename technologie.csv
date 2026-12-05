@@ -1,1 +1,132 @@
-id,nazwa,wlasciciel,posiadacze,poziom_wiedzy,wymaga,zagrozenia,od_kiedy,data_zmiany
+id,nazwa,galaz,wielkosc,umiejetnosci,wymaga,tajne,rok_ziemi,wdrozenie_masa_t,wdrozenie_koszt_kr,wdrozenie_roboczodni,wdrozenie_obsada,wdrozenie_umiejetnosc,zlozonosc_pkt,efekt,koperta,prog_danych,uwaga,data_zmiany
+sodium_ion_battery,Sodium-ion batteries,energy,small,ENG;RES,,nie,2032,,,,,,,,,,,2085-08-22
+microgrid,Neighbourhood microgrids,energy,small,ELE,,nie,2031,,,,,,,,,,,2085-08-22
+perovskite_solar,Perovskite solar panels,energy,small,ELE;PHY,,nie,2033,,,,,,,,,,,2085-08-22
+offshore_wind,Floating offshore wind farms,energy,medium,ENG,,nie,2036,,,,,,,,,,,2085-08-22
+smr,Small modular reactors,energy,large,ENG;PHY,,nie,2038,,,,,,,,,,,2085-08-22
+grid_storage,Gravity and salt-cavern storage,energy,medium,ENG,microgrid,nie,2040,,,,,,,,,,,2085-08-22
+hydrogen_economy,Hydrogen fuel and storage,energy,medium,ENG,offshore_wind,nie,2045,,,,,,,,,,,2085-08-22
+deep_geothermal,Deep geothermal (plasma drilling),energy,large,ENG;PHY,,nie,2047,,,,,,,,,,,2085-08-22
+nuclear_battery,Long-life nuclear batteries,energy,medium,PHY;ELE,smr,nie,2048,,,,,,,,,,,2085-08-22
+hts_cables,Superconducting power cables,energy,medium,PHY;ELE,,nie,2051,,,,,,,,,,,2085-08-22
+power_beaming,Microwave and laser power beaming,energy,medium,ELE;PHY,military_lasers,nie,2060,,,,,,,,,,,2085-08-22
+fusion_pilot,Fusion Pilot (grid fusion plant),energy,giant,PHY;ENG,hts_cables,nie,2062,,,,,,,,,,,2085-08-22
+compact_fusion,Compact fusion reactor,energy,large,PHY;ENG,fusion_pilot,nie,2068,,,,,,,,,,,2085-08-22
+space_solar_power,Space solar power beamed to Earth,energy,giant,ENG;PHY,power_beaming;perovskite_solar;orbital_printing,nie,,,,,,,,,,,,2085-08-22
+rt_superconductors,Room-temperature superconductors,energy,large,PHY;RES,hts_cables,nie,,,,,,,,,,,,2085-08-22
+printing_3d,3D printing,production,small,ENG,,nie,2029,,,,,,,,,,,2085-08-22
+large_printing,Large-format construction printing,production,medium,ENG,printing_3d,nie,2035,,,,,,,,,,,2085-08-22
+self_healing,Self-healing materials (bioconcrete),production,small,BIO;ENG,,nie,2042,,,,,,,,,,,2085-08-22
+nanomaterials,Graphene and nanotubes in construction,production,medium,PHY;ENG,,nie,2045,,,,,,,,,,,2085-08-22
+metamaterials,"Metamaterials (cloaking, damping)",production,medium,PHY,nanomaterials,nie,2050,,,,,,,,,,,2085-08-22
+orbital_printing,Orbital printing and printed ships,production,large,ENG,large_printing;reusable_rockets,nie,canon,,,,,,,,,,,2085-08-22
+cold_patterns,Cold patterns on paper,production,small,REC;ENG,printing_3d,nie,canon,,,,,,,,,,,2085-08-22
+cold_vaults,Cold Vaults (machine-readable paper patterns),production,small,REC;ENG,cold_patterns,nie,2062,,,,,,,,,,,2085-08-22
+fabricator,Fabricator,production,large,ENG;ELE,cold_vaults;orbital_printing;caged_ai,nie,,,,,,,,,,,,2085-08-22
+replicator,Replicator,production,giant,PHY;ENG,fabricator;compact_fusion,nie,,,,,,,,,,,,2085-08-22
+pq_crypto,Post-quantum cryptography,information,small,CRY,,nie,2035,,,,,,,,,,,2085-08-22
+quantum_computers,Quantum computers,information,large,PHY;ELE,,nie,2040,,,,,,,,,,,2085-08-22
+homomorphic,Homomorphic encryption and zero-knowledge proofs,information,small,CRY,pq_crypto,nie,2038,,,,,,,,,,,2085-08-22
+biometrics,Biometrics,information,small,ELE,,nie,2032,,,,,,,,,,,2085-08-22
+deepfakes,Deepfakes and forged evidence,information,small,ELE;COM,,nie,2030,,,,,,,,,,,2085-08-22
+ledgers,Distributed ledgers,information,small,CRY,,nie,2030,,,,,,,,,,,2085-08-22
+datacenters,Hyperscale data centers,information,large,ELE;ENG,,nie,2033,,,,,,,,,,,2085-08-22
+dna_storage,DNA data storage,information,medium,BIO;ELE,,nie,2046,,,,,,,,,,,2085-08-22
+cold_imprints,Cold Imprints (paper hashes),information,small,REC;CRY,ledgers,nie,canon,,,,,,,,,,,2085-08-22
+mirror_net,Mirror Net,information,medium,ELE;COM,deepfakes,nie,canon,,,,,,,,,,,2085-08-22
+named_net,Named Net (identity login),information,medium,ELE;CRY,biometrics;pq_crypto,nie,canon,,,,,,,,,,,2085-08-22
+memory_market,Memory Market,information,medium,ELE;REC,dna_storage,nie,canon,,,,,,,,,,,2085-08-22
+sat_internet,Satellite internet constellations,communications,medium,ELE;COM,reusable_rockets,nie,2030,,,,,,,,,,,2085-08-22
+mesh,Mesh networks without operators,communications,small,COM,,nie,2029,,,,,,,,,,,2085-08-22
+laser_links,Shortwave radio and laser links,communications,small,COM;ELE,,nie,2029,,,,,,,,,,,2085-08-22
+quantum_links,Quantum (cold) fibre links,communications,medium,PHY;COM,laser_links;quantum_computers,nie,2054,,,,,,,,,,,2085-08-22
+planetary_relays,Planetary relay networks,communications,large,COM;ENG,sat_internet,nie,2064,,,,,,,,,,,2085-08-22
+deep_laser_comm,Deep-space laser communication,communications,medium,COM;AST,laser_links;planetary_relays,nie,canon,,,,,,,,,,,2085-08-22
+caged_ai,Caged AI,ai,large,ELE;RES,datacenters,nie,2036,,,,,,,,,,,2085-08-22
+warm_archive,Warm Archive,ai,medium,REC;ELE,caged_ai,nie,canon,,,,,,,,,,,2085-08-22
+ai_interpretability,AI black-box interpretation,ai,medium,RES;ELE,caged_ai,nie,2040,,,,,,,,,,,2085-08-22
+companions,Digital companions,ai,small,ELE;SOC,,nie,2034,,,,,,,,,,,2085-08-22
+avatars,Avatars and remote hands,ai,medium,ELE;ENG,caged_ai,nie,canon,,,,,,,,,,,2085-08-22
+autonomous_vehicles,Autonomous vehicles,ai,medium,ELE,,nie,2039,,,,,,,,,,,2085-08-22
+transport_drones,"Transport, delivery and medical drones",ai,small,ELE,,nie,2034,,,,,,,,,,,2085-08-22
+exoskeletons,Exoskeletons,ai,medium,ENG;DOC,,nie,2047,,,,,,,,,,,2085-08-22
+drone_swarms,Drone swarms,ai,medium,ELE,transport_drones;caged_ai,nie,2056,,,,,,,,,,,2085-08-22
+gene_editing,"Gene editing (CRISPR, base editing)",medicine,medium,BIO,,nie,2035,,,,,,,,,,,2085-08-22
+embryo_screening,Embryo screening,medicine,small,BIO;DOC,,nie,2037,,,,,,,,,,,2085-08-22
+de_extinction,De-extinction,medicine,medium,BIO,gene_editing,nie,2051,,,,,,,,,,,2085-08-22
+mrna_vaccines,On-demand mRNA vaccines,medicine,small,BIO;DOC,,nie,2034,,,,,,,,,,,2085-08-22
+breath_diagnostics,Breath and sweat diagnostics,medicine,small,DOC;ELE,,nie,2038,,,,,,,,,,,2085-08-22
+remote_surgery,Remote surgical robots,medicine,medium,DOC;ELE,,nie,2036,,,,,,,,,,,2085-08-22
+neural_prosthetics,Nerve-controlled prosthetics,medicine,medium,DOC;ELE,,nie,2042,,,,,,,,,,,2085-08-22
+artificial_organs,Artificial device organs,medicine,medium,DOC;ENG,,nie,2048,,,,,,,,,,,2085-08-22
+tissue_printing,Organ cloning and tissue printing,medicine,medium,BIO;DOC,printing_3d;gene_editing,nie,2049,,,,,,,,,,,2085-08-22
+senolytics,Senolytic life extension,medicine,medium,BIO;DOC,,nie,2055,,,,,,,,,,,2085-08-22
+nanobots,Medical nanobots and smart pills,medicine,medium,DOC;ELE,,nie,2056,,,,,,,,,,,2085-08-22
+bci,Civil brain–computer interfaces,medicine,medium,DOC;ELE,neural_prosthetics,nie,2050,,,,,,,,,,,2085-08-22
+translators,Real-time speech translators,medicine,small,ELE;COM,,nie,2033,,,,,,,,,,,2085-08-22
+speech_implant,Speech Implant,medicine,medium,DOC;ELE,translators;bci,nie,canon,,,,,,,,,,,2085-08-22
+learning_chips,Learning Chips,medicine,medium,DOC;ELE,speech_implant,nie,canon,,,,,,,,,,,2085-08-22
+ectogenesis,Ectogenesis,medicine,large,BIO;DOC,tissue_printing,nie,canon,,,,,,,,,,,2085-08-22
+orbital_adaptation,Orbital Adaptation,medicine,large,BIO;DOC,gene_editing;ectogenesis,nie,canon,,,,,,,,,,,2085-08-22
+slow_berths,Slow Berths (torpor),medicine,medium,DOC;LSU,,nie,canon,,,,,,,,,,,2085-08-22
+full_hibernation,Full hibernation (years),medicine,large,DOC;LSU,slow_berths,nie,,,,,,,,,,,,2085-08-22
+quiet_cure,Quiet Cure (AI-found drugs),medicine,medium,BIO;DOC,caged_ai,nie,canon,,,,,,,,,,,2085-08-22
+dose_cards,Dose Cards,medicine,small,DOC;REC,,nie,canon,,,,,,,,,,,2085-08-22
+engineered_animals,Engineered working animals,medicine,small,BIO,gene_editing,nie,2057,,,,,,,,,,,2085-08-22
+cryo_banks,Cryogenic seed and embryo banks,medicine,medium,BIO;LSU,,nie,2061,,,,,,,,,,,2085-08-22
+lab_meat,Lab-grown meat and protein,food,medium,BIO,,nie,2041,,,,,,,,,,,2085-08-22
+vertical_farms,Vertical farms and city greenhouses,food,medium,BIO;ENG,,nie,2043,,,,,,,,,,,2085-08-22
+algae_food,Algae and fungi food,food,small,BIO,,nie,2042,,,,,,,,,,,2085-08-22
+fermentation,Precision fermentation,food,small,BIO,,nie,2039,,,,,,,,,,,2085-08-22
+drought_crops,Drought- and salt-resistant crops,food,medium,BIO,gene_editing,nie,2037,,,,,,,,,,,2085-08-22
+precision_farming,Precision agriculture,food,small,ELE;BIO,transport_drones,nie,2035,,,,,,,,,,,2085-08-22
+desalination,Large-scale desalination,food,medium,ENG,,nie,2040,,,,,,,,,,,2085-08-22
+space_hydroponics,Space hydroponics,food,medium,BIO;LSU,vertical_farms,nie,canon,,,,,,,,,,,2085-08-22
+electric_planes,Electric regional aircraft,transport,medium,ENG,sodium_ion_battery,nie,2044,,,,,,,,,,,2085-08-22
+rotor_ships,Rotor-sail and hydrogen ships,transport,medium,ENG,,nie,2041,,,,,,,,,,,2085-08-22
+vactrains,Vacuum trains and short maglev,transport,large,ENG,hts_cables,nie,2052,,,,,,,,,,,2085-08-22
+hypersonic,Hypersonic missiles,military,medium,ENG,,nie,2038,,,,,,,,,,,2085-08-22
+unmanned_warships,Unmanned warships and underwater drones,military,large,ENG;ELE,autonomous_vehicles,nie,2041,,,,,,,,,,,2085-08-22
+electronic_warfare,Electronic warfare and GPS jamming,military,small,ELE;COM,,nie,2029,,,,,,,,,,,2085-08-22
+military_lasers,Military and industrial lasers,military,medium,PHY;ELE,,nie,2050,,,,,,,,,,,2085-08-22
+railgun,Kinetic weapons (railgun),military,large,ENG;PHY,hts_cables,nie,2058,,,,,,,,,,,2085-08-22
+printed_armor,Printed armor and adaptive vests,military,small,ENG,printing_3d,nie,2046,,,,,,,,,,,2085-08-22
+osint,Satellite reconnaissance and OSINT,military,small,COM;INV,sat_internet,nie,2030,,,,,,,,,,,2085-08-22
+nonlethal,Non-lethal incapacitating weapons,military,small,ENG;DOC,,nie,2052,,,,,,,,,,,2085-08-22
+cold_ignition,Cold Ignition and self-destruct,military,small,ENG;ELE,,nie,canon,,,,,,,,,,,2085-08-22
+weather_engineering,Weather engineering,climate,large,PHY;ENG,,nie,2049,,,,,,,,,,,2085-08-22
+local_terraforming,"Local terraforming (Mars, Moon)",climate,giant,BIO;ENG,lunar_bases;closed_loop,nie,,,,,,,,,,,,2085-08-22
+flexible_screens,Flexible screens and e-paper,everyday,small,ELE,,nie,2040,,,,,,,,,,,2085-08-22
+smart_homes,Smart homes,everyday,small,ELE,,nie,2033,,,,,,,,,,,2085-08-22
+biometric_payments,Biometric payments and social credit,everyday,small,CRY,biometrics,nie,2036,,,,,,,,,,,2085-08-22
+ar_glasses,AR glasses and display lenses,everyday,small,ELE,,nie,2044,,,,,,,,,,,2085-08-22
+persistent_vr,Persistent full-immersion worlds,everyday,medium,ELE,datacenters,nie,2058,,,,,,,,,,,2085-08-22
+reusable_rockets,Reusable rockets,space_orbit,medium,ENG,,nie,2030,,,,,,,,,,,2085-08-22
+commercial_stations,Commercial space stations,space_orbit,large,ENG;LSU,reusable_rockets,nie,2036,,,,,,,,,,,2085-08-22
+orbital_refueling,Orbital servicing and refuelling,space_orbit,medium,ENG;EVA,reusable_rockets,nie,2045,,,,,,,,,,,2085-08-22
+debris_sweepers,Orbital debris sweepers,space_orbit,medium,ENG;EVA,orbital_refueling,nie,canon,,,,,,,,,,,2085-08-22
+lunar_bases,Lunar polar bases,space_orbit,large,ENG;LSU,commercial_stations,nie,2049,,,,,,,,,,,2085-08-22
+space_elevator,Orbital elevator and launch loop,space_orbit,giant,ENG;PHY,nanomaterials,nie,,,,,,,,,,,,2085-08-22
+spin_gravity,Spin gravity rings,space_orbit,large,ENG;PHY,commercial_stations,nie,canon,,,,,,,,,,,2085-08-22
+ark_ships,Ark Ships,space_orbit,giant,ENG;LSU,spin_gravity;closed_loop;nuclear_electric,nie,canon,,,,,,,,,,,2085-08-22
+hollow_asteroids,Hollowed asteroid habitats,space_orbit,giant,ENG;LSU,asteroid_mining;spin_gravity,nie,,,,,,,,,,,,2085-08-22
+ion_drives,Ion and electric thrusters,space_drive,medium,PHY;ENG,,nie,2048,,,,,,,,,,,2085-08-22
+nuclear_thermal,Nuclear thermal rocket,space_drive,large,PHY;ENG,smr,nie,2050,,,,,,,,,,,2085-08-22
+nuclear_electric,Nuclear-electric propulsion,space_drive,large,PHY;ENG,ion_drives;nuclear_battery,nie,2055,,,,,,,,,,,2085-08-22
+pulsed_fusion,Pulsed fusion propulsion,space_drive,giant,PHY;ENG,compact_fusion,nie,2072,,,,,,,,,,,2085-08-22
+dhe3_drive,D-He3 fusion drive,space_drive,giant,PHY;ENG,compact_fusion;he3_supply,nie,canon,,,,,,,,,,,2085-08-22
+h2o2_craft,Hydrogen–oxygen small craft,space_drive,medium,ENG;SCR,reusable_rockets,nie,canon,,,,,,,,,,,2085-08-22
+electrolysis,Water electrolysis for propellant,space_drive,small,LSU;ENG,hydrogen_economy,nie,canon,,,,,,,,,,,2085-08-22
+closed_loop,Closed-loop life support,space_life,large,LSU;BIO,vertical_farms;desalination,nie,2070,,,,,,,,,,,2085-08-22
+lifeboats,30-day lifeboats,space_life,medium,ENG;LSU,closed_loop,nie,canon,,,,,,,,,,,2085-08-22
+advanced_eva,Advanced EVA suits,space_life,medium,EVA;ENG,,nie,2060,,,,,,,,,,,2085-08-22
+radiation_shielding,"Radiation shielding (water, magnetic)",space_shield,medium,PHY;LSU,hts_cables,nie,2068,,,,,,,,,,,2085-08-22
+whipple_ice,Ice Whipple shields,space_shield,medium,ENG;PHY,radiation_shielding,nie,canon,,,,,,,,,,,2085-08-22
+storm_coil,Storm coil (superconducting magnet),space_shield,large,PHY;ELE,hts_cables;radiation_shielding,nie,canon,,,,,,,,,,,2085-08-22
+debris_defence,Debris radar and laser defence,space_shield,medium,ELE;PHY,military_lasers,nie,canon,,,,,,,,,,,2085-08-22
+asteroid_mining,Asteroid mining,space_resources,large,ENG,orbital_refueling,nie,2060,,,,,,,,,,,2085-08-22
+he3_supply,Helium-3 extraction,space_resources,giant,ENG;PHY,lunar_bases;asteroid_mining,nie,canon,,,,,,,,,,,2085-08-22
+deep_probes,Deep-space probes,space_probes,medium,AST;ENG,ion_drives,nie,canon,,,,,,,,,,,2085-08-22
+seed_ship,Seed ship (pathfinder),space_probes,medium,AST;ENG,nuclear_electric,nie,2080,,,,,,,,,,,2085-08-22
+gw_detectors,Space gravitational-wave detectors,space_probes,giant,PHY;AST,laser_links,nie,2040,,,,,,,,,,,2085-08-22
+rift_detectors,Rift detectors,space_probes,large,PHY;AST,gw_detectors;quantum_computers,nie,2079,,,,,,,,,,,2085-08-22

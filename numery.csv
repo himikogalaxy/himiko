@@ -17,6 +17,7 @@ DNB,0000,random
 EE,0001,random
 EG,0002,random
 ES,0003,random
+FAC,0005,seq
 GB,0012,random
 GH,0002,random
 GR,0002,random
@@ -29,6 +30,7 @@ IT,0001,random
 ITEM,0018,seq
 JO,0001,random
 JP,0005,random
+KOP,0008,seq
 KR,0004,random
 LB,0001,random
 MOD,0000,seq
@@ -42,6 +44,7 @@ PK,0003,random
 PL,0009,random
 PLAN,0001,random
 PY,0001,random
+RND,0000,seq
 ROCK,0000,random
 RU,0006,random
 SE,0002,random
