@@ -329,11 +329,11 @@ CN-12921,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
 CN-35435,Lassell Station (Zhao Helium Corporation),14430,20,200,32190,105960,0,Quarters at Lassell Station; flat on Earth (CN),236000,savings,0,0,BANK-0002
 CN-35547,Lassell Station (Zhao Helium Corporation),5640,20,500,10250,35020,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
 BD-24729,Lassell Station (Zhao Helium Corporation),5690,20,200,15540,9740,0,Quarters at Lassell Station; flat on Earth (BD),169000,savings,0,0,BANK-0002
-BD-42720,Niulang (Zhao Helium Corporation),17470,20,200,58410,29990,0,Cabin on Niulang; flat on Earth (BD),231000,savings,0,0,BANK-0002
+BD-42720,Niulang (Zhao Helium Corporation),14980,20,200,58410,29990,0,Cabin on Niulang; flat on Earth (BD),231000,savings,0,0,BANK-0002
 CN-17083,Niulang (Zhao Helium Corporation),10560,20,300,24750,3580,0,Cabin on Niulang; house on Earth (CN),376000,savings,0,0,BANK-0002
 JO-80662,Niulang (Zhao Helium Corporation),9160,20,200,19760,8850,0,Cabin on Niulang; flat on Earth (JO),199000,savings,0,0,BANK-0002
 CN-36543,Niulang (Zhao Helium Corporation),6340,20,1000,10210,9680,0,Cabin on Niulang; rented flat on Earth (CN),0,savings,0,0,BANK-0002
-DE-85475,Zhinü (Zhao Helium Corporation),17200,20,550,36080,199580,0,Cabin on Zhinü; house on Earth (DE),414000,savings,0,0,BANK-0002
+DE-85475,Zhinü (Zhao Helium Corporation),14740,20,550,36080,199580,0,Cabin on Zhinü; house on Earth (DE),414000,savings,0,0,BANK-0002
 BD-18151,Zhinü (Zhao Helium Corporation),10560,20,1050,18750,8870,0,Cabin on Zhinü; rented house on Earth (BD),0,savings,0,0,BANK-0002
 CN-62927,Zhinü (Zhao Helium Corporation),8800,20,1300,11910,90250,0,Cabin on Zhinü; rented house on Earth (CN),0,savings,0,0,BANK-0002
 CN-83158,Zhinü (Zhao Helium Corporation),6050,20,500,13410,0,0,Cabin on Zhinü; rented flat on Earth (CN),0,savings,0,0,BANK-0002
@@ -354,10 +354,10 @@ CN-53178,Suiren (Zhao Helium Corporation),6040,20,1050,8530,30310,0,Cabin on Sui
 CN-92076,Suiren (Zhao Helium Corporation),5520,20,1050,10000,12500,0,Cabin on Suiren; rented house on Earth (CN),0,savings,0,0,BANK-0002
 SG-76735,Suiren (Zhao Helium Corporation),5580,20,450,15050,48420,0,Cabin on Suiren; flat on Earth (SG),147000,savings,0,0,BANK-0002
 PL-10808,Suiren (Zhao Helium Corporation),14200,20,300,42370,13120,0,Cabin on Suiren; house on Earth (PL),301000,savings,0,0,
-CN-49247,Hongyun (SOLE-0001),14920,20,300,37030,2040,0,Cabin on Hongyun; house on Earth (CN),242000,savings,0,0,
+CN-49247,Hongyun (SOLE-0001),0,20,300,37030,2040,0,Cabin on Hongyun; house on Earth (CN),242000,savings,0,0,
 TW-25079,Hongyun (SOLE-0001),6900,20,1050,6210,73380,0,Cabin on Hongyun; rented house on Earth (TW),0,savings,0,0,
 CN-13099,Hongyun (SOLE-0001),6160,20,450,6280,90540,0,Cabin on Hongyun; flat on Earth (CN),149000,savings,0,0,
-CN-67133,Meridian (SOLE-0002),16640,20,700,35670,62900,0,Cabin on Meridian; flat on Earth (CN),109000,savings,0,0,
+CN-67133,Meridian (SOLE-0002),0,20,700,35670,62900,0,Cabin on Meridian; flat on Earth (CN),109000,savings,0,0,
 EG-49452,Meridian (SOLE-0002),17370,20,200,45530,0,0,Cabin on Meridian; flat on Earth (EG),177000,savings,0,0,
 CN-45638,Meridian (SOLE-0002),11310,20,550,8710,3110,0,Cabin on Meridian; house on Earth (CN),297000,savings,0,0,
 AR-54198,Meridian (SOLE-0002),9100,20,1050,7240,0,0,Cabin on Meridian; rented house on Earth (AR),0,savings,0,0,
@@ -365,15 +365,15 @@ HR-48233,Meridian (SOLE-0002),9070,20,300,26140,12490,0,Cabin on Meridian; house
 SG-99830,Meridian (SOLE-0002),8920,20,200,13050,4230,0,Cabin on Meridian; flat on Earth (SG),172000,savings,0,0,
 BD-73837,Meridian (SOLE-0002),4890,20,1050,3880,8500,0,Cabin on Meridian; rented house on Earth (BD),0,savings,0,0,
 PL-81752,Meridian (SOLE-0002),6010,20,200,10440,308470,0,Cabin on Meridian; flat on Earth (PL),226000,savings,0,0,
-CN-16857,Stonechat (SOLE-0003),12630,20,500,6790,300950,0,Cabin on Stonechat; rented flat on Earth (CN),0,savings,0,0,
+CN-16857,Stonechat (SOLE-0003),0,20,500,6790,300950,0,Cabin on Stonechat; rented flat on Earth (CN),0,savings,0,0,
 CN-14524,Stonechat (SOLE-0003),9270,20,1050,25810,178730,0,Cabin on Stonechat; rented house on Earth (CN),0,savings,0,0,
 PK-80144,Stonechat (SOLE-0003),8220,20,800,21320,0,0,Cabin on Stonechat; house on Earth (PK),284000,savings,0,0,
-CO-86875,Merlin (CORP-0007),14920,20,200,13340,101910,0,Cabin on Merlin; flat on Earth (CO),229000,savings,0,0,
+CO-86875,Merlin (CORP-0007),12790,20,200,13340,101910,0,Cabin on Merlin; flat on Earth (CO),229000,savings,0,0,
 DK-89755,Merlin (CORP-0007),11540,20,1050,26880,3780,0,Cabin on Merlin; rented house on Earth (DK),0,savings,0,0,
 SG-59067,Merlin (CORP-0007),8390,20,200,19120,140450,0,Cabin on Merlin; flat on Earth (SG),167000,savings,0,0,
 ES-19335,Merlin (CORP-0007),6120,20,450,11130,0,0,Cabin on Merlin; flat on Earth (ES),199000,savings,0,0,
 SG-18342,Lassell Station (Zhao Helium Corporation),0,20,800,0,2230,0,Quarters at Lassell Station; house on Earth (SG),234000,savings,0,0,BANK-0001
-HU-60163,Vigil (SOLE-0004),13060,20,800,20210,6700,0,Cabin on Vigil; rented house on Earth (HU),0,savings,0,0,
+HU-60163,Vigil (SOLE-0004),0,20,800,20210,6700,0,Cabin on Vigil; rented house on Earth (HU),0,savings,0,0,
 KR-93650,Vigil (SOLE-0004),17370,20,450,35680,0,0,Cabin on Vigil; flat on Earth (KR),141000,savings,0,0,
 CN-78036,Vigil (SOLE-0004),12010,20,1050,14780,19330,0,Cabin on Vigil; rented house on Earth (CN),0,savings,0,0,
 SG-33068,Vigil (SOLE-0004),7960,20,750,23310,30840,0,Cabin on Vigil; rented flat on Earth (SG),0,savings,0,0,

@@ -1298,3 +1298,4 @@ Civilian,Civilian,cywil,,role.csv
 Self-employed,Self-employed,na własny rachunek,,role.csv (służba)
 argon,argon,argon,,produkty.csv:id
 Argon,Argon,Argon,,produkty.csv:nazwa
+ship loan,ship loan,kredyt na statek,,dlugi.csv
