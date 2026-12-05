@@ -213,7 +213,7 @@ SHIP-HOUTU,masa_konstrukcji_t,40,"Stocznia 05.12.2026, zatwierdzone przez Andrze
 SHIP-HOUTU,miejsca,12,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-HOUTU,zapasy_dni,3,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-HOUTU,ladunek_t,50,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,delta_v_ms,2670,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-HOUTU,delta_v_ms,3100,"Stocznia 05.12.2026: orbita Trytona ↔ baza 2,67 km/s w obie strony + rezerwa paliwa 10 % (lot_rezerwa_paliwa_proc, ZATWIERDZONE)"
 SHIP-HOUTU,ciag_kn,600,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-HOUTU,rola,Surface lander (Triton orbit ↔ Lassell Station),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-HOUTU,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
@@ -225,7 +225,7 @@ SHIP-TUDI,masa_konstrukcji_t,40,"Stocznia 05.12.2026, zatwierdzone przez Andrzej
 SHIP-TUDI,miejsca,12,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-TUDI,zapasy_dni,3,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-TUDI,ladunek_t,50,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,delta_v_ms,2670,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
+SHIP-TUDI,delta_v_ms,3100,"Stocznia 05.12.2026: orbita Trytona ↔ baza 2,67 km/s w obie strony + rezerwa paliwa 10 % (lot_rezerwa_paliwa_proc, ZATWIERDZONE)"
 SHIP-TUDI,ciag_kn,600,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-TUDI,rola,Surface lander (Triton orbit ↔ Lassell Station),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
 SHIP-TUDI,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
@@ -248,14 +248,14 @@ SHIP-FENGHUANG,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
 SHIP-FENGHUANG,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
 SHIP-FENGHUANG,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
 SHIP-FENGHUANG,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,paliwo_t,76.00,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,zbiorniki_m3,231.5,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,paliwo_t,93.13,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,zbiorniki_m3,283.7,craft.py (Stocznia 22.11.2026)
 SHIP-HOUTU,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,przyspieszenie_g,0.37,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,paliwo_t,76.00,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,zbiorniki_m3,231.5,craft.py (Stocznia 22.11.2026)
+SHIP-HOUTU,przyspieszenie_g,0.33,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,paliwo_t,93.13,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,zbiorniki_m3,283.7,craft.py (Stocznia 22.11.2026)
 SHIP-TUDI,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,przyspieszenie_g,0.37,craft.py (Stocznia 22.11.2026)
+SHIP-TUDI,przyspieszenie_g,0.33,craft.py (Stocznia 22.11.2026)
 SHIP-NIULANG,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
 SHIP-NIULANG,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
 SHIP-NIULANG,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
@@ -316,3 +316,6 @@ SHIP-TUDI,wrak_czesci_t,0.53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/
 SHIP-TUDI,naprawa_kg_lekkie,13,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
 SHIP-TUDI,naprawa_kg_ciezkie,53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
 SHIP-TUDI,naprawa_kg_zniszczone,133,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
+STN-60846,elektrolizer_kw,2000,"Stocznia 05.12.2026: elektrolizer B7 (2 MW z 40 MW reaktorów), ok. 870 kg wodoru na dobę; woda z lodu wodnego Trytona"
+STN-60846,magazyn_h2_t,53.20,Stocznia 05.12.2026: 2 pełne tankowania obu lądowników (jak Halley)
+STN-60846,magazyn_o2_t,319.32,Stocznia 05.12.2026: 2 pełne tankowania obu lądowników

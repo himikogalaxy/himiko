@@ -10,6 +10,6 @@ SHIP-JINGWEI,Jingwei,Atmospheric mining aerospacecraft,Zhao Helium Corporation,0
 SHIP-FENGHUANG,Fenghuang,Atmospheric mining aerospacecraft,Zhao Helium Corporation,0,Neptune atmosphere / low Neptune orbit,zbieranie helu-3 i deuteru w atmosferze Neptuna,before mission,,,w służbie,2085-08-16,30,421.79,1309.65,17.65
 SHIP-NIULANG,Niulang,Orbital tug,Zhao Helium Corporation,0,Triton orbit,kursy: niska orbita Neptuna ↔ orbita Trytona,before mission,,,w służbie,2085-08-16,30,355,357,20000
 SHIP-ZHINU,Zhinü,Orbital tug,Zhao Helium Corporation,0,Triton orbit,kursy: niska orbita Neptuna ↔ orbita Trytona,before mission,,,w służbie,2085-08-16,30,355,357,20000
-SHIP-HOUTU,Houtu,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before mission,,,zadokowany,2085-08-16,30,91.42,167.42,4.41
-SHIP-TUDI,Tudi,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before mission,,,zadokowany,2085-08-16,30,91.42,167.42,4.41
+SHIP-HOUTU,Houtu,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before mission,,,zadokowany,2085-08-16,30,91.42,184.55,4.41
+SHIP-TUDI,Tudi,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before mission,,,zadokowany,2085-08-16,30,91.42,184.55,4.41
 SHIP-SUIREN,Suiren,Helium tanker,Zhao Helium Corporation,0,Triton orbit,kurier bazy: Tryton ↔ Ziemia (ok. 94 dni w jedną stronę),before mission,,,w porcie,2085-08-16,30,1761,2001,20000
