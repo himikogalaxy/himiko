@@ -177,18 +177,18 @@ SLW_P.then(kronika);
 async function drzewo(){
  const [J,L,Z]=await Promise.all([csv('jednostki.csv'),csv('ludzie.csv'),csv('zwierzeta.csv')]);
  const wezel=(j,g)=>{const dz=g<20?J.filter(y=>y.nadrzedna===j.numer):[];const lu=L.filter(p=>p.statek===j.numer);const zw=Z.filter(a=>a.statek===j.numer);
-  // WIRTUALNE KATALOGI (Mistrz Gry, decyzja Andrzeja 05.12.2026): podległe jednostki według rodzaju z kodu numeru; katalog > 10 pozycji zwinięty; licznik w nawiasie; dane bez zmian
+  // WIRTUALNE KATALOGI (Mistrz Gry, decyzja Andrzeja 05.12.2026): podległe jednostki według rodzaju z kodu numeru; wszystkie katalogi zwinięte (rozwijane po kolei; otwarty tylko korzeń); licznik w nawiasie; dane bez zmian
   const KAT=[['HOME','🏠 Households [gospodarstwa domowe]'],['CORP|BANK|CLR|SOLE|PART','🏢 Firms [firmy]'],['SHIP','🚀 Ships and craft [statki i pojazdy]'],['STN|CITY','🏗️ Stations and cities [stacje i miasta]'],['PLAN|ROCK','🪐 Bodies [ciała niebieskie]'],['ITEM|MOD','📦 Items [przedmioty]']];
   const kod=n=>(n||'').split('-')[0];let w='';const reszta=dz.slice();
   KAT.forEach(([k,naz])=>{const ks=k.split('|');const gr=reszta.filter(y=>ks.includes(kod(y.numer)));if(!gr.length)return;gr.forEach(y=>reszta.splice(reszta.indexOf(y),1));
-   w+=`<li><details${gr.length<=10?' open':''}><summary>${naz} (${gr.length})</summary><ul>${gr.map(y=>wezel(y,g+1)).join('')}</ul></details></li>`});
+   w+=`<li><details><summary>${naz} (${gr.length})</summary><ul>${gr.map(y=>wezel(y,g+1)).join('')}</ul></details></li>`});
   w+=reszta.map(y=>wezel(y,g+1)).join('');
   if(lu.length){const dzialy={};lu.forEach(p=>{(dzialy[p.dzial||'—']=dzialy[p.dzial||'—']||[]).push(p)});const kl=Object.keys(dzialy).sort();
    const li=p=>`<li>${lnk(p.numer,p.numer+' '+p.imie+' '+p.nazwisko)} <span class="note">${esc(p.stopien||'')}</span></li>`;
-   w+=`<li><details><summary>👥 People [ludzie] (${lu.filter(p=>ZYWI.has(p.status)).length})</summary><ul>${kl.length>1?kl.map(d=>`<li><details${dzialy[d].length<=10?' open':''}><summary>${esc(d)} (${dzialy[d].length})</summary><ul>${dzialy[d].map(li).join('')}</ul></details></li>`).join(''):lu.map(li).join('')}</ul></details></li>`}
+   w+=`<li><details><summary>👥 People [ludzie] (${lu.filter(p=>ZYWI.has(p.status)).length})</summary><ul>${kl.length>1?kl.map(d=>`<li><details><summary>${esc(d)} (${dzialy[d].length})</summary><ul>${dzialy[d].map(li).join('')}</ul></details></li>`).join(''):lu.map(li).join('')}</ul></details></li>`}
   if(zw.length)w+=`<li><details><summary>🐾 Animals [zwierzęta] (${zw.length})</summary><ul>${zw.map(a=>`<li>${lnk(a.numer,a.numer+' '+(a.imie||a.gatunek_pl))}</li>`).join('')}</ul></details></li>`;
   const t=`${ik(j.numer)} ${lnk(j.numer,bnaz(j))} <span class="note">${esc(j.numer)}</span>`;
-  return w?`<li><details${dz.length?' open':''}><summary>${t}</summary><ul>${w}</ul></details></li>`:`<li>${t}</li>`};
+  return w?`<li><details${g===0?' open':''}><summary>${t}</summary><ul>${w}</ul></details></li>`:`<li>${t}</li>`};
  const korz=J.filter(j=>!j.nadrzedna||!J.some(y=>y.numer===j.nadrzedna));
  $('drz').innerHTML=korz.length?'<ul>'+korz.map(j=>wezel(j,0)).join('')+'</ul>':'<p class="note">brak jednostek</p>'}
 SLW_P.then(drzewo);
