@@ -185,8 +185,8 @@ async function drzewo(){
   w+=reszta.map(y=>wezel(y,g+1)).join('');
   if(lu.length){const dzialy={};lu.forEach(p=>{(dzialy[p.dzial||'—']=dzialy[p.dzial||'—']||[]).push(p)});const kl=Object.keys(dzialy).sort();
    const li=p=>`<li>${lnk(p.numer,p.numer+' '+p.imie+' '+p.nazwisko)} <span class="note">${esc(p.stopien||'')}</span></li>`;
-   w+=`<li><details><summary>👥 ludzie (${lu.filter(p=>ZYWI.has(p.status)).length})</summary><ul>${kl.length>1?kl.map(d=>`<li><details${dzialy[d].length<=10?' open':''}><summary>${esc(d)} (${dzialy[d].length})</summary><ul>${dzialy[d].map(li).join('')}</ul></details></li>`).join(''):lu.map(li).join('')}</ul></details></li>`}
-  if(zw.length)w+=`<li><details><summary>🐾 zwierzęta (${zw.length})</summary><ul>${zw.map(a=>`<li>${lnk(a.numer,a.numer+' '+(a.imie||a.gatunek_pl))}</li>`).join('')}</ul></details></li>`;
+   w+=`<li><details><summary>👥 People [ludzie] (${lu.filter(p=>ZYWI.has(p.status)).length})</summary><ul>${kl.length>1?kl.map(d=>`<li><details${dzialy[d].length<=10?' open':''}><summary>${esc(d)} (${dzialy[d].length})</summary><ul>${dzialy[d].map(li).join('')}</ul></details></li>`).join(''):lu.map(li).join('')}</ul></details></li>`}
+  if(zw.length)w+=`<li><details><summary>🐾 Animals [zwierzęta] (${zw.length})</summary><ul>${zw.map(a=>`<li>${lnk(a.numer,a.numer+' '+(a.imie||a.gatunek_pl))}</li>`).join('')}</ul></details></li>`;
   const t=`${ik(j.numer)} ${lnk(j.numer,bnaz(j))} <span class="note">${esc(j.numer)}</span>`;
   return w?`<li><details${dz.length?' open':''}><summary>${t}</summary><ul>${w}</ul></details></li>`:`<li>${t}</li>`};
  const korz=J.filter(j=>!j.nadrzedna||!J.some(y=>y.numer===j.nadrzedna));
