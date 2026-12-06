@@ -1,6 +1,7 @@
 <!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}
 .teczka{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
 .teczka h2{font-size:1.1rem;margin:0}
+.pk{display:flex;gap:14px;align-items:center;flex-wrap:wrap}.pk:empty{display:none}.pk .foto{width:120px;height:120px;object-fit:cover;border-radius:12px;border:1px solid var(--line);background:var(--panel)}.pk svg{height:72px;width:auto}
 .teczka form{display:flex;gap:8px;flex-wrap:wrap}
 .teczka button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
 .drzewo ul{list-style:none;padding-left:18px;margin:2px 0}.drzewo>ul{padding-left:0}.drzewo li{margin:2px 0}.drzewo summary{cursor:pointer}
@@ -234,6 +235,13 @@ async function drzewo(){
  const korz=J.filter(j=>!j.nadrzedna||!J.some(y=>y.numer===j.nadrzedna));
  $('drz').innerHTML=korz.length?'<ul>'+korz.map(j=>wezel(j,0)).join('')+'</ul>':'<p class="note">brak jednostek</p>'}
 SLW_P.then(drzewo);
+// zdjęcie (portrety/NUMER.jpg|png) albo awatar (awatary/NUMER.png); brak obu = nic; obok insygnium stopnia z insygnia_v2.csv (06.12.2026, Portrety postaci)
+const INS_PRE={'Civil Fleet':['FLEET-'],'Defense Bureau':['DEF-'],'Order':['ORDER-','WARD-']};
+window.fotoNext=function(im,e){const s=+(im.getAttribute('data-s')||0),Lst=['portrety/'+e+'.png','awatary/'+e+'.png'];if(s<Lst.length){im.setAttribute('data-s',s+1);im.src=Lst[s]}else im.remove()};
+function fotoHtml(id){const e=encodeURIComponent(id);return `<img class="foto" alt="" src="portrety/${e}.jpg" onerror="fotoNext(this,'${e}')">`}
+async function insHtml(p){const pre=INS_PRE[p.sluzba];if(!pre||!p.stopien)return '';const I=await csv('insygnia_v2.csv');const nm=s=>(s||'').replace(/\s*\[[^\]]*\]/g,'').trim().toLowerCase();
+ const a=I.find(x=>pre.some(q=>x.id.startsWith(q))&&nm(x.nazwa)===nm(p.stopien));if(!a)return '';const dh=a.id.startsWith('DEF-')?80:64;
+ return `<svg viewBox="0 0 64 ${dh}" role="img" aria-label="${esc(nm(a.nazwa))}">${a.svg_64x64}</svg>`}
 async function teczka(q){
  const id=norm(q);$('tw').innerHTML='<p class="note">Ładowanie…</p>';
  const [L,Z,J]=await Promise.all([csv('ludzie.csv'),csv('zwierzeta.csv'),csv('jednostki.csv')]);
@@ -254,6 +262,7 @@ async function teczka(q){
  const doch=my('dochody.csv','osoba');const ku=my('konta_ukryte.csv','osoba');
  const rel=D['relacje.csv'].filter(x=>x.osoba_a===id||x.osoba_b===id).map(x=>Object.assign({},x,{z_kim:(x.osoba_a===id?x.osoba_b:x.osoba_a)+' '+(imie[x.osoba_a===id?x.osoba_b:x.osoba_a]||'')}));
  let h=`<h2>👤 ${esc(p.imie)} ${esc(p.nazwisko)} <span class="note">${esc(p.numer)}${kraj?' · '+esc(kraj.nazwa_pl||kraj.nazwa_en||''):''}${p.statek?' · '+ik(p.statek)+' '+lnk(p.statek):''}</span>${p.statek&&window.HK_LINKI?HK_LINKI(p.statek):''}</h2>`;
+ h+=`<div class="pk">${fotoHtml(id)}${await insHtml(p)}</div>`;
  h+=sec('Dane i służba',kv(p,POMIN));
  const tajne=TAJNE; if(p.tajna_rola||p.zakon_rola||doch.some(x=>x.jawne==='nie')||ku.length){
   let b=kv(Object.fromEntries(['tajna_rola','zakon_rola','zakon_szczebel'].filter(k=>p[k]).map(k=>[k,p[k]])));
