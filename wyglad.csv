@@ -380,3 +380,10 @@ SHIP-VOYAGER,kolor_radiatorow,#1c1c1c,Andrzej 06.12.2026 (Himiko Silnik 1): Voya
 SHIP-VOYAGER,kolor_wydechu,#bcd8ff,Andrzej 06.12.2026 (Himiko Silnik 1): Voyager cały żółty z czarnymi detalami i czarnymi napisami („lubię to połączenie”); odcień PROPOZYCJA
 SHIP-VOYAGER,swiatla_pozycyjne,"small red, green, white",Andrzej 06.12.2026 (Himiko Silnik 1): Voyager cały żółty z czarnymi detalami i czarnymi napisami („lubię to połączenie”); odcień PROPOZYCJA
 SHIP-VOYAGER,izolacja_paliwa,insulated liquid hydrogen tanks under the yellow outer skin (Fuel tanks); colour #f5b800,Andrzej 06.12.2026 (Himiko Silnik 1): Voyager cały żółty z czarnymi detalami
+SHIP-VOYAGER,rcs_wyglad,four thruster quads at the stern and four at the bow,"Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; układ: PROPOZYCJA"
+SHIP-VOYAGER,lacze_laserowe_wyglad,small laser-link telescope on the cockpit roof,"Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; z przedzialy.csv C1 Laser link"
+SHIP-VOYAGER,kolnierz_dokujacy,docking collar on the side at the EVA lock,"Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; z przedzialy.csv C4 Docking collar"
+SHIP-VOYAGER,okna_kokpitu,band of small cockpit windows at the front and sides,"Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; PROPOZYCJA"
+SHIP-VOYAGER,anteny_bicz,"two whip antennas on the cockpit roof, one at the stern; black","Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; PROPOZYCJA"
+SHIP-VOYAGER,porecze,EVA handrails along the hull at the lock and the cargo hold,"Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; PROPOZYCJA"
+SHIP-VOYAGER,kapsula_ratunkowa,escape pod hatch on the other side,"Andrzej 06.12.2026 (Himiko Silnik 1): „porób tam detale, antenki i wszystko”; z przedzialy.csv C4 Escape pod 1"
