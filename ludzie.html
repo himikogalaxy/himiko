@@ -74,7 +74,8 @@ main>.bar,main>.stats,main>.wrap,#note{display:none!important}
 #kat summary .n{margin-left:auto;background:#1f242b;border:1px solid var(--hk-line);border-radius:999px;padding:2px 10px;font:600 15px 'Barlow Condensed',sans-serif;color:var(--hk-dim)}
 #kat summary:focus-visible{outline:2px solid var(--hk-acc);outline-offset:-2px}
 #kat .karty{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;padding:4px 12px 12px}
-#kat a.karta{display:flex;flex-direction:column;gap:2px;background:#1b1f25;border:1px solid var(--hk-line);border-radius:10px;padding:10px 12px;color:var(--hk-ink);text-decoration:none;min-height:44px}
+#kat a.karta>div{display:flex;flex-direction:column;gap:2px;min-width:0}#kat a.karta img.tw{width:56px;height:56px;border-radius:8px;flex:none;object-fit:cover;background:#2a2f36}
+#kat a.karta{display:flex;flex-direction:row;align-items:center;gap:10px;background:#1b1f25;border:1px solid var(--hk-line);border-radius:10px;padding:10px 12px;color:var(--hk-ink);text-decoration:none;min-height:44px}
 #kat a.karta:hover,#kat a.karta:focus-visible{border-color:var(--hk-acc);outline:none}
 #kat a.karta b{font:700 18px/1.15 'Barlow Condensed',sans-serif;overflow-wrap:anywhere}
 #kat a.karta b.red{color:#ff6b5e}#kat a.karta b.gold{color:#f0c040}
@@ -348,8 +349,9 @@ var e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){retu
 var G=[],STR={},OTW={};
 function wiek(p,teraz){var d=p.data_urodzenia;if(!/^\d{4}-\d\d-\d\d/.test(d)||!teraz)return p.wiek_karta||'';var a=+teraz.slice(0,4)-(+d.slice(0,4));if(teraz.slice(5,10)<d.slice(5,10))a--;return a}
 function karta(p){var st=[p.stopien,p.stanowisko].filter(Boolean).map(function(x){return '<i>'+e(x)+'</i>'}).join(' · ');   // osobno, żeby słownik przetłumaczył każdy termin
-  return '<a class="karta" href="#'+encodeURIComponent(p.numer)+'"><b'+(p.kolor_imienia?' class="'+e(p.kolor_imienia)+'"':'')+'>'+e(p.imie+' '+p.nazwisko)+'</b>'
-   +(st?'<span>'+st+'</span>':'')+'<span>'+(p._wiek!==''?e(p._wiek)+' '+T.lat+' · ':'')+'<span class="nr">'+e(p.numer)+'</span></span></a>'}
+  var n=encodeURIComponent(p.numer);   // twarz na karcie: zdjęcie z portrety/, a gdy brak, awatar
+  return '<a class="karta" href="#'+n+'"><img class="tw" loading="lazy" alt="" src="portrety/'+n+'.jpg" onerror="if(!this.dataset.a){this.dataset.a=1;this.src=\'awatary/'+n+'.png\'}else this.remove()"><div><b'+(p.kolor_imienia?' class="'+e(p.kolor_imienia)+'"':'')+'>'+e(p.imie+' '+p.nazwisko)+'</b>'
+   +(st?'<span>'+st+'</span>':'')+'<span>'+(p._wiek!==''?e(p._wiek)+' '+T.lat+' · ':'')+'<span class="nr">'+e(p.numer)+'</span></span></div></a>'}
 function rysuj(){
   var q=($('kq').value||'').trim().toLowerCase(),so=+$('ksort').value,ile=0,pas=0,h='';
   var cmp=[function(a,b){return (+b.waznosc||0)-(+a.waznosc||0)||a.nazwisko.localeCompare(b.nazwisko)},
