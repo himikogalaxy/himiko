@@ -429,3 +429,252 @@ SHIP-VIGIL,szalupy_liczba,3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026):
 SHIP-VIGIL,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
 SHIP-VIGIL,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
 SHIP-VIGIL,szalupy_masa_t,16.7,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
+VEH-0001,kod_floty,LS-PR,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,masa_t,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,kola,6 wide wire-mesh wheels,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,nacisk_kpa,6.9,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,kabina,pressurized,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,miejsca,2,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,zrodlo_energii,fuel cell,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,akumulator_kwh,50,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,moc_ogniwa_kw,10,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,obciazenie_stale_kw,3.0,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,praca_kw,0,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,zmiana_h,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,kwh_km_droga,0.108,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,kwh_km_teren,0.488,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,zapasy_dni,10,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,naprawa_kg_lekkie,2.7,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,naprawa_kg_ciezkie,10.7,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,naprawa_kg_zniszczone,26.6,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,jazda_czesci_kg_dzien,0.39,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,wrak_czesci_t,0.11,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,h2_kg_na_kwh,0.0546,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,o2_kg_na_kg_h2,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,zbiornik_h2_kg,60,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,zbiornik_o2_kg,480,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,kod_floty,LS-PR,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,masa_t,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,kola,6 wide wire-mesh wheels,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,nacisk_kpa,6.9,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,kabina,pressurized,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,miejsca,2,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,zrodlo_energii,fuel cell,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,akumulator_kwh,50,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,moc_ogniwa_kw,10,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,obciazenie_stale_kw,3.0,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,praca_kw,0,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,zmiana_h,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,kwh_km_droga,0.108,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,kwh_km_teren,0.488,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,zapasy_dni,10,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,naprawa_kg_lekkie,2.7,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,naprawa_kg_ciezkie,10.7,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,naprawa_kg_zniszczone,26.6,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,jazda_czesci_kg_dzien,0.39,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,wrak_czesci_t,0.11,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,h2_kg_na_kwh,0.0546,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,o2_kg_na_kg_h2,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,zbiornik_h2_kg,60,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,zbiornik_o2_kg,480,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0003,kod_floty,LS-UR,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,masa_t,1.5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,kola,4 wire-mesh wheels,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,nacisk_kpa,4.9,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,kabina,open,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,miejsca,4,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,akumulator_kwh,60,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,obciazenie_stale_kw,0.3,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,praca_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,zmiana_h,8,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,predkosc_teren_kmh,10,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,kwh_km_droga,0.02,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,kwh_km_teren,0.091,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,podzespoly,DRIVE;PWR;SENS;HULL,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,naprawa_kg_lekkie,0.5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,naprawa_kg_ciezkie,2,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,naprawa_kg_zniszczone,5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,jazda_czesci_kg_dzien,0.07,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,wrak_czesci_t,0.02,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,wyjazd_max_h,8,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,kod_floty,LS-UR,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,masa_t,1.5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,kola,4 wire-mesh wheels,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,nacisk_kpa,4.9,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,kabina,open,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,miejsca,4,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,akumulator_kwh,60,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,obciazenie_stale_kw,0.3,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,praca_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,zmiana_h,8,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,predkosc_teren_kmh,10,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,kwh_km_droga,0.02,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,kwh_km_teren,0.091,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,podzespoly,DRIVE;PWR;SENS;HULL,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,naprawa_kg_lekkie,0.5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,naprawa_kg_ciezkie,2,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,naprawa_kg_zniszczone,5,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,jazda_czesci_kg_dzien,0.07,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,wrak_czesci_t,0.02,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,wyjazd_max_h,8,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0005,kod_floty,LS-EX,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,masa_t,20,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,kola,tracks,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,nacisk_kpa,3.7,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,kabina,pressurized,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,miejsca,1,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,akumulator_kwh,400,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,praca_kw,35,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,zmiana_h,8,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,predkosc_droga_kmh,8,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,kwh_km_droga,0.271,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,kwh_km_teren,1.219,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,naprawa_kg_lekkie,6.7,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,naprawa_kg_ciezkie,26.6,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,naprawa_kg_zniszczone,66.6,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,jazda_czesci_kg_dzien,0.98,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,praca_czesci_kg_dzien,1.96,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,wrak_czesci_t,0.27,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,wydajnosc_lodu_t_h,3,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,narzedzie,two counter-rotating cutting drums,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0006,kod_floty,LS-LD,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,masa_t,12,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,kola,4 wide wheels,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,nacisk_kpa,7.8,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,kabina,pressurized,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,miejsca,1,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,akumulator_kwh,300,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,praca_kw,20,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,zmiana_h,8,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,kwh_km_droga,0.163,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,kwh_km_teren,0.731,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,naprawa_kg_lekkie,4.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,naprawa_kg_ciezkie,16.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,naprawa_kg_zniszczone,40.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,jazda_czesci_kg_dzien,0.59,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,praca_czesci_kg_dzien,1.18,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,wrak_czesci_t,0.16,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,ladunek_t,5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,narzedzie,front bucket and pallet forks,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,kod_floty,LS-LD,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,masa_t,12,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,kola,4 wide wheels,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,nacisk_kpa,7.8,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,kabina,pressurized,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,miejsca,1,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,akumulator_kwh,300,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,praca_kw,20,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,zmiana_h,8,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,kwh_km_droga,0.163,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,kwh_km_teren,0.731,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,naprawa_kg_lekkie,4.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,naprawa_kg_ciezkie,16.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,naprawa_kg_zniszczone,40.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,jazda_czesci_kg_dzien,0.59,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,praca_czesci_kg_dzien,1.18,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,wrak_czesci_t,0.16,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,ladunek_t,5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,narzedzie,front bucket and pallet forks,z szablonu pojazdy_parametry.csv: Loader
+VEH-0008,kod_floty,LS-TG,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,masa_t,15,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,kola,tracks,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,nacisk_kpa,3.9,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,kabina,pressurized,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,miejsca,1,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,akumulator_kwh,300,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,praca_kw,10,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,zmiana_h,8,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,predkosc_droga_kmh,3,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,predkosc_teren_kmh,3,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,kwh_km_droga,0.203,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,kwh_km_teren,0.914,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,naprawa_kg_lekkie,5.0,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,naprawa_kg_ciezkie,20.0,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,naprawa_kg_zniszczone,50.0,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,jazda_czesci_kg_dzien,0.73,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,praca_czesci_kg_dzien,1.47,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,wrak_czesci_t,0.2,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,uciag_t,90,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,narzedzie,tow bar and lander dolly,z szablonu pojazdy_parametry.csv: Lander tug
+STN-60846,wspolrzedne,25.3N 25.2E,"Andrzej 06.12.2026 (Pojazdy naziemne): płaskie dno Ruach Planitia (środek 28°N 24°E, ok. 175 km, USGS/IAU), ok. 20 km od skarpy SE; PROPOZYCJA zatwierdzona"

@@ -1,0 +1,155 @@
+szablon,klucz,wartosc,jednostka,zrodlo
+Pressurized rover,kod_floty,LS-PR,,numer floty na boku: LS = Lassell Station (wzór: numery floty na stacjach antarktycznych); Andrzej 06.12.2026
+Pressurized rover,masa_t,8,t,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Pressurized rover,kola,6 wide wire-mesh wheels,,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Pressurized rover,nacisk_kpa,6.9,kPa,"masa × 0,78 m/s² / powierzchnia styku; cel < 10 kPa jak ratrak na śniegu (miękki lód azotowy, nośność: nie mam tej danej)"
+Pressurized rover,kabina,pressurized,,Andrzej 06.12.2026 (katalog)
+Pressurized rover,miejsca,2,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Pressurized rover,miejsca_awaryjne,4,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Pressurized rover,zrodlo_energii,fuel cell,,"Andrzej 06.12.2026: łaziki ciśnieniowe ogniwa H2/O2 ze składu B8, reszta akumulatory z reaktorów bazy"
+Pressurized rover,akumulator_kwh,50,kWh,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu); akumulatory 2084 ok. 500 Wh/kg"
+Pressurized rover,moc_ogniwa_kw,10,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Pressurized rover,obciazenie_stale_kw,3.0,kW,"podtrzymanie życia, elektronika, grzałki (ciepło z ogniwa w łaziku ciśnieniowym); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Pressurized rover,praca_kw,0,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu) (średnia moc osprzętu w zmianie)"
+Pressurized rover,zmiana_h,8,h,zmiana robocza bazy; PROPOZYCJA
+Pressurized rover,predkosc_droga_kmh,15,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Pressurized rover,predkosc_teren_kmh,8,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Pressurized rover,kwh_km_droga,0.108,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Pressurized rover,kwh_km_teren,0.488,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Pressurized rover,rezerwa_energii_proc,25,%,po wyjeździe musi zostać ćwierć energii (zasada ostrożności jak rezerwa paliwa lotów); PROPOZYCJA
+Pressurized rover,zapasy_dni,10,dni,wyprawa 7 dni + 3 zapasu (Andrzej 06.12.2026)
+Pressurized rover,grzanie_postoj_kw,0.5,kW,"grzanie postojowe z wiaty (akumulator i smary nie mogą zamarznąć); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Pressurized rover,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,,"Andrzej 06.12.2026: DRIVE, PWR, SENS, HULL wszystkie; LIFE tylko kabiny ciśnieniowe; WORK tylko maszyny"
+Pressurized rover,naprawa_kg_lekkie,2.7,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Pressurized rover,naprawa_kg_ciezkie,10.7,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Pressurized rover,naprawa_kg_zniszczone,26.6,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Pressurized rover,jazda_czesci_kg_dzien,0.39,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Pressurized rover,praca_czesci_kg_dzien,0,kg,nie pracuje osprzętem
+Pressurized rover,wrak_czesci_t,0.11,t,"skalowane z Houtu (0,53 t na 40 t); PROPOZYCJA"
+Pressurized rover,smary,dry lubricants (MoS2),,"ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Pressurized rover,h2_kg_na_kwh,0.0546,kg/kWh,"ogniwo H2/O2: LHV wodoru 33,33 kWh/kg × sprawność 55 % → 0.0546 kg H2 na kWh; O2 = 8 × H2 (2H2 + O2 → 2H2O, 7,94); woda z ogniwa jak w promach NASA"
+Pressurized rover,o2_kg_na_kg_h2,8,kg/kg,"ogniwo H2/O2: LHV wodoru 33,33 kWh/kg × sprawność 55 % → 0.0546 kg H2 na kWh; O2 = 8 × H2 (2H2 + O2 → 2H2O, 7,94); woda z ogniwa jak w promach NASA"
+Pressurized rover,zbiornik_h2_kg,60,kg,na 10 dni (7 + 3 zapasu) × ok. 104 kWh/dzień
+Pressurized rover,zbiornik_o2_kg,480,kg,8 × H2
+Pressurized rover,godziny_jazdy_dzien,8,h,"jedna zmiana jazdy, reszta postój i praca; PROPOZYCJA"
+Pressurized rover,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),,"wzór: NASA Space Exploration Vehicle (2 os., 4 awaryjnie, suitporty)"
+Utility rover,kod_floty,LS-UR,,numer floty na boku: LS = Lassell Station (wzór: numery floty na stacjach antarktycznych); Andrzej 06.12.2026
+Utility rover,masa_t,1.5,t,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Utility rover,kola,4 wire-mesh wheels,,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Utility rover,nacisk_kpa,4.9,kPa,"masa × 0,78 m/s² / powierzchnia styku; cel < 10 kPa jak ratrak na śniegu (miękki lód azotowy, nośność: nie mam tej danej)"
+Utility rover,kabina,open,,Andrzej 06.12.2026 (katalog)
+Utility rover,miejsca,4,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Utility rover,miejsca_awaryjne,4,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Utility rover,zrodlo_energii,battery,,"Andrzej 06.12.2026: łaziki ciśnieniowe ogniwa H2/O2 ze składu B8, reszta akumulatory z reaktorów bazy"
+Utility rover,akumulator_kwh,60,kWh,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu); akumulatory 2084 ok. 500 Wh/kg"
+Utility rover,moc_ogniwa_kw,0,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Utility rover,obciazenie_stale_kw,0.3,kW,"podtrzymanie życia, elektronika, grzałki (ciepło z ogniwa w łaziku ciśnieniowym); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Utility rover,praca_kw,0,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu) (średnia moc osprzętu w zmianie)"
+Utility rover,zmiana_h,8,h,zmiana robocza bazy; PROPOZYCJA
+Utility rover,predkosc_droga_kmh,15,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Utility rover,predkosc_teren_kmh,10,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Utility rover,kwh_km_droga,0.02,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Utility rover,kwh_km_teren,0.091,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Utility rover,rezerwa_energii_proc,25,%,po wyjeździe musi zostać ćwierć energii (zasada ostrożności jak rezerwa paliwa lotów); PROPOZYCJA
+Utility rover,zapasy_dni,0,dni,pojazd bez zapasów: wraca tego samego dnia
+Utility rover,grzanie_postoj_kw,0.5,kW,"grzanie postojowe z wiaty (akumulator i smary nie mogą zamarznąć); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Utility rover,podzespoly,DRIVE;PWR;SENS;HULL,,"Andrzej 06.12.2026: DRIVE, PWR, SENS, HULL wszystkie; LIFE tylko kabiny ciśnieniowe; WORK tylko maszyny"
+Utility rover,naprawa_kg_lekkie,0.5,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Utility rover,naprawa_kg_ciezkie,2,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Utility rover,naprawa_kg_zniszczone,5,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Utility rover,jazda_czesci_kg_dzien,0.07,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Utility rover,praca_czesci_kg_dzien,0,kg,nie pracuje osprzętem
+Utility rover,wrak_czesci_t,0.02,t,"skalowane z Houtu (0,53 t na 40 t); PROPOZYCJA"
+Utility rover,smary,dry lubricants (MoS2),,"ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Utility rover,wyjazd_max_h,8,h,limit skafandra EVA ok. 8 h (ISS/NASA)
+Utility rover,godziny_jazdy_dzien,8,h,jak skafander
+Excavator,kod_floty,LS-EX,,numer floty na boku: LS = Lassell Station (wzór: numery floty na stacjach antarktycznych); Andrzej 06.12.2026
+Excavator,masa_t,20,t,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Excavator,kola,tracks,,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Excavator,nacisk_kpa,3.7,kPa,"masa × 0,78 m/s² / powierzchnia styku; cel < 10 kPa jak ratrak na śniegu (miękki lód azotowy, nośność: nie mam tej danej)"
+Excavator,kabina,pressurized,,Andrzej 06.12.2026 (katalog)
+Excavator,miejsca,1,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Excavator,miejsca_awaryjne,2,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Excavator,zrodlo_energii,battery,,"Andrzej 06.12.2026: łaziki ciśnieniowe ogniwa H2/O2 ze składu B8, reszta akumulatory z reaktorów bazy"
+Excavator,akumulator_kwh,400,kWh,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu); akumulatory 2084 ok. 500 Wh/kg"
+Excavator,moc_ogniwa_kw,0,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Excavator,obciazenie_stale_kw,1.5,kW,"podtrzymanie życia, elektronika, grzałki (ciepło z ogniwa w łaziku ciśnieniowym); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Excavator,praca_kw,35,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu) (średnia moc osprzętu w zmianie)"
+Excavator,zmiana_h,8,h,zmiana robocza bazy; PROPOZYCJA
+Excavator,predkosc_droga_kmh,8,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Excavator,predkosc_teren_kmh,8,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Excavator,kwh_km_droga,0.271,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Excavator,kwh_km_teren,1.219,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Excavator,rezerwa_energii_proc,25,%,po wyjeździe musi zostać ćwierć energii (zasada ostrożności jak rezerwa paliwa lotów); PROPOZYCJA
+Excavator,zapasy_dni,0,dni,pojazd bez zapasów: wraca tego samego dnia
+Excavator,grzanie_postoj_kw,0.5,kW,"grzanie postojowe z wiaty (akumulator i smary nie mogą zamarznąć); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Excavator,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,,"Andrzej 06.12.2026: DRIVE, PWR, SENS, HULL wszystkie; LIFE tylko kabiny ciśnieniowe; WORK tylko maszyny"
+Excavator,naprawa_kg_lekkie,6.7,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Excavator,naprawa_kg_ciezkie,26.6,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Excavator,naprawa_kg_zniszczone,66.6,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Excavator,jazda_czesci_kg_dzien,0.98,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Excavator,praca_czesci_kg_dzien,1.96,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA; maszyny × 2 (ścieranie przy pracy w lodzie)"
+Excavator,wrak_czesci_t,0.27,t,"skalowane z Houtu (0,53 t na 40 t); PROPOZYCJA"
+Excavator,smary,dry lubricants (MoS2),,"ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Excavator,wydajnosc_lodu_t_h,3,t/h,"kopalnia B7: ok. 24 t lodu na zmianę; elektrolizer przy pełnej mocy potrzebuje ok. 7,8 t wody/dobę (870 kg H2); PROPOZYCJA"
+Excavator,narzedzie,two counter-rotating cutting drums,,"wzór: NASA RASSOR (bębny w przeciwne strony, siły się znoszą przy małym ciążeniu); lód wodny przy −235 °C twardy jak skała"
+Loader,kod_floty,LS-LD,,numer floty na boku: LS = Lassell Station (wzór: numery floty na stacjach antarktycznych); Andrzej 06.12.2026
+Loader,masa_t,12,t,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Loader,kola,4 wide wheels,,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Loader,nacisk_kpa,7.8,kPa,"masa × 0,78 m/s² / powierzchnia styku; cel < 10 kPa jak ratrak na śniegu (miękki lód azotowy, nośność: nie mam tej danej)"
+Loader,kabina,pressurized,,Andrzej 06.12.2026 (katalog)
+Loader,miejsca,1,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Loader,miejsca_awaryjne,2,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Loader,zrodlo_energii,battery,,"Andrzej 06.12.2026: łaziki ciśnieniowe ogniwa H2/O2 ze składu B8, reszta akumulatory z reaktorów bazy"
+Loader,akumulator_kwh,300,kWh,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu); akumulatory 2084 ok. 500 Wh/kg"
+Loader,moc_ogniwa_kw,0,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Loader,obciazenie_stale_kw,1.5,kW,"podtrzymanie życia, elektronika, grzałki (ciepło z ogniwa w łaziku ciśnieniowym); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Loader,praca_kw,20,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu) (średnia moc osprzętu w zmianie)"
+Loader,zmiana_h,8,h,zmiana robocza bazy; PROPOZYCJA
+Loader,predkosc_droga_kmh,15,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Loader,predkosc_teren_kmh,8,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Loader,kwh_km_droga,0.163,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Loader,kwh_km_teren,0.731,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Loader,rezerwa_energii_proc,25,%,po wyjeździe musi zostać ćwierć energii (zasada ostrożności jak rezerwa paliwa lotów); PROPOZYCJA
+Loader,zapasy_dni,0,dni,pojazd bez zapasów: wraca tego samego dnia
+Loader,grzanie_postoj_kw,0.5,kW,"grzanie postojowe z wiaty (akumulator i smary nie mogą zamarznąć); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Loader,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,,"Andrzej 06.12.2026: DRIVE, PWR, SENS, HULL wszystkie; LIFE tylko kabiny ciśnieniowe; WORK tylko maszyny"
+Loader,naprawa_kg_lekkie,4.0,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Loader,naprawa_kg_ciezkie,16.0,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Loader,naprawa_kg_zniszczone,40.0,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Loader,jazda_czesci_kg_dzien,0.59,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Loader,praca_czesci_kg_dzien,1.18,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA; maszyny × 2 (ścieranie przy pracy w lodzie)"
+Loader,wrak_czesci_t,0.16,t,"skalowane z Houtu (0,53 t na 40 t); PROPOZYCJA"
+Loader,smary,dry lubricants (MoS2),,"ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Loader,ladunek_t,5,t,"ładunki z lądowników (do 50 t na kurs) do magazynów B4; masa, nie ciężar: bezwładność ta sama co na Ziemi; PROPOZYCJA"
+Loader,narzedzie,front bucket and pallet forks,,PROPOZYCJA
+Lander tug,kod_floty,LS-TG,,numer floty na boku: LS = Lassell Station (wzór: numery floty na stacjach antarktycznych); Andrzej 06.12.2026
+Lander tug,masa_t,15,t,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Lander tug,kola,tracks,,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Lander tug,nacisk_kpa,3.9,kPa,"masa × 0,78 m/s² / powierzchnia styku; cel < 10 kPa jak ratrak na śniegu (miękki lód azotowy, nośność: nie mam tej danej)"
+Lander tug,kabina,pressurized,,Andrzej 06.12.2026 (katalog)
+Lander tug,miejsca,1,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Lander tug,miejsca_awaryjne,2,os.,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Lander tug,zrodlo_energii,battery,,"Andrzej 06.12.2026: łaziki ciśnieniowe ogniwa H2/O2 ze składu B8, reszta akumulatory z reaktorów bazy"
+Lander tug,akumulator_kwh,300,kWh,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu); akumulatory 2084 ok. 500 Wh/kg"
+Lander tug,moc_ogniwa_kw,0,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu)"
+Lander tug,obciazenie_stale_kw,1.5,kW,"podtrzymanie życia, elektronika, grzałki (ciepło z ogniwa w łaziku ciśnieniowym); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Lander tug,praca_kw,10,kW,"PROPOZYCJA (Pojazdy naziemne 06.12.2026, zatwierdzone przez Andrzeja w katalogu) (średnia moc osprzętu w zmianie)"
+Lander tug,zmiana_h,8,h,zmiana robocza bazy; PROPOZYCJA
+Lander tug,predkosc_droga_kmh,3,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Lander tug,predkosc_teren_kmh,3,km/h,"łazik Apollo LRV maks. ok. 13 km/h przy 1,62 m/s²; Tryton ma połowę tego ciążenia, więc w terenie wolniej (podskoki); PROPOZYCJA"
+Lander tug,kwh_km_droga,0.203,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Lander tug,kwh_km_teren,0.914,kWh/km,"opór toczenia × m × g / sprawność 0.8: droga ubita Crr 0.05, teren Crr 0.15 × 1.5 (stoki, nierówności); PROPOZYCJA (wzór: regolit księżycowy Crr 0,1–0,2)"
+Lander tug,rezerwa_energii_proc,25,%,po wyjeździe musi zostać ćwierć energii (zasada ostrożności jak rezerwa paliwa lotów); PROPOZYCJA
+Lander tug,zapasy_dni,0,dni,pojazd bez zapasów: wraca tego samego dnia
+Lander tug,grzanie_postoj_kw,0.5,kW,"grzanie postojowe z wiaty (akumulator i smary nie mogą zamarznąć); ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Lander tug,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,,"Andrzej 06.12.2026: DRIVE, PWR, SENS, HULL wszystkie; LIFE tylko kabiny ciśnieniowe; WORK tylko maszyny"
+Lander tug,naprawa_kg_lekkie,5.0,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Lander tug,naprawa_kg_ciezkie,20.0,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Lander tug,naprawa_kg_zniszczone,50.0,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Lander tug,jazda_czesci_kg_dzien,0.73,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA"
+Lander tug,praca_czesci_kg_dzien,1.47,kg,"skalowane z lądownika Houtu (plan_ksztalt: 133 kg komplet na 40 t = 3,33 kg/t; naprawa 10/40/100 % kompletu; lot 1,95 kg/dzień = 0,049 kg/t/dzień); PROPOZYCJA; maszyny × 2 (ścieranie przy pracy w lodzie)"
+Lander tug,wrak_czesci_t,0.2,t,"skalowane z Houtu (0,53 t na 40 t); PROPOZYCJA"
+Lander tug,smary,dry lubricants (MoS2),,"ciepło ucieka głównie promieniowaniem (atmosfera ok. 1,4 Pa): izolacja wielowarstwowa MLI ε ≈ 0,02 → ok. 0,5–1 kW z kabiny; smary suche MoS2 (olej zamarza), jak w NASA"
+Lander tug,uciag_t,90,t,"lądownik Houtu: 40 t konstrukcji + 50 t ładunku (plan_ksztalt SHIP-HOUTU); siła ok. 5,3 kN na wózku; przyczepność gąsienic μ ≈ 0,5 × 11,7 kN ciężaru = 5,9 kN, dlatego 15 t"
+Lander tug,narzedzie,tow bar and lander dolly,,PROPOZYCJA

@@ -1,0 +1,7 @@
+statek,trasa,od,do,km,nawierzchnia,uwaga,zrodlo
+STN-60846,TR-01,Vehicle shed (B4),Operations B4,0.1,groomed road,"układ bazy z wyglad.csv uklad_m (B4 −140,0); wiata od zachodu","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
+STN-60846,TR-02,Vehicle shed (B4),Ice mine (B7),0.5,groomed road,"B7 (130,90) + odkrywka za kopułą; droga omija kopuły (× ok. 1,3)","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
+STN-60846,TR-03,Vehicle shed (B4),Landing field (B8),1.0,groomed road,"B8 (600,0); droga omija kopuły","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
+STN-60846,TR-04,Landing pads (B8),Lander hangar (B8),0.1,groomed road,płyty 45 m od hangaru (model 3D); koleiny już w modelu,"czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
+STN-60846,TR-05,Vehicle shed (B4),"Scarp ramp top, south-east",20,groomed road,"baza w 25,3°N 25,2°E, ok. 20 km od południowo-wschodniej skarpy Ruach Planitia (40–250 m, USGS/IAU); na końcu rampa w górę skarpy (wysokość w tym miejscu: nie mam tej danej)","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
+STN-60846,TR-06,"Scarp ramp top, south-east",Leviathan Patera rim,150,open terrain,"do brzegu kaldery Leviathan Patera (środek 17°N 28,5°E, średnica ok. 80 km, USGS/IAU): baza → brzeg ok. 170 km; teren dziki, Cipango Planum","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"

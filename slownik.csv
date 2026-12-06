@@ -97,6 +97,8 @@ Archive stacks,Archive stacks,regały archiwum,,
 Archive vault,Archive vault,skarbiec archiwum,,
 Archivist,Archivist,Archiwista,,
 Archivist of the Order,Archivist of the Order,Archiwistka Zakonu,,
+argon,argon,argon,,produkty.csv:id
+Argon,Argon,Argon,,produkty.csv:nazwa
 Ark Ships,Ark Ships,Okręty-Arki,,
 Armory,Armory,zbrojownia,,
 Army,Army,wojska lądowe,,
@@ -133,10 +135,12 @@ before mission,before mission,przed misją,,
 Biomass,Biomass,Biomasa,,
 Biometric payments and social credit,Biometric payments and social credit,płatności biometryczne,,
 Biometrics,Biometrics,biometria,,
+birthday,birthday,urodziny,,
 blunt,blunt,bezpośredni,bezpośrednia,
 Boarding defence,Boarding defence,obrona przed abordażem,,
 "Botanist, long-flight food research","Botanist, long-flight food research","botanik, badania wyżywienia w długich lotach",,
 Bottle of 40-year whisky,Bottle of 40-year whisky,butelka 40-letniej whisky,,
+Bounty hunter,Bounty hunter,łowca nagród,łowczyni nagród,role.csv
 Bounty hunter,Bounty hunter,łowca nagród,łowczyni nagród,role.csv
 "Bow shield, Whipple + ice","Bow shield, Whipple + ice",tarcza dziobowa: zderzaki i lód,,
 "Branch manager, Charter Bank","Branch manager, Charter Bank",kierowniczka oddziału Charter Bank,kierowniczka oddziału Charter Bank,
@@ -153,6 +157,7 @@ bronze mountain,bronze mountain,brązowa góra,,
 by the book,by the book,zasadnicza,,
 C1 Bridge,C1 Bridge,mostek,,
 C1 Bridge and sensors,C1 Bridge and sensors,mostek,,
+"C1 Bridge and sensors, records locker","C1 Bridge and sensors, records locker","mostek i czujniki, szafa zapisów",,
 "C1 Bridge and sensors, records locker","C1 Bridge and sensors, records locker","mostek i czujniki, szafa zapisów",,
 C10 Hangar and airlock B,C10 Hangar and airlock B,hangar i śluza B,,
 C11 Life support,C11 Life support,podtrzymanie życia,,
@@ -256,8 +261,10 @@ carried by GB-0005,carried by GB-0005,przy sobie: Tobias Wren,,
 carried by GB-0006,carried by GB-0006,przy sobie: Ruth Abernathy,,
 carried by GB-0012,carried by GB-0012,przy sobie: Hannah Hughes,,
 "Carrier, ship owner and master","Carrier, ship owner and master","przewoźnik, armator i kapitan","przewoźniczka, armatorka i kapitan",role.csv
+"Carrier, ship owner and master","Carrier, ship owner and master","przewoźnik, armator i kapitan","przewoźniczka, armatorka i kapitan",role.csv
 Casualty station,Casualty station,punkt przyjęcia rannych,,
 cautious,cautious,ostrożny,,
+Central African,Central African,środkowoafrykańska,,kraje.csv (region)
 Central Archive,Central Archive,Archiwum Centralne,,
 Central European,Central European,środkowoeuropejska,,
 Ceramics,Ceramics,Ceramika,,
@@ -277,6 +284,7 @@ Chronicler,Chronicler,Kronikarz,,
 Chronicler of the Order,Chronicler of the Order,Kronikarz Zakonu,,
 Civil brain–computer interfaces,Civil brain–computer interfaces,interfejsy mózg–komputer,,
 Civil Fleet,Civil Fleet,flota cywilna,,
+Civilian,Civilian,cywil,,role.csv
 Civilian,Civilian,cywil,,role.csv
 Clean Log Clasp,Clean Log Clasp,Klamra Czystego Dziennika,,
 Clearing Union,Clearing Union,Unia Rozliczeniowa,,
@@ -320,6 +328,7 @@ Cooling technician,Cooling technician,technik chłodzenia,,
 Copper,Copper,Miedź,,
 Copyist,Copyist,kopista,,
 Corporal,Corporal,kapral,,
+Corporate representative,Corporate representative,przedstawiciel korporacji,przedstawicielka korporacji,role.csv
 Corporate representative,Corporate representative,przedstawiciel korporacji,przedstawicielka korporacji,role.csv
 corporation,corporation,korporacja,,
 Corridors and airlocks,Corridors and airlocks,korytarze i śluzy,,
@@ -467,6 +476,7 @@ dry humour,dry humour,suchy humor,suchy humor,
 early riser,early riser,ranny ptaszek,,
 Earth,Earth,Ziemia,,
 Earth port,Earth port,port na Ziemi,,
+East African,East African,wschodnioafrykańska,,kraje.csv (region)
 East Asian,East Asian,wschodnioazjatycka,,
 Eastern European,Eastern European,wschodnioeuropejska,,
 Ectogenesis,Ectogenesis,ektogeneza,,
@@ -527,6 +537,8 @@ Forward thruster room,Forward thruster room,silniki manewrowe dziobowe,,
 Founder and Chairman,Founder and Chairman,Założyciel i Prezes,,
 Fountain pen,Fountain pen,pióro wieczne,,
 Free trader,Free trader,wolny handlarz,wolna handlarka,role.csv
+Free trader,Free trader,wolny handlarz,wolna handlarka,role.csv
+Freelance journalist,Freelance journalist,wolny dziennikarz,wolna dziennikarka,role.csv
 Freelance journalist,Freelance journalist,wolny dziennikarz,wolna dziennikarka,role.csv
 Fresh food,Fresh food,Świeża żywność,,
 fresh food,fresh food,świeża żywność,,
@@ -736,6 +748,8 @@ Ice miner,Ice miner,górnik lodu,górniczka lodu,
 Ice Whipple shields,Ice Whipple shields,tarcze Whipple'a z lodu,,
 Implants,Implants,Implanty,,
 Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
+Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
+Independent trader,Independent trader,wolny handlarz,wolna handlarka,role.csv
 Independent trader,Independent trader,wolny handlarz,wolna handlarka,role.csv
 information,information,informatyka i informacja,,
 "Insomnia, controlled by implant","Insomnia, controlled by implant","bezsenność, kontrolowana implantem",,
@@ -888,6 +902,7 @@ Nuclear-electric propulsion,Nuclear-electric propulsion,napęd jądrowo-elektryc
 number pedant,number pedant,pedant liczb,,
 Nurse,Nurse,pielęgniarka,,
 Nutrient and water room,Nutrient and water room,pożywki i woda,,
+Oceanian,Oceanian,oceaniczna,,kraje.csv (region)
 Officer,Officer,oficer,,
 Officer of the watch,Officer of the watch,oficer wachtowy,,
 Officer's cabins,Officer's cabins,kajuty oficerskie,,
@@ -974,6 +989,7 @@ Probe propulsion,Probe propulsion,napęd sond,,
 Probe rack,Probe rack,stojak sond,,
 Probes,Probes,sondy i przyrządy,,
 production,production,produkcja i materiały,,
+Prospector,Prospector,prospektor,prospektorka,role.csv
 Prospector,Prospector,prospektor,prospektorka,role.csv
 "Prospector, geologist","Prospector, geologist","prospektorka, geolożka","prospektorka, geolożka",
 protective of the probes,protective of the probes,opiekuńczy wobec sond,,
@@ -1089,11 +1105,13 @@ Sealkeeper's berth,Sealkeeper's berth,koja Pieczętnika,,
 secretive,secretive,skryta,,
 Security commander,Security commander,dowódca ochrony,,
 Security contractor,Security contractor,pracownik ochrony (kontraktor),pracowniczka ochrony (kontraktorka),role.csv
+Security contractor,Security contractor,pracownik ochrony (kontraktor),pracowniczka ochrony (kontraktorka),role.csv
 Security deck and weapons bay,Security deck and weapons bay,kwatery ochrony i stanowiska uzbrojenia,,
 Security guard,Security guard,ochroniarz,ochroniarka,
 Security team leader,Security team leader,szefowa zespołu ochrony,szefowa zespołu ochrony,
 Seed bank,Seed bank,bank nasion,,
 Seed ship (pathfinder),Seed ship (pathfinder),statek-ziarno,,
+Self-employed,Self-employed,na własny rachunek,,role.csv (służba)
 Self-employed,Self-employed,na własny rachunek,,role.csv (służba)
 Self-healing materials (bioconcrete),Self-healing materials (bioconcrete),materiały samonaprawiające,,
 Semiconductors,Semiconductors,Półprzewodniki,,
@@ -1123,6 +1141,7 @@ shield ice,shield ice,lód tarczy,,
 Shield water tank,Shield water tank,woda osłonowa,,
 Shielding,Shielding,osłona reaktora,,
 ship,ship,okręt,,
+ship loan,ship loan,kredyt na statek,,dlugi.csv
 Ship's doctor,Ship's doctor,lekarka okrętowa,,
 Shortwave radio and laser links,Shortwave radio and laser links,radio krótkofalowe i łącza laserowe,,
 Shuttle,Shuttle,prom,,
@@ -1140,6 +1159,7 @@ Slide rule,Slide rule,suwak logarytmiczny,,
 Slow Berths (torpor),Slow Berths (torpor),Powolne Koje,,
 Slow Freighter,Slow Freighter,wolny frachtowiec,,
 Small arms,Small arms,Broń ręczna,,
+Small business owner,Small business owner,właściciel małej firmy,właścicielka małej firmy,role.csv
 Small business owner,Small business owner,właściciel małej firmy,właścicielka małej firmy,role.csv
 Small modular reactors,Small modular reactors,reaktory modułowe,,
 Small oil painting,Small oil painting,mały obraz olejny,,
@@ -1249,6 +1269,9 @@ Vault,Vault,Skarbiec,,
 "Vault key, Chronicler","Vault key, Chronicler",klucz skarbca: Kronikarz,,
 "Vault key, Sealkeeper","Vault key, Sealkeeper",klucz skarbca: Pieczętnik,,
 "Vault, small house","Vault, small house","Skarbiec, mały dom Zakonu",,
+"Vault, small house","Vault, small house","Skarbiec, mały dom Zakonu",,
+Vehicle repair bay,Vehicle repair bay,śluza naprawcza,,
+Vehicle shed,Vehicle shed,wiata pojazdów,,
 Vertical farms and city greenhouses,Vertical farms and city greenhouses,farmy pionowe,,
 "veteran, complains","veteran, complains","weteran, narzeka",,
 Viewing lounge,Viewing lounge,salon widokowy,,
@@ -1282,23 +1305,3 @@ Workshop supervisor,Workshop supervisor,kierowniczka warsztatów,kierowniczka wa
 Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
-"Vault, small house","Vault, small house","Skarbiec, mały dom Zakonu",,
-"C1 Bridge and sensors, records locker","C1 Bridge and sensors, records locker","mostek i czujniki, szafa zapisów",,
-Independent trader,Independent trader,wolny handlarz,wolna handlarka,role.csv
-"Carrier, ship owner and master","Carrier, ship owner and master","przewoźnik, armator i kapitan","przewoźniczka, armatorka i kapitan",role.csv
-Free trader,Free trader,wolny handlarz,wolna handlarka,role.csv
-Prospector,Prospector,prospektor,prospektorka,role.csv
-Security contractor,Security contractor,pracownik ochrony (kontraktor),pracowniczka ochrony (kontraktorka),role.csv
-Freelance journalist,Freelance journalist,wolny dziennikarz,wolna dziennikarka,role.csv
-Bounty hunter,Bounty hunter,łowca nagród,łowczyni nagród,role.csv
-Small business owner,Small business owner,właściciel małej firmy,właścicielka małej firmy,role.csv
-Corporate representative,Corporate representative,przedstawiciel korporacji,przedstawicielka korporacji,role.csv
-Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
-Civilian,Civilian,cywil,,role.csv
-Self-employed,Self-employed,na własny rachunek,,role.csv (służba)
-argon,argon,argon,,produkty.csv:id
-Argon,Argon,Argon,,produkty.csv:nazwa
-ship loan,ship loan,kredyt na statek,,dlugi.csv
-East African,East African,wschodnioafrykańska,,kraje.csv (region)
-Central African,Central African,środkowoafrykańska,,kraje.csv (region)
-Oceanian,Oceanian,oceaniczna,,kraje.csv (region)

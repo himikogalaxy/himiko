@@ -38,3 +38,14 @@ nr,data_ziemia,data_atr,statek,kto,co,waga,typ,tajne,dziennik_nr,watek
 39,2085-08-22,0·307 ATR,SHIP-VIGIL,SHIP-VIGIL; MX-50854,"Luis Cruz (MX-50854): nowi ludzie — MX-50854: przydział C5 Archive / Archive nie istnieje na SHIP-VIGIL: do ustalenia; 1 × ROLA-053 Sealkeeper of the Order, z niczego (tryb Boga, na słowo Andrzeja); szalupy: pojemność 17 (mieszkania 11 + koje 6) → 3 ×… (Chen)",2,new_people,nie,624,
 40,2085-08-22,0·307 ATR,SHIP-VIGIL,HU-60163,"Zoltán Kovács (HU-60163): Żywy świat: przybysz w PLAN-0001: Zoltán Kovács — Zoltán Kovács (HU-60163), mercenary, 37 lat, firma SOLE-0004; cel: ochrona wynajęta przez firmę, kontrakt; statek: SHIP-VIGIL (Patrol Cutter, 11 osób załogi z przybyszem); zostaje na stałe (zaczep fabularny) (Chen)",2,hook,nie,626,WAT-0009
 42,2085-08-22,0·307 ATR,SHIP-VIGIL,SHIP-VIGIL; HU-60163,"Zoltán Kovács (HU-60163): Vigil wylatuje z Ziemi do Lassell Station (kontrakt ochrony Kovács Security) — manewry.csv: 2085-08-23 (0·308 ATR) → 2085-09-26 (0·342 ATR), 0,2 g, Δv 5 400 km/s (w ramach 10 % rezerwy paliwa), 30 AU, 35 dni (fizyka: wcześniejsze szacunki ok. 0·400 ATR); po przylocie status „w służbie” przy…",2,hook,nie,655,WAT-0009
+43,2085-08-23,0·308 ATR,SHIP-HALLEY,NG-0008,Emeka Obi (NG-0008): urodziny — morale +1; fresh food -0.25 (Halley),1,birthday,nie,673,
+44,2085-08-23,0·308 ATR,,KR-27783,Seo-yeon Jung (KR-27783): urodziny — morale +1; fresh food -0.25,1,birthday,nie,674,
+45,2085-08-23,0·308 ATR,,STN-60846,"Lassell Station: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 226, szalup 6",1,drill,nie,676,
+46,2085-08-23,0·308 ATR,SHIP-NIULANG,SHIP-NIULANG,"Niulang: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 4, szalup 2",1,drill,nie,677,
+47,2085-08-23,0·308 ATR,SHIP-ZHINU,SHIP-ZHINU,"Zhinü: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 4, szalup 2",1,drill,nie,678,
+48,2085-08-23,0·308 ATR,SHIP-SUIREN,SHIP-SUIREN,"Suiren: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 13, szalup 4",1,drill,nie,679,
+49,2085-08-23,0·308 ATR,SHIP-HONGYUN,SHIP-HONGYUN,"Hongyun: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 3, szalup 1",1,drill,nie,680,
+50,2085-08-23,0·308 ATR,SHIP-MERIDIAN,SHIP-MERIDIAN,"Meridian: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 8, szalup 6",1,drill,nie,681,
+51,2085-08-23,0·308 ATR,SHIP-STONECHAT,SHIP-STONECHAT,"Stonechat: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 3, szalup 1",1,drill,nie,682,
+52,2085-08-23,0·308 ATR,SHIP-MERLIN,SHIP-MERLIN,"Merlin: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 4, szalup 2",1,drill,nie,683,
+53,2085-08-23,0·308 ATR,SHIP-VIGIL,SHIP-VIGIL,"Vigil: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 11, szalup 3",1,drill,nie,684,

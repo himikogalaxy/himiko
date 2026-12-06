@@ -25,3 +25,4 @@ LOG,Logistics,logistyka,"poziom 1–10, każdy +10% do rzutu k100; wynik maks. 9
 COO,Cooking,gotowanie,"poziom 1–10, każdy +10% do rzutu k100; wynik maks. 95%"
 SOC,People,ludzie i rozmowa,"poziom 1–10, każdy +10% do rzutu k100; wynik maks. 95%"
 FIR,Firefighting,gaszenie pożarów (dodatkowa funkcja: strażak pokładowy),"poziom 1–10, każdy +10% do rzutu k100; wynik maks. 95%; ikona: płomień"
+DRV,Ground vehicles,pojazdy naziemne,"poziom 1–10, każdy +10% do rzutu k100; wynik maks. 95%; łaziki i maszyny (koparka, ładowarki, holownik); mnożnik awarii jak pilot: 1,5 − 0,1 × poziom (Andrzej 06.12.2026)"

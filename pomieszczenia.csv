@@ -433,22 +433,22 @@ SHIP-MERIDIAN,C2,4,1,Mess,8,,,half the crew at a time
 SHIP-MERIDIAN,C2,4,2,Gym,15,,,small crew
 SHIP-MERIDIAN,C2,4,3,Laundry,15,,,
 SHIP-MERIDIAN,C2,4,4,Escape pod bay,120,20:Escape pods 1–6,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
-SHIP-MERIDIAN,C2,5,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-MERIDIAN,C2,5,1,Stores and equipment,171,,,
 SHIP-MERIDIAN,C3,6,1,Medbay,30,"7:Medbay, 6 beds",,small crew
 SHIP-MERIDIAN,C3,6,2,Pharmacy,15,,,
-SHIP-MERIDIAN,C3,6,3,Stores and equipment [magazyn i sprzęt],126,,,
-SHIP-MERIDIAN,C3,7,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-MERIDIAN,C3,6,3,Stores and equipment,126,,,
+SHIP-MERIDIAN,C3,7,1,Stores and equipment,171,,,
 SHIP-MERIDIAN,C4,8,1,Passenger berths ×11,66,8:Packet cabins,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
 SHIP-MERIDIAN,C4,8,2,Passenger berths ×11,66,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
-SHIP-MERIDIAN,C4,8,3,Stores and equipment [magazyn i sprzęt],39,,,
+SHIP-MERIDIAN,C4,8,3,Stores and equipment,39,,,
 SHIP-MERIDIAN,C4,9,1,Passenger berths ×11,66,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
 SHIP-MERIDIAN,C4,9,2,Passenger berths ×2,12,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
 SHIP-MERIDIAN,C4,9,3,Heads and showers,17,,,
-SHIP-MERIDIAN,C4,9,4,Stores and equipment [magazyn i sprzęt],76,,,
+SHIP-MERIDIAN,C4,9,4,Stores and equipment,76,,,
 SHIP-MERIDIAN,C5,10,1,Airlock,40,9:Airlock; 10:Docking collar,,
 SHIP-MERIDIAN,C5,10,2,Suit room,20,,,small crew
-SHIP-MERIDIAN,C5,10,3,Stores and equipment [magazyn i sprzęt],111,,,
-SHIP-MERIDIAN,C5,11,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-MERIDIAN,C5,10,3,Stores and equipment,111,,,
+SHIP-MERIDIAN,C5,11,1,Stores and equipment,171,,,
 SHIP-MERIDIAN,C6,12,1,Crane control,15,12:Cargo crane,,
 SHIP-MERIDIAN,C6,12,2,Cargo hold,156,11:Cargo; 12:Cargo crane,,
 SHIP-MERIDIAN,C6,13,1,Cargo hold,171,11:Cargo; 12:Cargo crane,,
@@ -479,17 +479,17 @@ SHIP-STONECHAT,C2,4,6,Mess,8,,,half the crew at a time
 SHIP-STONECHAT,C2,4,7,Gym,15,,,small crew
 SHIP-STONECHAT,C2,5,1,Laundry,15,,,
 SHIP-STONECHAT,C2,5,2,Escape pod bay,20,24:Escape pod 1,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
-SHIP-STONECHAT,C2,5,3,Stores and equipment [magazyn i sprzęt],89,,,
+SHIP-STONECHAT,C2,5,3,Stores and equipment,89,,,
 SHIP-STONECHAT,C3,6,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-STONECHAT,C3,6,2,Pharmacy,15,,,
-SHIP-STONECHAT,C3,6,3,Stores and equipment [magazyn i sprzęt],79,,,
-SHIP-STONECHAT,C3,7,1,Stores and equipment [magazyn i sprzęt],124,,,
-SHIP-STONECHAT,C4,8,1,Stores and equipment [magazyn i sprzęt],124,,,
-SHIP-STONECHAT,C4,9,1,Stores and equipment [magazyn i sprzęt],124,,,
+SHIP-STONECHAT,C3,6,3,Stores and equipment,79,,,
+SHIP-STONECHAT,C3,7,1,Stores and equipment,124,,,
+SHIP-STONECHAT,C4,8,1,Stores and equipment,124,,,
+SHIP-STONECHAT,C4,9,1,Stores and equipment,124,,,
 SHIP-STONECHAT,C5,10,1,Airlock,40,12:Airlock; 13:Docking collar,,
 SHIP-STONECHAT,C5,10,2,Suit room,20,,,small crew
-SHIP-STONECHAT,C5,10,3,Stores and equipment [magazyn i sprzęt],64,,,
-SHIP-STONECHAT,C5,11,1,Stores and equipment [magazyn i sprzęt],124,,,
+SHIP-STONECHAT,C5,10,3,Stores and equipment,64,,,
+SHIP-STONECHAT,C5,11,1,Stores and equipment,124,,,
 SHIP-STONECHAT,C6,12,1,Crane control,15,15:Cargo crane,,
 SHIP-STONECHAT,C6,12,2,Cargo hold,109,14:Cargo; 15:Cargo crane,,
 SHIP-STONECHAT,C6,13,1,Cargo hold,124,14:Cargo; 15:Cargo crane,,
@@ -521,15 +521,15 @@ SHIP-MERLIN,C2,5,1,Mess,8,,,half the crew at a time
 SHIP-MERLIN,C2,5,2,Gym,15,,,small crew
 SHIP-MERLIN,C2,5,3,Laundry,15,,,
 SHIP-MERLIN,C2,5,4,Escape pod bay,40,19:Escape pods 1–2,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
-SHIP-MERLIN,C2,5,5,Stores and equipment [magazyn i sprzęt],46,,,
+SHIP-MERLIN,C2,5,5,Stores and equipment,46,,,
 SHIP-MERLIN,C3,6,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-MERLIN,C3,6,2,Pharmacy,15,,,
-SHIP-MERLIN,C3,6,3,Stores and equipment [magazyn i sprzęt],79,,,
-SHIP-MERLIN,C3,7,1,Stores and equipment [magazyn i sprzęt],124,,,
+SHIP-MERLIN,C3,6,3,Stores and equipment,79,,,
+SHIP-MERLIN,C3,7,1,Stores and equipment,124,,,
 SHIP-MERLIN,C4,8,1,Airlock,40,8:Airlock; 9:Docking collar,,
 SHIP-MERLIN,C4,8,2,Suit room,20,,,small crew
-SHIP-MERLIN,C4,8,3,Stores and equipment [magazyn i sprzęt],64,,,
-SHIP-MERLIN,C4,9,1,Stores and equipment [magazyn i sprzęt],124,,,
+SHIP-MERLIN,C4,8,3,Stores and equipment,64,,,
+SHIP-MERLIN,C4,9,1,Stores and equipment,124,,,
 SHIP-MERLIN,C5,10,1,Crane control,15,11:Cargo crane,,
 SHIP-MERLIN,C5,10,2,Cargo hold,109,10:Cargo; 11:Cargo crane,,
 SHIP-MERLIN,C5,11,1,Cargo hold,124,10:Cargo; 11:Cargo crane,,
@@ -562,18 +562,18 @@ SHIP-VIGIL,C2,4,4,Mess,11,,,half the crew at a time
 SHIP-VIGIL,C2,4,5,Gym,15,,,small crew
 SHIP-VIGIL,C2,4,6,Laundry,15,,,
 SHIP-VIGIL,C2,4,7,Escape pod bay,60,21:Escape pods 1–3,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
-SHIP-VIGIL,C2,4,8,Stores and equipment [magazyn i sprzęt],19,,,
+SHIP-VIGIL,C2,4,8,Stores and equipment,19,,,
 SHIP-VIGIL,C3,5,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-VIGIL,C3,5,2,Pharmacy,15,,,
-SHIP-VIGIL,C3,5,3,Stores and equipment [magazyn i sprzęt],126,,,
-SHIP-VIGIL,C3,6,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-VIGIL,C3,5,3,Stores and equipment,126,,,
+SHIP-VIGIL,C3,6,1,Stores and equipment,171,,,
 SHIP-VIGIL,C4,7,1,Armory,30,"8:Armory; 9:Hardpoints, empty",,small crew
 SHIP-VIGIL,C4,7,2,Gear stores,141,,,
 SHIP-VIGIL,C4,8,1,Gear stores,171,,,
 SHIP-VIGIL,C5,9,1,Airlock,40,10:Airlock; 11:Docking collar,,
 SHIP-VIGIL,C5,9,2,Suit room,20,,,small crew
-SHIP-VIGIL,C5,9,3,Stores and equipment [magazyn i sprzęt],111,,,
-SHIP-VIGIL,C5,10,1,Stores and equipment [magazyn i sprzęt],171,,,
+SHIP-VIGIL,C5,9,3,Stores and equipment,111,,,
+SHIP-VIGIL,C5,10,1,Stores and equipment,171,,,
 SHIP-VIGIL,C6,11,1,Crane control,15,13:Cargo crane,,
 SHIP-VIGIL,C6,11,2,Cargo hold,156,12:Cargo; 13:Cargo crane,,
 SHIP-VIGIL,C6,12,1,Cargo hold,171,12:Cargo; 13:Cargo crane,,
@@ -588,3 +588,5 @@ SHIP-VIGIL,C8,16,1,Reactor vessel,164,"16:Fusion reactor, D-He3",,
 SHIP-VIGIL,C8,17,1,Radiator pumps,40,17:Radiators,,small crew
 SHIP-VIGIL,C8,17,2,Power distribution,40,,,small crew
 SHIP-VIGIL,C8,17,3,Coolant and power,84,,,
+STN-60846,B4,B4-L1,4,Vehicle shed,800,,,"na zewnątrz kopuły B4 od zachodu, bez ciśnienia: dach i ściany, 8 stanowisk z ładowarką i grzaniem postojowym (0,5 kW); wymiary PROPOZYCJA (Pojazdy naziemne, Andrzej 06.12.2026)"
+STN-60846,B4,B4-L1,5,Vehicle repair bay,180,,,"z powietrzem, 1 stanowisko za śluzą pojazdową; mechanicy bez skafandrów; części z magazynu B4; tu warsztat naprawia pojazdy naziemne (Pojazdy naziemne, Andrzej 06.12.2026)"

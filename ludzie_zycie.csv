@@ -77,7 +77,7 @@ PL-0008,Married (crewmate),0,One alive,"Polish, English",None,"Myopia, wears gla
 PK-0003,Single,1,One alive,"Urdu, English",Christianity,Good,8,Defense Bureau,home country,Cabin on Halley; flat on Earth (PK),CHR,8,normal,,Pakistani,South Asian,,0,,0,0
 MX-0002,Married,0,One alive,"Spanish, English, Portuguese",Christianity,Good,6,Defense Bureau,the Seam,Cabin on Halley; rented house on Earth (MX),CHR,6,normal,,Mexican,Latin American,,0,,0,0
 RU-0003,Married,0,Both alive,"Russian, English",None,Good,6,Defense Bureau,the Seam,Cabin on Halley; house on Earth (RU),,6,normal,,Russian,Eastern European,,0,,0,0
-NG-0008,Single,1,Both dead,"English, Yoruba",Islam,Good,8,Defense Bureau,the Seam,Cabin on Halley; rented house on Earth (NG),ISL,8,frugal,,Nigerian,West African,,0,,0,0
+NG-0008,Single,1,Both dead,"English, Yoruba",Islam,Good,9,Defense Bureau,the Seam,Cabin on Halley; rented house on Earth (NG),ISL,8,frugal,,Nigerian,West African,,0,,0,0
 IE-0003,Partner,3,Both dead,"English, Irish, Russian",Christianity,Good,8,Defense Bureau,home country,Cabin on Halley; rented house on Earth (IE),CHR,8,lavish,,Irish,Western European,,0,,0,0
 US-29674,Divorced,1,One alive,English,Buddhism,Migraines,6,Ship and crew,home country,Cabin on Kittiwake; flat on Earth (US),BUD,6,lavish,,American,North American,,0,,0,0
 US-72505,Partner,2,Both alive,English,Islam,Migraines,8,Ship and crew,home country,Cabin on Kittiwake; house on Earth (US),ISL,8,frugal,,American,North American,,0,,0,0
@@ -201,7 +201,7 @@ CN-19468,Single,2,Both alive,"Chinese, English",Faith of Proof,Good,9,Company an
 CN-15665,Married,1,One alive,"Chinese, English, Arabic",None,Good,7,Company and the base,ship and crew,Quarters at Lassell Station; rented flat on Earth (CN),,7,normal,,Chinese,East Asian,,0,,0,0
 CN-91518,Married,2,Both alive,"Chinese, English",None,Good,7,Company and the base,ship and crew,Quarters at Lassell Station; flat on Earth (CN),,7,normal,,Chinese,East Asian,,0,,0,0
 GB-22262,Married,2,Both alive,English,Islam,Good,9,Company and the base,own career,Quarters at Lassell Station; flat on Earth (GB),ISL,9,normal,,British,Western European,,0,,0,0
-KR-27783,Partner,1,Both dead,"Korean, English, Chinese",Judaism,Good,6,Company and the base,ship and crew,Quarters at Lassell Station; rented house on Earth (KR),JUD,6,normal,alcohol,Korean,East Asian,,0,,0,0
+KR-27783,Partner,1,Both dead,"Korean, English, Chinese",Judaism,Good,7,Company and the base,ship and crew,Quarters at Lassell Station; rented house on Earth (KR),JUD,6,normal,alcohol,Korean,East Asian,,0,,0,0
 CN-12825,Divorced,0,Both alive,"Chinese, English",Faith of Proof,Bad back,9,Company and the base,family,Quarters at Lassell Station; rented flat on Earth (CN),PRF,9,frugal,,Chinese,East Asian,,0,,0,0
 ZA-63879,Partner,2,Both alive,English,None,Recovering from surgery,7,Company and the base,ship and crew,Quarters at Lassell Station; house on Earth (ZA),,7,frugal,,South African,Southern African,,0,,0,0
 CN-67949,Single,0,Both alive,"Chinese, English, Hebrew",None,Good,8,Company and the base,family,Quarters at Lassell Station; rented flat on Earth (CN),,8,normal,,Chinese,East Asian,,0,,0,0
