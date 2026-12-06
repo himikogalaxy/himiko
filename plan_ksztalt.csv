@@ -678,3 +678,49 @@ VEH-0008,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Lander tu
 VEH-0008,uciag_t,90,z szablonu pojazdy_parametry.csv: Lander tug
 VEH-0008,narzedzie,tow bar and lander dolly,z szablonu pojazdy_parametry.csv: Lander tug
 STN-60846,wspolrzedne,25.3N 25.2E,"Andrzej 06.12.2026 (Pojazdy naziemne): płaskie dno Ruach Planitia (środek 28°N 24°E, ok. 175 km, USGS/IAU), ok. 20 km od skarpy SE; PROPOZYCJA zatwierdzona"
+STN-60846,sluza_brygada_os,4,"Pojazdy naziemne 06.12.2026: śluza naprawcza B4 ma 1 stanowisko (Andrzej), przy jednym pojeździe pracuje najwyżej 4 mechaników = najwyżej 4 roboczodni na dzień; reszta mechaników bazy robi co innego; PROPOZYCJA"
+STN-60846,masa_konstrukcji_t,8020,"PROPOZYCJA Stoczni 06.12.2026: 16 040 m² podłóg (pomieszczenia.csv) × 0,5 t/m² konstrukcji modułów i ram kopuł, BEZ osłony z lodu (lód wymienia się z wydobycia, nie z części); odniesienia: moduł B330 ok. 0,18 t/m² podłogi, ISS ok. 1,4 t/m² (z kratownicą i panelami)"
+STN-60846,czesci_100proc_t,8.0,"pojazdy naziemne 8 szt. +260 kg (suma naprawa_kg_zniszczone); czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 332.6 pkt × 30.1 kg + kadłub 8020 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
+VEH-0001,dlugosc_m,6.5,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,szerokosc_m,3.5,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,wysokosc_m,3.6,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0001,kolo_m,1.3,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,dlugosc_m,6.5,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,szerokosc_m,3.5,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,wysokosc_m,3.6,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0002,kolo_m,1.3,z szablonu pojazdy_parametry.csv: Pressurized rover
+VEH-0003,dlugosc_m,4.0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,szerokosc_m,2.3,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,wysokosc_m,1.6,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0003,kolo_m,0.9,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,dlugosc_m,4.0,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,szerokosc_m,2.3,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,wysokosc_m,1.6,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0004,kolo_m,0.9,z szablonu pojazdy_parametry.csv: Utility rover
+VEH-0005,dlugosc_m,9.0,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,szerokosc_m,3.5,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,wysokosc_m,3.5,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0005,kolo_m,1.5,z szablonu pojazdy_parametry.csv: Excavator
+VEH-0006,dlugosc_m,7.5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,szerokosc_m,3.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,wysokosc_m,3.2,z szablonu pojazdy_parametry.csv: Loader
+VEH-0006,kolo_m,1.6,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,dlugosc_m,7.5,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,szerokosc_m,3.0,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,wysokosc_m,3.2,z szablonu pojazdy_parametry.csv: Loader
+VEH-0007,kolo_m,1.6,z szablonu pojazdy_parametry.csv: Loader
+VEH-0008,dlugosc_m,6.0,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,szerokosc_m,3.2,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,wysokosc_m,2.2,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0008,kolo_m,0.8,z szablonu pojazdy_parametry.csv: Lander tug
+VEH-0001,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0002,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0003,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0004,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0005,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0006,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0007,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+VEH-0008,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
+SHIP-NIULANG,czesci_100proc_t,0.6,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 32.6 pkt × 30.1 kg + kadłub 355 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
+SHIP-ZHINU,czesci_100proc_t,0.6,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 32.6 pkt × 30.1 kg + kadłub 355 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
+SHIP-SUIREN,czesci_100proc_t,1.5,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 58.3 pkt × 30.1 kg + kadłub 1761 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"

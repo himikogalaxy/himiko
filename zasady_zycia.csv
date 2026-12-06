@@ -141,3 +141,5 @@ eskadra_maszyn,5,"eskadra = 5 maszyn, jeden żeton 4 × 4 cm (Walka statków, cz
 pilot_ranny_lekko_dni,7-20,"Lightly wounded z WALKA_LOS_PILOTA_RANA: dni leczenia, potem wraca do lotów (jak Lekko ranny w walce wręcz, część F; czas = decyzja Zasad silnika 06.12.2026)"
 pilot_ranny_ciezko_dni,30-90,"Seriously wounded z WALKA_LOS_PILOTA_RANA: dni leczenia (szpital), potem wraca do lotów (jak Ciężko ranny w walce wręcz, część F; czas = decyzja Zasad silnika 06.12.2026)"
 dron_zagluszony_wraca_proc,50,"zagłuszony dron: szansa % na powrót do statku-matki, inaczej leci dalej po prostej (D55: „albo”; 50/50 = propozycja Claude'a)"
+zaopatrzenie_powrot_dni,30,"statek daleko od bazy wraca do najbliższego portu, gdy zostaje tyle dni jedzenia albo wody (decyzja Andrzeja 4, Wielki audyt 2026-12)"
+zaopatrzenie_choroba_proc,2,"przy zerze jedzenia albo wody: szansa % na dzień, że zdrowa osoba zachoruje (7–20 dni); śmierć tylko na słowo Andrzeja (decyzja 4); liczba zatwierdzona: DECYZJA ANDRZEJA 06.12.2026"

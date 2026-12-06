@@ -337,10 +337,10 @@ DE-85475,C1 Bridge and sensors,Commanding officer,Bridge
 BD-18151,C5 Reactor,Damage control party,Corridors and airlocks
 CN-62927,C4 Cargo frame,Damage control party,Corridors and airlocks
 CN-83158,C4 Cargo frame,Supply and stretcher party,Galley and quarters
-BR-24423,B8 Landing field,Helm,Bridge
-CN-10987,B8 Landing field,Damage control party,Corridors and airlocks
-IE-10278,B8 Landing field,Helm,Bridge
-CN-40659,B8 Landing field,Damage control party,Corridors and airlocks
+BR-24423,B8 Landing field,Surface rescue team,
+CN-10987,B8 Landing field,Surface rescue team,
+IE-10278,B8 Landing field,Surface rescue team,
+CN-40659,B8 Landing field,Surface rescue team,
 CN-78668,C1 Bridge and sensors,Commanding officer,Bridge
 DE-80616,C1 Bridge and sensors,Helm,Bridge
 CN-42050,C1 Bridge and sensors,Navigation and sensors,Bridge

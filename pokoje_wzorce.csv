@@ -163,3 +163,9 @@ liner staterooms,11,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania)
 liner staterooms,7,Heads and showers,27,,,,,
 liner lounge,1,Passenger lounge,100,,,,,liniowiec dla bogaczy
 liner lounge,2,Dining room,80,,,,,
+squadron hangar,1,Fighter bays ×5,300,squadron hangar,,,,"5 stanowisk myśliwców 10 × 3 m z przejściem serwisowym, ok. 12 × 5 m każde; wysokość 2 pokładów (6,4 m); hangar na eskadrę (5 myśliwców + 4 drony), Stocznia, Andrzej 06.12.2026 („Pasuje”); zlecenie Walki statków"
+squadron hangar,2,Drone racks ×4,20,,,,,"stojaki na 4 drony; hangar na eskadrę (5 myśliwców + 4 drony), Stocznia, Andrzej 06.12.2026 („Pasuje”); zlecenie Walki statków"
+squadron hangar,3,Hangar workshop and H2/O2 refuelling,60,,,,,"warsztat i tankowanie; hangar na eskadrę (5 myśliwców + 4 drony), Stocznia, Andrzej 06.12.2026 („Pasuje”); zlecenie Walki statków"
+squadron hangar,4,Weapons magazine,40,,,,,"zapas broni na 2 przeładowania eskadry; hangar na eskadrę (5 myśliwców + 4 drony), Stocznia, Andrzej 06.12.2026 („Pasuje”); zlecenie Walki statków"
+squadron hangar,5,Launch airlock,60,,,,,"śluza startowa, 1 maszyna naraz; hangar na eskadrę (5 myśliwców + 4 drony), Stocznia, Andrzej 06.12.2026 („Pasuje”); zlecenie Walki statków"
+drone control,1,Drone control station,15,drone control,,,,"przy mostku albo w centrum operacyjnym; konsole: fregata 2, krążownik 2, lotniskowiec 4; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"

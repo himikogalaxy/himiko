@@ -3,7 +3,7 @@ SHIP-HALLEY,food,351.715,days,to be confirmed
 SHIP-HALLEY,fresh food,24.214,days,to be confirmed
 SHIP-HALLEY,water (recycled),532,days,to be confirmed
 SHIP-HALLEY,air reserve,60,days,to be confirmed
-SHIP-HALLEY,fuel,71.129,%,"calculated from physics (manewry.csv, statki.csv)"
+SHIP-HALLEY,fuel,70.372,%,"calculated from physics (manewry.csv, statki.csv)"
 SHIP-HALLEY,spare parts,79.464,%,to be confirmed
 SHIP-HALLEY,medical supplies,89.736,%,to be confirmed
 SHIP-HALLEY,food quality,7,1–10,affects morale
@@ -35,7 +35,7 @@ SHIP-SUIREN,food,198.98,days,"szablon Supply Tender: kurier, ok. 200 dni dla pe�
 SHIP-SUIREN,fresh food,18.62,days,"szablon; bez hydroponiki; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,water (recycled),299,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,air reserve,30,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,fuel,99.168,%,"liczone z fizyki (manewry.csv, statki.csv); tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,fuel,100,%,"liczone z fizyki (manewry.csv, statki.csv); tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,spare parts,79.933,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,medical supplies,89.967,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,food quality,7,1–10,"wpływa na morale; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
@@ -113,7 +113,7 @@ SHIP-VIGIL,food,118.988,days,szablon Patrol Cutter: dla pełnej załogi i pasaż
 SHIP-VIGIL,fresh food,18.62,days,szablon; bez hydroponiki
 SHIP-VIGIL,water (recycled),299,days,szablon
 SHIP-VIGIL,air reserve,30,days,szablon
-SHIP-VIGIL,fuel,97.136,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-VIGIL,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
 SHIP-VIGIL,spare parts,79.933,%,szablon
 SHIP-VIGIL,medical supplies,89.967,%,szablon
 SHIP-VIGIL,food quality,7,1–10,affects morale
