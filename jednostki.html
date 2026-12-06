@@ -253,7 +253,7 @@ async function teczka(q){
  try{if(location.hash!=='#'+id)history.replaceState(null,'','#'+id)}catch(e){}
  if(a){const LL=Object.fromEntries(L.map(x=>[x.numer,x.imie+' '+x.nazwisko]));
   $('tw').innerHTML=`<h2>🐾 ${esc(a.imie||a.gatunek_pl)} <span class="note">${esc(a.numer)}</span></h2>`+sec('Dane zwierzęcia',kv(a,new Set(['data_zmiany'])))+sec('Opiekunowie',esc((a.opiekunowie||'').split(';').map(x=>x.trim()).filter(Boolean).map(x=>x+(LL[x]?' ('+LL[x]+')':'')).join(', ')||'brak'));return}
- const F=['ludzie_umiejetnosci.csv','ludzie_wyksztalcenie.csv','ludzie_zycie.csv','krewni_ziemia.csv','rodzicielstwo.csv','relacje.csv','ludzie_cialo.csv','ludzie_ulepszenia.csv','ludzie_zaslugi.csv','przedmioty.csv','konta.csv','dlugi.csv','dochody.csv','konta_ukryte.csv','stanowiska_bojowe.csv','kraje.csv','umiejetnosci.csv','kwaterunek.csv','mieszkania.csv','szalupy_przydzial.csv'];
+ const F=['ludzie_umiejetnosci.csv','ludzie_wyksztalcenie.csv','ludzie_zycie.csv','krewni_ziemia.csv','rodzicielstwo.csv','relacje.csv','ludzie_cialo.csv','ludzie_ulepszenia.csv','ludzie_zaslugi.csv','przedmioty.csv','konta.csv','dlugi.csv','dochody.csv','konta_ukryte.csv','stanowiska_bojowe.csv','kraje.csv','umiejetnosci.csv','kwaterunek.csv','mieszkania.csv','szalupy_przydzial.csv','ludzie_dawka.csv'];
  const D=Object.fromEntries(await Promise.all(F.map(async f=>[f,await csv(f)])));
  const my=(f,k='numer')=>D[f].filter(x=>x[k]===id);
  const kraj=D['kraje.csv'].find(x=>x.kod===p.obywatelstwo||x.kod===p.pochodzenie);
@@ -286,6 +286,7 @@ async function teczka(q){
  const rod=my('rodzicielstwo.csv'); if(rod.length)h+=sec('Rodzicielstwo (więzy krwi)',kv(rod[0]),true);
  h+=sec('Relacje',tab(rel,['z_kim','typ','sila_1_5','jawne','od_kiedy','para'],x=>x.jawne==='nie'));
  const ci=my('ludzie_cialo.csv')[0];h+=sec('Ciało i ulepszenia',(ci?kv(ci,new Set(['numer'])):'')+tab(my('ludzie_ulepszenia.csv'),['ulepszenie','uwaga'],x=>/hidden|ukryt|illegal|nielegal/i.test(x.uwaga||'')));
+ {const dw=my('ludzie_dawka.csv')[0];if(dw){const pr=+dw.dawka_kariera_msv/6;h+=sec('Promieniowanie [radiation]',kv({dawka_kariera:(+dw.dawka_kariera_msv).toFixed(1)+' mSv ('+pr.toFixed(0)+' % limitu 600 mSv)',dawka_w_roku:(+dw.dawka_rok_msv).toFixed(1)+' mSv ('+dw.rok+')',dzis:(dw.dawka_dzis_msv||'–')+' mSv/dzień, '+(dw.miejsce||'–'),ryzyko_raka:'+'+(+dw.ryzyko_raka_proc).toFixed(2)+' %',uwaga:dw.uwaga}))}}   // promieniowanie (Andrzej 06.12.2026)
  const za=my('ludzie_zaslugi.csv')[0];h+=sec('Zasługi',za?kv(za,new Set(['numer'])):'<p class="note">brak</p>');
  h+=sec('Kufer (przedmioty)',tab(my('przedmioty.csv'),['przedmiot','ilosc','wartosc_kr','gdzie','jawne'],x=>x.jawne==='nie'));
  if(konto){h+=sec('Konto jawne',kv({pracodawca:konto.pracodawca,pensja_brutto:kr(+konto.pensja_brutto),podatek:konto.podatek_proc+'%',koszty_zycia:kr(+konto.koszty_zycia),konto:kr(+konto.konto),oszczednosci:kr(+konto.oszczednosci),inwestycje:kr(+konto.inwestycje),nieruchomosc:konto.nieruchomosc,zamrozone:konto.zamrozone&&+konto.zamrozone?kr(+konto.zamrozone):''})+(dl.length?'<p><b>Długi</b></p>'+tab(dl,['rodzaj','kwota','oprocentowanie_roczne','rata_mies']):''))}

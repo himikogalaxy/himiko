@@ -130,3 +130,4 @@ deep_probes,Deep-space probes,space_probes,medium,AST;ENG,ion_drives,nie,canon,,
 seed_ship,Seed ship (pathfinder),space_probes,medium,AST;ENG,nuclear_electric,nie,2080,,,,,,,,,,,2085-08-22
 gw_detectors,Space gravitational-wave detectors,space_probes,giant,PHY;AST,laser_links,nie,2040,,,,,,,,,,,2085-08-22
 rift_detectors,Rift detectors,space_probes,large,PHY;AST,gw_detectors;quantum_computers,nie,2079,,,,,,,,,,,2085-08-22
+radiation_suit,Radiation-absorbing suit,space_life,medium,LSU;ENG,advanced_eva;radiation_shielding,nie,2081,,,,,,,osoba z kombinezonem (przedmioty.csv: Radiation-absorbing suit) dostaje o prom_kombinezon_proc (30 %) mniej dawki promieniowania (promieniowanie.py),,,,2085-08-23

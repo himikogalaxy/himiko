@@ -746,3 +746,4 @@ SHIP-VOYAGER,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026
 SHIP-VOYAGER,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
 SHIP-VOYAGER,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
 SHIP-VOYAGER,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
+STN-21713,prom_miejsce,space,punkt L1 Ziemia–Księżyc: poza magnetosferą Ziemi; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)

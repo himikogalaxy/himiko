@@ -145,3 +145,18 @@ dron_zagluszony_wraca_proc,50,"zagłuszony dron: szansa % na powrót do statku-m
 zaopatrzenie_powrot_dni,30,"statek daleko od bazy wraca do najbliższego portu, gdy zostaje tyle dni jedzenia albo wody (decyzja Andrzeja 4, Wielki audyt 2026-12)"
 zaopatrzenie_choroba_proc,2,"przy zerze jedzenia albo wody: szansa % na dzień, że zdrowa osoba zachoruje (7–20 dni); śmierć tylko na słowo Andrzeja (decyzja 4); liczba zatwierdzona: DECYZJA ANDRZEJA 06.12.2026"
 czerwona_postac_Andree Nomada,typ=taxi & courier;statek=Voyager;prefiks=PSV;klasa=Orbital Taxi;wariant=New build;port=STN-21713;wlasciciel_portu=CORP-0006;bank=BANK-0001;mieszka=statek;zostaje=stale;kredyt=60/7/10;dzieci=1,"CZERWONA POSTAĆ (decyzje Andrzeja 06.12.2026, claude/Kolory_imion_decyzje.md): kontrola sprawdza każdy punkt (zasada jakości 3); przed utworzeniem = ostrzeżenie „czeka”"
+prom_gcr_msv_dzien,1.84,"promieniowanie kosmiczne w wolnej przestrzeni za lekką osłoną statku, mSv/dzień: Curiosity (MSL RAD) w locie na Marsa 1,84 ± 0,33; rocznie ok. 500–670 mSv; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_tlo_ziemia_msv_dzien,0.0066,"tło naturalne na Ziemi ok. 2,4 mSv/rok (UNSCEAR); Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_leo_msv_dzien,0.5,"orbita Ziemi w magnetosferze (port na Ziemi), mSv/dzień: ISS ok. 0,3–0,8; PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_powierzchnia_mnoznik,0.5,"powierzchnia ciała bez magnetosfery (Księżyc, Tryton): pół nieba zasłania ciało → połowa wolnej przestrzeni (NASA/OSTI); Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_limit_kariery_msv,600,limit dawki na całą karierę (NASA 2022: 600 mSv); progi 50/80/100 % = zaczep; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
+prom_ryzyko_raka_proc_na_sv,5,dodatkowe ryzyko raka w życiu na każdy siwert (ICRP 103: ok. 5 %/Sv); Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
+prom_ryzyko_lata,30,"ryzyko rozłożone na tyle lat (rak po latach): szansa roczna = ryzyko / lata, rzut 1 stycznia; PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_kombinezon_proc,30,"kombinezon pochłaniający promieniowanie (technologia radiation_suit, 2084): o tyle mniej dawki dla osoby, która go ma (przedmioty.csv); dzisiejszy przodek: kamizelka AstroRad (test na Artemis I); PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_oslona_craft,10,"osłona przed promieniowaniem kosmicznym, % mniej dawki: jednostka pokładowa, łazik; PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_oslona_small,20,"mały statek; PROPOZYCJA (30 cm aluminium tnie dawkę o 25–40 %, 20 g/cm² kompozytu o 38–50 %); Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_oslona_medium,30,średni statek; PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
+prom_oslona_large,45,"duży statek (Halley: woda, lód, masa wokół kwater); PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)"
+prom_oslona_capital,50,ogromny statek; PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
+prom_oslona_base,50,baza na powierzchni przykryta regolitem albo lodem; PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
+prom_port_STN-21713,oslona=50;czas=60,Varnholt L1 Exchange: załogi statków w porcie śpią i spędzają ok. 60 % doby w osłoniętej części węzła (osłona 50 %); PROPOZYCJA; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
