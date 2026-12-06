@@ -1,8 +1,0 @@
-id,tytul,status,kogo_dotyczy,statek,od_atr,ostatni_atr,kronika_nr,notatka,tajne
-WAT-0002,Mostafa Saleh (EG-0002): BRAK MIESZKANIA na SHIP-KITTIWAKE dla EG-0002 (potrzeba: officer) (Kittiwake),closed,EG-0002,SHIP-KITTIWAKE,0·300 ATR,0·300 ATR,15,0·300 ATR: rozwiązane: Andrzej zatwierdził dobudowę kajuty oficerskiej Kittiwake D3-004 dla EG-0002 (dziennik 290),nie
-WAT-0003,"Wei Wang (CN-49247): Żywy świat: przybysz w STN-60846: Wei Wang — Wei Wang (CN-49247), trader, 59 lat, firma SOLE-0001; cel: sprzedaje luksusy i części z Ziemi,",open,CN-49247; STN-60846,SHIP-HONGYUN,0·307 ATR,0·307 ATR,28,,nie
-WAT-0005,"Ling Chen (CN-67133): Żywy świat: przybysz w PLAN-0001: Ling Chen — Ling Chen (CN-67133), przewoźnik, 46 lat, firma SOLE-0002; cel: wozi ludzi i pocztę; statek:",open,CN-67133,SHIP-MERIDIAN,0·307 ATR,0·307 ATR,31,,nie
-WAT-0006,"Ling Zhang (CN-16857): Żywy świat: przybysz w PLAN-78365: Ling Zhang — Ling Zhang (CN-16857), prospector, 45 lat, firma SOLE-0003; cel: działka na ciele okolicz",open,CN-16857,SHIP-STONECHAT,0·307 ATR,0·307 ATR,33,,nie
-WAT-0007,"Paula Gómez (CO-86875): Żywy świat: przybysz w STN-60846: Paula Gómez — Paula Gómez (CO-86875), korporacja, 56 lat; cel: przedstawiciel dużej firmy, kontrola ud",developing,CO-86875; STN-60846,SHIP-MERLIN,0·307 ATR,0·307 ATR,35; 36,,nie
-WAT-0008,"Rachel Lee (SG-18342): Żywy świat: przybysz w STN-60846: Rachel Lee — Rachel Lee (SG-18342), journalist, 38 lat; cel: materiał o bazie, Halleyu i Szczelinie; st",open,SG-18342; STN-60846,,0·307 ATR,0·307 ATR,37,,nie
-WAT-0009,"Zoltán Kovács (HU-60163): Żywy świat: przybysz w PLAN-0001: Zoltán Kovács — Zoltán Kovács (HU-60163), mercenary, 37 lat, firma SOLE-0004; cel: ochrona wynajęta ",developing,HU-60163,SHIP-VIGIL,0·307 ATR,0·307 ATR,40; 42,,nie

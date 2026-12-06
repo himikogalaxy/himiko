@@ -50,8 +50,45 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 .ukryj{display:none!important}
 @media (prefers-reduced-motion:reduce){#karta{transition:none}}
 </style>
-</head>
-<body>
+<style id="hk-css">
+:root{--hk-bg:#0c0e11;--hk-panel:#15181d;--hk-ink:#e9ecef;--hk-dim:#9aa3ad;--hk-line:#2c323a;--hk-acc:#e0642f;--hkh:0px}
+#hk-nav{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding:8px max(10px,env(safe-area-inset-left)) 8px max(10px,env(safe-area-inset-left));background:var(--hk-bg);border-bottom:1px solid var(--hk-line);
+  font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;position:relative;z-index:40;box-sizing:border-box;width:100%}
+#hk-nav::-webkit-scrollbar{display:none}
+#hk-nav a,#hk-nav button{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--hk-line);
+  background:#1b1f25;color:var(--hk-ink);text-decoration:none;white-space:nowrap;font:inherit;cursor:pointer}
+#hk-nav a[aria-current=page]{background:var(--hk-acc);border-color:var(--hk-acc);color:#fff}
+#hk-nav .hk-jez{margin-left:auto;padding:0 4px;gap:0}
+#hk-nav .hk-jez span{padding:0 10px;min-height:32px;display:inline-flex;align-items:center;border-radius:999px;color:var(--hk-dim)}
+#hk-nav .hk-jez span.on{background:var(--hk-ink);color:var(--hk-bg)}
+#hk-nav a:focus-visible,#hk-nav button:focus-visible{outline:2px solid var(--hk-acc);outline-offset:2px}
+.hk-akcje{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:6px}
+.hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
+  background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
+.hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
+td.hk-akcje-td{white-space:nowrap}
+img,svg,video,canvas{max-width:100%}
+@media (max-width:640px){
+  table.hk-tab,table.hk-tab tbody,table.hk-tab tr,table.hk-tab td{display:block;width:100%;box-sizing:border-box}
+  table.hk-tab thead{display:none}
+  table.hk-tab tr{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:10px;margin:0 0 8px;padding:6px 12px}
+  table.hk-tab td{border:0!important;padding:4px 0!important;white-space:normal!important;min-width:0!important;display:grid;grid-template-columns:minmax(84px,36%) minmax(0,1fr);gap:10px;
+    text-align:left!important;overflow-wrap:anywhere}
+  table.hk-tab td::before{content:attr(data-label);color:var(--hk-dim);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;align-self:start;padding-top:2px}
+  table.hk-tab td:empty{display:none}
+  table.hk-tab td.hk-akcje-td{display:block}table.hk-tab td.hk-akcje-td::before{display:none}
+  table.hk-tab td.hk-akcje-td .hk-akcje{margin:4px 0 2px}
+}
+
+#hk-nav{position:fixed;top:0;left:0;right:0}
+.gora{top:var(--hkh)!important}
+#karta{top:var(--hkh)!important}
+#toast{top:calc(var(--hkh) + 64px)!important}
+@media (max-width:640px){.gora{flex-wrap:wrap;padding-top:6px!important;padding-bottom:6px!important}.gora h1{font-size:17px}.gora select{flex:1 1 100%;max-width:none;order:3}
+  .gora button,.gora .hk-akcje a{min-height:40px}}
+</style><script>(function(){var L='en';try{L=localStorage.getItem('himiko_lang')||'en'}catch(e){}if(L!=='pl')L='en';window.HIMIKO_LANG=L;window.HK_PUB=true;document.documentElement.dataset.theme='dark';document.documentElement.lang=L})();window.HK_DZIALY=[["start", "index.html", "🏠", "Start", "Start"], ["people", "ludzie.html", "👥", "People", "Ludzie"], ["units", "jednostki.html", "🌳", "Units", "Jednostki"], ["records", "kartoteka.html", "🗂️", "Records", "Kartoteka"], ["ships", "statek.html", "📁", "Ship files", "Teczki statków"], ["models", "modele3d.html", "🧊", "3D models", "Modele 3D"], ["tree", "drzewko.html", "🔬", "Tech tree", "Drzewko technologii"]];window.HK_UI=(window.HIMIKO_LANG==='pl')?{"Length": "Długość", "Width": "Szerokość", "Height": "Wysokość", "Mass": "Masa", "Running gear": "Podwozie", "Cab": "Kabina", "Power": "Zasilanie", "Extent (with margin)": "Rozległość (z zapasem)", "Sectors under the ice": "Sektory pod lodem", "Hull diameter": "Średnica kadłuba", "Widest point of the hull": "Najszersze miejsce kadłuba", "Habitation ring diameter": "Średnica pierścienia mieszkalnego", "Ring width": "Szerokość pierścienia", "Hangar section": "Sekcja hangaru", "Close": "Zamknij", "📐 Dimensions": "📐 Wymiary", "Shape from the Himiko engine data (shipyard plans). Drag to rotate, pinch or scroll to zoom.": "Kształt z danych silnika Himiko (plany Stoczni). Przeciągnij, żeby obrócić; uszczypnij albo przewiń, żeby przybliżyć.", "Dane · prompt": "Dane"}:{};window.HK_MAP={"SHIP-HALLEY": {"m": "modele3d.html#halley", "t": "statek.html#halley"}, "SHIP-TERN": {"m": "modele3d.html#tern", "t": "statek.html#tern"}, "SHIP-HALLEY-S1": {"m": "modele3d.html#halley-s1", "t": "statek.html#halley-s1"}, "SHIP-HALLEY-S2": {"m": "modele3d.html#halley-s2", "t": "statek.html#halley-s2"}, "SHIP-KITTIWAKE": {"m": "modele3d.html#kittiwake", "t": "statek.html#kittiwake"}, "SHIP-BIFANG": {"m": "modele3d.html#bifang", "t": "statek.html#bifang"}, "SHIP-ZHUQUE": {"m": "modele3d.html#zhuque", "t": "statek.html#zhuque"}, "SHIP-JINGWEI": {"m": "modele3d.html#jingwei", "t": "statek.html#jingwei"}, "SHIP-FENGHUANG": {"m": "modele3d.html#fenghuang", "t": "statek.html#fenghuang"}, "SHIP-NIULANG": {"m": "modele3d.html#niulang", "t": "statek.html#niulang"}, "SHIP-ZHINU": {"m": "modele3d.html#zhinu", "t": "statek.html#zhinu"}, "SHIP-HOUTU": {"m": "modele3d.html#houtu", "t": "statek.html#houtu"}, "SHIP-TUDI": {"m": "modele3d.html#tudi", "t": "statek.html#tudi"}, "SHIP-SUIREN": {"m": "modele3d.html#suiren", "t": "statek.html#suiren"}, "SHIP-HONGYUN": {"m": "modele3d.html#hongyun", "t": "statek.html#hongyun"}, "SHIP-MERIDIAN": {"m": "modele3d.html#meridian", "t": "statek.html#meridian"}, "SHIP-STONECHAT": {"m": "modele3d.html#stonechat", "t": "statek.html#stonechat"}, "SHIP-MERLIN": {"m": "modele3d.html#merlin", "t": "statek.html#merlin"}, "SHIP-VIGIL": {"m": "modele3d.html#vigil", "t": "statek.html#vigil"}, "STN-60846": {"m": "modele3d.html#stn-60846"}, "VEH-0001": {"m": "modele3d.html#veh-0001"}, "VEH-0002": {"m": "modele3d.html#veh-0002"}, "VEH-0003": {"m": "modele3d.html#veh-0003"}, "VEH-0004": {"m": "modele3d.html#veh-0004"}, "VEH-0005": {"m": "modele3d.html#veh-0005"}, "VEH-0006": {"m": "modele3d.html#veh-0006"}, "VEH-0007": {"m": "modele3d.html#veh-0007"}, "VEH-0008": {"m": "modele3d.html#veh-0008"}};window.HK_WLASC={"SHIP-BIFANG": "Zhao Helium Corporation", "SHIP-FENGHUANG": "Zhao Helium Corporation", "SHIP-HALLEY": "UN + Compact of Charters", "SHIP-HALLEY-S1": "UN + Compact of Charters", "SHIP-HALLEY-S2": "UN + Compact of Charters", "SHIP-HONGYUN": "Hongyun Trading", "SHIP-HOUTU": "Zhao Helium Corporation", "SHIP-JINGWEI": "Zhao Helium Corporation", "SHIP-KITTIWAKE": "US Navy", "SHIP-MERIDIAN": "Meridian Passenger Line", "SHIP-MERLIN": "Kestrel Deep Capital", "SHIP-NIULANG": "Zhao Helium Corporation", "SHIP-STONECHAT": "Stonechat Prospecting", "SHIP-SUIREN": "Zhao Helium Corporation", "SHIP-TERN": "UN + Compact of Charters", "SHIP-TUDI": "Zhao Helium Corporation", "SHIP-VIGIL": "Kovács Security", "SHIP-ZHINU": "Zhao Helium Corporation", "SHIP-ZHUQUE": "Zhao Helium Corporation"};</script></head>
+<body data-hk="models">
 <canvas id="scena"></canvas>
 <div class="gora">
   <h1>Modele 3D</h1>
@@ -81,7 +118,7 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 {
 const D=JSON.parse(document.getElementById('dane').textContent);
 const HP=location.hash.slice(1).split('&').filter(Boolean).map(x=>decodeURIComponent(x).toLowerCase());   // #halley&cut&embed&en (link z teczki statku)
-const PUB=/github\.io$/.test(location.hostname)||HP.includes('en');
+const PUB=window.HIMIKO_LANG?window.HIMIKO_LANG==='en':(/github\.io$/.test(location.hostname)||HP.includes('en'));
 const EMBED=HP.includes('embed');   // wersja publiczna: po angielsku, bez promptów i bez listy decyzji
 const T=(pl,en)=>PUB?en:pl;
 if(PUB){document.documentElement.lang='en';document.title='Himiko · 3D ship models';
@@ -1055,7 +1092,7 @@ Fotorealistyczne hard science fiction, realistyczne światło, 16:9. Jeśli wzó
 }
 let promptEN='';
 function karta(u,klasa){
-  if(PUB)return kartaPub(u,klasa);
+  if(PUB||window.HK_PUB)return kartaPub(u,klasa);
   const o=u.opis, [EN,PL]=prompt(u,klasa); promptEN=EN;
   const wiersze=u.forma==='pojazd'?[['Długość',fmt(u.L)+' m'],['Szerokość',fmt(o.szer)+' m'],['Wysokość',fmt(o.wys)+' m'],['Masa',fmt(o.masa)+' t'],['Podwozie',o.kola],['Kabina',o.kabina],['Energia',o.energia]]:u.forma==='baza'?[['Rozległość (z marginesem)',fmt(u.L)+' m'],['Sektory pod lodem',String(o.sektory)]]:[['Długość',fmt(u.L)+' m'],['Średnica (środek kadłuba)',fmt(o.srodek)+' m'],['Największa szerokość kadłuba',fmt(o.szer)+' m']];
   if(u.ry<0.99)wiersze.push(['Wysokość / szerokość',String(u.ry).replace('.',',')]);
@@ -1123,5 +1160,72 @@ addEventListener('hashchange',()=>{const z=zHasha(); if(z.id&&(!U||U.id!==z.id))
 try{document.fonts&&document.fonts.ready.then(()=>{if(U)zbuduj(U)})}catch(e){}   // napis: przerysuj, gdy czcionka Barlow już jest
 }
 </script>
-</body>
+<script>
+(function(){
+var L=window.HIMIKO_LANG||'en', D=document.body.getAttribute('data-hk')||'', M=window.HK_MAP||{}, $=function(s,r){return (r||document).querySelector(s)};
+var EMB=/(^|[#&])embed(&|$)/.test(location.hash);
+function nav(){
+  if(EMB||$('#hk-nav'))return;
+  var n=document.createElement('div');n.id='hk-nav';n.setAttribute('role','navigation');n.setAttribute('aria-label',L==='pl'?'Działy':'Sections');
+  n.innerHTML=window.HK_DZIALY.map(function(d){return '<a href="'+d[1]+'"'+(d[0]===D?' aria-current="page"':'')+'><span aria-hidden="true">'+d[2]+'</span>'+(L==='pl'?d[4]:d[3])+'</a>'}).join('')
+    +'<button class="hk-jez" type="button" aria-label="'+(L==='pl'?'Język: polski. Przełącz na angielski':'Language: English. Switch to Polish')+'"><span'+(L==='en'?' class="on"':'')+'>EN</span><span'+(L==='pl'?' class="on"':'')+'>PL</span></button>';
+  document.body.insertBefore(n,document.body.firstChild);
+  n.querySelector('.hk-jez').onclick=function(){try{localStorage.setItem('himiko_lang',L==='pl'?'en':'pl')}catch(e){};location.reload()};
+  var a=n.querySelector('[aria-current]');if(a&&a.scrollIntoView)try{a.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}
+  var h=function(){document.documentElement.style.setProperty('--hkh',(D==='models'?n.offsetHeight:0)+'px')};h();addEventListener('resize',h);
+}
+window.HK_LINKI=function(id,bez){var x=M[id];if(!x)return '';var s='';
+  if(x.t&&bez!=='t')s+='<a class="hk-glowny" href="'+x.t+'">📁 '+(L==='pl'?'Teczka':'File')+'</a>';
+  if(x.m&&bez!=='m')s+='<a href="'+x.m+'">🧊 '+(L==='pl'?'Model 3D':'3D model')+'</a>';
+  return s?'<span class="hk-akcje">'+s+'</span>':''};
+// tabele: na telefonie jeden wiersz = jedna karta (podpisy z nagłówków); wiersz z jednostką dostaje przyciski Teczka / Model 3D
+function tabele(root){
+  [].forEach.call((root||document).querySelectorAll('table'),function(t){
+    if(t.closest('#karta')&&D==='models')return;
+    var th=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.trim()});
+    if(th.length<3)return; t.classList.add('hk-tab');
+    [].forEach.call(t.querySelectorAll('tbody tr'),function(tr){
+      if(tr.getAttribute('data-hk'))return; tr.setAttribute('data-hk','1');
+      var id=null;[].forEach.call(tr.children,function(td,i){if(!td.getAttribute('data-label'))td.setAttribute('data-label',th[i]||'');var v=td.textContent.trim();if(!id&&M[v])id=v});
+      if(id&&/^(records|people|units)$/.test(D)){var c=document.createElement('td');c.className='hk-akcje-td';c.innerHTML=window.HK_LINKI(id);tr.appendChild(c)}
+    });
+    var hr=t.querySelector('thead tr');if(hr&&t.querySelector('td.hk-akcje-td')&&!hr.querySelector('.hk-akcje-th')){var e=document.createElement('th');e.className='hk-akcje-th';hr.appendChild(e)}
+  })}
+// język: EN = napisy strony po angielsku (kartoteka ma napisy po polsku); PL = wolne teksty i terminy z publicznych tlumaczenia_pl.csv i slownik.csv
+var SL={},PLT=window.HK_UI||{},RE=(window.HK_RE||[]).map(function(r){return [new RegExp(r[0]),r[1]]});
+function tekst(root){
+  var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,zm=[];
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav'))continue;
+    var s=n.nodeValue,t=s.trim();if(!t)continue;var y=PLT[t]||SL[t];
+    if(!y&&RE.length){var z=t;RE.forEach(function(r){z=z.replace(r[0],r[1])});if(z!==t)y=z}
+    if(y&&y!==t)zm.push([n,s.replace(t,y)])}
+  zm.forEach(function(z){z[0].nodeValue=z[1]});
+  [].forEach.call((root||document).querySelectorAll?(root||document).querySelectorAll('input[placeholder],option'):[],function(e){
+    if(e.placeholder&&PLT[e.placeholder])e.placeholder=PLT[e.placeholder]})}
+function csvP(s){var R=[],r=[],c='',q=false;for(var i=0;i<s.length;i++){var ch=s[i];if(q){if(ch==='"'){if(s[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}else if(ch==='"')q=true;else if(ch===','){r.push(c);c=''}else if(ch==='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!=='\r')c+=ch}if(c!==''||r.length){r.push(c);R.push(r)}return R}
+function wczytaj(){
+  if(L!=='pl'||D==='tree')return Promise.resolve();
+  var pl=[fetch('tlumaczenia_pl.csv').then(function(r){return r.ok?r.text():''}).then(function(t){csvP(t).slice(1).forEach(function(r){if(r[0]&&r[1])SL[r[0]]=r[1]})}).catch(function(){})];
+  if(D!=='records')pl.push(fetch('slownik.csv').then(function(r){return r.ok?r.text():''}).then(function(t){var a=csvP(t),h=a[0]||[],ie=h.indexOf('en'),ip=h.indexOf('pl'),ik=h.indexOf('kontekst');
+    a.slice(1).forEach(function(r){if(r[ie]&&r[ip]&&!r[ik]&&!SL[r[ie]])SL[r[ie]]=r[ip]})}).catch(function(){}));
+  return Promise.all(pl)}
+function bezKroniki(){if(!/^(records|people|units)$/.test(D))return;[].forEach.call(document.querySelectorAll('.sec h3'),function(h){if(/^(📖|🧵)/.test(h.textContent.trim()))h.parentNode.remove()})}
+var czeka=null;function poprawki(){czeka=null;bezKroniki();tekst();tabele()}
+function obserwuj(){new MutationObserver(function(){if(!czeka)czeka=setTimeout(poprawki,60)}).observe(document.body,{childList:true,subtree:true,characterData:false})}
+// strona modeli: przycisk „Teczka” dla wybranej jednostki; teczka statku: przycisk „Model 3D”
+function modele(){var g=$('.gora');if(!g)return;var s=document.createElement('span');s.id='hk-model-akcje';g.appendChild(s);
+  var u=function(){var v=($('#wybor')||{}).value||'';s.innerHTML=window.HK_LINKI(v,'m')};u();
+  ($('#wybor')||{}).addEventListener&&$('#wybor').addEventListener('change',u);addEventListener('hashchange',function(){setTimeout(u,50)})}
+function teczka(){var u=function(){var h=decodeURIComponent(location.hash.slice(1)).toLowerCase().split('&')[0];var id=null;for(var k in M)if(M[k].t&&M[k].t.split('#')[1]===h)id=k;
+  var hd=[].filter.call(document.querySelectorAll('header'),function(x){return x.offsetParent!==null})[0];var s=$('#hk-teczka-akcje');
+  if(!hd||!id){if(s)s.remove();return}if(!s||s.parentNode!==hd){if(s)s.remove();s=document.createElement('span');s.id='hk-teczka-akcje';hd.appendChild(s)}s.innerHTML=window.HK_LINKI(id,'t')};
+  setTimeout(u,80);addEventListener('hashchange',function(){setTimeout(u,120)})}
+function grupyModeli(){var s=$('#wybor'),W=window.HK_WLASC||{};if(!s)return;var g=s.querySelector('optgroup');if(!g)return;var v=s.value,gr={},kol=[];
+  [].slice.call(g.querySelectorAll('option')).forEach(function(o){var k=W[o.value]||'—';if(!gr[k]){gr[k]=[];kol.push(k)}gr[k].push(o)});if(kol.length<2)return;
+  kol.forEach(function(k){var n=document.createElement('optgroup');n.label=(L==='pl'?'Statki · ':'Ships · ')+k;gr[k].forEach(function(o){n.appendChild(o)});s.insertBefore(n,g)});g.remove();s.value=v}
+function doTeczki(){if(!/^(people|units)$/.test(D))return;addEventListener('hashchange',function(){setTimeout(function(){var t=$('#tw');if(t&&t.firstChild&&t.scrollIntoView)t.scrollIntoView({behavior:'smooth',block:'start'})},350)})}
+function start(){doTeczki();if(L==='pl')[].forEach.call(document.querySelectorAll('[data-pl]'),function(e){e.textContent=e.getAttribute('data-pl')});nav();if(D==='models')grupyModeli();if(D==='models')modele();if(D==='ships')teczka();wczytaj().then(function(){poprawki();obserwuj()})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script></body>
 </html>
