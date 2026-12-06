@@ -127,7 +127,7 @@ SHIP-HALLEY,R1,R1-L1,6,Café,40,,,Kantyna Halleya (CORP-0001)
 SHIP-HALLEY,R1,R1-L1,7,Sports hall,200,,,
 SHIP-HALLEY,R1,R1-L1,8,Viewing lounge,60,,,windows onto space
 SHIP-HALLEY,R1,R1-L1,9,Garden lounge,100,,,"plants for relaxation, not for food"
-SHIP-HALLEY,R1,R1-L1,10,Lifeboat bay,100,37:Lifeboats 1–5,,"przedsionek: właz, skafandry, zbiórka; szalupa przycumowana z boku pierścienia w cieniu tarczy (Stocznia, Andrzej 30.11.2026)"
+SHIP-HALLEY,R1,R1-L1,10,Lifeboat bay,100,37:Lifeboats 1–5,,"airlock vestibule: hatch, suits, muster point; lifeboat docked at the side of the ring in the shadow of the shield (Shipyard, Andrzej 30.11.2026)"
 SHIP-HALLEY,R1,R1-L1,11,"Family flats, reserve [rezerwowe mieszkania rodzinne] ×7",252,,,"for families, new people and crew rotation"
 SHIP-HALLEY,R1,R1-L1,12,Ring stores,24,,,
 SHIP-HALLEY,R1,R1-L2,1,Captain's quarters [kwatera kapitana] ×1,24,34:Quarters A,1,"flota; kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
@@ -154,7 +154,7 @@ SHIP-HALLEY,R2,R2-L1,8,Chapel,60,,,shared by all faiths (religie.csv)
 SHIP-HALLEY,R2,R2-L1,9,School and nursery,80,,,for future children
 SHIP-HALLEY,R2,R2-L1,10,Hobby workshop,50,,,
 SHIP-HALLEY,R2,R2-L1,11,Music room,30,,,
-SHIP-HALLEY,R2,R2-L1,12,Lifeboat bay,100,42:Lifeboats 6–10,,"przedsionek: właz, skafandry, zbiórka; szalupa przycumowana z boku pierścienia w cieniu tarczy (Stocznia, Andrzej 30.11.2026)"
+SHIP-HALLEY,R2,R2-L1,12,Lifeboat bay,100,42:Lifeboats 6–10,,"airlock vestibule: hatch, suits, muster point; lifeboat docked at the side of the ring in the shadow of the shield (Shipyard, Andrzej 30.11.2026)"
 SHIP-HALLEY,R2,R2-L1,13,"Family flats, reserve [rezerwowe mieszkania rodzinne] ×7",252,,,"for families, new people and crew rotation"
 SHIP-HALLEY,R2,R2-L1,14,Ring stores,34,,,
 SHIP-HALLEY,R2,R2-L2,1,Animal house,100,40:Animal house,,
@@ -202,7 +202,7 @@ SHIP-KITTIWAKE,C2,4,1,Single cabins [kajuty pojedyncze] ×5,60,5:Crew quarters,5
 SHIP-KITTIWAKE,C2,4,2,Heads and showers,8,,,shared bathrooms for the single cabins
 SHIP-KITTIWAKE,C2,4,3,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
 SHIP-KITTIWAKE,C2,4,4,Sealkeeper's berth,6,,,"from the passenger pool, for the Sealkeeper in transit (Andrzej 23.11.2026)"
-SHIP-KITTIWAKE,C2,4,5,Escape pod bay,60,22:Escape pods 1–3,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-KITTIWAKE,C2,4,5,Escape pod bay,60,22:Escape pods 1–3,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-KITTIWAKE,C3,5,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-KITTIWAKE,C3,5,2,Pharmacy,15,,,
 SHIP-KITTIWAKE,C3,5,3,Stores and equipment,126,,,
@@ -270,7 +270,7 @@ SHIP-NIULANG,C2,3,6,Single cabins [kajuty pojedyncze] ×3,36,4:Crew quarters,3,"
 SHIP-NIULANG,C2,3,7,Heads and showers,8,,,shared bathrooms for the single cabins
 SHIP-NIULANG,C2,3,8,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
 SHIP-NIULANG,C2,3,9,Stores and equipment,20,,,
-SHIP-NIULANG,C2,4,1,Escape pod bay,40,17:Escape pods 1–2,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-NIULANG,C2,4,1,Escape pod bay,40,17:Escape pods 1–2,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-NIULANG,C2,4,2,Stores and equipment,131,,,
 SHIP-NIULANG,C3,5,1,Airlock,40,8:Airlock; 9:Docking collar,,
 SHIP-NIULANG,C3,5,2,Suit room,20,,,small crew
@@ -299,7 +299,7 @@ SHIP-ZHINU,C2,3,6,Single cabins [kajuty pojedyncze] ×3,36,4:Crew quarters,3,"ka
 SHIP-ZHINU,C2,3,7,Heads and showers,8,,,shared bathrooms for the single cabins
 SHIP-ZHINU,C2,3,8,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
 SHIP-ZHINU,C2,3,9,Stores and equipment,20,,,
-SHIP-ZHINU,C2,4,1,Escape pod bay,40,17:Escape pods 1–2,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-ZHINU,C2,4,1,Escape pod bay,40,17:Escape pods 1–2,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-ZHINU,C2,4,2,Stores and equipment,131,,,
 SHIP-ZHINU,C3,5,1,Airlock,40,8:Airlock; 9:Docking collar,,
 SHIP-ZHINU,C3,5,2,Suit room,20,,,small crew
@@ -332,16 +332,16 @@ SHIP-SUIREN,C2,5,7,Stores and equipment,58,,,
 SHIP-SUIREN,C2,6,1,Single cabins [kajuty pojedyncze] ×9,108,5:Crew quarters,9,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
 SHIP-SUIREN,C2,6,2,Heads and showers,8,,,shared bathrooms for the single cabins
 SHIP-SUIREN,C2,6,3,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
-SHIP-SUIREN,C2,6,4,Sealkeeper's berth,6,,,"z puli pasażerskiej, dla Pieczętnika w drodze (Andrzej 23.11.2026); tylko od 10 osób (szafa zapisów Zakonu), Stocznia 05.12.2026"
+SHIP-SUIREN,C2,6,4,Sealkeeper's berth,6,,,"from the passenger pool, for a Sealkeeper in transit (Andrzej 23.11.2026); only from 10 people (the Order's records cabinet), Shipyard 05.12.2026"
 SHIP-SUIREN,C2,6,5,Stores and equipment,19,,,
-SHIP-SUIREN,C2,7,1,Escape pod bay,80,21:Escape pods 1–4,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-SUIREN,C2,7,1,Escape pod bay,80,21:Escape pods 1–4,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-SUIREN,C2,7,2,Stores and equipment,91,,,
 SHIP-SUIREN,C2,8,1,Stores and equipment,171,,,
 SHIP-SUIREN,C3,9,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-SUIREN,C3,9,2,Pharmacy,15,,,
 SHIP-SUIREN,C3,9,3,Stores and equipment,126,,,
 SHIP-SUIREN,C3,10,1,Stores and equipment,171,,,
-SHIP-SUIREN,C4,11,1,Passenger berths ×7,42,8:Passenger berths,,"kwatery pasażerów tankowca: razem z 5 koi przy kwaterach załogi = 12 pasażerów (Stocznia, Andrzej 05.12.2026)"
+SHIP-SUIREN,C4,11,1,Passenger berths ×7,42,8:Passenger berths,,"tanker passenger quarters: together with 5 berths by the crew quarters = 12 passengers (Shipyard, Andrzej 05.12.2026)"
 SHIP-SUIREN,C4,11,2,Stores and equipment,129,,,
 SHIP-SUIREN,C4,12,1,Stores and equipment,171,,,
 SHIP-SUIREN,C4,13,1,Stores and equipment,171,,,
@@ -393,7 +393,7 @@ SHIP-HONGYUN,C2,3,5,Galley,15,6:Galley and mess,,small crew
 SHIP-HONGYUN,C2,3,6,Mess,8,,,half the crew at a time
 SHIP-HONGYUN,C2,3,7,Gym,15,,,small crew
 SHIP-HONGYUN,C2,3,8,Laundry,15,,,
-SHIP-HONGYUN,C2,3,9,Escape pod bay,20,19:Escape pod 1,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-HONGYUN,C2,3,9,Escape pod bay,20,19:Escape pod 1,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-HONGYUN,C2,4,1,Stores and equipment,171,,,
 SHIP-HONGYUN,C3,5,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-HONGYUN,C3,5,2,Pharmacy,15,,,
@@ -432,17 +432,17 @@ SHIP-MERIDIAN,C2,3,6,Galley,15,6:Galley and mess,,small crew
 SHIP-MERIDIAN,C2,4,1,Mess,8,,,half the crew at a time
 SHIP-MERIDIAN,C2,4,2,Gym,15,,,small crew
 SHIP-MERIDIAN,C2,4,3,Laundry,15,,,
-SHIP-MERIDIAN,C2,4,4,Escape pod bay,120,20:Escape pods 1–6,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-MERIDIAN,C2,4,4,Escape pod bay,120,20:Escape pods 1–6,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-MERIDIAN,C2,5,1,Stores and equipment,171,,,
 SHIP-MERIDIAN,C3,6,1,Medbay,30,"7:Medbay, 6 beds",,small crew
 SHIP-MERIDIAN,C3,6,2,Pharmacy,15,,,
 SHIP-MERIDIAN,C3,6,3,Stores and equipment,126,,,
 SHIP-MERIDIAN,C3,7,1,Stores and equipment,171,,,
-SHIP-MERIDIAN,C4,8,1,Passenger berths ×11,66,8:Packet cabins,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
-SHIP-MERIDIAN,C4,8,2,Passenger berths ×11,66,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+SHIP-MERIDIAN,C4,8,1,Passenger berths ×11,66,8:Packet cabins,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+SHIP-MERIDIAN,C4,8,2,Passenger berths ×11,66,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
 SHIP-MERIDIAN,C4,8,3,Stores and equipment,39,,,
-SHIP-MERIDIAN,C4,9,1,Passenger berths ×11,66,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
-SHIP-MERIDIAN,C4,9,2,Passenger berths ×2,12,,,"Passenger Packet ((new class)): razem 35 miejsc, 6 m² na miejsce; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych)"
+SHIP-MERIDIAN,C4,9,1,Passenger berths ×11,66,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+SHIP-MERIDIAN,C4,9,2,Passenger berths ×2,12,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
 SHIP-MERIDIAN,C4,9,3,Heads and showers,17,,,
 SHIP-MERIDIAN,C4,9,4,Stores and equipment,76,,,
 SHIP-MERIDIAN,C5,10,1,Airlock,40,9:Airlock; 10:Docking collar,,
@@ -478,7 +478,7 @@ SHIP-STONECHAT,C2,4,5,Galley,15,6:Galley and mess,,small crew
 SHIP-STONECHAT,C2,4,6,Mess,8,,,half the crew at a time
 SHIP-STONECHAT,C2,4,7,Gym,15,,,small crew
 SHIP-STONECHAT,C2,5,1,Laundry,15,,,
-SHIP-STONECHAT,C2,5,2,Escape pod bay,20,24:Escape pod 1,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-STONECHAT,C2,5,2,Escape pod bay,20,24:Escape pod 1,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-STONECHAT,C2,5,3,Stores and equipment,89,,,
 SHIP-STONECHAT,C3,6,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-STONECHAT,C3,6,2,Pharmacy,15,,,
@@ -520,7 +520,7 @@ SHIP-MERLIN,C2,4,6,Galley,15,6:Galley and mess,,small crew
 SHIP-MERLIN,C2,5,1,Mess,8,,,half the crew at a time
 SHIP-MERLIN,C2,5,2,Gym,15,,,small crew
 SHIP-MERLIN,C2,5,3,Laundry,15,,,
-SHIP-MERLIN,C2,5,4,Escape pod bay,40,19:Escape pods 1–2,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-MERLIN,C2,5,4,Escape pod bay,40,19:Escape pods 1–2,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-MERLIN,C2,5,5,Stores and equipment,46,,,
 SHIP-MERLIN,C3,6,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-MERLIN,C3,6,2,Pharmacy,15,,,
@@ -556,12 +556,12 @@ SHIP-VIGIL,C2,3,2,Officer's cabins [kajuty oficerskie] ×3,48,5:Crew quarters,3,
 SHIP-VIGIL,C2,3,3,Single cabins [kajuty pojedyncze] ×7,84,5:Crew quarters,7,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
 SHIP-VIGIL,C2,3,4,Heads and showers,8,,,shared bathrooms for the single cabins
 SHIP-VIGIL,C2,4,1,Passenger berths [koje pasażerskie] ×5,30,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
-SHIP-VIGIL,C2,4,2,Sealkeeper's berth,6,,,"z puli pasażerskiej, dla Pieczętnika w drodze (Andrzej 23.11.2026); tylko od 10 osób (szafa zapisów Zakonu), Stocznia 05.12.2026"
+SHIP-VIGIL,C2,4,2,Sealkeeper's berth,6,,,"from the passenger pool, for a Sealkeeper in transit (Andrzej 23.11.2026); only from 10 people (the Order's records cabinet), Shipyard 05.12.2026"
 SHIP-VIGIL,C2,4,3,Galley,15,6:Galley and mess,,small crew
 SHIP-VIGIL,C2,4,4,Mess,11,,,half the crew at a time
 SHIP-VIGIL,C2,4,5,Gym,15,,,small crew
 SHIP-VIGIL,C2,4,6,Laundry,15,,,
-SHIP-VIGIL,C2,4,7,Escape pod bay,60,21:Escape pods 1–3,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-VIGIL,C2,4,7,Escape pod bay,60,21:Escape pods 1–3,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-VIGIL,C2,4,8,Stores and equipment,19,,,
 SHIP-VIGIL,C3,5,1,Medbay,30,"7:Medbay, 2 beds",,small crew
 SHIP-VIGIL,C3,5,2,Pharmacy,15,,,
@@ -599,7 +599,7 @@ SHIP-VOYAGER,C3,3,1,Captain's quarters [kwatera kapitana] ×1,8,8:Pilot's cabin 
 SHIP-VOYAGER,C3,3,2,Washroom,2,,,"Linia Silnik, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOZYCJA metrażu małego statku"
 SHIP-VOYAGER,C4,4,1,EVA lock,6,11:EVA lock; 12:Docking collar,,"Linia Silnik, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOZYCJA metrażu małego statku"
 SHIP-VOYAGER,C4,4,2,Suit locker,4,,,"Linia Silnik, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOZYCJA metrażu małego statku"
-SHIP-VOYAGER,C4,5,1,Escape pod bay,20,13:Escape pod 1,,"kapsuły w kadłubie na prowadnicach, każda z własnym włazem w burcie (Stocznia, Andrzej 30.11.2026)"
+SHIP-VOYAGER,C4,5,1,Escape pod bay,20,13:Escape pod 1,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
 SHIP-VOYAGER,C5,6,1,Cargo hold,23,14:Cargo; 15:Parcel racks,,
 SHIP-VOYAGER,C6,7,1,Environmental systems,10,16:Air plant; 17:Water recycler,,"Linia Silnik, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOZYCJA metrażu małego statku"
 SHIP-VOYAGER,C6,7,2,Power converter,4,18:Battery and Brayton power converter,,"Linia Silnik, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOZYCJA metrażu małego statku"

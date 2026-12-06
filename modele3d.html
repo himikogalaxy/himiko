@@ -43,6 +43,13 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 #skala{position:fixed;left:12px;top:62px;font:600 13px system-ui,sans-serif;color:#e8ecf1;text-shadow:0 1px 2px #000;pointer-events:none;z-index:5}#skala .bar{height:6px;border:2px solid #e8ecf1;border-top:none;margin:3px 0 2px}#skala .wym{font-weight:400;opacity:.85}
 #toast{position:fixed;left:50%;top:64px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:8px 14px;display:none}
 #suwak{flex:1;min-width:140px;accent-color:var(--acc);height:44px}
+/* suwak przybliżenia (Andrzej 06.12.2026: „suwaczek przy każdym stateczku”, zepsute kółko myszy) */
+#zoomUI{position:fixed;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;z-index:6;
+  background:rgba(12,14,17,.72);border:1px solid var(--line);border-radius:999px;padding:8px 6px}
+#zoomUI button{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;font:700 22px/1 system-ui,sans-serif}
+#zoomSuw{writing-mode:vertical-lr;direction:rtl;width:32px;height:min(34vh,220px);accent-color:var(--acc);margin:0}
+#zoomUI .pom{font:600 11px system-ui,sans-serif;color:var(--mute);text-align:center;max-width:44px;line-height:1.15}
+@media (max-width:640px){#zoomSuw{height:min(26vh,160px)}#zoomUI{right:6px}}
 .etyk{font:500 15px 'Barlow Condensed',sans-serif;color:var(--dim);align-self:center;white-space:nowrap}
 #legenda{display:flex;flex-wrap:wrap;gap:4px 10px;font:500 13px 'Barlow Condensed',sans-serif;color:var(--dim)}
 #legenda i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
@@ -95,6 +102,12 @@ img,svg,video,canvas{max-width:100%}
   <h1>Modele 3D</h1>
   <select id="wybor" aria-label="Statek albo klasa"></select>
   <button id="infoBtn" aria-label="Dane i prompt">Dane · prompt</button>
+</div>
+<div id="zoomUI" role="group" aria-label="Przybliżenie">
+  <button id="zoomIn" type="button" aria-label="Przybliż">+</button>
+  <input type="range" id="zoomSuw" min="0" max="100" value="50" aria-label="Przybliżenie (suwak)">
+  <button id="zoomOut" type="button" aria-label="Oddal">−</button>
+  <button id="panReset" type="button" aria-label="Wyśrodkuj widok" title="Wyśrodkuj">⌖</button>
 </div>
 <div class="dol">
   <div id="wInfo" role="status"></div>
@@ -990,31 +1003,44 @@ $('suwak').addEventListener('input',e=>{ciecieS=e.target.value/100; ustawCiecie(
 
 /* ---------- kamera: obrót palcem, szczypanie, kółko ---------- */
 const KATY=[[T('Bok','Side'),0,0],[T('3/4 przód','3/4 front'),-0.85,0.32],[T('3/4 tył','3/4 rear'),0.85,0.32],[T('Dziób','Bow'),-Math.PI/2,0.0],[T('Rufa','Stern'),Math.PI/2,0.0],[T('Z góry','Top'),0,1.5]];
-let az=-0.85, el=0.32, zoom=1, cel=null;
+let az=-0.85, el=0.32, zoom=1, cel=null; const pan=new THREE.Vector3();   // przesunięcie widoku (lewy przycisk myszy)
 function dystans(){const v=cam.fov*Math.PI/360, h=Math.atan(Math.tan(v)*cam.aspect);return rozmiar/Math.sin(Math.min(v,h))*1.02*zoom}
 function ustawKamere(){
-  const d=dystans(); cam.position.set(d*Math.cos(el)*Math.sin(az),d*Math.sin(el),d*Math.cos(el)*Math.cos(az));
-  cam.near=d/100; cam.far=d*(U&&U.forma==='baza'?90:30); gwiazdy.scale.setScalar(d*12); gwiazdy.position.copy(cam.position); cam.updateProjectionMatrix(); cam.lookAt(0,0,0);
+  const d=dystans(); cam.position.set(d*Math.cos(el)*Math.sin(az),d*Math.sin(el),d*Math.cos(el)*Math.cos(az)).add(pan);
+  cam.near=d/100; cam.far=d*(U&&U.forma==='baza'?90:30); gwiazdy.scale.setScalar(d*12); gwiazdy.position.copy(cam.position); cam.updateProjectionMatrix(); cam.lookAt(pan);
 }
-const pt=new Map(); let pinch=0;
-canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);cel=null;markKat(-1)});
+const ZMIN=0.15,ZMAX=4;
+function ustawZoom(z){zoom=Math.max(ZMIN,Math.min(ZMAX,z))}
+function zoomDoSuw(){const s=$('zoomSuw');if(s&&document.activeElement!==s)s.value=Math.round(100*(1-Math.log(zoom/ZMIN)/Math.log(ZMAX/ZMIN)))}   // w górę = bliżej
+function przesun(dx,dy){   // przesunięcie w płaszczyźnie ekranu, o tyle pikseli, ile przesunięto mysz
+  const d=dystans(), m=2*d*Math.tan(cam.fov*Math.PI/360)/innerHeight, x=new THREE.Vector3(), y=new THREE.Vector3();
+  cam.updateMatrixWorld(); x.setFromMatrixColumn(cam.matrixWorld,0); y.setFromMatrixColumn(cam.matrixWorld,1);
+  pan.addScaledVector(x,-dx*m).addScaledVector(y,dy*m); const lim=rozmiar*3; if(pan.length()>lim)pan.setLength(lim)}
+const pt=new Map(); let pinch=0, tryb='obrot';   // Andrzej 06.12.2026: lewy przycisk = przesuwanie, prawy = obrót (palec na telefonie dalej obraca)
+canvas.addEventListener('contextmenu',e=>e.preventDefault());
+canvas.addEventListener('pointerdown',e=>{canvas.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);cel=null;markKat(-1);
+  tryb=(e.pointerType==='mouse'&&e.button===0&&!e.shiftKey)?'pan':'obrot'});
 canvas.addEventListener('pointermove',e=>{
   if(!pt.has(e.pointerId))return; const p=pt.get(e.pointerId);
-  if(pt.size===1){az-=(e.clientX-p[0])*0.008; el=Math.max(-1.55,Math.min(1.55,el+(e.clientY-p[1])*0.008))}
+  if(pt.size===1){if(tryb==='pan')przesun(e.clientX-p[0],e.clientY-p[1]);else{az-=(e.clientX-p[0])*0.008; el=Math.max(-1.55,Math.min(1.55,el+(e.clientY-p[1])*0.008))}}
   pt.set(e.pointerId,[e.clientX,e.clientY]);
-  if(pt.size===2){const[a,b]=[...pt.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)zoom=Math.max(0.15,Math.min(4,zoom*pinch/d));pinch=d}
+  if(pt.size===2){const[a,b]=[...pt.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pinch)ustawZoom(zoom*pinch/d);pinch=d}
 });
 const koniec=e=>{pt.delete(e.pointerId);if(pt.size<2)pinch=0};
 canvas.addEventListener('pointerup',koniec);
 canvas.addEventListener('pointerdown',e=>{dn=pt.size<=1?[e.clientX,e.clientY]:null});
 canvas.addEventListener('pointerup',e=>{if(ciecie&&dn&&Math.hypot(e.clientX-dn[0],e.clientY-dn[1])<7)wybierzWn(e);dn=null});canvas.addEventListener('pointercancel',koniec);
-canvas.addEventListener('wheel',e=>{e.preventDefault();zoom=Math.max(0.15,Math.min(4,zoom*Math.exp(e.deltaY*0.001)))},{passive:false});
+canvas.addEventListener('wheel',e=>{e.preventDefault();ustawZoom(zoom*Math.exp(e.deltaY*0.001))},{passive:false});
+$('zoomSuw').addEventListener('input',e=>{ustawZoom(ZMIN*Math.pow(ZMAX/ZMIN,1-e.target.value/100))});
+$('zoomIn').addEventListener('click',()=>ustawZoom(zoom/1.25)); $('zoomOut').addEventListener('click',()=>ustawZoom(zoom*1.25));
+$('panReset').addEventListener('click',()=>{pan.set(0,0,0)});
+[['zoomUI','Przybliżenie','Zoom'],['zoomIn','Przybliż','Zoom in'],['zoomOut','Oddal','Zoom out'],['zoomSuw','Przybliżenie (suwak)','Zoom slider'],['panReset','Wyśrodkuj widok (lewy przycisk myszy przesuwa, prawy obraca)','Centre the view (left mouse button pans, right rotates)']].forEach(([i,p,e])=>{$(i).setAttribute('aria-label',T(p,e));$(i).title=T(p,e)});
 
 function markKat(i){[...$('katy').children].forEach((b,j)=>b.classList.toggle('on',j===i))}
 $('katy').innerHTML=KATY.map((k,i)=>`<button data-i="${i}">${k[0]}</button>`).join('')+`<button data-i="r">${T('Reset zoomu','Reset zoom')}</button>`;
 $('katy').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  if(b.dataset.i==='r'){zoom=1;return}
-  const i=+b.dataset.i, k=KATY[i]; markKat(i); zoom=1;
+  if(b.dataset.i==='r'){zoom=1;pan.set(0,0,0);return}
+  const i=+b.dataset.i, k=KATY[i]; markKat(i); zoom=1; pan.set(0,0,0);
   let a=k[1]; while(a-az>Math.PI)a-=2*Math.PI; while(az-a>Math.PI)a+=2*Math.PI;
   if(ruch)cel=[a,k[2]]; else{az=a;el=k[2]}});
 
@@ -1022,10 +1048,10 @@ function rozmiarOkna(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam
 addEventListener('resize',rozmiarOkna); rozmiarOkna();
 (function petla(){
   if(cel){az+=(cel[0]-az)*0.12;el+=(cel[1]-el)*0.12;if(Math.abs(cel[0]-az)+Math.abs(cel[1]-el)<0.002){az=cel[0];el=cel[1];cel=null}}
-  ustawKamere(); skala(); R.render(scene,cam); requestAnimationFrame(petla);
+  ustawKamere(); skala(); zoomDoSuw(); R.render(scene,cam); requestAnimationFrame(petla);
 })();
 function skala(){   // PODZIAŁKA W METRACH (Andrzej 06.12.2026): długość odcinka liczona z odległości kamery do środka sceny
-  const d=cam.position.length(), pxm=(innerHeight/2)/(d*Math.tan(cam.fov*Math.PI/360));
+  const d=cam.position.distanceTo(pan), pxm=(innerHeight/2)/(d*Math.tan(cam.fov*Math.PI/360));
   let n=1; for(const k of [1,2,5,10,20,50,100,200,500,1000,2000,5000,10000]){n=k; if(k*pxm>=60)break}
   $('skBar').style.width=Math.round(n*pxm)+'px'; $('skTxt').textContent=n.toLocaleString(PUB?'en':'pl-PL')+' m · 👤 1,8 m'.replace('1,8',PUB?'1.8':'1,8');
   $('skWym').textContent=WYM?T('długość ','length ')+fmt(WYM.L)+' m · Ø '+fmt(WYM.D)+' m':'';
@@ -1036,7 +1062,7 @@ function skala(){   // PODZIAŁKA W METRACH (Andrzej 06.12.2026): długość odc
 const byId=Object.fromEntries([...D.jednostki,...(D.klasy_jednostki||[]),...(D.pojazdy||[])].map(u=>[u.id,u]));
 $('wybor').innerHTML=`<optgroup label="${T('Statki','Ships')}">`+D.jednostki.map(u=>`<option value="${esc(u.id)}">${esc(u.nazwa)} · ${esc(u.typ)}</option>`).join('')+'</optgroup>'
   +((D.pojazdy||[]).length?`<optgroup label="${T('Pojazdy naziemne','Ground vehicles')}">`+D.pojazdy.map(u=>`<option value="${esc(u.id)}">${esc(u.nazwa===u.nr?u.nr:u.nazwa+' · '+u.nr)} · ${esc(u.typ)}</option>`).join('')+'</optgroup>':'')+`<optgroup label="${T('Klasy (szablony.csv)','Ship classes')}">`+D.klasy.map((k,i)=>`<option value="K${i}"${k.id?'':' disabled'}>${esc(k.klasa)}${k.id?(k.wzor==='kreator'?T(' · wzorzec z kreatora',' · class model'):T(' · wzór ',' · like the ')+esc(k.wzor)):T(' · brak danych kształtu',' · no shape data yet')}</option>`).join('')+'</optgroup>';
-function wybierz(v){
+function wybierz(v){pan.set(0,0,0);
   let u, klasa=null;
   if(v[0]==='K'){klasa=D.klasy[+v.slice(1)]; u=byId[klasa.id]} else u=byId[v];
   if(!u)return; zbuduj(u); karta(u,klasa); if(!EMBED)try{localStorage.setItem('m3d',v)}catch(e){}

@@ -106,31 +106,31 @@ warta_obsada,2;2,"guard at the vault: shifts ; Wardens per shift (one inside, on
 kwaterunek_rozbudowa,za zgodą Andrzeja,"APPROVED by Andrzej 23.11.2026: BUILDING additional housing (enlarging the ship) requires his consent or order and information about the situation. The engine does NOT build by itself: no room = a NO HOUSING hook with a hint of the command `python3 silnik.py --kwaterunek SHIP-… --wykonaj --rozbuduj` (a new officer's cabin of 16 m² or a single of 12 m² on the deck of cabins of that type). In the future: a refit at the shipyard, paid (we develop the galactic system later)"
 kwaterunek_przebudowa,teraz od ręki; w przyszłości praca mechaników,APPROVED (direction) by Andrzej 23.11.2026: REMODELLING an existing flat into smaller ones (e.g. a reserve family flat into single or officer's cabins) needs neither a shipyard nor consent; today it happens at once (the Shipyard changes the types in mieszkania.csv). In the future it will take mechanics' and ship engineers' time (work like a repair); the mechanism is to be built with the Engine Rules chat
 szalupy_cwiczenia_dni,91,"evacuation drills every this many days on each unit with lifeboats (once a quarter; Andrzej 25.11.2026, Life Engine); effect of drilling in a crisis: later (Game Master, ship combat)"
-wrak_odzysk_eng_baza,0.5,"odzysk z wraku: mnożnik = baza + krok × poziom najlepszego ENG na pokładzie wyprawy (PROPOZYCJA, Andrzej 29.11.2026: ENG ma zwiększać odzysk)"
-wrak_odzysk_eng_krok,0.1,"odzysk z wraku: przyrost mnożnika na poziom ENG (5 = ×1,0; 8 = ×1,3; 1 = ×0,6; PROPOZYCJA)"
-szkolenie_nauczyciel_min,5,szkolenia: nauczyciel musi mieć poziom co najmniej 5 (i wyższy niż uczeń); niżej tylko odstępstwo decyzją Andrzeja (Andrzej 30.11.2026)
-szkolenie_min_wielkosc,medium,"szkolenia tylko na okręcie co najmniej tej wielkości z klasy (szablony.csv: wielkosc; skala craft < small < medium < large < capital); oba warunki naraz z szkolenie_min_zaloga (Andrzej 30.11.2026: liczy się i wielkość okrętu, i załogi; próg zatwierdzony: „Pasują”)"
-szkolenie_min_zaloga,30,szkolenia tylko przy załodze co najmniej tylu osób (bez asystentów); mniej = ludzie rosną tylko z akcji (Andrzej 30.11.2026: na Kittiwake z 14 osobami nie ma sensu szkolić; próg zatwierdzony: „Pasują”)
-asystent_na_zaloge,30,"asystenci (uczniowie okrętu, ponad etat): najwyżej 1 na tyle osób załogi, w górę (Andrzej 30.11.2026: 14 osób → 1, 90 osób → 3)"
-asystent_akcje_miesiac,2,asystent: udane akcje w fachu co 30 dni za naukę u opiekuna (PROPOZYCJA)
-asystent_opiekun_max,1,asystenci: najwyżej tylu asystentów na jednego opiekuna z fachu (PROPOZYCJA)
-asystent_wiek_od,12,asystenci: najmłodszy wiek (PROPOZYCJA)
-asystent_wiek_do,17,asystenci: najstarszy wiek (PROPOZYCJA); dorosły asystent trafia do puli gotowych do służby i czeka w kolejce na przydział (Andrzej 30.11.2026)
-centrum_rekrutacji,STN-41015,"centrum rekrutacji na Księżycu (Andrzej 30.11.2026): gotowi do służby lecą tam kurierem i czekają w kolejce; wakat na dowolnym okręcie bierze najpierw z kolejki (fach i dział jak w roli), dopiero potem nowy rekrut z Ziemi; wszystko idzie przez centrum, bez przerzutów okręt–okręt (na razie)"
-hydroponika_pokrycie_STN-60846,0.04,"Lassell Station: hydroponika 400 m² (sektor B3) na ok. 225 osób = ok. 1,8 m² na osobę; ta sama miara co Halley (ok. 45 m² na osobę = pełne pokrycie) i NASA (40–50 m² upraw na osobę, Wheeler 2021); razy stan sprzętu/100 (Andrzej 05.12.2026, zgłoszenie czatu Stocznia)"
-archiwum_szczebel_STN-60846,"Vault, small house",ZATWIERDZONE przez Andrzeja 05.12.2026: Lassell Station ma mały dom Zakonu (archiwista i 2 wartowników) zamiast pełnego skarbca; obsada w archiwa_obsada.csv; szczebel z reguły wygrywa z progami ludzi
-warta_obsada_STN-60846,1;1,ZATWIERDZONE przez Andrzeja 05.12.2026: mały dom Zakonu w Lassell: dwie zmiany po jednym Wartowniku (pełny skarbiec: warta_obsada 2;2)
+wrak_odzysk_eng_baza,0.5,"salvage from a wreck: multiplier = base + step × level of the best ENG aboard the expedition (PROPOSAL, Andrzej 29.11.2026: ENG should increase salvage)"
+wrak_odzysk_eng_krok,0.1,salvage from a wreck: multiplier increase per ENG level (5 = ×1.0; 8 = ×1.3; 1 = ×0.6; PROPOSAL)
+szkolenie_nauczyciel_min,5,training: the teacher must have at least level 5 (and higher than the student); lower only as an exception by Andrzej's decision (Andrzej 30.11.2026)
+szkolenie_min_wielkosc,medium,"training only on a ship of at least this size class (szablony.csv: wielkosc; scale craft < small < medium < large < capital); both conditions together with szkolenie_min_zaloga (Andrzej 30.11.2026: both the ship's size and the crew's count; threshold approved: ""They fit"")"
+szkolenie_min_zaloga,30,"training only with a crew of at least this many people (without assistants); fewer = people grow only through actions (Andrzej 30.11.2026: no point in training on the Kittiwake with 14 people; threshold approved: ""They fit"")"
+asystent_na_zaloge,30,"assistants (ship's apprentices, above establishment): at most 1 per this many crew, rounded up (Andrzej 30.11.2026: 14 people → 1, 90 people → 3)"
+asystent_akcje_miesiac,2,assistant: successful actions in the trade every 30 days for learning under a mentor (PROPOSAL)
+asystent_opiekun_max,1,assistants: at most this many assistants per mentor of the trade (PROPOSAL)
+asystent_wiek_od,12,assistants: youngest age (PROPOSAL)
+asystent_wiek_do,17,assistants: oldest age (PROPOSAL); an adult assistant joins the pool of those ready for service and waits in the queue for an assignment (Andrzej 30.11.2026)
+centrum_rekrutacji,STN-41015,"recruitment center on the Moon (Andrzej 30.11.2026): those ready for service fly there by courier and wait in the queue; a vacancy on any ship is filled first from the queue (trade and department as in the role), only then by a new recruit from Earth; everything goes through the center, no ship-to-ship transfers (for now)"
+hydroponika_pokrycie_STN-60846,0.04,"Lassell Station: hydroponics 400 m² (sector B3) for about 225 people = about 1.8 m² per person; the same measure as the Halley (about 45 m² per person = full coverage) and NASA (40–50 m² of crops per person, Wheeler 2021); times equipment condition/100 (Andrzej 05.12.2026, Shipyard chat report)"
+archiwum_szczebel_STN-60846,"Vault, small house",APPROVED by Andrzej 05.12.2026: Lassell Station has a small house of the Order (an archivist and 2 wardens) instead of a full vault; staffing in archiwa_obsada.csv; the rank rule wins over people thresholds
+warta_obsada_STN-60846,1;1,APPROVED by Andrzej 05.12.2026: the small house of the Order in Lassell: two shifts of one Warden each (full vault: warta_obsada 2;2)
 woda_isru_STN-60846,10,"Zasady silnika 05.12.2026 ZATWIERDZONE przez Andrzeja 05.12.2026 (Mistrz Gry): topialnia lodu Trytona (B7 Ice mine and melter) dolewa 10 dni wody na dzień (ok. 8 t: 225 osób × 3,5 kg × 10) × stan sprzętu; wydajności topialni Stocznia nie podała (nie mam tej danej), liczba tak dobrana, żeby woda nie była problemem bez awarii; woda dla elektrolizera (tankowanie lądowników) też stąd"
-woda_isru_max_STN-60846,600,"Zasady silnika 05.12.2026: topialnia dolewa wodę do 600 dni (zapas startowy Lassell Station, szablony_zapasy.csv); kurier wody nie wozi"
-zywy_swiat_od,2085-09-01,ZATWIERDZONE (mechanizm) przez Andrzeja 05.12.2026 (Mistrz Gry): żywy świat w kroku czasu od 1. dnia następnego miesiąca; rzut 1. dnia każdego miesiąca ziemskiego (zywy_swiat.py)
-przybysz_rola_trader,ROLA-091,żywy świat: rola przybysza typu trader (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_carrier,ROLA-092,żywy świat: rola przybysza typu carrier (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_prospector,ROLA-094,żywy świat: rola przybysza typu prospector (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_mercenary,ROLA-095,żywy świat: rola przybysza typu mercenary (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_journalist,ROLA-096,żywy świat: rola przybysza typu journalist (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_bounty_hunter,ROLA-097,żywy świat: rola przybysza typu bounty hunter (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_small_firm,ROLA-098,żywy świat: rola przybysza typu small firm (role.csv); Zasady silnika 05.12.2026
-przybysz_rola_corporation,ROLA-099,żywy świat: rola przybysza typu corporation (role.csv); Zasady silnika 05.12.2026
+woda_isru_max_STN-60846,600,"Engine Rules 05.12.2026: the melter tops water up to 600 days (Lassell Station starting stock, szablony_zapasy.csv); the courier does not carry water"
+zywy_swiat_od,2085-09-01,APPROVED (mechanism) by Andrzej 05.12.2026 (Game Master): the living world in the time step from the 1st day of the next month; a roll on the 1st day of each Earth month (zywy_swiat.py)
+przybysz_rola_trader,ROLA-091,living world: newcomer role of type trader (role.csv); Engine Rules 05.12.2026
+przybysz_rola_carrier,ROLA-092,living world: newcomer role of type carrier (role.csv); Engine Rules 05.12.2026
+przybysz_rola_prospector,ROLA-094,living world: newcomer role of type prospector (role.csv); Engine Rules 05.12.2026
+przybysz_rola_mercenary,ROLA-095,living world: newcomer role of type mercenary (role.csv); Engine Rules 05.12.2026
+przybysz_rola_journalist,ROLA-096,living world: newcomer role of type journalist (role.csv); Engine Rules 05.12.2026
+przybysz_rola_bounty_hunter,ROLA-097,living world: newcomer role of type bounty hunter (role.csv); Engine Rules 05.12.2026
+przybysz_rola_small_firm,ROLA-098,living world: newcomer role of type small firm (role.csv); Engine Rules 05.12.2026
+przybysz_rola_corporation,ROLA-099,living world: newcomer role of type corporation (role.csv); Engine Rules 05.12.2026
 przybysz_rola_taxi_courier,ROLA-101,żywy świat: rola przybysza typu taxi & courier (role.csv); Zasady silnika 06.12.2026
 leki_osoby_odniesienia,90,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Mistrz Gry): leki_na_chorego_dziennie (0,3 %) dotyczy zapasu liczonego na 90 osób (Halley); każda jednostka: 0,3 % × 90 / liczba osób, dla której liczony jest jej zapas (pełna załoga albo jedzący), więc chory zużywa tyle samo kg wszędzie (Lassell 225 osób → 0,12 %; zastępuje regułę leki_na_chorego_dziennie_STN-60846)"
 zywnosc_kg_osoba_dzien,1.8,"Zasady silnika 05.12.2026: masa jedzenia na osobę i dzień (NASA: ok. 1,8 kg z opakowaniem); do wyceny kradzieży jedzenia przez piratów (żywy świat)"

@@ -31,53 +31,53 @@ SHIP-HALLEY,hydrogen,9.19,t,"starting stock: 2 full refuellings of Tern and both
 SHIP-HALLEY,oxygen,55.17,t,starting stock: 2 full refuellings of Tern and both shuttles; from electrolysis; surplus to the air system; Andrzej's decision 22.11.2026 (amount: PROPOSAL)
 SHIP-NIULANG,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-ZHINU,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-SUIREN,food,198.98,days,"szablon Supply Tender: kurier, ok. 200 dni dla pełnej załogi; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,food,198.98,days,"Supply Tender template: courier, about 200 days for a full crew; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
 SHIP-SUIREN,fresh food,18.62,days,"szablon; bez hydroponiki; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,water (recycled),299,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,air reserve,30,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,fuel,100,%,"liczone z fizyki (manewry.csv, statki.csv); tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,fuel,100,%,"calculated from physics (manewry.csv, statki.csv); the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
 SHIP-SUIREN,spare parts,79.933,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,medical supplies,89.967,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,food quality,7,1–10,"wpływa na morale; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,equipment condition,95,%,"spada bez części; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,medbay beds,2,beds,"pojemność; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,crew cohesion,1,days together,"nowa załoga z kreatora; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,food quality,7,1–10,"affects morale; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
+SHIP-SUIREN,equipment condition,95,%,"drops without spare parts; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
+SHIP-SUIREN,medbay beds,2,beds,"capacity; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
+SHIP-SUIREN,crew cohesion,1,days together,"new crew from the creator; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
 SHIP-SUIREN,shield ice,87,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-BIFANG,fuel,100,%,"pełne zbiorniki na start (Stocznia 05.12.2026, jak Tern); wodór z atmosfery Neptuna: zbieracz tankuje się sam w czasie zbierania"
-SHIP-ZHUQUE,fuel,100,%,"pełne zbiorniki na start (Stocznia 05.12.2026, jak Tern); wodór z atmosfery Neptuna: zbieracz tankuje się sam w czasie zbierania"
-SHIP-JINGWEI,fuel,100,%,"pełne zbiorniki na start (Stocznia 05.12.2026, jak Tern); wodór z atmosfery Neptuna: zbieracz tankuje się sam w czasie zbierania"
-SHIP-FENGHUANG,fuel,100,%,"pełne zbiorniki na start (Stocznia 05.12.2026, jak Tern); wodór z atmosfery Neptuna: zbieracz tankuje się sam w czasie zbierania"
-SHIP-HOUTU,fuel,100,%,"pełne zbiorniki na start (Stocznia 05.12.2026, jak Tern); H2/O2; tankowanie po powrocie z magazynu wodoru i tlenu Lassell Station"
-SHIP-TUDI,fuel,100,%,"pełne zbiorniki na start (Stocznia 05.12.2026, jak Tern); H2/O2; tankowanie po powrocie z magazynu wodoru i tlenu Lassell Station"
-STN-60846,hydrogen,53.2,t,"zapas startowy: 2 pełne tankowania obu lądowników (2 × 2 × 13,30 t H2), jak Halley (Stocznia 05.12.2026); dorabia elektrolizer z lodu wodnego"
-STN-60846,oxygen,319.32,t,"zapas startowy: 2 pełne tankowania obu lądowników (2 × 2 × 79,83 t O2); nadwyżka do powietrza bazy"
-STN-60846,food,398.96,days,"baza: kurier (tankowiec Suiren) ok. 1,8 kursu na rok, zapas na ponad pół roku z rezerwą"
+SHIP-BIFANG,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); hydrogen from Neptune's atmosphere: the scoop refuels itself while collecting"
+SHIP-ZHUQUE,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); hydrogen from Neptune's atmosphere: the scoop refuels itself while collecting"
+SHIP-JINGWEI,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); hydrogen from Neptune's atmosphere: the scoop refuels itself while collecting"
+SHIP-FENGHUANG,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); hydrogen from Neptune's atmosphere: the scoop refuels itself while collecting"
+SHIP-HOUTU,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); H2/O2; refueling after return from the Lassell Station hydrogen and oxygen store"
+SHIP-TUDI,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); H2/O2; refueling after return from the Lassell Station hydrogen and oxygen store"
+STN-60846,hydrogen,53.2,t,"starting stock: 2 full refuelings of both landers (2 × 2 × 13.30 t H2), like the Halley (Shipyard 05.12.2026); the electrolyzer makes more from water ice"
+STN-60846,oxygen,319.32,t,starting stock: 2 full refuelings of both landers (2 × 2 × 79.83 t O2); surplus goes to the base's air
+STN-60846,food,398.96,days,"base: courier (the tanker Suiren) about 1.8 runs a year, supplies for more than half a year with a reserve"
 STN-60846,fresh food,28.205,days,hydroponika 400 m² (sektor B3)
-STN-60846,water (recycled),600,days,"woda z lodu Trytona (ISRU, B7)"
-STN-60846,air reserve,60,days,tlen z elektrolizy (B7)
+STN-60846,water (recycled),600,days,"water from Triton's ice (ISRU, B7)"
+STN-60846,air reserve,60,days,oxygen from electrolysis (B7)
 STN-60846,spare parts,79.933,%,szablon bazy
 STN-60846,medical supplies,89.967,%,szablon bazy
-STN-60846,food quality,7,1–10,miasteczko górnicze; wpływa na morale
+STN-60846,food quality,7,1–10,a mining town; affects morale
 STN-60846,equipment condition,90,%,falls without parts
-STN-60846,medbay beds,4,beds,"ambulatorium 4 łóżka (Stocznia, B3)"
+STN-60846,medbay beds,4,beds,"clinic with 4 beds (Shipyard, B3)"
 STN-60846,crew cohesion,3001,days together,baza od 2074
-SHIP-HONGYUN,food,119.988,days,szablon Light Freighter: dla pełnej załogi i pasażerów
+SHIP-HONGYUN,food,119.988,days,Light Freighter template: for a full crew and passengers
 SHIP-HONGYUN,fresh food,19.6,days,szablon; bez hydroponiki
 SHIP-HONGYUN,water (recycled),300,days,szablon
 SHIP-HONGYUN,air reserve,30,days,szablon
-SHIP-HONGYUN,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
-SHIP-HONGYUN,spare parts,69.933,%,"szablon; tania klasa, magazyn części skromny (PROPOZYCJA)"
+SHIP-HONGYUN,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
+SHIP-HONGYUN,spare parts,69.933,%,"template; a cheap class, a modest spare-parts store (PROPOSAL)"
 SHIP-HONGYUN,medical supplies,89.967,%,szablon
 SHIP-HONGYUN,food quality,7,1–10,affects morale
 SHIP-HONGYUN,equipment condition,85,%,falls without parts
 SHIP-HONGYUN,medbay beds,2,beds,capacity
 SHIP-HONGYUN,crew cohesion,1,days together,new crew from the creator
 SHIP-HONGYUN,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-MERIDIAN,food,149.985,days,szablon Passenger Packet: dla pełnej załogi i pasażerów
+SHIP-MERIDIAN,food,149.985,days,Passenger Packet template: for a full crew and passengers
 SHIP-MERIDIAN,fresh food,19.6,days,szablon; bez hydroponiki
 SHIP-MERIDIAN,water (recycled),300,days,szablon
 SHIP-MERIDIAN,air reserve,30,days,szablon
-SHIP-MERIDIAN,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-MERIDIAN,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
 SHIP-MERIDIAN,spare parts,69.933,%,szablon
 SHIP-MERIDIAN,medical supplies,89.967,%,szablon
 SHIP-MERIDIAN,food quality,7,1–10,affects morale
@@ -85,11 +85,11 @@ SHIP-MERIDIAN,equipment condition,85,%,falls without parts
 SHIP-MERIDIAN,medbay beds,6,beds,capacity
 SHIP-MERIDIAN,crew cohesion,1,days together,new crew from the creator
 SHIP-MERIDIAN,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-STONECHAT,food,178.982,days,szablon Prospector: dla pełnej załogi i pasażerów
+SHIP-STONECHAT,food,178.982,days,Prospector template: for a full crew and passengers
 SHIP-STONECHAT,fresh food,18.62,days,szablon; bez hydroponiki
 SHIP-STONECHAT,water (recycled),299,days,szablon
 SHIP-STONECHAT,air reserve,30,days,szablon
-SHIP-STONECHAT,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-STONECHAT,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
 SHIP-STONECHAT,spare parts,54.933,%,szablon
 SHIP-STONECHAT,medical supplies,89.967,%,szablon
 SHIP-STONECHAT,food quality,7,1–10,affects morale
@@ -97,11 +97,11 @@ SHIP-STONECHAT,equipment condition,70,%,falls without parts
 SHIP-STONECHAT,medbay beds,2,beds,capacity
 SHIP-STONECHAT,crew cohesion,1,days together,new crew from the creator
 SHIP-STONECHAT,shield ice,33.3,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-MERLIN,food,89.991,days,szablon Fast Courier: dla pełnej załogi i pasażerów
+SHIP-MERLIN,food,89.991,days,Fast Courier template: for a full crew and passengers
 SHIP-MERLIN,fresh food,19.6,days,szablon; bez hydroponiki
 SHIP-MERLIN,water (recycled),300,days,szablon
 SHIP-MERLIN,air reserve,30,days,szablon
-SHIP-MERLIN,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-MERLIN,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
 SHIP-MERLIN,spare parts,79.933,%,szablon
 SHIP-MERLIN,medical supplies,89.967,%,szablon
 SHIP-MERLIN,food quality,7,1–10,affects morale
@@ -109,11 +109,11 @@ SHIP-MERLIN,equipment condition,95,%,falls without parts
 SHIP-MERLIN,medbay beds,2,beds,capacity
 SHIP-MERLIN,crew cohesion,1,days together,new crew from the creator
 SHIP-MERLIN,shield ice,33.3,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-VIGIL,food,118.988,days,szablon Patrol Cutter: dla pełnej załogi i pasażerów
+SHIP-VIGIL,food,118.988,days,Patrol Cutter template: for a full crew and passengers
 SHIP-VIGIL,fresh food,18.62,days,szablon; bez hydroponiki
 SHIP-VIGIL,water (recycled),299,days,szablon
 SHIP-VIGIL,air reserve,30,days,szablon
-SHIP-VIGIL,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-VIGIL,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
 SHIP-VIGIL,spare parts,79.933,%,szablon
 SHIP-VIGIL,medical supplies,89.967,%,szablon
 SHIP-VIGIL,food quality,7,1–10,affects morale
@@ -125,7 +125,7 @@ SHIP-VOYAGER,food,60,days,"szablon Orbital Taxi: dla pilota i pasażerów; kursy
 SHIP-VOYAGER,fresh food,10,days,szablon; bez hydroponiki
 SHIP-VOYAGER,water (recycled),120,days,szablon
 SHIP-VOYAGER,air reserve,10,days,szablon; kursy krótkie
-SHIP-VOYAGER,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-VOYAGER,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
 SHIP-VOYAGER,spare parts,80,%,szablon
 SHIP-VOYAGER,medical supplies,90,%,szablon: apteczka
 SHIP-VOYAGER,food quality,5,1–10,affects morale
