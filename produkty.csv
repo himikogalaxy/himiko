@@ -92,3 +92,4 @@ missiles,Missiles,goods,Z,szt.,"elektronika, paliwo, materiały wybuchowe",,unit
 luxury_goods,Luxury goods,goods,Z,szt.,—,,unit to be confirmed
 street_chips,Street chips,goods,Z,szt.,—,,unit to be confirmed; contraband
 argon,Argon,processed,0,kg,destylacja powietrza,0.38,paliwo barki elektrycznej (VASIMR)
+radiation_suit,Radiation-absorbing suit,goods,Z,szt.,"tkaniny, tworzywa bogate w wodór (polietylen), elektronika",39000,"kombinezon pochłaniający promieniowanie (technologia radiation_suit): −30 % dawki; cena PROPOZYCJA: ok. 15 kg × 1 725 Kr/kg × 1,5 (jak sprzęt kosmiczny i statki) = 38 800 Kr; produkcja tylko na Ziemi (firmy we mgle, łańcuch dostaw: linia Architekt); Andrzej 06.12.2026 (Himiko Silnik 1)"
