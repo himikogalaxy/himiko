@@ -6,6 +6,8 @@ udzial_D_masa,0.4,ułamek,"D-He3 1:1 atomów: D 2 u, He-3 3 u → deuter 40% mas
 zapas_zbiornikow,0.10,ułamek,"izolacja kriogeniczna, ścianki, wolna przestrzeń nad cieczą"
 rdzen_r_m,8.0,m,"standard Stoczni: rdzeń mieszkalny Ø 16 m (wariant Płaszcz, Andrzej 19.11.2026); mały statek bez płaszcza = kadłub Ø 16 m"
 szyb_m2,8.0,m2,"winda 2,4 × 2,4 m (5,8 m²) + 2 drabiny awaryjne po ok. 1,1 m²"
+maly_kadlub_r_m,4,m,"mały statek (kadłub Ø do 8 m, np. Orbital Taxi): bez windy, sama drabina; Linia Silnik 06.12.2026 (PROPOZYCJA)"
+szyb_maly_m2,1.5,m2,drabina i właz między pokładami małego statku (bez windy); Linia Silnik 06.12.2026 (PROPOZYCJA)
 ladunek_gestosc_t_m3,0.5,t/m3,"mieszany ładunek zaopatrzeniowy (woda 1,0; żywność pakowana ok. 0,6; części ok. 0,4)"
 ladunek_dostep,1.3,mnożnik,"przejścia, mocowania, dźwig: +30% objętości"
 kwatery_m2_na_osobe,10,m2,kajuta ok. 6 m² + udział w higienie i przejściach

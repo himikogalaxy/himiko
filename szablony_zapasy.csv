@@ -152,3 +152,14 @@ Liner,food quality,9,1–10,affects morale
 Liner,equipment condition,95,%,falls without parts
 Liner,medbay beds,6,beds,capacity
 Liner,crew cohesion,0,days together,new crew from the creator
+Orbital Taxi,food,60,days,"szablon Orbital Taxi: dla pilota i pasażerów; kursy trwają dni, tankowanie i zakupy w porcie"
+Orbital Taxi,fresh food,10,days,szablon; bez hydroponiki
+Orbital Taxi,water (recycled),120,days,szablon
+Orbital Taxi,air reserve,10,days,szablon; kursy krótkie
+Orbital Taxi,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+Orbital Taxi,spare parts,80,%,szablon
+Orbital Taxi,medical supplies,90,%,szablon: apteczka
+Orbital Taxi,food quality,5,1–10,affects morale
+Orbital Taxi,equipment condition,95,%,falls without parts
+Orbital Taxi,medbay beds,1,beds,pojemność: koja pasażerska jako leżanka przy apteczce
+Orbital Taxi,crew cohesion,0,days together,new crew from the creator
