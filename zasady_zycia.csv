@@ -131,6 +131,7 @@ przybysz_rola_journalist,ROLA-096,żywy świat: rola przybysza typu journalist (
 przybysz_rola_bounty_hunter,ROLA-097,żywy świat: rola przybysza typu bounty hunter (role.csv); Zasady silnika 05.12.2026
 przybysz_rola_small_firm,ROLA-098,żywy świat: rola przybysza typu small firm (role.csv); Zasady silnika 05.12.2026
 przybysz_rola_corporation,ROLA-099,żywy świat: rola przybysza typu corporation (role.csv); Zasady silnika 05.12.2026
+przybysz_rola_taxi_courier,ROLA-101,żywy świat: rola przybysza typu taxi & courier (role.csv); Zasady silnika 06.12.2026
 leki_osoby_odniesienia,90,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Mistrz Gry): leki_na_chorego_dziennie (0,3 %) dotyczy zapasu liczonego na 90 osób (Halley); każda jednostka: 0,3 % × 90 / liczba osób, dla której liczony jest jej zapas (pełna załoga albo jedzący), więc chory zużywa tyle samo kg wszędzie (Lassell 225 osób → 0,12 %; zastępuje regułę leki_na_chorego_dziennie_STN-60846)"
 zywnosc_kg_osoba_dzien,1.8,"Zasady silnika 05.12.2026: masa jedzenia na osobę i dzień (NASA: ok. 1,8 kg z opakowaniem); do wyceny kradzieży jedzenia przez piratów (żywy świat)"
 zywy_swiat_kotwica_Stacja,KOT-0014,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Mistrz Gry): Stacja dochodzi do rzutu przybyszów, gdy ta kotwica zadziała"
