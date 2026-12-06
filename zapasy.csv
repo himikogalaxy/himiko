@@ -121,18 +121,18 @@ SHIP-VIGIL,equipment condition,95,%,falls without parts
 SHIP-VIGIL,medbay beds,2,beds,capacity
 SHIP-VIGIL,crew cohesion,1,days together,new crew from the creator
 SHIP-VIGIL,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-VOYAGER,food,60,days,"szablon Orbital Taxi: dla pilota i pasażerów; kursy trwają dni, tankowanie i zakupy w porcie"
+SHIP-VOYAGER,food,60,days,"Orbital Taxi template: for the pilot and passengers; runs last days, refuelling and shopping in port"
 SHIP-VOYAGER,fresh food,10,days,szablon; bez hydroponiki
 SHIP-VOYAGER,water (recycled),120,days,szablon
-SHIP-VOYAGER,air reserve,10,days,szablon; kursy krótkie
+SHIP-VOYAGER,air reserve,10,days,template; short runs
 SHIP-VOYAGER,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
 SHIP-VOYAGER,spare parts,80,%,szablon
 SHIP-VOYAGER,medical supplies,90,%,szablon: apteczka
 SHIP-VOYAGER,food quality,5,1–10,affects morale
 SHIP-VOYAGER,equipment condition,95,%,falls without parts
-SHIP-VOYAGER,medbay beds,1,beds,pojemność: koja pasażerska jako leżanka przy apteczce
+SHIP-VOYAGER,medbay beds,1,beds,capacity: passenger berth used as a couch next to the first-aid kit
 SHIP-VOYAGER,crew cohesion,0,days together,new crew from the creator
 SHIP-VOYAGER,shield ice,0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-VOYAGER,shield ice [lód tarczy],0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-HALLEY,radiation suits,113,pcs,kombinezony pochłaniające promieniowanie na stanie (Andrzej 06.12.2026: państwowe instytucje i okręty mają ich niemało); załoga 90 + 25 % zapasu: PROPOZYCJA; obejmują też Terna i promy
-SHIP-KITTIWAKE,radiation suits,19,pcs,kombinezony pochłaniające promieniowanie na stanie (Andrzej 06.12.2026: państwowe instytucje i okręty mają ich niemało); załoga 15 + 25 % zapasu: PROPOZYCJA
+SHIP-HALLEY,radiation suits,113,pcs,radiation-absorbing suits in stock (Andrzej 06.12.2026: state institutions and warships have plenty of them); crew 90 + 25 % reserve: PROPOSAL; also covers the Tern and the shuttles
+SHIP-KITTIWAKE,radiation suits,19,pcs,radiation-absorbing suits in stock (Andrzej 06.12.2026: state institutions and warships have plenty of them); crew 15 + 25 % reserve: PROPOSAL
