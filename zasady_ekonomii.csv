@@ -23,7 +23,7 @@ styl_zwykly,15,% of net pay each month for personal life
 styl_rozrzutny,35,% of net pay each month for personal life
 zdarzenia_finansowe,k100 raz w miesiącu,every living person rolls d100 on payday (table zdarzenia_finansowe.csv); people with an addiction roll additionally; seed = date + number
 prog_dziennika,1,a financial event of at least this many net salaries goes into the log as a story hook
-pensja_naukowca,tytuł + stanowisko,"rank = title (Student 1, Bachelor 2, Master 3, PhD 4, Professor 5, Academician 6, from the skill level of the post: ludzie.csv umiejetnosc_stanowiska; the title on the card is personal, from the best specialization) + post (science chief +2, deputy/head +1); as in reality: education and function"
+pensja_naukowca,tytuł + stanowisko,"szczebel = tytuł (Student 1, Bachelor 2, Master 3, PhD 4, Professor 5, Academician 6, z poziomu umiejętności stanowiska: ludzie.csv umiejetnosc_stanowiska; tytuł na karcie jest osobisty, z najlepszej specjalizacji) + stanowisko (szef naukowy +2, zastępca/kierownik +1); jak w rzeczywistości: wykształcenie i funkcja"
 staz_studenta_proc,40,a student is on an internship: receives a stipend = 40% of the normal salary (internships are often poorly paid)
 kredyt_studencki,"3% rocznie, spłata od ukończenia studiów","students have a student loan; during studies the instalment is 0 and interest grows; after leaving the Student post, set the instalment (event)"
 gospodarstwo_wplata_proc,50,"% of each spouse's net pay each month (payday) into the HOME household account; when the HOME account < 0: top-up in halves to zero; shared purchases from the HOME account, private ones from the private account (owner = whoever pays) (Andrzej's decision 22.11.2026)"

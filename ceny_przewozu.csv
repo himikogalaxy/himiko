@@ -1,12 +1,12 @@
 szablon,paliwo_produkt,paliwo_kurs_t,koszt_kursu_kr,koszt_kr_kg,bilet_kabina_kr,bilet_koja_kr,bilet_sen_kr,fracht_kr_kg,kapital_kursu_kr,cena_nowego_kr,zrodlo
-Liner,fusion_pellets,3192.2,46564800000,96010.0,600300000,240100000,,120056.9,65100000,6469000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Colony Freighter,fusion_pellets,2238.3,32746300000,19608.5,,49100000,,24534.0,118400000,7762000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Fast Courier,fusion_pellets,72.9,1065200000,59176.8,,148100000,,74030.8,3200000,388000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Passenger Packet,deuterium,322.2,1141600000,6342.0,,16000000,,7991.4,34800000,2329000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Charter Freighter,deuterium,1261.7,4407700000,2873.3,,7200000,,3610.9,89300000,5175000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Slow Freighter,deuterium,721.0,2667200000,3221.3,,,4100000,4091.7,163500000,3105000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Light Freighter,deuterium,177.1,619400000,2064.5,,,,2595.0,13000000,647000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Prospector,deuterium,44.3,157800000,3156.3,,,,3980.9,5400000,310000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Nuclear Hauler,hydrogen,1089.6,19100000,38.2,,,,56.7,13400000,776000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Electric Barge,argon,1262.8,47600000,23.8,,,,35.6,35700000,2070000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
-Helium Tanker,fusion_pellets,186.6,2856100000,1874.1,,4700000,,2365.4,105000000,3881000000,"przewoz.py: zasady_ekonomii przewoz_*, cennik_ziemi.csv, szablony.csv, przewoz_klasy.csv (Andrzej 05.12.2026)"
+Liner,fusion_pellets,3192.2,46564800000,96010.0,600300000,240100000,,120056.9,65100000,6469000000,
+Colony Freighter,fusion_pellets,2238.3,32746300000,19608.5,,49100000,,24534.0,118400000,7762000000,
+Fast Courier,fusion_pellets,72.9,1065200000,59176.8,,148100000,,74030.8,3200000,388000000,
+Passenger Packet,deuterium,322.2,1141600000,6342.0,,16000000,,7991.4,34800000,2329000000,
+Charter Freighter,deuterium,1261.7,4407700000,2873.3,,7200000,,3610.9,89300000,5175000000,
+Slow Freighter,deuterium,721.0,2667200000,3221.3,,,4100000,4091.7,163500000,3105000000,
+Light Freighter,deuterium,177.1,619400000,2064.5,,,,2595.0,13000000,647000000,
+Prospector,deuterium,44.3,157800000,3156.3,,,,3980.9,5400000,310000000,
+Nuclear Hauler,hydrogen,1089.6,19100000,38.2,,,,56.7,13400000,776000000,
+Electric Barge,argon,1262.8,47600000,23.8,,,,35.6,35700000,2070000000,
+Helium Tanker,fusion_pellets,186.6,2856100000,1874.1,,4700000,,2365.4,105000000,3881000000,

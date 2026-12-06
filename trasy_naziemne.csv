@@ -1,7 +1,7 @@
 statek,trasa,od,do,km,nawierzchnia,uwaga,zrodlo
-STN-60846,TR-01,Vehicle shed (B4),Operations B4,0.1,groomed road,"base layout from wyglad.csv uklad_m (B4 −140,0); shelter on the west","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
-STN-60846,TR-02,Vehicle shed (B4),Ice mine (B7),0.5,groomed road,"B7 (130,90) + open pit behind the dome; the road goes around the domes (× about 1.3)","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
-STN-60846,TR-03,Vehicle shed (B4),Landing field (B8),1.0,groomed road,"B8 (600,0); the road goes around the domes","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
-STN-60846,TR-04,Landing pads (B8),Lander hangar (B8),0.1,groomed road,pads 45 m from the hangar (3D model); ruts already in the model,"czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
-STN-60846,TR-05,Vehicle shed (B4),"Scarp ramp top, south-east",20,groomed road,"base at 25.3°N 25.2°E, about 20 km from the south-east scarp of Ruach Planitia (40–250 m, USGS/IAU); a ramp up the scarp at the end (height at this point: I don't have this data)","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
-STN-60846,TR-06,"Scarp ramp top, south-east",Leviathan Patera rim,150,open terrain,"to the rim of the Leviathan Patera caldera (centre 17°N 28.5°E, diameter about 80 km, USGS/IAU): base → rim about 170 km; wild terrain, Cipango Planum","czat Pojazdy naziemne, Andrzej 06.12.2026 (PROPOZYCJA odległości)"
+STN-60846,TR-01,Vehicle shed (B4),Operations B4,0.1,groomed road,"base layout from wyglad.csv uklad_m (B4 −140,0); shelter on the west",
+STN-60846,TR-02,Vehicle shed (B4),Ice mine (B7),0.5,groomed road,"B7 (130,90) + open pit behind the dome; the road goes around the domes (× about 1.3)",
+STN-60846,TR-03,Vehicle shed (B4),Landing field (B8),1.0,groomed road,"B8 (600,0); the road goes around the domes",
+STN-60846,TR-04,Landing pads (B8),Lander hangar (B8),0.1,groomed road,pads 45 m from the hangar (3D model); ruts already in the model,
+STN-60846,TR-05,Vehicle shed (B4),"Scarp ramp top, south-east",20,groomed road,"base at 25.3°N 25.2°E, about 20 km from the south-east scarp of Ruach Planitia (40–250 m, USGS/IAU); a ramp up the scarp at the end (height at this point: I don't have this data)",
+STN-60846,TR-06,"Scarp ramp top, south-east",Leviathan Patera rim,150,open terrain,"to the rim of the Leviathan Patera caldera (centre 17°N 28.5°E, diameter about 80 km, USGS/IAU): base → rim about 170 km; wild terrain, Cipango Planum",

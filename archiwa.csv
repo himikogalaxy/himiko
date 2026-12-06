@@ -1,17 +1,17 @@
 jednostka,szczebel,ludzie,miejsce,klucznicy,nadzor_wartownikow,uwaga,zrodlo
-PLAN-0001,Central Archive,0,,,,"czarna skrzynka, Trzej Pierwsi","archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-HALLEY,Vault,90,C5 Archive,GB-0005; GB-0012; GB-0006,GB-0006,Ugoda o Zapisach: skarbiec tylko trzema kluczami naraz,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-HALLEY-S1,none,0,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-HALLEY-S2,none,0,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-HONGYUN,none,3,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-KITTIWAKE,Records locker,15,C1 Bridge and sensors,EG-0002,,"the Sealkeeper opens it alone, with a witness present; the seal shows that someone has opened it","archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-MERIDIAN,none,8,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-MERLIN,none,4,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-NIULANG,none,4,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-STONECHAT,none,3,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-SUIREN,Records locker,13,C1 Bridge and sensors,PL-10808,,"the Sealkeeper opens it alone, with a witness present; the seal shows that someone has opened it","archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-TERN,none,0,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-VIGIL,Records locker,11,C1 Bridge and sensors,MX-50854,,"the Sealkeeper opens it alone, with a witness present; the seal shows that someone has opened it","archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-VOYAGER,none,1,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-SHIP-ZHINU,none,4,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,"archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
-STN-60846,"Vault, small house",225,B3 Commons,CN-35435,CN-35435,"small house of the Order (Andrzej 05.12.2026): an archivist and 2 wardens, copy of the Twin Books ledger; without a Chronicler and a Sealkeeper the vault cannot be opened with three keys (Records Accord) = story hook","archiwa.py (Silnik życia, decyzja Andrzeja 23.11.2026, Mistrz Gry)"
+PLAN-0001,Central Archive,0,,,,"czarna skrzynka, Trzej Pierwsi",
+SHIP-HALLEY,Vault,90,C5 Archive,GB-0005; GB-0012; GB-0006,GB-0006,Ugoda o Zapisach: skarbiec tylko trzema kluczami naraz,
+SHIP-HALLEY-S1,none,0,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-HALLEY-S2,none,0,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-HONGYUN,none,3,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-KITTIWAKE,Records locker,15,C1 Bridge and sensors,EG-0002,,"the Sealkeeper opens it alone, with a witness present; the seal shows that someone has opened it",
+SHIP-MERIDIAN,none,8,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-MERLIN,none,4,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-NIULANG,none,4,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-STONECHAT,none,3,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-SUIREN,Records locker,13,C1 Bridge and sensors,PL-10808,,"the Sealkeeper opens it alone, with a witness present; the seal shows that someone has opened it",
+SHIP-TERN,none,0,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-VIGIL,Records locker,11,C1 Bridge and sensors,MX-50854,,"the Sealkeeper opens it alone, with a witness present; the seal shows that someone has opened it",
+SHIP-VOYAGER,none,1,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+SHIP-ZHINU,none,4,,,,fewer than 10 people: witnesses; the Chronicler writes up an account after the return,
+STN-60846,"Vault, small house",225,B3 Commons,CN-35435,CN-35435,"small house of the Order (Andrzej 05.12.2026): an archivist and 2 wardens, copy of the Twin Books ledger; without a Chronicler and a Sealkeeper the vault cannot be opened with three keys (Records Accord) = story hook",

@@ -1,749 +1,749 @@
 statek,klucz,wartosc,zrodlo
-SHIP-HALLEY,profil,0:5.62;2:7.85;4:10.06;6:12.19;8:14.26;10:16.21;12:18.04;14:19.7;16:21.2;18:22.48;20:23.56;22:24.42;24:25.03;26:25.41;28:25.55;30:25.55;32:25.55;34:25.55;36:25.55;38:25.55;40:25.55;42:25.55;44:25.55;46:25.55;48:25.55;50:25.55;52:25.55;54:25.55;56:25.55;58:25.55;60:25.55;62:25.55;64:25.55;66:25.55;68:25.55;70:25.55;72:25.55;74:25.55;76:25.55;78:25.55;80:25.55;82:25.55;84:25.55;86:25.55;88:25.55;90:25.55;92:25.55;94:25.55;96:25.55;98:25.55;100:25.55;102:25.55;104:25.55;106:25.55;108:25.55;110:25.55;112:25.55;114:25.55;116:25.55;118:25.55;120:25.55;122:25.55;124:25.55;126:25.55;128:25.55;130:25.55;132:25.55;134:25.55;136:25.55;138:25.55;140:25.55;142:25.55;144:25.55;146:25.55;148:25.55;150:25.55;152:25.55;154:25.55;156:25.55;158:25.55;160:25.55;162:25.55;164:25.55;166:25.55;168:25.55;170:25.55;172:25.55;174:25.55;176:25.55;178:25.55;180:25.55;182:25.55;184:25.55;186:25.55;188:25.55;190:25.55;192:25.55;194:25.55;196:25.55;198:25.55;200:25.55;202:25.55;204:27.59;206:29.62;208:29.62;210:29.62;212:29.62;214:29.62;216:29.62;218:29.62;220:29.62;222:29.62;224:29.62;226:29.62;228:29.62;230:29.62;232:29.62;234:29.62;236:27.59;238:25.55;240:25.55;242:25.55;244:25.55;246:23.74;248:21.96;250:21.96;252:21.96;254:21.96;256:21.96;258:21.96;260:21.96;262:21.96;264:21.96;266:21.96;268:21.96;270:21.96;272:21.96;274:21.96;276:21.96;278:21.96;280:21.96;282:22.44;284:23.86;286:26.28;288:29.62,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,pierscien,"R = 60 m, 2.7 rpm, 0.5 g, locked during thrust",halley_plan.py
-SHIP-HALLEY,pierscien_r_m,60,halley_plan.py; kanon
-SHIP-HALLEY,ciag,0.5 g,"halley_plan.py; kanon (lot 35 dni przy 0,5 g)"
-SHIP-KITTIWAKE,ciag,0.1 g,"statki.csv (cel: 0,1 g)"
-SHIP-HALLEY,zbiorniki_uklad,Jacket,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,zbiorniki_m3,360447,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,zbiorniki_przedzialy,C3;C4;C5;C6;C7;C8;C9;C11;H1;H2,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,kadlub_r_m,29.62,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,pierscien_szer_m,7.5,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,pierscien_poziomy,2,poklady.py (Stocznia 19.11.2026)
-SHIP-HALLEY,pierscien_obr_min,2.7,poklady.py (Stocznia 19.11.2026)
-SHIP-KITTIWAKE,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-KITTIWAKE,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-KITTIWAKE,zbiorniki_m3,12805,poklady.py (Stocznia 19.11.2026)
-SHIP-KITTIWAKE,zbiorniki_przedzialy,C10,poklady.py (Stocznia 19.11.2026)
-SHIP-KITTIWAKE,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-KITTIWAKE,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-TERN,dlugosc_m,14,"kanon (Księga Pierwsza): Tern, czternaście metrów długości"
-SHIP-HALLEY-S1,dlugosc_m,18,"Andrzej 21.11.2026 (czat Silnik życia): prom 18 m, 4 osoby + ładunek; mieści się w hangarze C10 i w tabeli Vargi (do 20 m)"
-SHIP-HALLEY-S2,dlugosc_m,18,"Andrzej 21.11.2026 (czat Silnik życia): prom 18 m, 4 osoby + ładunek; mieści się w hangarze C10 i w tabeli Vargi (do 20 m)"
-SHIP-TERN,srednica_m,4.0,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni); mieści się w hangarze C10
-SHIP-TERN,wysokosc_m,4.0,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni) (kadłub walcowy)
-SHIP-TERN,profil,0:0.15;1.5:0.15;2:1.2;3:1.8;4:2;9.5:2;10:1.7;12.5:1.7;13:1.2;14:1.5,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): maszt sensorów 0–2 m, kabina 4–9,5 m, zbiorniki 10–12,5 m, dysza 13–14 m"
-SHIP-TERN,rola,Survey and scout craft,Andrzej 22.11.2026
-SHIP-TERN,miejsca,4,Andrzej 22.11.2026: 2 załogi + 2 naukowców (kanon KOT-0012: 4 osoby)
-SHIP-TERN,zapasy_dni,14,Andrzej 22.11.2026 (kanon: 9 dni za Szwem + zapas)
-SHIP-TERN,masa_konstrukcji_t,10,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): kabina dla 4 osób jak Orion (ok. 8,5 t) + sensory; kanon: Stocznia zdejmowała z niego masę"
-SHIP-TERN,ladunek_t,0.5,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): znaczniki czasu (ITEM), próbki"
-SHIP-TERN,delta_v_ms,1000,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): podejście do Szwu i powrót (100 km) + manewry za Szwem + rezerwa
-SHIP-TERN,ciag_kn,45,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): silnik główny H2/O2 + silniczki RCS do trzymania Linii (9 cm)
-SHIP-TERN,naped,H2/O2 main engine + H2/O2 RCS,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni); tankowanie z elektrolizy wody na Halleyu
-SHIP-TERN,wyposazenie,Atomic clock pair [para zegarów atomowych]; Flight recorders [rejestratory lotu]; Gravimeter [grawimetr]; Magnetometer [magnetometr]; Spectrometer suite [spektrometry]; Radiation counters [liczniki promieniowania]; Lidar [lidar]; Telescope camera [kamera teleskopowa]; Laser link [łącze laserowe]; Time-marker rack [stojak znaczników czasu],"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni); kanon: dziennik pokładowy, rejestratory, własny zegar, znacznik czasu (KOT-0012)"
-SHIP-TERN,oslony,"Whipple bumper on the nose (1 mm Al, 10 cm gap) [zderzak Whipple na dziobie]; drinking water around the seats as storm shelter [woda wokół foteli jako schron]",zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,srednica_m,5.0,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,wysokosc_m,4.0,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,profil,0:0.6;2:2;4:2.5;16:2.5;17:2.1;18:2.3,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): kabina 0–4 m, ładownia 4–16 m ze zbiornikami H2/O2 pod podłogą (ok. 48 m³), dysza 16–18 m"
-SHIP-HALLEY-S1,rola,Shuttle: crew and cargo transfer,Andrzej 21.11.2026
-SHIP-HALLEY-S1,miejsca,4,Andrzej 21.11.2026
-SHIP-HALLEY-S1,zapasy_dni,7,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,masa_konstrukcji_t,20,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,ladunek_t,5,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): ładownia
-SHIP-HALLEY-S1,delta_v_ms,2000,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): przewozy, lądowanie na małych księżycach i asteroidach"
-SHIP-HALLEY-S1,ciag_kn,120,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,naped,H2/O2 main engine + H2/O2 RCS,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,wyposazenie,Cargo bay with crane arm [ładownia z ramieniem dźwigu]; Docking adapter [adapter dokowania]; Landing legs [nogi do lądowania]; Flight recorders [rejestratory lotu],zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S1,oslony,Whipple bumper on the nose,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,srednica_m,5.0,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,wysokosc_m,4.0,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,profil,0:0.6;2:2;4:2.5;16:2.5;17:2.1;18:2.3,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): kabina 0–4 m, ładownia 4–16 m ze zbiornikami H2/O2 pod podłogą (ok. 48 m³), dysza 16–18 m"
-SHIP-HALLEY-S2,rola,Shuttle: crew and cargo transfer,Andrzej 21.11.2026
-SHIP-HALLEY-S2,miejsca,4,Andrzej 21.11.2026
-SHIP-HALLEY-S2,zapasy_dni,7,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,masa_konstrukcji_t,20,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,ladunek_t,5,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): ładownia
-SHIP-HALLEY-S2,delta_v_ms,2000,"zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni): przewozy, lądowanie na małych księżycach i asteroidach"
-SHIP-HALLEY-S2,ciag_kn,120,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,naped,H2/O2 main engine + H2/O2 RCS,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,wyposazenie,Cargo bay with crane arm [ładownia z ramieniem dźwigu]; Docking adapter [adapter dokowania]; Landing legs [nogi do lądowania]; Flight recorders [rejestratory lotu],zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-HALLEY-S2,oslony,Whipple bumper on the nose,zatwierdzone przez Andrzeja 22.11.2026 (projekt Stoczni)
-SHIP-TERN,paliwo_t,2.86,craft.py (Stocznia 22.11.2026)
-SHIP-TERN,zbiorniki_m3,8.7,craft.py (Stocznia 22.11.2026)
-SHIP-TERN,zapasy_t,0.344,craft.py (Stocznia 22.11.2026)
-SHIP-TERN,przyspieszenie_g,0.33,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S1,paliwo_t,14.66,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S1,zbiorniki_m3,44.7,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S1,zapasy_t,0.172,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S1,przyspieszenie_g,0.30,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S2,paliwo_t,14.66,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S2,zbiorniki_m3,44.7,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S2,zapasy_t,0.172,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY-S2,przyspieszenie_g,0.30,craft.py (Stocznia 22.11.2026)
-SHIP-HALLEY,elektrolizer_kw,1000,"decyzja Andrzeja 22.11.2026 (moc: PROPOZYCJA): elektrolizer wody, ok. 436 kg wodoru na dobę; tankuje Terna w dobę"
-SHIP-HALLEY,magazyn_h2_t,9.19,decyzja Andrzeja 22.11.2026 (PROPOZYCJA): magazyn wodoru na 2 pełne tankowania jednostek pokładowych
-SHIP-HALLEY,magazyn_o2_t,55.17,decyzja Andrzeja 22.11.2026 (PROPOZYCJA): magazyn tlenu na 2 pełne tankowania jednostek pokładowych
-SHIP-KITTIWAKE,ladunek_t,150,"ładowność (t): ładunek, z którym liczono paliwo kuriera (dziennik 100: masa pełna 1374 t bez ładunku + 150 t); ładownie C6–C7 (4 pokłady × 193 m² × 3,2 m = 2 470 m³ ≈ 950 t przy 0,5 t/m³ i +30% na dostęp) mieszczą więcej, ale cięższy ładunek = za mało paliwa (Zasady silnika 22.11.2026, po pytaniu Andrzeja)"
-SHIP-HALLEY,czesci_100proc_t,12.9,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 328.1 pkt × 30.1 kg + kadłub 23262 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
-SHIP-KITTIWAKE,czesci_100proc_t,1.1,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 55.0 pkt × 30.1 kg + kadłub 712 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
-SHIP-HALLEY,leki_100proc_t,9.46,"PROPOZYCJA (Stocznia 22.11.2026): NASA ExMC (Nelson i in., AsMA 2024): pełny zestaw medyczny „Fully Treated Kit” 445 kg na misję księżycową o wydłużonym czasie; liczba osób w źródle: nie mam tej danej, przyjęto 4 (załoga Artemis) → 111 kg na osobę × 85 osób"
-SHIP-KITTIWAKE,leki_100proc_t,1.56,"PROPOZYCJA (Stocznia 22.11.2026): jak Halley, 111 kg na osobę × 14 osób"
-SHIP-HALLEY,karma_kg_dzien,1.31,"PROPOZYCJA (Stocznia 22.11.2026): zwierzeta.csv: 2 rezusy (masa: nie mam tej danej, przyjęto 7 kg; 62 kcal/kg/dzień = środek zakresu 23–102 u jedzących, karma 4,03 kcal/g: Rising i in. 2008) 0.22 kg + 2 króliki × 125 g (100–150 g) + 60 myszy × 4 g (2,5–4 g) + 30 szczurów × 20 g (20–40 g) (tabela „Rodents and Rabbits”, PMC7158574; UNC: mysz 4–5 g, szczur 15–20 g); muszki, rośliny, drożdże, bakterie: pożywki laboratoryjne, pomijalne"
-SHIP-HALLEY,naprawa_kg_lekkie,11,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; średnio 7,5 pkt na urządzenie (46 urządzeń, część rośnie z 90 osobami), komplet 113 kg"
-SHIP-HALLEY,naprawa_kg_ciezkie,45,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; średnio 7,5 pkt na urządzenie (46 urządzeń, część rośnie z 90 osobami), komplet 113 kg"
-SHIP-HALLEY,naprawa_kg_zniszczone,113,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; średnio 7,5 pkt na urządzenie (46 urządzeń, część rośnie z 90 osobami), komplet 113 kg"
-SHIP-KITTIWAKE,naprawa_kg_lekkie,4,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; średnio 2,7 pkt na urządzenie (21 urządzeń), komplet 41 kg"
-SHIP-KITTIWAKE,naprawa_kg_ciezkie,16,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; średnio 2,7 pkt na urządzenie (21 urządzeń), komplet 41 kg"
-SHIP-KITTIWAKE,naprawa_kg_zniszczone,41,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; średnio 2,7 pkt na urządzenie (21 urządzeń), komplet 41 kg"
-SHIP-TERN,naprawa_kg_lekkie,10,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 387 kg (25,4 pkt: PROP 6, SENS 12, LIFE 3,4, HULL 4 + kadłub 11,2 t)"
-SHIP-TERN,naprawa_kg_ciezkie,39,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 387 kg (25,4 pkt: PROP 6, SENS 12, LIFE 3,4, HULL 4 + kadłub 11,2 t)"
-SHIP-TERN,naprawa_kg_zniszczone,97,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 387 kg (25,4 pkt: PROP 6, SENS 12, LIFE 3,4, HULL 4 + kadłub 11,2 t)"
-SHIP-HALLEY-S1,naprawa_kg_lekkie,10,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 407 kg (26,4 pkt: PROP 6, SENS 9, LIFE 3,4, HULL 8 + kadłub 25,6 t)"
-SHIP-HALLEY-S1,naprawa_kg_ciezkie,41,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 407 kg (26,4 pkt: PROP 6, SENS 9, LIFE 3,4, HULL 8 + kadłub 25,6 t)"
-SHIP-HALLEY-S1,naprawa_kg_zniszczone,102,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 407 kg (26,4 pkt: PROP 6, SENS 9, LIFE 3,4, HULL 8 + kadłub 25,6 t)"
-SHIP-HALLEY-S2,naprawa_kg_lekkie,10,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 407 kg (26,4 pkt: PROP 6, SENS 9, LIFE 3,4, HULL 8 + kadłub 25,6 t)"
-SHIP-HALLEY-S2,naprawa_kg_ciezkie,41,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 407 kg (26,4 pkt: PROP 6, SENS 9, LIFE 3,4, HULL 8 + kadłub 25,6 t)"
-SHIP-HALLEY-S2,naprawa_kg_zniszczone,102,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; ¼ kompletu pojazdu 407 kg (26,4 pkt: PROP 6, SENS 9, LIFE 3,4, HULL 8 + kadłub 25,6 t)"
-SHIP-TERN,lot_czesci_kg_dzien,1.55,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; 1/365 kompletu 387 kg na dzień lotu, napęd (PROP) × 3 (praca silnika, zawory, uszczelki)"
-SHIP-TERN,wrak_czesci_t,0.39,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; roczny komplet części pojazdu 387 kg; odzysk 20–40 % liczy tabela WRAK_ODZYSK"
-SHIP-HALLEY-S1,lot_czesci_kg_dzien,1.61,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; 1/365 kompletu 407 kg na dzień lotu, napęd (PROP) × 3 (praca silnika, zawory, uszczelki)"
-SHIP-HALLEY-S1,wrak_czesci_t,0.41,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; roczny komplet części pojazdu 407 kg; odzysk 20–40 % liczy tabela WRAK_ODZYSK"
-SHIP-HALLEY-S2,lot_czesci_kg_dzien,1.61,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; 1/365 kompletu 407 kg na dzień lotu, napęd (PROP) × 3 (praca silnika, zawory, uszczelki)"
-SHIP-HALLEY-S2,wrak_czesci_t,0.41,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; roczny komplet części pojazdu 407 kg; odzysk 20–40 % liczy tabela WRAK_ODZYSK"
-SHIP-HALLEY,szalupy_liczba,10,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 238 (mieszkania 238 + koje 0) × 100% / 24 miejsc"
-SHIP-HALLEY,szalupa_miejsca,24,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 238 (mieszkania 238 + koje 0) × 100% / 24 miejsc"
-SHIP-HALLEY,szalupa_nazwa,Lifeboat,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 238 (mieszkania 238 + koje 0) × 100% / 24 miejsc"
-SHIP-HALLEY,szalupy_masa_t,146.7,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 238 (mieszkania 238 + koje 0) × 100% / 24 miejsc"
-SHIP-KITTIWAKE,szalupy_liczba,3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
-SHIP-KITTIWAKE,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
-SHIP-KITTIWAKE,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
-SHIP-KITTIWAKE,szalupy_masa_t,16.7,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 21 (mieszkania 15 + koje 6) × 100% / 8 miejsc"
-STN-60846,profil,surface base,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-STN-60846,miejsce,"Ruach Planitia, Monad Regio, Triton",Baza_Tryton_decyzje.md
-STN-60846,ciazenie_ms2,0.78,Tryton (stan wiedzy 2026)
-STN-60846,temperatura_c,-235,Tryton (stan wiedzy 2026)
-STN-60846,oslona,3 m water ice cover (~300 g/cm²) over all habitat modules,zatwierdzone przez Andrzeja 05.12.2026 (Stocznia): lód wodny z wydobycia na miejscu
-STN-60846,fundament,modules on insulated pillars above nitrogen ice,zatwierdzone przez Andrzeja 05.12.2026: ciepło budynków roztapiałoby lód azotowy (−235 °C)
-STN-60846,reaktory,"2 × 20 MW D-He3 fusion (one is enough, second is reserve)",zatwierdzone przez Andrzeja 05.12.2026
-STN-60846,energia_mw,40,zatwierdzone przez Andrzeja 05.12.2026
-STN-60846,uklad,"8 sectors around the Commons, joined by tunnels under the ice; gas plant, power and landing field away from housing",Stocznia 05.12.2026
-STN-60846,pojemnosc,299,zatwierdzone przez Andrzeja 05.12.2026 (250 mieszkańców + rezerwa)
-STN-60846,szalupy_liczba,6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
-STN-60846,szalupa_miejsca,50,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
-STN-60846,szalupa_nazwa,Refuge,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
-STN-60846,szalupy_masa_t,0.0,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 299 (mieszkania 299 + koje 0) × 100% / 50 miejsc"
-SHIP-BIFANG,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
-SHIP-BIFANG,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-BIFANG,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-BIFANG,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-BIFANG,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-BIFANG,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
-SHIP-ZHUQUE,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-ZHUQUE,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-ZHUQUE,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-ZHUQUE,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-ZHUQUE,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHUQUE,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
-SHIP-JINGWEI,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-JINGWEI,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-JINGWEI,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-JINGWEI,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-JINGWEI,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-JINGWEI,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,dlugosc_m,80,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026; kadłub mieści ok. 13 800 m³ ciekłego wodoru (craft.py)"
-SHIP-FENGHUANG,srednica_m,16,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,rozpietosc_m,60,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,masa_konstrukcji_t,300,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,miejsca,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,zapasy_dni,0,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,ladunek_t,33,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,delta_v_ms,20000,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-FENGHUANG,ciag_kn,18000,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,isp_s,1800,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-FENGHUANG,mieszanka_O_F,0,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-FENGHUANG,zbiorniki_udzial_paliwa,0.10,"Palaszewski (NASA GRC), AMOSS: rakieta z rdzeniem gazowym Isp 1 800 s, Δv 20 km/s, zbiorniki 2–10 % paliwa, sucha 80–200 t (typowo), wodór z atmosfery jako paliwo"
-SHIP-FENGHUANG,rola,Atmospheric gas scoop (unmanned),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere","Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,oslony,heat shield for atmospheric entry; Whipple bumper,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,zbieranie_t_s,10,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,ladunek_he3_t,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,ladunek_d_t,13,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-FENGHUANG,zbieranie_dni,1.5,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-NIULANG,ciag,0.3 g,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-ZHINU,ciag,0.3 g,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,dlugosc_m,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,srednica_m,8,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,masa_konstrukcji_t,40,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,miejsca,12,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,zapasy_dni,3,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,ladunek_t,50,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,delta_v_ms,3100,"Stocznia 05.12.2026: orbita Trytona ↔ baza 2,67 km/s w obie strony + rezerwa paliwa 10 % (lot_rezerwa_paliwa_proc, ZATWIERDZONE)"
-SHIP-HOUTU,ciag_kn,600,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,rola,Surface lander (Triton orbit ↔ Lassell Station),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,wyposazenie,Landing legs; cargo bay 50 t; 2 crew seats + 10 passenger seats; airlock,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-HOUTU,oslony,Whipple bumper; drinking water around the seats as storm shelter,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,dlugosc_m,20,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,srednica_m,8,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,masa_konstrukcji_t,40,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,miejsca,12,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,zapasy_dni,3,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,ladunek_t,50,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,delta_v_ms,3100,"Stocznia 05.12.2026: orbita Trytona ↔ baza 2,67 km/s w obie strony + rezerwa paliwa 10 % (lot_rezerwa_paliwa_proc, ZATWIERDZONE)"
-SHIP-TUDI,ciag_kn,600,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,rola,Surface lander (Triton orbit ↔ Lassell Station),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,wyposazenie,Landing legs; cargo bay 50 t; 2 crew seats + 10 passenger seats; airlock,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-TUDI,oslony,Whipple bumper; drinking water around the seats as storm shelter,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-SUIREN,ciag,0.1 g,"Stocznia 05.12.2026, zatwierdzone przez Andrzeja 05.12.2026"
-SHIP-BIFANG,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
-SHIP-BIFANG,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
-SHIP-BIFANG,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
-SHIP-BIFANG,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
-SHIP-ZHUQUE,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
-SHIP-ZHUQUE,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
-SHIP-ZHUQUE,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
-SHIP-ZHUQUE,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
-SHIP-JINGWEI,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
-SHIP-JINGWEI,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
-SHIP-JINGWEI,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
-SHIP-JINGWEI,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
-SHIP-FENGHUANG,paliwo_t,887.87,craft.py (Stocznia 22.11.2026)
-SHIP-FENGHUANG,zbiorniki_m3,13794.5,craft.py (Stocznia 22.11.2026)
-SHIP-FENGHUANG,zapasy_t,0.000,craft.py (Stocznia 22.11.2026)
-SHIP-FENGHUANG,przyspieszenie_g,1.40,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,paliwo_t,93.13,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,zbiorniki_m3,283.7,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
-SHIP-HOUTU,przyspieszenie_g,0.33,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,paliwo_t,93.13,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,zbiorniki_m3,283.7,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,zapasy_t,0.221,craft.py (Stocznia 22.11.2026)
-SHIP-TUDI,przyspieszenie_g,0.33,craft.py (Stocznia 22.11.2026)
-SHIP-NIULANG,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,zbiorniki_przedzialy,C6,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,zbiorniki_m3,28,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,zbiorniki_przedzialy,C6,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-ZHINU,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,kadlub_r_m,12.00,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,zbiorniki_m3,3326,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,zbiorniki_przedzialy,C10,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-SUIREN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-NIULANG,szalupy_liczba,2,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-NIULANG,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-NIULANG,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-NIULANG,szalupy_masa_t,11.1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-ZHINU,szalupy_liczba,2,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-ZHINU,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-ZHINU,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-ZHINU,szalupy_masa_t,11.1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 10 (mieszkania 4 + koje 6) × 100% / 8 miejsc"
-SHIP-SUIREN,szalupy_liczba,4,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
-SHIP-SUIREN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
-SHIP-SUIREN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
-SHIP-SUIREN,szalupy_masa_t,22.3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 25 (mieszkania 12 + koje 13) × 100% / 8 miejsc"
-SHIP-BIFANG,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-BIFANG,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-BIFANG,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-BIFANG,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-BIFANG,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-ZHUQUE,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-ZHUQUE,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-ZHUQUE,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-ZHUQUE,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-ZHUQUE,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-JINGWEI,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-JINGWEI,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-JINGWEI,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-JINGWEI,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-JINGWEI,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-FENGHUANG,lot_czesci_kg_dzien,1.72,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-FENGHUANG,wrak_czesci_t,0.45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-FENGHUANG,naprawa_kg_lekkie,11,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-FENGHUANG,naprawa_kg_ciezkie,45,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-FENGHUANG,naprawa_kg_zniszczone,112,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 20 pkt, komplet 447 kg/rok"
-SHIP-HOUTU,lot_czesci_kg_dzien,1.95,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-HOUTU,wrak_czesci_t,0.53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-HOUTU,naprawa_kg_lekkie,13,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-HOUTU,naprawa_kg_ciezkie,53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-HOUTU,naprawa_kg_zniszczone,133,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-TUDI,lot_czesci_kg_dzien,1.95,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-TUDI,wrak_czesci_t,0.53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-TUDI,naprawa_kg_lekkie,13,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-TUDI,naprawa_kg_ciezkie,53,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-SHIP-TUDI,naprawa_kg_zniszczone,133,"Stocznia 05.12.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5), jak Tern i promy (Andrzej 25.11.2026): naprawa 10/40/100 % ćwierci kompletu, lot = 1/365 kompletu z napędem × 3; 33.3 pkt, komplet 532 kg/rok"
-STN-60846,elektrolizer_kw,2000,"Stocznia 05.12.2026: elektrolizer B7 (2 MW z 40 MW reaktorów), ok. 870 kg wodoru na dobę; woda z lodu wodnego Trytona"
-STN-60846,magazyn_h2_t,53.20,Stocznia 05.12.2026: 2 pełne tankowania obu lądowników (jak Halley)
-STN-60846,magazyn_o2_t,319.32,Stocznia 05.12.2026: 2 pełne tankowania obu lądowników
-SHIP-NIULANG,ladunek_t,70,kreator z szablonu Orbital Tug (szablony.csv ladunek_t)
-SHIP-ZHINU,ladunek_t,70,kreator z szablonu Orbital Tug (szablony.csv ladunek_t)
-SHIP-SUIREN,ladunek_t,1500,kreator z szablonu Helium Tanker (szablony.csv ladunek_t)
-STN-60846,wydobycie_he3_t_rok,1200,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Ekonomia galaktyki): ZASTĘPUJE 4 000 t/rok ze Stoczni (stałe niedobory paliwa, fabularnie lepiej); 4 zbieracze × ok. 15 lotów/rok × 20 t"
-STN-60846,wydobycie_deuter_t_rok,780,Ekonomia galaktyki 05.12.2026: 4 zbieracze × 15 lotów × 13 t deuteru
-SHIP-BIFANG,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
-SHIP-ZHUQUE,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
-SHIP-JINGWEI,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
-SHIP-FENGHUANG,loty_rok,15,"Ekonomia galaktyki, Andrzej 05.12.2026: ok. 15 lotów/rok × 20 t helu-3; reszta czasu serwis i naprawy"
-SHIP-HONGYUN,ladunek_t,300,kreator z szablonu Light Freighter (szablony.csv ladunek_t)
-SHIP-HONGYUN,ciag,0.05 g,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
-SHIP-HONGYUN,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-HONGYUN,naped,DD,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
-SHIP-HONGYUN,paliwo_produkt,deuterium,kreator z szablonu Light Freighter (szablony_ksztalt.csv; produkty.csv)
-SHIP-HONGYUN,paliwo_m3_t,6.16,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
-SHIP-HONGYUN,kwatery_dodatkowe_m2,0,"kreator z szablonu Light Freighter (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 1 × 20 m² dla ok. 3 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
-SHIP-HONGYUN,wariant,Mid-life,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-HONGYUN,producent,Tianshan Orbital Works,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-HONGYUN,rok_budowy,2074,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-HONGYUN,awarie_mnoznik,1.2,"kreator, szablony_warianty.csv (ziarno 74e8c3e942932cef|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-HONGYUN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-HONGYUN,zbiorniki_m3,1863,poklady.py (Stocznia 19.11.2026)
-SHIP-HONGYUN,zbiorniki_przedzialy,C8,poklady.py (Stocznia 19.11.2026)
-SHIP-HONGYUN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-HONGYUN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-HONGYUN,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-HONGYUN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-HONGYUN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-HONGYUN,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-MERIDIAN,ladunek_t,100,kreator z szablonu Passenger Packet (szablony.csv ladunek_t)
-SHIP-MERIDIAN,ciag,0.1 g,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
-SHIP-MERIDIAN,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-MERIDIAN,naped,DD,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
-SHIP-MERIDIAN,paliwo_produkt,deuterium,kreator z szablonu Passenger Packet (szablony_ksztalt.csv; produkty.csv)
-SHIP-MERIDIAN,paliwo_m3_t,6.16,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
-SHIP-MERIDIAN,kwatery_dodatkowe_m2,100,"kreator z szablonu Passenger Packet (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 6 × 20 m² dla ok. 48 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
-SHIP-MERIDIAN,wariant,Mid-life,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERIDIAN,producent,Meridian Yards,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERIDIAN,rok_budowy,2079,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERIDIAN,awarie_mnoznik,1.2,"kreator, szablony_warianty.csv (ziarno 5d62b8e4852f30a7|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERIDIAN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-MERIDIAN,zbiorniki_m3,2765,poklady.py (Stocznia 19.11.2026)
-SHIP-MERIDIAN,zbiorniki_przedzialy,C9,poklady.py (Stocznia 19.11.2026)
-SHIP-MERIDIAN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-MERIDIAN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-MERIDIAN,szalupy_liczba,6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
-SHIP-MERIDIAN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
-SHIP-MERIDIAN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
-SHIP-MERIDIAN,szalupy_masa_t,33.4,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 48 (mieszkania 8 + koje 40) × 100% / 8 miejsc"
-SHIP-STONECHAT,ladunek_t,55,kreator z szablonu Prospector (szablony.csv ladunek_t)
-SHIP-STONECHAT,ciag,0.05 g,"kreator z szablonu Prospector (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
-SHIP-STONECHAT,kadlub_r_m,7.00,poklady.py (Stocznia 19.11.2026)
-SHIP-STONECHAT,naped,DD,"kreator z szablonu Prospector (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
-SHIP-STONECHAT,paliwo_produkt,deuterium,kreator z szablonu Prospector (szablony_ksztalt.csv; produkty.csv)
-SHIP-STONECHAT,paliwo_m3_t,6.16,"kreator z szablonu Prospector (szablony_ksztalt.csv; D-D daje więcej neutronów niż D-He3 → cięższa osłona, krótsza żywotność części (arXiv 2002.12686; patent US 9822769); ve 10 000 km/s = PROPOZYCJA zatwierdzona 05.12.2026; paliwo ciekły D2 0,1624 t/m³)"
-SHIP-STONECHAT,kwatery_dodatkowe_m2,0,"kreator z szablonu Prospector (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 1 × 20 m² dla ok. 3 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
-SHIP-STONECHAT,ladowanie,small bodies,"kreator z szablonu Prospector (szablony_ksztalt.csv; ląduje sam na ciałach o małym ciążeniu (Nereida ok. 0,07 m/s²); Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
-SHIP-STONECHAT,wariant,"Old hull, refitted","kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-STONECHAT,producent,Sagan Dock Cooperative,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-STONECHAT,przerobka,Ceres Salvage & Refit,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-STONECHAT,rok_budowy,2050,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-STONECHAT,awarie_mnoznik,1.6,"kreator, szablony_warianty.csv (ziarno f36722f96a45e21c|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-STONECHAT,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-STONECHAT,zbiorniki_m3,637,poklady.py (Stocznia 19.11.2026)
-SHIP-STONECHAT,zbiorniki_przedzialy,C9,poklady.py (Stocznia 19.11.2026)
-SHIP-STONECHAT,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-STONECHAT,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-STONECHAT,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-STONECHAT,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-STONECHAT,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-STONECHAT,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 8 (mieszkania 3 + koje 5) × 100% / 8 miejsc"
-SHIP-MERLIN,ladunek_t,10,kreator z szablonu Fast Courier (szablony.csv ladunek_t)
-SHIP-MERLIN,ciag,0.3 g,"kreator z szablonu Fast Courier (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
-SHIP-MERLIN,kadlub_r_m,7.00,poklady.py (Stocznia 19.11.2026)
-SHIP-MERLIN,naped,DHe3,"kreator z szablonu Fast Courier (szablony_ksztalt.csv; kanon: napęd fuzyjny 20 000 km/s (Halley, Aquitania))"
-SHIP-MERLIN,paliwo_produkt,fusion_pellets,kreator z szablonu Fast Courier (szablony_ksztalt.csv; produkty.csv)
-SHIP-MERLIN,kwatery_dodatkowe_m2,0,"kreator z szablonu Fast Courier (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 1 × 20 m² dla ok. 8 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
-SHIP-MERLIN,wariant,New build,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERLIN,producent,Meridian Yards,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERLIN,rok_budowy,2083,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERLIN,awarie_mnoznik,1,"kreator, szablony_warianty.csv (ziarno b1257c1f8958ccf6|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-MERLIN,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-MERLIN,zbiorniki_m3,1829,poklady.py (Stocznia 19.11.2026)
-SHIP-MERLIN,zbiorniki_przedzialy,C8,poklady.py (Stocznia 19.11.2026)
-SHIP-MERLIN,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-MERLIN,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-MERLIN,szalupy_liczba,2,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
-SHIP-MERLIN,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
-SHIP-MERLIN,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
-SHIP-MERLIN,szalupy_masa_t,11.1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 9 (mieszkania 4 + koje 5) × 100% / 8 miejsc"
-SHIP-VIGIL,ladunek_t,20,kreator z szablonu Patrol Cutter (szablony.csv ladunek_t)
-SHIP-VIGIL,ciag,0.2 g,"kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; Stocznia, decyzja Andrzeja 05.12.2026 (katalog statków cywilnych))"
-SHIP-VIGIL,kadlub_r_m,8.00,poklady.py (Stocznia 19.11.2026)
-SHIP-VIGIL,naped,DHe3,"kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; kanon: napęd fuzyjny 20 000 km/s (Halley, Aquitania))"
-SHIP-VIGIL,paliwo_produkt,fusion_pellets,kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; produkty.csv)
-SHIP-VIGIL,kwatery_dodatkowe_m2,20,"kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; stanowiska szalup ponad 20 m² w kwaterach stałych: 2 × 20 m² dla ok. 11 osób (poklady.py, długość kwater; Stocznia 05.12.2026))"
-SHIP-VIGIL,uzbrojenie,nie mam tej danej,kreator z szablonu Patrol Cutter (szablony_ksztalt.csv; decyzja czatu Walka statków)
-SHIP-VIGIL,wariant,New build,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VIGIL,producent,Okada–Reyes Shipbuilding,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VIGIL,rok_budowy,2083,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VIGIL,awarie_mnoznik,1,"kreator, szablony_warianty.csv (ziarno 90600bf0ee58c2ab|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VIGIL,zbiorniki_uklad,Barrel,poklady.py (Stocznia 19.11.2026)
-SHIP-VIGIL,zbiorniki_m3,2688,poklady.py (Stocznia 19.11.2026)
-SHIP-VIGIL,zbiorniki_przedzialy,C9,poklady.py (Stocznia 19.11.2026)
-SHIP-VIGIL,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-VIGIL,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-VIGIL,szalupy_liczba,3,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
-SHIP-VIGIL,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
-SHIP-VIGIL,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
-SHIP-VIGIL,szalupy_masa_t,16.7,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 17 (mieszkania 11 + koje 6) × 100% / 8 miejsc"
-VEH-0001,kod_floty,LS-PR,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,masa_t,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,kola,6 wide wire-mesh wheels,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,nacisk_kpa,6.9,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,kabina,pressurized,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,miejsca,2,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,zrodlo_energii,fuel cell,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,akumulator_kwh,50,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,moc_ogniwa_kw,10,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,obciazenie_stale_kw,3.0,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,praca_kw,0,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,zmiana_h,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,kwh_km_droga,0.108,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,kwh_km_teren,0.488,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,zapasy_dni,10,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,naprawa_kg_lekkie,2.7,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,naprawa_kg_ciezkie,10.7,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,naprawa_kg_zniszczone,26.6,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,jazda_czesci_kg_dzien,0.39,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,wrak_czesci_t,0.11,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,h2_kg_na_kwh,0.0546,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,o2_kg_na_kg_h2,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,zbiornik_h2_kg,60,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,zbiornik_o2_kg,480,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,kod_floty,LS-PR,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,masa_t,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,kola,6 wide wire-mesh wheels,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,nacisk_kpa,6.9,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,kabina,pressurized,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,miejsca,2,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,zrodlo_energii,fuel cell,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,akumulator_kwh,50,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,moc_ogniwa_kw,10,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,obciazenie_stale_kw,3.0,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,praca_kw,0,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,zmiana_h,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,kwh_km_droga,0.108,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,kwh_km_teren,0.488,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,zapasy_dni,10,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,naprawa_kg_lekkie,2.7,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,naprawa_kg_ciezkie,10.7,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,naprawa_kg_zniszczone,26.6,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,jazda_czesci_kg_dzien,0.39,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,wrak_czesci_t,0.11,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,h2_kg_na_kwh,0.0546,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,o2_kg_na_kg_h2,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,zbiornik_h2_kg,60,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,zbiornik_o2_kg,480,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0003,kod_floty,LS-UR,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,masa_t,1.5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,kola,4 wire-mesh wheels,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,nacisk_kpa,4.9,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,kabina,open,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,miejsca,4,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,akumulator_kwh,60,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,obciazenie_stale_kw,0.3,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,praca_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,zmiana_h,8,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,predkosc_teren_kmh,10,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,kwh_km_droga,0.02,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,kwh_km_teren,0.091,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,podzespoly,DRIVE;PWR;SENS;HULL,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,naprawa_kg_lekkie,0.5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,naprawa_kg_ciezkie,2,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,naprawa_kg_zniszczone,5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,jazda_czesci_kg_dzien,0.07,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,wrak_czesci_t,0.02,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,wyjazd_max_h,8,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,kod_floty,LS-UR,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,masa_t,1.5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,kola,4 wire-mesh wheels,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,nacisk_kpa,4.9,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,kabina,open,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,miejsca,4,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,miejsca_awaryjne,4,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,akumulator_kwh,60,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,obciazenie_stale_kw,0.3,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,praca_kw,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,zmiana_h,8,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,predkosc_teren_kmh,10,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,kwh_km_droga,0.02,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,kwh_km_teren,0.091,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,podzespoly,DRIVE;PWR;SENS;HULL,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,naprawa_kg_lekkie,0.5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,naprawa_kg_ciezkie,2,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,naprawa_kg_zniszczone,5,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,jazda_czesci_kg_dzien,0.07,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,praca_czesci_kg_dzien,0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,wrak_czesci_t,0.02,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,wyjazd_max_h,8,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,godziny_jazdy_dzien,8,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0005,kod_floty,LS-EX,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,masa_t,20,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,kola,tracks,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,nacisk_kpa,3.7,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,kabina,pressurized,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,miejsca,1,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,akumulator_kwh,400,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,praca_kw,35,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,zmiana_h,8,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,predkosc_droga_kmh,8,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,kwh_km_droga,0.271,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,kwh_km_teren,1.219,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,naprawa_kg_lekkie,6.7,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,naprawa_kg_ciezkie,26.6,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,naprawa_kg_zniszczone,66.6,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,jazda_czesci_kg_dzien,0.98,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,praca_czesci_kg_dzien,1.96,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,wrak_czesci_t,0.27,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,wydajnosc_lodu_t_h,3,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,narzedzie,two counter-rotating cutting drums,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0006,kod_floty,LS-LD,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,masa_t,12,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,kola,4 wide wheels,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,nacisk_kpa,7.8,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,kabina,pressurized,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,miejsca,1,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,akumulator_kwh,300,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,praca_kw,20,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,zmiana_h,8,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,kwh_km_droga,0.163,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,kwh_km_teren,0.731,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,naprawa_kg_lekkie,4.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,naprawa_kg_ciezkie,16.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,naprawa_kg_zniszczone,40.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,jazda_czesci_kg_dzien,0.59,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,praca_czesci_kg_dzien,1.18,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,wrak_czesci_t,0.16,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,ladunek_t,5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,narzedzie,front bucket and pallet forks,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,kod_floty,LS-LD,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,masa_t,12,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,kola,4 wide wheels,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,nacisk_kpa,7.8,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,kabina,pressurized,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,miejsca,1,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,akumulator_kwh,300,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,praca_kw,20,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,zmiana_h,8,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,predkosc_droga_kmh,15,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,predkosc_teren_kmh,8,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,kwh_km_droga,0.163,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,kwh_km_teren,0.731,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,naprawa_kg_lekkie,4.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,naprawa_kg_ciezkie,16.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,naprawa_kg_zniszczone,40.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,jazda_czesci_kg_dzien,0.59,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,praca_czesci_kg_dzien,1.18,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,wrak_czesci_t,0.16,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,ladunek_t,5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,narzedzie,front bucket and pallet forks,z szablonu pojazdy_parametry.csv: Loader
-VEH-0008,kod_floty,LS-TG,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,masa_t,15,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,kola,tracks,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,nacisk_kpa,3.9,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,kabina,pressurized,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,miejsca,1,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,miejsca_awaryjne,2,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,zrodlo_energii,battery,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,akumulator_kwh,300,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,moc_ogniwa_kw,0,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,obciazenie_stale_kw,1.5,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,praca_kw,10,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,zmiana_h,8,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,predkosc_droga_kmh,3,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,predkosc_teren_kmh,3,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,kwh_km_droga,0.203,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,kwh_km_teren,0.914,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,rezerwa_energii_proc,25,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,zapasy_dni,0,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,grzanie_postoj_kw,0.5,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,naprawa_kg_lekkie,5.0,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,naprawa_kg_ciezkie,20.0,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,naprawa_kg_zniszczone,50.0,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,jazda_czesci_kg_dzien,0.73,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,praca_czesci_kg_dzien,1.47,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,wrak_czesci_t,0.2,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,smary,dry lubricants (MoS2),z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,uciag_t,90,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,narzedzie,tow bar and lander dolly,z szablonu pojazdy_parametry.csv: Lander tug
-STN-60846,wspolrzedne,25.3N 25.2E,"Andrzej 06.12.2026 (Pojazdy naziemne): płaskie dno Ruach Planitia (środek 28°N 24°E, ok. 175 km, USGS/IAU), ok. 20 km od skarpy SE; PROPOZYCJA zatwierdzona"
-STN-60846,sluza_brygada_os,4,"Pojazdy naziemne 06.12.2026: śluza naprawcza B4 ma 1 stanowisko (Andrzej), przy jednym pojeździe pracuje najwyżej 4 mechaników = najwyżej 4 roboczodni na dzień; reszta mechaników bazy robi co innego; PROPOZYCJA"
-STN-60846,masa_konstrukcji_t,8020,"PROPOZYCJA Stoczni 06.12.2026: 16 040 m² podłóg (pomieszczenia.csv) × 0,5 t/m² konstrukcji modułów i ram kopuł, BEZ osłony z lodu (lód wymienia się z wydobycia, nie z części); odniesienia: moduł B330 ok. 0,18 t/m² podłogi, ISS ok. 1,4 t/m² (z kratownicą i panelami)"
-STN-60846,czesci_100proc_t,8.0,"pojazdy naziemne 8 szt. +260 kg (suma naprawa_kg_zniszczone); czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 332.6 pkt × 30.1 kg + kadłub 8020 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
-VEH-0001,dlugosc_m,6.5,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,szerokosc_m,3.5,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,wysokosc_m,3.6,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0001,kolo_m,1.3,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,dlugosc_m,6.5,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,szerokosc_m,3.5,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,wysokosc_m,3.6,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0002,kolo_m,1.3,z szablonu pojazdy_parametry.csv: Pressurized rover
-VEH-0003,dlugosc_m,4.0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,szerokosc_m,2.3,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,wysokosc_m,1.6,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0003,kolo_m,0.9,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,dlugosc_m,4.0,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,szerokosc_m,2.3,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,wysokosc_m,1.6,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0004,kolo_m,0.9,z szablonu pojazdy_parametry.csv: Utility rover
-VEH-0005,dlugosc_m,9.0,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,szerokosc_m,3.5,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,wysokosc_m,3.5,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0005,kolo_m,1.5,z szablonu pojazdy_parametry.csv: Excavator
-VEH-0006,dlugosc_m,7.5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,szerokosc_m,3.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,wysokosc_m,3.2,z szablonu pojazdy_parametry.csv: Loader
-VEH-0006,kolo_m,1.6,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,dlugosc_m,7.5,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,szerokosc_m,3.0,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,wysokosc_m,3.2,z szablonu pojazdy_parametry.csv: Loader
-VEH-0007,kolo_m,1.6,z szablonu pojazdy_parametry.csv: Loader
-VEH-0008,dlugosc_m,6.0,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,szerokosc_m,3.2,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,wysokosc_m,2.2,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0008,kolo_m,0.8,z szablonu pojazdy_parametry.csv: Lander tug
-VEH-0001,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0002,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0003,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0004,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0005,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0006,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0007,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-VEH-0008,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji = rok założenia stacji, jeśli nie ma innej daty; Lassell Station data_nabycia 2074 (jednostki.csv), od 2074 stała załoga"
-SHIP-NIULANG,czesci_100proc_t,0.6,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 32.6 pkt × 30.1 kg + kadłub 355 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
-SHIP-ZHINU,czesci_100proc_t,0.6,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 32.6 pkt × 30.1 kg + kadłub 355 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
-SHIP-SUIREN,czesci_100proc_t,1.5,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 58.3 pkt × 30.1 kg + kadłub 1761 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
-SHIP-VOYAGER,ladunek_t,3,kreator z szablonu Orbital Taxi (szablony.csv ladunek_t)
-SHIP-VOYAGER,ciag,0.15 g,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; Linia Silnik (dawna Stocznia), polecenie Andrzeja 06.12.2026 (Andree Nomada) (73 kN na ok. 50 t z osłonami))"
-SHIP-VOYAGER,kadlub_r_m,3.00,poklady.py (Stocznia 19.11.2026)
-SHIP-VOYAGER,naped,NTR,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; SNRE (Small Nuclear Rocket Engine, NASA/Los Alamos 1972): ok. 2,5 t, 73 kN, Isp 875 s → ve 8,8 km/s jak NERVA w drabince napędów; masa robocza ciekły wodór 0,0708 t/m³; tylko wewnętrzny Układ)"
-SHIP-VOYAGER,paliwo_produkt,hydrogen,kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; produkty.csv)
-SHIP-VOYAGER,paliwo_m3_t,14.12,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; SNRE (Small Nuclear Rocket Engine, NASA/Los Alamos 1972): ok. 2,5 t, 73 kN, Isp 875 s → ve 8,8 km/s jak NERVA w drabince napędów; masa robocza ciekły wodór 0,0708 t/m³; tylko wewnętrzny Układ)"
-SHIP-VOYAGER,kwatery_dodatkowe_m2,0,kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; bez stanowisk szalup w kwaterach: kapsuła w przedziale śluzy (C4))
-SHIP-VOYAGER,ladowanie,no,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; nie ląduje: kursy orbita–orbita, stacje i punkty L (Linia Silnik (dawna Stocznia), polecenie Andrzeja 06.12.2026 (Andree Nomada)))"
-SHIP-VOYAGER,oslony_zestaw,light,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; Andrzej 06.12.2026 („lekko, ale realistycznie”): zderzaki Whipple jak na ISS + radar + schron wodny; bez lodu, cewki i lasera (statek wewnętrznego Układu, ok. 5 km/s); oslony.py)"
-SHIP-VOYAGER,wariant,New build,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VOYAGER,producent,Sagan Dock Cooperative,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VOYAGER,rok_budowy,2085,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VOYAGER,awarie_mnoznik,1,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
-SHIP-VOYAGER,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
-SHIP-VOYAGER,zbiorniki_m3,419,poklady.py (Stocznia 19.11.2026)
-SHIP-VOYAGER,zbiorniki_przedzialy,C7,poklady.py (Stocznia 19.11.2026)
-SHIP-VOYAGER,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
-SHIP-VOYAGER,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
-SHIP-VOYAGER,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
-SHIP-VOYAGER,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
-SHIP-VOYAGER,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
-SHIP-VOYAGER,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
-STN-21713,prom_miejsce,space,punkt L1 Ziemia–Księżyc: poza magnetosferą Ziemi; Andrzej 06.12.2026: promieniowanie dla wszystkich (Himiko Silnik 1)
+SHIP-HALLEY,profil,0:5.62;2:7.85;4:10.06;6:12.19;8:14.26;10:16.21;12:18.04;14:19.7;16:21.2;18:22.48;20:23.56;22:24.42;24:25.03;26:25.41;28:25.55;30:25.55;32:25.55;34:25.55;36:25.55;38:25.55;40:25.55;42:25.55;44:25.55;46:25.55;48:25.55;50:25.55;52:25.55;54:25.55;56:25.55;58:25.55;60:25.55;62:25.55;64:25.55;66:25.55;68:25.55;70:25.55;72:25.55;74:25.55;76:25.55;78:25.55;80:25.55;82:25.55;84:25.55;86:25.55;88:25.55;90:25.55;92:25.55;94:25.55;96:25.55;98:25.55;100:25.55;102:25.55;104:25.55;106:25.55;108:25.55;110:25.55;112:25.55;114:25.55;116:25.55;118:25.55;120:25.55;122:25.55;124:25.55;126:25.55;128:25.55;130:25.55;132:25.55;134:25.55;136:25.55;138:25.55;140:25.55;142:25.55;144:25.55;146:25.55;148:25.55;150:25.55;152:25.55;154:25.55;156:25.55;158:25.55;160:25.55;162:25.55;164:25.55;166:25.55;168:25.55;170:25.55;172:25.55;174:25.55;176:25.55;178:25.55;180:25.55;182:25.55;184:25.55;186:25.55;188:25.55;190:25.55;192:25.55;194:25.55;196:25.55;198:25.55;200:25.55;202:25.55;204:27.59;206:29.62;208:29.62;210:29.62;212:29.62;214:29.62;216:29.62;218:29.62;220:29.62;222:29.62;224:29.62;226:29.62;228:29.62;230:29.62;232:29.62;234:29.62;236:27.59;238:25.55;240:25.55;242:25.55;244:25.55;246:23.74;248:21.96;250:21.96;252:21.96;254:21.96;256:21.96;258:21.96;260:21.96;262:21.96;264:21.96;266:21.96;268:21.96;270:21.96;272:21.96;274:21.96;276:21.96;278:21.96;280:21.96;282:22.44;284:23.86;286:26.28;288:29.62,
+SHIP-HALLEY,pierscien,"R = 60 m, 2.7 rpm, 0.5 g, locked during thrust",
+SHIP-HALLEY,pierscien_r_m,60,
+SHIP-HALLEY,ciag,0.5 g,
+SHIP-KITTIWAKE,ciag,0.1 g,
+SHIP-HALLEY,zbiorniki_uklad,Jacket,
+SHIP-HALLEY,zbiorniki_m3,360447,
+SHIP-HALLEY,zbiorniki_przedzialy,C3;C4;C5;C6;C7;C8;C9;C11;H1;H2,
+SHIP-HALLEY,rdzen_r_m,8,
+SHIP-HALLEY,wysokosc_pokladu_m,3.2,
+SHIP-HALLEY,kadlub_r_m,29.62,
+SHIP-HALLEY,pierscien_szer_m,7.5,
+SHIP-HALLEY,pierscien_poziomy,2,
+SHIP-HALLEY,pierscien_obr_min,2.7,
+SHIP-KITTIWAKE,kadlub_r_m,8.00,
+SHIP-KITTIWAKE,zbiorniki_uklad,Barrel,
+SHIP-KITTIWAKE,zbiorniki_m3,12805,
+SHIP-KITTIWAKE,zbiorniki_przedzialy,C10,
+SHIP-KITTIWAKE,rdzen_r_m,8,
+SHIP-KITTIWAKE,wysokosc_pokladu_m,3.2,
+SHIP-TERN,dlugosc_m,14,
+SHIP-HALLEY-S1,dlugosc_m,18,
+SHIP-HALLEY-S2,dlugosc_m,18,
+SHIP-TERN,srednica_m,4.0,
+SHIP-TERN,wysokosc_m,4.0,
+SHIP-TERN,profil,0:0.15;1.5:0.15;2:1.2;3:1.8;4:2;9.5:2;10:1.7;12.5:1.7;13:1.2;14:1.5,
+SHIP-TERN,rola,Survey and scout craft,
+SHIP-TERN,miejsca,4,
+SHIP-TERN,zapasy_dni,14,
+SHIP-TERN,masa_konstrukcji_t,10,
+SHIP-TERN,ladunek_t,0.5,
+SHIP-TERN,delta_v_ms,1000,
+SHIP-TERN,ciag_kn,45,
+SHIP-TERN,naped,H2/O2 main engine + H2/O2 RCS,
+SHIP-TERN,wyposazenie,Atomic clock pair; Flight recorders; Gravimeter; Magnetometer; Spectrometer suite; Radiation counters; Lidar; Telescope camera; Laser link; Time-marker rack,
+SHIP-TERN,oslony,"Whipple bumper on the nose (1 mm Al, 10 cm gap); drinking water around the seats as storm shelter",
+SHIP-HALLEY-S1,srednica_m,5.0,
+SHIP-HALLEY-S1,wysokosc_m,4.0,
+SHIP-HALLEY-S1,profil,0:0.6;2:2;4:2.5;16:2.5;17:2.1;18:2.3,
+SHIP-HALLEY-S1,rola,Shuttle: crew and cargo transfer,
+SHIP-HALLEY-S1,miejsca,4,
+SHIP-HALLEY-S1,zapasy_dni,7,
+SHIP-HALLEY-S1,masa_konstrukcji_t,20,
+SHIP-HALLEY-S1,ladunek_t,5,
+SHIP-HALLEY-S1,delta_v_ms,2000,
+SHIP-HALLEY-S1,ciag_kn,120,
+SHIP-HALLEY-S1,naped,H2/O2 main engine + H2/O2 RCS,
+SHIP-HALLEY-S1,wyposazenie,Cargo bay with crane arm; Docking adapter; Landing legs; Flight recorders,
+SHIP-HALLEY-S1,oslony,Whipple bumper on the nose,
+SHIP-HALLEY-S2,srednica_m,5.0,
+SHIP-HALLEY-S2,wysokosc_m,4.0,
+SHIP-HALLEY-S2,profil,0:0.6;2:2;4:2.5;16:2.5;17:2.1;18:2.3,
+SHIP-HALLEY-S2,rola,Shuttle: crew and cargo transfer,
+SHIP-HALLEY-S2,miejsca,4,
+SHIP-HALLEY-S2,zapasy_dni,7,
+SHIP-HALLEY-S2,masa_konstrukcji_t,20,
+SHIP-HALLEY-S2,ladunek_t,5,
+SHIP-HALLEY-S2,delta_v_ms,2000,
+SHIP-HALLEY-S2,ciag_kn,120,
+SHIP-HALLEY-S2,naped,H2/O2 main engine + H2/O2 RCS,
+SHIP-HALLEY-S2,wyposazenie,Cargo bay with crane arm; Docking adapter; Landing legs; Flight recorders,
+SHIP-HALLEY-S2,oslony,Whipple bumper on the nose,
+SHIP-TERN,paliwo_t,2.86,
+SHIP-TERN,zbiorniki_m3,8.7,
+SHIP-TERN,zapasy_t,0.344,
+SHIP-TERN,przyspieszenie_g,0.33,
+SHIP-HALLEY-S1,paliwo_t,14.66,
+SHIP-HALLEY-S1,zbiorniki_m3,44.7,
+SHIP-HALLEY-S1,zapasy_t,0.172,
+SHIP-HALLEY-S1,przyspieszenie_g,0.30,
+SHIP-HALLEY-S2,paliwo_t,14.66,
+SHIP-HALLEY-S2,zbiorniki_m3,44.7,
+SHIP-HALLEY-S2,zapasy_t,0.172,
+SHIP-HALLEY-S2,przyspieszenie_g,0.30,
+SHIP-HALLEY,elektrolizer_kw,1000,
+SHIP-HALLEY,magazyn_h2_t,9.19,
+SHIP-HALLEY,magazyn_o2_t,55.17,
+SHIP-KITTIWAKE,ladunek_t,150,
+SHIP-HALLEY,czesci_100proc_t,12.9,
+SHIP-KITTIWAKE,czesci_100proc_t,1.1,
+SHIP-HALLEY,leki_100proc_t,9.46,
+SHIP-KITTIWAKE,leki_100proc_t,1.56,
+SHIP-HALLEY,karma_kg_dzien,1.31,
+SHIP-HALLEY,naprawa_kg_lekkie,11,
+SHIP-HALLEY,naprawa_kg_ciezkie,45,
+SHIP-HALLEY,naprawa_kg_zniszczone,113,
+SHIP-KITTIWAKE,naprawa_kg_lekkie,4,
+SHIP-KITTIWAKE,naprawa_kg_ciezkie,16,
+SHIP-KITTIWAKE,naprawa_kg_zniszczone,41,
+SHIP-TERN,naprawa_kg_lekkie,10,
+SHIP-TERN,naprawa_kg_ciezkie,39,
+SHIP-TERN,naprawa_kg_zniszczone,97,
+SHIP-HALLEY-S1,naprawa_kg_lekkie,10,
+SHIP-HALLEY-S1,naprawa_kg_ciezkie,41,
+SHIP-HALLEY-S1,naprawa_kg_zniszczone,102,
+SHIP-HALLEY-S2,naprawa_kg_lekkie,10,
+SHIP-HALLEY-S2,naprawa_kg_ciezkie,41,
+SHIP-HALLEY-S2,naprawa_kg_zniszczone,102,
+SHIP-TERN,lot_czesci_kg_dzien,1.55,
+SHIP-TERN,wrak_czesci_t,0.39,
+SHIP-HALLEY-S1,lot_czesci_kg_dzien,1.61,
+SHIP-HALLEY-S1,wrak_czesci_t,0.41,
+SHIP-HALLEY-S2,lot_czesci_kg_dzien,1.61,
+SHIP-HALLEY-S2,wrak_czesci_t,0.41,
+SHIP-HALLEY,szalupy_liczba,10,
+SHIP-HALLEY,szalupa_miejsca,24,
+SHIP-HALLEY,szalupa_nazwa,Lifeboat,
+SHIP-HALLEY,szalupy_masa_t,146.7,
+SHIP-KITTIWAKE,szalupy_liczba,3,
+SHIP-KITTIWAKE,szalupa_miejsca,8,
+SHIP-KITTIWAKE,szalupa_nazwa,Escape pod,
+SHIP-KITTIWAKE,szalupy_masa_t,16.7,
+STN-60846,profil,surface base,
+STN-60846,miejsce,"Ruach Planitia, Monad Regio, Triton",
+STN-60846,ciazenie_ms2,0.78,
+STN-60846,temperatura_c,-235,
+STN-60846,oslona,3 m water ice cover (~300 g/cm²) over all habitat modules,
+STN-60846,fundament,modules on insulated pillars above nitrogen ice,
+STN-60846,reaktory,"2 × 20 MW D-He3 fusion (one is enough, second is reserve)",
+STN-60846,energia_mw,40,
+STN-60846,uklad,"8 sectors around the Commons, joined by tunnels under the ice; gas plant, power and landing field away from housing",
+STN-60846,pojemnosc,299,
+STN-60846,szalupy_liczba,6,
+STN-60846,szalupa_miejsca,50,
+STN-60846,szalupa_nazwa,Refuge,
+STN-60846,szalupy_masa_t,0.0,
+SHIP-BIFANG,dlugosc_m,80,
+SHIP-BIFANG,srednica_m,16,
+SHIP-BIFANG,rozpietosc_m,60,
+SHIP-BIFANG,masa_konstrukcji_t,300,
+SHIP-BIFANG,miejsca,0,
+SHIP-BIFANG,zapasy_dni,0,
+SHIP-BIFANG,ladunek_t,33,
+SHIP-BIFANG,delta_v_ms,20000,
+SHIP-BIFANG,ciag_kn,18000,
+SHIP-BIFANG,isp_s,1800,
+SHIP-BIFANG,mieszanka_O_F,0,
+SHIP-BIFANG,zbiorniki_udzial_paliwa,0.10,
+SHIP-BIFANG,rola,Atmospheric gas scoop (unmanned),
+SHIP-BIFANG,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere",
+SHIP-BIFANG,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,
+SHIP-BIFANG,oslony,heat shield for atmospheric entry; Whipple bumper,
+SHIP-BIFANG,zbieranie_t_s,10,
+SHIP-BIFANG,ladunek_he3_t,20,
+SHIP-BIFANG,ladunek_d_t,13,
+SHIP-BIFANG,zbieranie_dni,1.5,
+SHIP-ZHUQUE,dlugosc_m,80,
+SHIP-ZHUQUE,srednica_m,16,
+SHIP-ZHUQUE,rozpietosc_m,60,
+SHIP-ZHUQUE,masa_konstrukcji_t,300,
+SHIP-ZHUQUE,miejsca,0,
+SHIP-ZHUQUE,zapasy_dni,0,
+SHIP-ZHUQUE,ladunek_t,33,
+SHIP-ZHUQUE,delta_v_ms,20000,
+SHIP-ZHUQUE,ciag_kn,18000,
+SHIP-ZHUQUE,isp_s,1800,
+SHIP-ZHUQUE,mieszanka_O_F,0,
+SHIP-ZHUQUE,zbiorniki_udzial_paliwa,0.10,
+SHIP-ZHUQUE,rola,Atmospheric gas scoop (unmanned),
+SHIP-ZHUQUE,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere",
+SHIP-ZHUQUE,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,
+SHIP-ZHUQUE,oslony,heat shield for atmospheric entry; Whipple bumper,
+SHIP-ZHUQUE,zbieranie_t_s,10,
+SHIP-ZHUQUE,ladunek_he3_t,20,
+SHIP-ZHUQUE,ladunek_d_t,13,
+SHIP-ZHUQUE,zbieranie_dni,1.5,
+SHIP-JINGWEI,dlugosc_m,80,
+SHIP-JINGWEI,srednica_m,16,
+SHIP-JINGWEI,rozpietosc_m,60,
+SHIP-JINGWEI,masa_konstrukcji_t,300,
+SHIP-JINGWEI,miejsca,0,
+SHIP-JINGWEI,zapasy_dni,0,
+SHIP-JINGWEI,ladunek_t,33,
+SHIP-JINGWEI,delta_v_ms,20000,
+SHIP-JINGWEI,ciag_kn,18000,
+SHIP-JINGWEI,isp_s,1800,
+SHIP-JINGWEI,mieszanka_O_F,0,
+SHIP-JINGWEI,zbiorniki_udzial_paliwa,0.10,
+SHIP-JINGWEI,rola,Atmospheric gas scoop (unmanned),
+SHIP-JINGWEI,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere",
+SHIP-JINGWEI,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,
+SHIP-JINGWEI,oslony,heat shield for atmospheric entry; Whipple bumper,
+SHIP-JINGWEI,zbieranie_t_s,10,
+SHIP-JINGWEI,ladunek_he3_t,20,
+SHIP-JINGWEI,ladunek_d_t,13,
+SHIP-JINGWEI,zbieranie_dni,1.5,
+SHIP-FENGHUANG,dlugosc_m,80,
+SHIP-FENGHUANG,srednica_m,16,
+SHIP-FENGHUANG,rozpietosc_m,60,
+SHIP-FENGHUANG,masa_konstrukcji_t,300,
+SHIP-FENGHUANG,miejsca,0,
+SHIP-FENGHUANG,zapasy_dni,0,
+SHIP-FENGHUANG,ladunek_t,33,
+SHIP-FENGHUANG,delta_v_ms,20000,
+SHIP-FENGHUANG,ciag_kn,18000,
+SHIP-FENGHUANG,isp_s,1800,
+SHIP-FENGHUANG,mieszanka_O_F,0,
+SHIP-FENGHUANG,zbiorniki_udzial_paliwa,0.10,
+SHIP-FENGHUANG,rola,Atmospheric gas scoop (unmanned),
+SHIP-FENGHUANG,naped,"Closed-cycle gas core nuclear rocket, hydrogen from Neptune atmosphere",
+SHIP-FENGHUANG,wyposazenie,Ram intake ~110 m²; He-3/He-4 separator; deuterium separator; cryogenic payload tanks; autopilot; atmospheric radar,
+SHIP-FENGHUANG,oslony,heat shield for atmospheric entry; Whipple bumper,
+SHIP-FENGHUANG,zbieranie_t_s,10,
+SHIP-FENGHUANG,ladunek_he3_t,20,
+SHIP-FENGHUANG,ladunek_d_t,13,
+SHIP-FENGHUANG,zbieranie_dni,1.5,
+SHIP-NIULANG,ciag,0.3 g,
+SHIP-ZHINU,ciag,0.3 g,
+SHIP-HOUTU,dlugosc_m,20,
+SHIP-HOUTU,srednica_m,8,
+SHIP-HOUTU,masa_konstrukcji_t,40,
+SHIP-HOUTU,miejsca,12,
+SHIP-HOUTU,zapasy_dni,3,
+SHIP-HOUTU,ladunek_t,50,
+SHIP-HOUTU,delta_v_ms,3100,
+SHIP-HOUTU,ciag_kn,600,
+SHIP-HOUTU,rola,Surface lander (Triton orbit ↔ Lassell Station),
+SHIP-HOUTU,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),
+SHIP-HOUTU,wyposazenie,Landing legs; cargo bay 50 t; 2 crew seats + 10 passenger seats; airlock,
+SHIP-HOUTU,oslony,Whipple bumper; drinking water around the seats as storm shelter,
+SHIP-TUDI,dlugosc_m,20,
+SHIP-TUDI,srednica_m,8,
+SHIP-TUDI,masa_konstrukcji_t,40,
+SHIP-TUDI,miejsca,12,
+SHIP-TUDI,zapasy_dni,3,
+SHIP-TUDI,ladunek_t,50,
+SHIP-TUDI,delta_v_ms,3100,
+SHIP-TUDI,ciag_kn,600,
+SHIP-TUDI,rola,Surface lander (Triton orbit ↔ Lassell Station),
+SHIP-TUDI,naped,H2/O2 main engine + RCS; propellant from Triton water ice (electrolysis at Lassell),
+SHIP-TUDI,wyposazenie,Landing legs; cargo bay 50 t; 2 crew seats + 10 passenger seats; airlock,
+SHIP-TUDI,oslony,Whipple bumper; drinking water around the seats as storm shelter,
+SHIP-SUIREN,ciag,0.1 g,
+SHIP-BIFANG,paliwo_t,887.87,
+SHIP-BIFANG,zbiorniki_m3,13794.5,
+SHIP-BIFANG,zapasy_t,0.000,
+SHIP-BIFANG,przyspieszenie_g,1.40,
+SHIP-ZHUQUE,paliwo_t,887.87,
+SHIP-ZHUQUE,zbiorniki_m3,13794.5,
+SHIP-ZHUQUE,zapasy_t,0.000,
+SHIP-ZHUQUE,przyspieszenie_g,1.40,
+SHIP-JINGWEI,paliwo_t,887.87,
+SHIP-JINGWEI,zbiorniki_m3,13794.5,
+SHIP-JINGWEI,zapasy_t,0.000,
+SHIP-JINGWEI,przyspieszenie_g,1.40,
+SHIP-FENGHUANG,paliwo_t,887.87,
+SHIP-FENGHUANG,zbiorniki_m3,13794.5,
+SHIP-FENGHUANG,zapasy_t,0.000,
+SHIP-FENGHUANG,przyspieszenie_g,1.40,
+SHIP-HOUTU,paliwo_t,93.13,
+SHIP-HOUTU,zbiorniki_m3,283.7,
+SHIP-HOUTU,zapasy_t,0.221,
+SHIP-HOUTU,przyspieszenie_g,0.33,
+SHIP-TUDI,paliwo_t,93.13,
+SHIP-TUDI,zbiorniki_m3,283.7,
+SHIP-TUDI,zapasy_t,0.221,
+SHIP-TUDI,przyspieszenie_g,0.33,
+SHIP-NIULANG,kadlub_r_m,8.00,
+SHIP-NIULANG,zbiorniki_uklad,Barrel,
+SHIP-NIULANG,zbiorniki_m3,28,
+SHIP-NIULANG,zbiorniki_przedzialy,C6,
+SHIP-NIULANG,rdzen_r_m,8,
+SHIP-NIULANG,wysokosc_pokladu_m,3.2,
+SHIP-ZHINU,kadlub_r_m,8.00,
+SHIP-ZHINU,zbiorniki_uklad,Barrel,
+SHIP-ZHINU,zbiorniki_m3,28,
+SHIP-ZHINU,zbiorniki_przedzialy,C6,
+SHIP-ZHINU,rdzen_r_m,8,
+SHIP-ZHINU,wysokosc_pokladu_m,3.2,
+SHIP-SUIREN,kadlub_r_m,12.00,
+SHIP-SUIREN,zbiorniki_uklad,Barrel,
+SHIP-SUIREN,zbiorniki_m3,3326,
+SHIP-SUIREN,zbiorniki_przedzialy,C10,
+SHIP-SUIREN,rdzen_r_m,8,
+SHIP-SUIREN,wysokosc_pokladu_m,3.2,
+SHIP-NIULANG,szalupy_liczba,2,
+SHIP-NIULANG,szalupa_miejsca,8,
+SHIP-NIULANG,szalupa_nazwa,Escape pod,
+SHIP-NIULANG,szalupy_masa_t,11.1,
+SHIP-ZHINU,szalupy_liczba,2,
+SHIP-ZHINU,szalupa_miejsca,8,
+SHIP-ZHINU,szalupa_nazwa,Escape pod,
+SHIP-ZHINU,szalupy_masa_t,11.1,
+SHIP-SUIREN,szalupy_liczba,4,
+SHIP-SUIREN,szalupa_miejsca,8,
+SHIP-SUIREN,szalupa_nazwa,Escape pod,
+SHIP-SUIREN,szalupy_masa_t,22.3,
+SHIP-BIFANG,lot_czesci_kg_dzien,1.72,
+SHIP-BIFANG,wrak_czesci_t,0.45,
+SHIP-BIFANG,naprawa_kg_lekkie,11,
+SHIP-BIFANG,naprawa_kg_ciezkie,45,
+SHIP-BIFANG,naprawa_kg_zniszczone,112,
+SHIP-ZHUQUE,lot_czesci_kg_dzien,1.72,
+SHIP-ZHUQUE,wrak_czesci_t,0.45,
+SHIP-ZHUQUE,naprawa_kg_lekkie,11,
+SHIP-ZHUQUE,naprawa_kg_ciezkie,45,
+SHIP-ZHUQUE,naprawa_kg_zniszczone,112,
+SHIP-JINGWEI,lot_czesci_kg_dzien,1.72,
+SHIP-JINGWEI,wrak_czesci_t,0.45,
+SHIP-JINGWEI,naprawa_kg_lekkie,11,
+SHIP-JINGWEI,naprawa_kg_ciezkie,45,
+SHIP-JINGWEI,naprawa_kg_zniszczone,112,
+SHIP-FENGHUANG,lot_czesci_kg_dzien,1.72,
+SHIP-FENGHUANG,wrak_czesci_t,0.45,
+SHIP-FENGHUANG,naprawa_kg_lekkie,11,
+SHIP-FENGHUANG,naprawa_kg_ciezkie,45,
+SHIP-FENGHUANG,naprawa_kg_zniszczone,112,
+SHIP-HOUTU,lot_czesci_kg_dzien,1.95,
+SHIP-HOUTU,wrak_czesci_t,0.53,
+SHIP-HOUTU,naprawa_kg_lekkie,13,
+SHIP-HOUTU,naprawa_kg_ciezkie,53,
+SHIP-HOUTU,naprawa_kg_zniszczone,133,
+SHIP-TUDI,lot_czesci_kg_dzien,1.95,
+SHIP-TUDI,wrak_czesci_t,0.53,
+SHIP-TUDI,naprawa_kg_lekkie,13,
+SHIP-TUDI,naprawa_kg_ciezkie,53,
+SHIP-TUDI,naprawa_kg_zniszczone,133,
+STN-60846,elektrolizer_kw,2000,
+STN-60846,magazyn_h2_t,53.20,
+STN-60846,magazyn_o2_t,319.32,
+SHIP-NIULANG,ladunek_t,70,
+SHIP-ZHINU,ladunek_t,70,
+SHIP-SUIREN,ladunek_t,1500,
+STN-60846,wydobycie_he3_t_rok,1200,
+STN-60846,wydobycie_deuter_t_rok,780,
+SHIP-BIFANG,loty_rok,15,
+SHIP-ZHUQUE,loty_rok,15,
+SHIP-JINGWEI,loty_rok,15,
+SHIP-FENGHUANG,loty_rok,15,
+SHIP-HONGYUN,ladunek_t,300,
+SHIP-HONGYUN,ciag,0.05 g,
+SHIP-HONGYUN,kadlub_r_m,8.00,
+SHIP-HONGYUN,naped,DD,
+SHIP-HONGYUN,paliwo_produkt,deuterium,
+SHIP-HONGYUN,paliwo_m3_t,6.16,
+SHIP-HONGYUN,kwatery_dodatkowe_m2,0,
+SHIP-HONGYUN,wariant,Mid-life,
+SHIP-HONGYUN,producent,Tianshan Orbital Works,
+SHIP-HONGYUN,rok_budowy,2074,
+SHIP-HONGYUN,awarie_mnoznik,1.2,
+SHIP-HONGYUN,zbiorniki_uklad,Barrel,
+SHIP-HONGYUN,zbiorniki_m3,1863,
+SHIP-HONGYUN,zbiorniki_przedzialy,C8,
+SHIP-HONGYUN,rdzen_r_m,8,
+SHIP-HONGYUN,wysokosc_pokladu_m,3.2,
+SHIP-HONGYUN,szalupy_liczba,1,
+SHIP-HONGYUN,szalupa_miejsca,8,
+SHIP-HONGYUN,szalupa_nazwa,Escape pod,
+SHIP-HONGYUN,szalupy_masa_t,5.6,
+SHIP-MERIDIAN,ladunek_t,100,
+SHIP-MERIDIAN,ciag,0.1 g,
+SHIP-MERIDIAN,kadlub_r_m,8.00,
+SHIP-MERIDIAN,naped,DD,
+SHIP-MERIDIAN,paliwo_produkt,deuterium,
+SHIP-MERIDIAN,paliwo_m3_t,6.16,
+SHIP-MERIDIAN,kwatery_dodatkowe_m2,100,
+SHIP-MERIDIAN,wariant,Mid-life,
+SHIP-MERIDIAN,producent,Meridian Yards,
+SHIP-MERIDIAN,rok_budowy,2079,
+SHIP-MERIDIAN,awarie_mnoznik,1.2,
+SHIP-MERIDIAN,zbiorniki_uklad,Barrel,
+SHIP-MERIDIAN,zbiorniki_m3,2765,
+SHIP-MERIDIAN,zbiorniki_przedzialy,C9,
+SHIP-MERIDIAN,rdzen_r_m,8,
+SHIP-MERIDIAN,wysokosc_pokladu_m,3.2,
+SHIP-MERIDIAN,szalupy_liczba,6,
+SHIP-MERIDIAN,szalupa_miejsca,8,
+SHIP-MERIDIAN,szalupa_nazwa,Escape pod,
+SHIP-MERIDIAN,szalupy_masa_t,33.4,
+SHIP-STONECHAT,ladunek_t,55,
+SHIP-STONECHAT,ciag,0.05 g,
+SHIP-STONECHAT,kadlub_r_m,7.00,
+SHIP-STONECHAT,naped,DD,
+SHIP-STONECHAT,paliwo_produkt,deuterium,
+SHIP-STONECHAT,paliwo_m3_t,6.16,
+SHIP-STONECHAT,kwatery_dodatkowe_m2,0,
+SHIP-STONECHAT,ladowanie,small bodies,
+SHIP-STONECHAT,wariant,"Old hull, refitted",
+SHIP-STONECHAT,producent,Sagan Dock Cooperative,
+SHIP-STONECHAT,przerobka,Ceres Salvage & Refit,
+SHIP-STONECHAT,rok_budowy,2050,
+SHIP-STONECHAT,awarie_mnoznik,1.6,
+SHIP-STONECHAT,zbiorniki_uklad,Barrel,
+SHIP-STONECHAT,zbiorniki_m3,637,
+SHIP-STONECHAT,zbiorniki_przedzialy,C9,
+SHIP-STONECHAT,rdzen_r_m,8,
+SHIP-STONECHAT,wysokosc_pokladu_m,3.2,
+SHIP-STONECHAT,szalupy_liczba,1,
+SHIP-STONECHAT,szalupa_miejsca,8,
+SHIP-STONECHAT,szalupa_nazwa,Escape pod,
+SHIP-STONECHAT,szalupy_masa_t,5.6,
+SHIP-MERLIN,ladunek_t,10,
+SHIP-MERLIN,ciag,0.3 g,
+SHIP-MERLIN,kadlub_r_m,7.00,
+SHIP-MERLIN,naped,DHe3,
+SHIP-MERLIN,paliwo_produkt,fusion_pellets,
+SHIP-MERLIN,kwatery_dodatkowe_m2,0,
+SHIP-MERLIN,wariant,New build,
+SHIP-MERLIN,producent,Meridian Yards,
+SHIP-MERLIN,rok_budowy,2083,
+SHIP-MERLIN,awarie_mnoznik,1,
+SHIP-MERLIN,zbiorniki_uklad,Barrel,
+SHIP-MERLIN,zbiorniki_m3,1829,
+SHIP-MERLIN,zbiorniki_przedzialy,C8,
+SHIP-MERLIN,rdzen_r_m,8,
+SHIP-MERLIN,wysokosc_pokladu_m,3.2,
+SHIP-MERLIN,szalupy_liczba,2,
+SHIP-MERLIN,szalupa_miejsca,8,
+SHIP-MERLIN,szalupa_nazwa,Escape pod,
+SHIP-MERLIN,szalupy_masa_t,11.1,
+SHIP-VIGIL,ladunek_t,20,
+SHIP-VIGIL,ciag,0.2 g,
+SHIP-VIGIL,kadlub_r_m,8.00,
+SHIP-VIGIL,naped,DHe3,
+SHIP-VIGIL,paliwo_produkt,fusion_pellets,
+SHIP-VIGIL,kwatery_dodatkowe_m2,20,
+SHIP-VIGIL,uzbrojenie,nie mam tej danej,
+SHIP-VIGIL,wariant,New build,
+SHIP-VIGIL,producent,Okada–Reyes Shipbuilding,
+SHIP-VIGIL,rok_budowy,2083,
+SHIP-VIGIL,awarie_mnoznik,1,
+SHIP-VIGIL,zbiorniki_uklad,Barrel,
+SHIP-VIGIL,zbiorniki_m3,2688,
+SHIP-VIGIL,zbiorniki_przedzialy,C9,
+SHIP-VIGIL,rdzen_r_m,8,
+SHIP-VIGIL,wysokosc_pokladu_m,3.2,
+SHIP-VIGIL,szalupy_liczba,3,
+SHIP-VIGIL,szalupa_miejsca,8,
+SHIP-VIGIL,szalupa_nazwa,Escape pod,
+SHIP-VIGIL,szalupy_masa_t,16.7,
+VEH-0001,kod_floty,LS-PR,
+VEH-0001,masa_t,8,
+VEH-0001,kola,6 wide wire-mesh wheels,
+VEH-0001,nacisk_kpa,6.9,
+VEH-0001,kabina,pressurized,
+VEH-0001,miejsca,2,
+VEH-0001,miejsca_awaryjne,4,
+VEH-0001,zrodlo_energii,fuel cell,
+VEH-0001,akumulator_kwh,50,
+VEH-0001,moc_ogniwa_kw,10,
+VEH-0001,obciazenie_stale_kw,3.0,
+VEH-0001,praca_kw,0,
+VEH-0001,zmiana_h,8,
+VEH-0001,predkosc_droga_kmh,15,
+VEH-0001,predkosc_teren_kmh,8,
+VEH-0001,kwh_km_droga,0.108,
+VEH-0001,kwh_km_teren,0.488,
+VEH-0001,rezerwa_energii_proc,25,
+VEH-0001,zapasy_dni,10,
+VEH-0001,grzanie_postoj_kw,0.5,
+VEH-0001,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,
+VEH-0001,naprawa_kg_lekkie,2.7,
+VEH-0001,naprawa_kg_ciezkie,10.7,
+VEH-0001,naprawa_kg_zniszczone,26.6,
+VEH-0001,jazda_czesci_kg_dzien,0.39,
+VEH-0001,praca_czesci_kg_dzien,0,
+VEH-0001,wrak_czesci_t,0.11,
+VEH-0001,smary,dry lubricants (MoS2),
+VEH-0001,h2_kg_na_kwh,0.0546,
+VEH-0001,o2_kg_na_kg_h2,8,
+VEH-0001,zbiornik_h2_kg,60,
+VEH-0001,zbiornik_o2_kg,480,
+VEH-0001,godziny_jazdy_dzien,8,
+VEH-0001,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),
+VEH-0002,kod_floty,LS-PR,
+VEH-0002,masa_t,8,
+VEH-0002,kola,6 wide wire-mesh wheels,
+VEH-0002,nacisk_kpa,6.9,
+VEH-0002,kabina,pressurized,
+VEH-0002,miejsca,2,
+VEH-0002,miejsca_awaryjne,4,
+VEH-0002,zrodlo_energii,fuel cell,
+VEH-0002,akumulator_kwh,50,
+VEH-0002,moc_ogniwa_kw,10,
+VEH-0002,obciazenie_stale_kw,3.0,
+VEH-0002,praca_kw,0,
+VEH-0002,zmiana_h,8,
+VEH-0002,predkosc_droga_kmh,15,
+VEH-0002,predkosc_teren_kmh,8,
+VEH-0002,kwh_km_droga,0.108,
+VEH-0002,kwh_km_teren,0.488,
+VEH-0002,rezerwa_energii_proc,25,
+VEH-0002,zapasy_dni,10,
+VEH-0002,grzanie_postoj_kw,0.5,
+VEH-0002,podzespoly,DRIVE;PWR;SENS;LIFE;HULL,
+VEH-0002,naprawa_kg_lekkie,2.7,
+VEH-0002,naprawa_kg_ciezkie,10.7,
+VEH-0002,naprawa_kg_zniszczone,26.6,
+VEH-0002,jazda_czesci_kg_dzien,0.39,
+VEH-0002,praca_czesci_kg_dzien,0,
+VEH-0002,wrak_czesci_t,0.11,
+VEH-0002,smary,dry lubricants (MoS2),
+VEH-0002,h2_kg_na_kwh,0.0546,
+VEH-0002,o2_kg_na_kg_h2,8,
+VEH-0002,zbiornik_h2_kg,60,
+VEH-0002,zbiornik_o2_kg,480,
+VEH-0002,godziny_jazdy_dzien,8,
+VEH-0002,oslona,MLI + Whipple-type micrometeoroid skin; suitports at the rear (NASA SEV),
+VEH-0003,kod_floty,LS-UR,
+VEH-0003,masa_t,1.5,
+VEH-0003,kola,4 wire-mesh wheels,
+VEH-0003,nacisk_kpa,4.9,
+VEH-0003,kabina,open,
+VEH-0003,miejsca,4,
+VEH-0003,miejsca_awaryjne,4,
+VEH-0003,zrodlo_energii,battery,
+VEH-0003,akumulator_kwh,60,
+VEH-0003,moc_ogniwa_kw,0,
+VEH-0003,obciazenie_stale_kw,0.3,
+VEH-0003,praca_kw,0,
+VEH-0003,zmiana_h,8,
+VEH-0003,predkosc_droga_kmh,15,
+VEH-0003,predkosc_teren_kmh,10,
+VEH-0003,kwh_km_droga,0.02,
+VEH-0003,kwh_km_teren,0.091,
+VEH-0003,rezerwa_energii_proc,25,
+VEH-0003,zapasy_dni,0,
+VEH-0003,grzanie_postoj_kw,0.5,
+VEH-0003,podzespoly,DRIVE;PWR;SENS;HULL,
+VEH-0003,naprawa_kg_lekkie,0.5,
+VEH-0003,naprawa_kg_ciezkie,2,
+VEH-0003,naprawa_kg_zniszczone,5,
+VEH-0003,jazda_czesci_kg_dzien,0.07,
+VEH-0003,praca_czesci_kg_dzien,0,
+VEH-0003,wrak_czesci_t,0.02,
+VEH-0003,smary,dry lubricants (MoS2),
+VEH-0003,wyjazd_max_h,8,
+VEH-0003,godziny_jazdy_dzien,8,
+VEH-0004,kod_floty,LS-UR,
+VEH-0004,masa_t,1.5,
+VEH-0004,kola,4 wire-mesh wheels,
+VEH-0004,nacisk_kpa,4.9,
+VEH-0004,kabina,open,
+VEH-0004,miejsca,4,
+VEH-0004,miejsca_awaryjne,4,
+VEH-0004,zrodlo_energii,battery,
+VEH-0004,akumulator_kwh,60,
+VEH-0004,moc_ogniwa_kw,0,
+VEH-0004,obciazenie_stale_kw,0.3,
+VEH-0004,praca_kw,0,
+VEH-0004,zmiana_h,8,
+VEH-0004,predkosc_droga_kmh,15,
+VEH-0004,predkosc_teren_kmh,10,
+VEH-0004,kwh_km_droga,0.02,
+VEH-0004,kwh_km_teren,0.091,
+VEH-0004,rezerwa_energii_proc,25,
+VEH-0004,zapasy_dni,0,
+VEH-0004,grzanie_postoj_kw,0.5,
+VEH-0004,podzespoly,DRIVE;PWR;SENS;HULL,
+VEH-0004,naprawa_kg_lekkie,0.5,
+VEH-0004,naprawa_kg_ciezkie,2,
+VEH-0004,naprawa_kg_zniszczone,5,
+VEH-0004,jazda_czesci_kg_dzien,0.07,
+VEH-0004,praca_czesci_kg_dzien,0,
+VEH-0004,wrak_czesci_t,0.02,
+VEH-0004,smary,dry lubricants (MoS2),
+VEH-0004,wyjazd_max_h,8,
+VEH-0004,godziny_jazdy_dzien,8,
+VEH-0005,kod_floty,LS-EX,
+VEH-0005,masa_t,20,
+VEH-0005,kola,tracks,
+VEH-0005,nacisk_kpa,3.7,
+VEH-0005,kabina,pressurized,
+VEH-0005,miejsca,1,
+VEH-0005,miejsca_awaryjne,2,
+VEH-0005,zrodlo_energii,battery,
+VEH-0005,akumulator_kwh,400,
+VEH-0005,moc_ogniwa_kw,0,
+VEH-0005,obciazenie_stale_kw,1.5,
+VEH-0005,praca_kw,35,
+VEH-0005,zmiana_h,8,
+VEH-0005,predkosc_droga_kmh,8,
+VEH-0005,predkosc_teren_kmh,8,
+VEH-0005,kwh_km_droga,0.271,
+VEH-0005,kwh_km_teren,1.219,
+VEH-0005,rezerwa_energii_proc,25,
+VEH-0005,zapasy_dni,0,
+VEH-0005,grzanie_postoj_kw,0.5,
+VEH-0005,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,
+VEH-0005,naprawa_kg_lekkie,6.7,
+VEH-0005,naprawa_kg_ciezkie,26.6,
+VEH-0005,naprawa_kg_zniszczone,66.6,
+VEH-0005,jazda_czesci_kg_dzien,0.98,
+VEH-0005,praca_czesci_kg_dzien,1.96,
+VEH-0005,wrak_czesci_t,0.27,
+VEH-0005,smary,dry lubricants (MoS2),
+VEH-0005,wydajnosc_lodu_t_h,3,
+VEH-0005,narzedzie,two counter-rotating cutting drums,
+VEH-0006,kod_floty,LS-LD,
+VEH-0006,masa_t,12,
+VEH-0006,kola,4 wide wheels,
+VEH-0006,nacisk_kpa,7.8,
+VEH-0006,kabina,pressurized,
+VEH-0006,miejsca,1,
+VEH-0006,miejsca_awaryjne,2,
+VEH-0006,zrodlo_energii,battery,
+VEH-0006,akumulator_kwh,300,
+VEH-0006,moc_ogniwa_kw,0,
+VEH-0006,obciazenie_stale_kw,1.5,
+VEH-0006,praca_kw,20,
+VEH-0006,zmiana_h,8,
+VEH-0006,predkosc_droga_kmh,15,
+VEH-0006,predkosc_teren_kmh,8,
+VEH-0006,kwh_km_droga,0.163,
+VEH-0006,kwh_km_teren,0.731,
+VEH-0006,rezerwa_energii_proc,25,
+VEH-0006,zapasy_dni,0,
+VEH-0006,grzanie_postoj_kw,0.5,
+VEH-0006,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,
+VEH-0006,naprawa_kg_lekkie,4.0,
+VEH-0006,naprawa_kg_ciezkie,16.0,
+VEH-0006,naprawa_kg_zniszczone,40.0,
+VEH-0006,jazda_czesci_kg_dzien,0.59,
+VEH-0006,praca_czesci_kg_dzien,1.18,
+VEH-0006,wrak_czesci_t,0.16,
+VEH-0006,smary,dry lubricants (MoS2),
+VEH-0006,ladunek_t,5,
+VEH-0006,narzedzie,front bucket and pallet forks,
+VEH-0007,kod_floty,LS-LD,
+VEH-0007,masa_t,12,
+VEH-0007,kola,4 wide wheels,
+VEH-0007,nacisk_kpa,7.8,
+VEH-0007,kabina,pressurized,
+VEH-0007,miejsca,1,
+VEH-0007,miejsca_awaryjne,2,
+VEH-0007,zrodlo_energii,battery,
+VEH-0007,akumulator_kwh,300,
+VEH-0007,moc_ogniwa_kw,0,
+VEH-0007,obciazenie_stale_kw,1.5,
+VEH-0007,praca_kw,20,
+VEH-0007,zmiana_h,8,
+VEH-0007,predkosc_droga_kmh,15,
+VEH-0007,predkosc_teren_kmh,8,
+VEH-0007,kwh_km_droga,0.163,
+VEH-0007,kwh_km_teren,0.731,
+VEH-0007,rezerwa_energii_proc,25,
+VEH-0007,zapasy_dni,0,
+VEH-0007,grzanie_postoj_kw,0.5,
+VEH-0007,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,
+VEH-0007,naprawa_kg_lekkie,4.0,
+VEH-0007,naprawa_kg_ciezkie,16.0,
+VEH-0007,naprawa_kg_zniszczone,40.0,
+VEH-0007,jazda_czesci_kg_dzien,0.59,
+VEH-0007,praca_czesci_kg_dzien,1.18,
+VEH-0007,wrak_czesci_t,0.16,
+VEH-0007,smary,dry lubricants (MoS2),
+VEH-0007,ladunek_t,5,
+VEH-0007,narzedzie,front bucket and pallet forks,
+VEH-0008,kod_floty,LS-TG,
+VEH-0008,masa_t,15,
+VEH-0008,kola,tracks,
+VEH-0008,nacisk_kpa,3.9,
+VEH-0008,kabina,pressurized,
+VEH-0008,miejsca,1,
+VEH-0008,miejsca_awaryjne,2,
+VEH-0008,zrodlo_energii,battery,
+VEH-0008,akumulator_kwh,300,
+VEH-0008,moc_ogniwa_kw,0,
+VEH-0008,obciazenie_stale_kw,1.5,
+VEH-0008,praca_kw,10,
+VEH-0008,zmiana_h,8,
+VEH-0008,predkosc_droga_kmh,3,
+VEH-0008,predkosc_teren_kmh,3,
+VEH-0008,kwh_km_droga,0.203,
+VEH-0008,kwh_km_teren,0.914,
+VEH-0008,rezerwa_energii_proc,25,
+VEH-0008,zapasy_dni,0,
+VEH-0008,grzanie_postoj_kw,0.5,
+VEH-0008,podzespoly,DRIVE;PWR;SENS;LIFE;HULL;WORK,
+VEH-0008,naprawa_kg_lekkie,5.0,
+VEH-0008,naprawa_kg_ciezkie,20.0,
+VEH-0008,naprawa_kg_zniszczone,50.0,
+VEH-0008,jazda_czesci_kg_dzien,0.73,
+VEH-0008,praca_czesci_kg_dzien,1.47,
+VEH-0008,wrak_czesci_t,0.2,
+VEH-0008,smary,dry lubricants (MoS2),
+VEH-0008,uciag_t,90,
+VEH-0008,narzedzie,tow bar and lander dolly,
+STN-60846,wspolrzedne,25.3N 25.2E,
+STN-60846,sluza_brygada_os,4,
+STN-60846,masa_konstrukcji_t,8020,
+STN-60846,czesci_100proc_t,8.0,
+VEH-0001,dlugosc_m,6.5,
+VEH-0001,szerokosc_m,3.5,
+VEH-0001,wysokosc_m,3.6,
+VEH-0001,kolo_m,1.3,
+VEH-0002,dlugosc_m,6.5,
+VEH-0002,szerokosc_m,3.5,
+VEH-0002,wysokosc_m,3.6,
+VEH-0002,kolo_m,1.3,
+VEH-0003,dlugosc_m,4.0,
+VEH-0003,szerokosc_m,2.3,
+VEH-0003,wysokosc_m,1.6,
+VEH-0003,kolo_m,0.9,
+VEH-0004,dlugosc_m,4.0,
+VEH-0004,szerokosc_m,2.3,
+VEH-0004,wysokosc_m,1.6,
+VEH-0004,kolo_m,0.9,
+VEH-0005,dlugosc_m,9.0,
+VEH-0005,szerokosc_m,3.5,
+VEH-0005,wysokosc_m,3.5,
+VEH-0005,kolo_m,1.5,
+VEH-0006,dlugosc_m,7.5,
+VEH-0006,szerokosc_m,3.0,
+VEH-0006,wysokosc_m,3.2,
+VEH-0006,kolo_m,1.6,
+VEH-0007,dlugosc_m,7.5,
+VEH-0007,szerokosc_m,3.0,
+VEH-0007,wysokosc_m,3.2,
+VEH-0007,kolo_m,1.6,
+VEH-0008,dlugosc_m,6.0,
+VEH-0008,szerokosc_m,3.2,
+VEH-0008,wysokosc_m,2.2,
+VEH-0008,kolo_m,0.8,
+VEH-0001,rok_budowy,2074,
+VEH-0002,rok_budowy,2074,
+VEH-0003,rok_budowy,2074,
+VEH-0004,rok_budowy,2074,
+VEH-0005,rok_budowy,2074,
+VEH-0006,rok_budowy,2074,
+VEH-0007,rok_budowy,2074,
+VEH-0008,rok_budowy,2074,
+SHIP-NIULANG,czesci_100proc_t,0.6,
+SHIP-ZHINU,czesci_100proc_t,0.6,
+SHIP-SUIREN,czesci_100proc_t,1.5,
+SHIP-VOYAGER,ladunek_t,3,
+SHIP-VOYAGER,ciag,0.15 g,
+SHIP-VOYAGER,kadlub_r_m,3.00,
+SHIP-VOYAGER,naped,NTR,
+SHIP-VOYAGER,paliwo_produkt,hydrogen,
+SHIP-VOYAGER,paliwo_m3_t,14.12,
+SHIP-VOYAGER,kwatery_dodatkowe_m2,0,
+SHIP-VOYAGER,ladowanie,no,
+SHIP-VOYAGER,oslony_zestaw,light,
+SHIP-VOYAGER,wariant,New build,
+SHIP-VOYAGER,producent,Sagan Dock Cooperative,
+SHIP-VOYAGER,rok_budowy,2085,
+SHIP-VOYAGER,awarie_mnoznik,1,
+SHIP-VOYAGER,zbiorniki_uklad,Barrel,
+SHIP-VOYAGER,zbiorniki_m3,419,
+SHIP-VOYAGER,zbiorniki_przedzialy,C7,
+SHIP-VOYAGER,rdzen_r_m,8,
+SHIP-VOYAGER,wysokosc_pokladu_m,3.2,
+SHIP-VOYAGER,szalupy_liczba,1,
+SHIP-VOYAGER,szalupa_miejsca,8,
+SHIP-VOYAGER,szalupa_nazwa,Escape pod,
+SHIP-VOYAGER,szalupy_masa_t,5.6,
+STN-21713,prom_miejsce,space,

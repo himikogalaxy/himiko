@@ -29,7 +29,7 @@ cargo,1,Crane control,15,crane,,,,
 cargo,9,Cargo hold,wypełnienie,*,,,,
 crew quarters,1,Crew housing,mieszkania:Crew,crew quarters,,,,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
 crew quarters,2,Heads and showers,osoby:Crew:0.5,,,,,shared bathrooms for the single cabins
-crew quarters,3,Passenger berths [koje pasażerskie] ×5,30,,,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
+crew quarters,3,Passenger berths ×5,30,,,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
 crew quarters,4,Sealkeeper's berth,6,,,10,,"from the passenger pool, for a Sealkeeper in transit (Andrzej 23.11.2026); only from 10 people (the Order's records cabinet), Shipyard 05.12.2026"
 damage control,1,Damage control station,40,,,,,
 damage control,2,Repair locker,80,repair,,,,
@@ -92,8 +92,8 @@ ops room,7,Heads,8,,,,,
 ops room,9,Ops stores,wypełnienie,,,,,
 quarters a,1,Housing A,mieszkania:Crew,quarters a,L2,,,"flota; kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
 quarters a,2,Heads and showers A,osoby:Crew:0.5,,L2,,,shared bathrooms for the single cabins
-quarters a,3,Officer's cabins [kajuty oficerskie] ×1,16,,L2,50,,Order: Archivist (an Order office = an officer's cabin; Andrzej 23.11.2026)
-quarters a,4,Single cabins [kajuty pojedyncze] ×4,48,,L2,50,,Order: 4 Wardens (Andrzej 23.11.2026)
+quarters a,3,Officer's cabins ×1,16,,L2,50,,Order: Archivist (an Order office = an officer's cabin; Andrzej 23.11.2026)
+quarters a,4,Single cabins ×4,48,,L2,50,,Order: 4 Wardens (Andrzej 23.11.2026)
 quarters a,5,Order store,8,,L2,50,,Zakon (Andrzej 23.11.2026)
 quarters b,1,Housing B,mieszkania:Science,quarters b,L2,,,"nauka; kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
 quarters b,2,Heads and showers B,osoby:Science:0.5,,L2,,,shared bathrooms for the single cabins
@@ -172,7 +172,7 @@ drone control,1,Drone control station,15,drone control,,,,"next to the bridge or
 cockpit,1,Cockpit,9,helm;chair;navigation,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
 cockpit,2,Avionics rack,3,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
 cockpit,9,Cockpit stores,wypełnienie,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-passenger cabin,1,Passenger berths [koje pasażerskie] ×4,10,berths,,,,"4 berth-seats that fold flat (runs of up to a few days); Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
+passenger cabin,1,Passenger berths ×4,10,berths,,,,"4 berth-seats that fold flat (runs of up to a few days); Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
 passenger cabin,2,Washroom,3,washroom,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
 passenger cabin,3,Food and water station,2,food,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
 passenger cabin,9,Cabin lockers,wypełnienie,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"

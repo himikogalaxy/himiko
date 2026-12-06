@@ -1,101 +1,101 @@
 statek,przedzial,poklad,nazwa,od_dziobu_m,promien_m,ciazenie_g,powierzchnia_m2,przeznaczenie,urzadzenia
 SHIP-HALLEY,C1,1,Deck 1,0,,0.5 (thrust; 0 coasting),164,Sensors,1:Antenna
-SHIP-HALLEY,C1,2,Deck 2,3.2,,0.5 (thrust; 0 coasting),193,Sensors [maszt sensorów] — core deck [rdzeń],2:Laser link
-SHIP-HALLEY,C1,3,Deck 3,6.4,,0.5 (thrust; 0 coasting),193,Sensors [maszt sensorów] — core deck [rdzeń],3:Forward thrusters T1–T2
-SHIP-HALLEY,C1,4,Deck 4,9.6,,0.5 (thrust; 0 coasting),193,Sensors [maszt sensorów] — core deck [rdzeń],
-SHIP-HALLEY,C2,5,Deck 5,12.8,,0.5 (thrust; 0 coasting),193,Bridge [mostek] — core deck [rdzeń],4:Helm console
-SHIP-HALLEY,C2,6,Deck 6,16,,0.5 (thrust; 0 coasting),193,Bridge [mostek] — core deck [rdzeń],
-SHIP-HALLEY,C2,7,Deck 7,19.2,,0.5 (thrust; 0 coasting),193,Bridge [mostek] — core deck [rdzeń],5:Captain's chair
-SHIP-HALLEY,C2,8,Deck 8,22.4,,0.5 (thrust; 0 coasting),193,Bridge [mostek] — core deck [rdzeń],
-SHIP-HALLEY,C3,9,Deck 9,25.6,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) [centrum informacji bojowej] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",6:Plot table
-SHIP-HALLEY,C3,10,Deck 10,28.8,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) [centrum informacji bojowej] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",7:Sensors console
-SHIP-HALLEY,C3,11,Deck 11,32,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) [centrum informacji bojowej] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C3,12,Deck 12,35.2,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) [centrum informacji bojowej] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",8:Window computer
-SHIP-HALLEY,C3,13,Deck 13,38.4,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) [centrum informacji bojowej] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",9:Comms console
-SHIP-HALLEY,C3,14,Deck 14,41.6,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) [centrum informacji bojowej] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C4,15,Deck 15,44.8,,0.5 (thrust; 0 coasting),193,"Armory and airlock A [zbrojownia i śluza A] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",10:Armory
-SHIP-HALLEY,C4,16,Deck 16,48,,0.5 (thrust; 0 coasting),193,"Armory and airlock A [zbrojownia i śluza A] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C4,17,Deck 17,51.2,,0.5 (thrust; 0 coasting),193,"Armory and airlock A [zbrojownia i śluza A] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",11:Airlock A
-SHIP-HALLEY,C4,18,Deck 18,54.4,,0.5 (thrust; 0 coasting),193,"Armory and airlock A [zbrojownia i śluza A] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C5,19,Deck 19,57.6,,0.5 (thrust; 0 coasting),193,"Archive [archiwum] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",12:Archive vault
-SHIP-HALLEY,C5,20,Deck 20,60.8,,0.5 (thrust; 0 coasting),193,"Archive [archiwum] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C5,21,Deck 21,64,,0.5 (thrust; 0 coasting),193,"Archive [archiwum] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",13:Cold copies
-SHIP-HALLEY,C5,22,Deck 22,67.2,,0.5 (thrust; 0 coasting),193,"Archive [archiwum] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C6,23,Deck 23,70.4,,0.5 (thrust; 0 coasting),193,"Damage control [punkt ratowniczy] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",14:Repair locker
-SHIP-HALLEY,C6,24,Deck 24,73.6,,0.5 (thrust; 0 coasting),193,"Damage control [punkt ratowniczy] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C6,25,Deck 25,76.8,,0.5 (thrust; 0 coasting),193,"Damage control [punkt ratowniczy] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",15:Hull patches
-SHIP-HALLEY,C6,26,Deck 26,80,,0.5 (thrust; 0 coasting),193,"Damage control [punkt ratowniczy] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C6,27,Deck 27,83.2,,0.5 (thrust; 0 coasting),193,"Damage control [punkt ratowniczy] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H1,28,Deck 28,86.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",43:Grow racks H1
-SHIP-HALLEY,H1,29,Deck 29,89.6,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H1,30,Deck 30,92.8,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H1,31,Deck 31,96,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",44:Grow lights H1
-SHIP-HALLEY,H1,32,Deck 32,99.2,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H1,33,Deck 33,102.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H1,34,Deck 34,105.6,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 [hydroponika H1] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,35,Deck 35,108.8,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",16:Water tanks
-SHIP-HALLEY,C7,36,Deck 36,112,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,37,Deck 37,115.2,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,38,Deck 38,118.4,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,39,Deck 39,121.6,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",17:Ring bearing
-SHIP-HALLEY,C7,40,Deck 40,124.8,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,41,Deck 41,128,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,42,Deck 42,131.2,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C7,43,Deck 43,134.4,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) [schron burzowy (piasta)] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,44,Deck 44,137.6,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",18:Hydroponics
-SHIP-HALLEY,C8,45,Deck 45,140.8,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,46,Deck 46,144,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,47,Deck 47,147.2,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,48,Deck 48,150.4,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,49,Deck 49,153.6,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,50,Deck 50,156.8,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C8,51,Deck 51,160,,0.5 (thrust; 0 coasting),193,"Hydroponics [hydroponika] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H2,52,Deck 52,163.2,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",45:Grow racks H2
-SHIP-HALLEY,H2,53,Deck 53,166.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H2,54,Deck 54,169.6,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H2,55,Deck 55,172.8,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",46:Grow lights H2
-SHIP-HALLEY,H2,56,Deck 56,176,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H2,57,Deck 57,179.2,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,H2,58,Deck 58,182.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 [hydroponika H2] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C9,59,Deck 59,185.6,,0.5 (thrust; 0 coasting),193,"Stores 1–3 [magazyny 1–3] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",19:Food store
-SHIP-HALLEY,C9,60,Deck 60,188.8,,0.5 (thrust; 0 coasting),193,"Stores 1–3 [magazyny 1–3] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C9,61,Deck 61,192,,0.5 (thrust; 0 coasting),193,"Stores 1–3 [magazyny 1–3] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",20:Water store
-SHIP-HALLEY,C9,62,Deck 62,195.2,,0.5 (thrust; 0 coasting),193,"Stores 1–3 [magazyny 1–3] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C9,63,Deck 63,198.4,,0.5 (thrust; 0 coasting),193,"Stores 1–3 [magazyny 1–3] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",21:Parts store
-SHIP-HALLEY,C9,64,Deck 64,201.6,,0.5 (thrust; 0 coasting),193,"Stores 1–3 [magazyny 1–3] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C10,65,Deck 65,204.8,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",22:Tern scout
-SHIP-HALLEY,C10,66,Deck 66,208,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",23:Shuttle 1
-SHIP-HALLEY,C10,67,Deck 67,211.2,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",
-SHIP-HALLEY,C10,68,Deck 68,214.4,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",24:Shuttle 2
-SHIP-HALLEY,C10,69,Deck 69,217.6,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",
-SHIP-HALLEY,C10,70,Deck 70,220.8,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",25:Probe rack (12)
-SHIP-HALLEY,C10,71,Deck 71,224,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",
-SHIP-HALLEY,C10,72,Deck 72,227.2,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",26:Airlock B
-SHIP-HALLEY,C10,73,Deck 73,230.4,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B [hangar i śluza B] — hangar bay, full hull width [hangar na całą szerokość]",
-SHIP-HALLEY,C11,74,Deck 74,233.6,,0.5 (thrust; 0 coasting),193,"Life support [podtrzymanie życia] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",27:Air plant
-SHIP-HALLEY,C11,75,Deck 75,236.8,,0.5 (thrust; 0 coasting),193,"Life support [podtrzymanie życia] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C11,76,Deck 76,240,,0.5 (thrust; 0 coasting),193,"Life support [podtrzymanie życia] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",28:Water recycler
-SHIP-HALLEY,C11,77,Deck 77,243.2,,0.5 (thrust; 0 coasting),193,"Life support [podtrzymanie życia] — core deck, fuel jacket around [rdzeń, wokół płaszcz paliwa]",
-SHIP-HALLEY,C12,78,Deck 78,246.4,,0.5 (thrust; 0 coasting),1507,"Backup reactor [reaktor awaryjny] — machinery deck, full hull width [pokład maszynowy]",29:Fission reactor
-SHIP-HALLEY,C12,79,Deck 79,249.6,,0.5 (thrust; 0 coasting),1507,"Backup reactor [reaktor awaryjny] — machinery deck, full hull width [pokład maszynowy]",
-SHIP-HALLEY,C12,80,Deck 80,252.8,,0.5 (thrust; 0 coasting),1507,"Backup reactor [reaktor awaryjny] — machinery deck, full hull width [pokład maszynowy]",
-SHIP-HALLEY,C12,81,Deck 81,256,,0.5 (thrust; 0 coasting),1507,"Backup reactor [reaktor awaryjny] — machinery deck, full hull width [pokład maszynowy]",
-SHIP-HALLEY,C12,82,Deck 82,259.2,,0.5 (thrust; 0 coasting),1507,"Backup reactor [reaktor awaryjny] — machinery deck, full hull width [pokład maszynowy]",
-SHIP-HALLEY,C13,83,Deck 83,262.4,,0.5 (thrust; 0 coasting),1507,"Main reactor [reaktor główny] — machinery deck, full hull width [pokład maszynowy]",30:Fusion reactor
-SHIP-HALLEY,C13,84,Deck 84,265.6,,0.5 (thrust; 0 coasting),1507,"Main reactor [reaktor główny] — machinery deck, full hull width [pokład maszynowy]",
-SHIP-HALLEY,C13,85,Deck 85,268.8,,0.5 (thrust; 0 coasting),1507,"Main reactor [reaktor główny] — machinery deck, full hull width [pokład maszynowy]",31:Radiators
-SHIP-HALLEY,C13,86,Deck 86,272,,0.5 (thrust; 0 coasting),1507,"Main reactor [reaktor główny] — machinery deck, full hull width [pokład maszynowy]",
-SHIP-HALLEY,C13,87,Deck 87,275.2,,0.5 (thrust; 0 coasting),1507,"Main reactor [reaktor główny] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-HALLEY,C1,2,Deck 2,3.2,,0.5 (thrust; 0 coasting),193,Sensors — core deck,2:Laser link
+SHIP-HALLEY,C1,3,Deck 3,6.4,,0.5 (thrust; 0 coasting),193,Sensors — core deck,3:Forward thrusters T1–T2
+SHIP-HALLEY,C1,4,Deck 4,9.6,,0.5 (thrust; 0 coasting),193,Sensors — core deck,
+SHIP-HALLEY,C2,5,Deck 5,12.8,,0.5 (thrust; 0 coasting),193,Bridge — core deck,4:Helm console
+SHIP-HALLEY,C2,6,Deck 6,16,,0.5 (thrust; 0 coasting),193,Bridge — core deck,
+SHIP-HALLEY,C2,7,Deck 7,19.2,,0.5 (thrust; 0 coasting),193,Bridge — core deck,5:Captain's chair
+SHIP-HALLEY,C2,8,Deck 8,22.4,,0.5 (thrust; 0 coasting),193,Bridge — core deck,
+SHIP-HALLEY,C3,9,Deck 9,25.6,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) — core deck, fuel jacket around",6:Plot table
+SHIP-HALLEY,C3,10,Deck 10,28.8,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) — core deck, fuel jacket around",7:Sensors console
+SHIP-HALLEY,C3,11,Deck 11,32,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) — core deck, fuel jacket around",
+SHIP-HALLEY,C3,12,Deck 12,35.2,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) — core deck, fuel jacket around",8:Window computer
+SHIP-HALLEY,C3,13,Deck 13,38.4,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) — core deck, fuel jacket around",9:Comms console
+SHIP-HALLEY,C3,14,Deck 14,41.6,,0.5 (thrust; 0 coasting),193,"Ops room (CIC) — core deck, fuel jacket around",
+SHIP-HALLEY,C4,15,Deck 15,44.8,,0.5 (thrust; 0 coasting),193,"Armory and airlock A — core deck, fuel jacket around",10:Armory
+SHIP-HALLEY,C4,16,Deck 16,48,,0.5 (thrust; 0 coasting),193,"Armory and airlock A — core deck, fuel jacket around",
+SHIP-HALLEY,C4,17,Deck 17,51.2,,0.5 (thrust; 0 coasting),193,"Armory and airlock A — core deck, fuel jacket around",11:Airlock A
+SHIP-HALLEY,C4,18,Deck 18,54.4,,0.5 (thrust; 0 coasting),193,"Armory and airlock A — core deck, fuel jacket around",
+SHIP-HALLEY,C5,19,Deck 19,57.6,,0.5 (thrust; 0 coasting),193,"Archive — core deck, fuel jacket around",12:Archive vault
+SHIP-HALLEY,C5,20,Deck 20,60.8,,0.5 (thrust; 0 coasting),193,"Archive — core deck, fuel jacket around",
+SHIP-HALLEY,C5,21,Deck 21,64,,0.5 (thrust; 0 coasting),193,"Archive — core deck, fuel jacket around",13:Cold copies
+SHIP-HALLEY,C5,22,Deck 22,67.2,,0.5 (thrust; 0 coasting),193,"Archive — core deck, fuel jacket around",
+SHIP-HALLEY,C6,23,Deck 23,70.4,,0.5 (thrust; 0 coasting),193,"Damage control — core deck, fuel jacket around",14:Repair locker
+SHIP-HALLEY,C6,24,Deck 24,73.6,,0.5 (thrust; 0 coasting),193,"Damage control — core deck, fuel jacket around",
+SHIP-HALLEY,C6,25,Deck 25,76.8,,0.5 (thrust; 0 coasting),193,"Damage control — core deck, fuel jacket around",15:Hull patches
+SHIP-HALLEY,C6,26,Deck 26,80,,0.5 (thrust; 0 coasting),193,"Damage control — core deck, fuel jacket around",
+SHIP-HALLEY,C6,27,Deck 27,83.2,,0.5 (thrust; 0 coasting),193,"Damage control — core deck, fuel jacket around",
+SHIP-HALLEY,H1,28,Deck 28,86.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",43:Grow racks H1
+SHIP-HALLEY,H1,29,Deck 29,89.6,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",
+SHIP-HALLEY,H1,30,Deck 30,92.8,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",
+SHIP-HALLEY,H1,31,Deck 31,96,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",44:Grow lights H1
+SHIP-HALLEY,H1,32,Deck 32,99.2,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",
+SHIP-HALLEY,H1,33,Deck 33,102.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",
+SHIP-HALLEY,H1,34,Deck 34,105.6,,0.5 (thrust; 0 coasting),193,"Hydroponics H1 — core deck, fuel jacket around",
+SHIP-HALLEY,C7,35,Deck 35,108.8,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",16:Water tanks
+SHIP-HALLEY,C7,36,Deck 36,112,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C7,37,Deck 37,115.2,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C7,38,Deck 38,118.4,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C7,39,Deck 39,121.6,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",17:Ring bearing
+SHIP-HALLEY,C7,40,Deck 40,124.8,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C7,41,Deck 41,128,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C7,42,Deck 42,131.2,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C7,43,Deck 43,134.4,,0.5 (thrust; 0 coasting),193,"Storm shelter (hub) — core deck, fuel jacket around",
+SHIP-HALLEY,C8,44,Deck 44,137.6,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",18:Hydroponics
+SHIP-HALLEY,C8,45,Deck 45,140.8,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,C8,46,Deck 46,144,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,C8,47,Deck 47,147.2,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,C8,48,Deck 48,150.4,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,C8,49,Deck 49,153.6,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,C8,50,Deck 50,156.8,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,C8,51,Deck 51,160,,0.5 (thrust; 0 coasting),193,"Hydroponics — core deck, fuel jacket around",
+SHIP-HALLEY,H2,52,Deck 52,163.2,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",45:Grow racks H2
+SHIP-HALLEY,H2,53,Deck 53,166.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",
+SHIP-HALLEY,H2,54,Deck 54,169.6,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",
+SHIP-HALLEY,H2,55,Deck 55,172.8,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",46:Grow lights H2
+SHIP-HALLEY,H2,56,Deck 56,176,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",
+SHIP-HALLEY,H2,57,Deck 57,179.2,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",
+SHIP-HALLEY,H2,58,Deck 58,182.4,,0.5 (thrust; 0 coasting),193,"Hydroponics H2 — core deck, fuel jacket around",
+SHIP-HALLEY,C9,59,Deck 59,185.6,,0.5 (thrust; 0 coasting),193,"Stores 1–3 — core deck, fuel jacket around",19:Food store
+SHIP-HALLEY,C9,60,Deck 60,188.8,,0.5 (thrust; 0 coasting),193,"Stores 1–3 — core deck, fuel jacket around",
+SHIP-HALLEY,C9,61,Deck 61,192,,0.5 (thrust; 0 coasting),193,"Stores 1–3 — core deck, fuel jacket around",20:Water store
+SHIP-HALLEY,C9,62,Deck 62,195.2,,0.5 (thrust; 0 coasting),193,"Stores 1–3 — core deck, fuel jacket around",
+SHIP-HALLEY,C9,63,Deck 63,198.4,,0.5 (thrust; 0 coasting),193,"Stores 1–3 — core deck, fuel jacket around",21:Parts store
+SHIP-HALLEY,C9,64,Deck 64,201.6,,0.5 (thrust; 0 coasting),193,"Stores 1–3 — core deck, fuel jacket around",
+SHIP-HALLEY,C10,65,Deck 65,204.8,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",22:Tern scout
+SHIP-HALLEY,C10,66,Deck 66,208,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",23:Shuttle 1
+SHIP-HALLEY,C10,67,Deck 67,211.2,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",
+SHIP-HALLEY,C10,68,Deck 68,214.4,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",24:Shuttle 2
+SHIP-HALLEY,C10,69,Deck 69,217.6,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",
+SHIP-HALLEY,C10,70,Deck 70,220.8,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",25:Probe rack (12)
+SHIP-HALLEY,C10,71,Deck 71,224,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",
+SHIP-HALLEY,C10,72,Deck 72,227.2,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",26:Airlock B
+SHIP-HALLEY,C10,73,Deck 73,230.4,,0.5 (thrust; 0 coasting),2748,"Hangar and airlock B — hangar bay, full hull width",
+SHIP-HALLEY,C11,74,Deck 74,233.6,,0.5 (thrust; 0 coasting),193,"Life support — core deck, fuel jacket around",27:Air plant
+SHIP-HALLEY,C11,75,Deck 75,236.8,,0.5 (thrust; 0 coasting),193,"Life support — core deck, fuel jacket around",
+SHIP-HALLEY,C11,76,Deck 76,240,,0.5 (thrust; 0 coasting),193,"Life support — core deck, fuel jacket around",28:Water recycler
+SHIP-HALLEY,C11,77,Deck 77,243.2,,0.5 (thrust; 0 coasting),193,"Life support — core deck, fuel jacket around",
+SHIP-HALLEY,C12,78,Deck 78,246.4,,0.5 (thrust; 0 coasting),1507,"Backup reactor — machinery deck, full hull width",29:Fission reactor
+SHIP-HALLEY,C12,79,Deck 79,249.6,,0.5 (thrust; 0 coasting),1507,"Backup reactor — machinery deck, full hull width",
+SHIP-HALLEY,C12,80,Deck 80,252.8,,0.5 (thrust; 0 coasting),1507,"Backup reactor — machinery deck, full hull width",
+SHIP-HALLEY,C12,81,Deck 81,256,,0.5 (thrust; 0 coasting),1507,"Backup reactor — machinery deck, full hull width",
+SHIP-HALLEY,C12,82,Deck 82,259.2,,0.5 (thrust; 0 coasting),1507,"Backup reactor — machinery deck, full hull width",
+SHIP-HALLEY,C13,83,Deck 83,262.4,,0.5 (thrust; 0 coasting),1507,"Main reactor — machinery deck, full hull width",30:Fusion reactor
+SHIP-HALLEY,C13,84,Deck 84,265.6,,0.5 (thrust; 0 coasting),1507,"Main reactor — machinery deck, full hull width",
+SHIP-HALLEY,C13,85,Deck 85,268.8,,0.5 (thrust; 0 coasting),1507,"Main reactor — machinery deck, full hull width",31:Radiators
+SHIP-HALLEY,C13,86,Deck 86,272,,0.5 (thrust; 0 coasting),1507,"Main reactor — machinery deck, full hull width",
+SHIP-HALLEY,C13,87,Deck 87,275.2,,0.5 (thrust; 0 coasting),1507,"Main reactor — machinery deck, full hull width",
 SHIP-HALLEY,C14,88,Deck 88,278.4,,0.5 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",32:Main drive
 SHIP-HALLEY,C14,89,Deck 89,281.6,,0.5 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",33:Aft thrusters T3–T4
 SHIP-HALLEY,C14,90,Deck 90,284.8,,0.5 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
-SHIP-HALLEY,R1,R1-L1,Ring level 1,,60,0.49,1414,"Ring: quarters A, quarters C, mess",34:Quarters A [kwatery A]; 36:Galley and mess [kambuz i mesa]
-SHIP-HALLEY,R1,R1-L2,Ring level 2,,56.8,0.46,1338,"Ring: quarters A, quarters C, mess",35:Quarters C [kwatery C]; 37:Lifeboats 1–5
-SHIP-HALLEY,R2,R2-L1,Ring level 1,,60,0.49,1414,"Ring: medbay, labs, animal house, quarters B",38:Medbay [izba chorych]; 40:Animal house [zwierzętarnia]; 42:Lifeboats 6–10
-SHIP-HALLEY,R2,R2-L2,Ring level 2,,56.8,0.46,1338,"Ring: medbay, labs, animal house, quarters B",39:Labs 1–3 [laboratoria 1–3]; 41:Quarters B [kwatery B]
-SHIP-KITTIWAKE,C1,1,Deck 1,0,,0.1 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna [antena]; 2:Laser link [łącze laserowe]
-SHIP-KITTIWAKE,C1,2,Deck 2,3.2,,0.1 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console [konsola steru i nawigacji]; 4:Captain's chair [stanowisko dowódcy]
-SHIP-KITTIWAKE,C2,3,Deck 3,6.4,,0.1 (thrust; 0 coasting),193,Quarters and galley,5:Crew quarters [kwatery załogi]; 6:Galley and mess [kambuz i mesa]
+SHIP-HALLEY,R1,R1-L1,Ring level 1,,60,0.49,1414,"Ring: quarters A, quarters C, mess",34:Quarters A; 36:Galley and mess
+SHIP-HALLEY,R1,R1-L2,Ring level 2,,56.8,0.46,1338,"Ring: quarters A, quarters C, mess",35:Quarters C; 37:Lifeboats 1–5
+SHIP-HALLEY,R2,R2-L1,Ring level 1,,60,0.49,1414,"Ring: medbay, labs, animal house, quarters B",38:Medbay; 40:Animal house; 42:Lifeboats 6–10
+SHIP-HALLEY,R2,R2-L2,Ring level 2,,56.8,0.46,1338,"Ring: medbay, labs, animal house, quarters B",39:Labs 1–3; 41:Quarters B
+SHIP-KITTIWAKE,C1,1,Deck 1,0,,0.1 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-KITTIWAKE,C1,2,Deck 2,3.2,,0.1 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-KITTIWAKE,C2,3,Deck 3,6.4,,0.1 (thrust; 0 coasting),193,Quarters and galley,5:Crew quarters; 6:Galley and mess
 SHIP-KITTIWAKE,C2,4,Deck 4,9.6,,0.1 (thrust; 0 coasting),193,Quarters and galley,22:Escape pods 1–3
 SHIP-KITTIWAKE,C3,5,Deck 5,12.8,,0.1 (thrust; 0 coasting),193,Medbay,"7:Medbay, 2 beds"
 SHIP-KITTIWAKE,C3,6,Deck 6,16,,0.1 (thrust; 0 coasting),193,Medbay,
@@ -109,9 +109,9 @@ SHIP-KITTIWAKE,C7,13,Deck 13,38.4,,0.1 (thrust; 0 coasting),193,Cargo hold 2,"14
 SHIP-KITTIWAKE,C7,14,Deck 14,41.6,,0.1 (thrust; 0 coasting),193,Cargo hold 2,
 SHIP-KITTIWAKE,C8,15,Deck 15,44.8,,0.1 (thrust; 0 coasting),193,Life support,15:Air plant
 SHIP-KITTIWAKE,C8,16,Deck 16,48,,0.1 (thrust; 0 coasting),193,Life support,16:Water recycler
-SHIP-KITTIWAKE,C9,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",17:Fusion reactor
-SHIP-KITTIWAKE,C9,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",18:Radiators
-SHIP-KITTIWAKE,C9,19,Deck 19,57.6,,0.1 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-KITTIWAKE,C9,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",17:Fusion reactor
+SHIP-KITTIWAKE,C9,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",18:Radiators
+SHIP-KITTIWAKE,C9,19,Deck 19,57.6,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
 SHIP-KITTIWAKE,C10,20,Deck 20,60.8,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",19:Fuel tanks
 SHIP-KITTIWAKE,C10,21,Deck 21,64,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-KITTIWAKE,C10,22,Deck 22,67.2,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
@@ -151,9 +151,9 @@ SHIP-NIULANG,C3,5,Deck 5,12.8,,0.3 (thrust; 0 coasting),193,Airlock and docking 
 SHIP-NIULANG,C3,6,Deck 6,16,,0.3 (thrust; 0 coasting),193,Airlock and docking collar,9:Docking collar
 SHIP-NIULANG,C4,7,Deck 7,19.2,,0.3 (thrust; 0 coasting),193,Cargo frame,10:Cargo clamps
 SHIP-NIULANG,C4,8,Deck 8,22.4,,0.3 (thrust; 0 coasting),193,Cargo frame,11:Cryogenic cargo tanks
-SHIP-NIULANG,C5,9,Deck 9,25.6,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",12:Fusion reactor
-SHIP-NIULANG,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",13:Radiators
-SHIP-NIULANG,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-NIULANG,C5,9,Deck 9,25.6,,0.3 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",12:Fusion reactor
+SHIP-NIULANG,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",13:Radiators
+SHIP-NIULANG,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
 SHIP-NIULANG,C6,12,Deck 12,35.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",14:Fuel tanks
 SHIP-NIULANG,C7,13,Deck 13,38.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",15:Main drive
 SHIP-NIULANG,C7,14,Deck 14,41.6,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",16:Thrusters
@@ -166,52 +166,52 @@ SHIP-ZHINU,C3,5,Deck 5,12.8,,0.3 (thrust; 0 coasting),193,Airlock and docking co
 SHIP-ZHINU,C3,6,Deck 6,16,,0.3 (thrust; 0 coasting),193,Airlock and docking collar,9:Docking collar
 SHIP-ZHINU,C4,7,Deck 7,19.2,,0.3 (thrust; 0 coasting),193,Cargo frame,10:Cargo clamps
 SHIP-ZHINU,C4,8,Deck 8,22.4,,0.3 (thrust; 0 coasting),193,Cargo frame,11:Cryogenic cargo tanks
-SHIP-ZHINU,C5,9,Deck 9,25.6,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",12:Fusion reactor
-SHIP-ZHINU,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",13:Radiators
-SHIP-ZHINU,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-ZHINU,C5,9,Deck 9,25.6,,0.3 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",12:Fusion reactor
+SHIP-ZHINU,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",13:Radiators
+SHIP-ZHINU,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
 SHIP-ZHINU,C6,12,Deck 12,35.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",14:Fuel tanks
 SHIP-ZHINU,C7,13,Deck 13,38.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",15:Main drive
 SHIP-ZHINU,C7,14,Deck 14,41.6,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",16:Thrusters
 SHIP-ZHINU,C7,15,Deck 15,44.8,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
-SHIP-SUIREN,C1,1,Deck 1,0,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],1:Antenna
-SHIP-SUIREN,C1,2,Deck 2,3.2,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],2:Laser link
-SHIP-SUIREN,C1,3,Deck 3,6.4,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],3:Helm and navigation console
-SHIP-SUIREN,C1,4,Deck 4,9.6,,0.1 (thrust; 0 coasting),193,Bridge and sensors [mostek i sensory] — core deck [rdzeń],4:Captain's chair
-SHIP-SUIREN,C2,5,Deck 5,12.8,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],5:Crew quarters
-SHIP-SUIREN,C2,6,Deck 6,16,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],6:Galley and mess
-SHIP-SUIREN,C2,7,Deck 7,19.2,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],21:Escape pods 1–4
-SHIP-SUIREN,C2,8,Deck 8,22.4,,0.1 (thrust; 0 coasting),193,Quarters and galley [kwatery i kambuz] — core deck [rdzeń],
-SHIP-SUIREN,C3,9,Deck 9,25.6,,0.1 (thrust; 0 coasting),193,Medbay [izba chorych] — core deck [rdzeń],"7:Medbay, 2 beds"
-SHIP-SUIREN,C3,10,Deck 10,28.8,,0.1 (thrust; 0 coasting),193,Medbay [izba chorych] — core deck [rdzeń],
-SHIP-SUIREN,C4,11,Deck 11,32,,0.1 (thrust; 0 coasting),193,Passenger quarters [kwatery pasażerów] — core deck [rdzeń],8:Passenger berths
-SHIP-SUIREN,C4,12,Deck 12,35.2,,0.1 (thrust; 0 coasting),193,Passenger quarters [kwatery pasażerów] — core deck [rdzeń],
-SHIP-SUIREN,C4,13,Deck 13,38.4,,0.1 (thrust; 0 coasting),193,Passenger quarters [kwatery pasażerów] — core deck [rdzeń],
-SHIP-SUIREN,C5,14,Deck 14,41.6,,0.1 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący] — core deck [rdzeń],9:Airlock
-SHIP-SUIREN,C5,15,Deck 15,44.8,,0.1 (thrust; 0 coasting),193,Airlock and docking collar [śluza i kołnierz dokujący] — core deck [rdzeń],10:Docking collar
-SHIP-SUIREN,C6,16,Deck 16,48,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],11:Cryogenic cargo tanks
-SHIP-SUIREN,C6,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,19,Deck 19,57.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,20,Deck 20,60.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,21,Deck 21,64,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,22,Deck 22,67.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,23,Deck 23,70.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],12:Cargo cryocoolers
-SHIP-SUIREN,C6,24,Deck 24,73.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,25,Deck 25,76.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,26,Deck 26,80,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,27,Deck 27,83.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,28,Deck 28,86.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,29,Deck 29,89.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C6,30,Deck 30,92.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium [zbiorniki ładunku: hel-3 i deuter] — core deck [rdzeń],
-SHIP-SUIREN,C7,31,Deck 31,96,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],"13:Cargo, supplies"
-SHIP-SUIREN,C7,32,Deck 32,99.2,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],
-SHIP-SUIREN,C7,33,Deck 33,102.4,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],
-SHIP-SUIREN,C7,34,Deck 34,105.6,,0.1 (thrust; 0 coasting),193,Cargo hold [ładownia] — core deck [rdzeń],
-SHIP-SUIREN,C8,35,Deck 35,108.8,,0.1 (thrust; 0 coasting),193,Life support [podtrzymanie życia] — core deck [rdzeń],14:Air plant
-SHIP-SUIREN,C8,36,Deck 36,112,,0.1 (thrust; 0 coasting),193,Life support [podtrzymanie życia] — core deck [rdzeń],15:Water recycler
-SHIP-SUIREN,C9,37,Deck 37,115.2,,0.1 (thrust; 0 coasting),444,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",16:Fusion reactor
-SHIP-SUIREN,C9,38,Deck 38,118.4,,0.1 (thrust; 0 coasting),444,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",17:Radiators
-SHIP-SUIREN,C9,39,Deck 39,121.6,,0.1 (thrust; 0 coasting),444,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-SUIREN,C1,1,Deck 1,0,,0.1 (thrust; 0 coasting),193,Bridge and sensors — core deck,1:Antenna
+SHIP-SUIREN,C1,2,Deck 2,3.2,,0.1 (thrust; 0 coasting),193,Bridge and sensors — core deck,2:Laser link
+SHIP-SUIREN,C1,3,Deck 3,6.4,,0.1 (thrust; 0 coasting),193,Bridge and sensors — core deck,3:Helm and navigation console
+SHIP-SUIREN,C1,4,Deck 4,9.6,,0.1 (thrust; 0 coasting),193,Bridge and sensors — core deck,4:Captain's chair
+SHIP-SUIREN,C2,5,Deck 5,12.8,,0.1 (thrust; 0 coasting),193,Quarters and galley — core deck,5:Crew quarters
+SHIP-SUIREN,C2,6,Deck 6,16,,0.1 (thrust; 0 coasting),193,Quarters and galley — core deck,6:Galley and mess
+SHIP-SUIREN,C2,7,Deck 7,19.2,,0.1 (thrust; 0 coasting),193,Quarters and galley — core deck,21:Escape pods 1–4
+SHIP-SUIREN,C2,8,Deck 8,22.4,,0.1 (thrust; 0 coasting),193,Quarters and galley — core deck,
+SHIP-SUIREN,C3,9,Deck 9,25.6,,0.1 (thrust; 0 coasting),193,Medbay — core deck,"7:Medbay, 2 beds"
+SHIP-SUIREN,C3,10,Deck 10,28.8,,0.1 (thrust; 0 coasting),193,Medbay — core deck,
+SHIP-SUIREN,C4,11,Deck 11,32,,0.1 (thrust; 0 coasting),193,Passenger quarters — core deck,8:Passenger berths
+SHIP-SUIREN,C4,12,Deck 12,35.2,,0.1 (thrust; 0 coasting),193,Passenger quarters — core deck,
+SHIP-SUIREN,C4,13,Deck 13,38.4,,0.1 (thrust; 0 coasting),193,Passenger quarters — core deck,
+SHIP-SUIREN,C5,14,Deck 14,41.6,,0.1 (thrust; 0 coasting),193,Airlock and docking collar — core deck,9:Airlock
+SHIP-SUIREN,C5,15,Deck 15,44.8,,0.1 (thrust; 0 coasting),193,Airlock and docking collar — core deck,10:Docking collar
+SHIP-SUIREN,C6,16,Deck 16,48,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,11:Cryogenic cargo tanks
+SHIP-SUIREN,C6,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,19,Deck 19,57.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,20,Deck 20,60.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,21,Deck 21,64,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,22,Deck 22,67.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,23,Deck 23,70.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,12:Cargo cryocoolers
+SHIP-SUIREN,C6,24,Deck 24,73.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,25,Deck 25,76.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,26,Deck 26,80,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,27,Deck 27,83.2,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,28,Deck 28,86.4,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,29,Deck 29,89.6,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C6,30,Deck 30,92.8,,0.1 (thrust; 0 coasting),193,Cargo tanks He-3 and deuterium — core deck,
+SHIP-SUIREN,C7,31,Deck 31,96,,0.1 (thrust; 0 coasting),193,Cargo hold — core deck,"13:Cargo, supplies"
+SHIP-SUIREN,C7,32,Deck 32,99.2,,0.1 (thrust; 0 coasting),193,Cargo hold — core deck,
+SHIP-SUIREN,C7,33,Deck 33,102.4,,0.1 (thrust; 0 coasting),193,Cargo hold — core deck,
+SHIP-SUIREN,C7,34,Deck 34,105.6,,0.1 (thrust; 0 coasting),193,Cargo hold — core deck,
+SHIP-SUIREN,C8,35,Deck 35,108.8,,0.1 (thrust; 0 coasting),193,Life support — core deck,14:Air plant
+SHIP-SUIREN,C8,36,Deck 36,112,,0.1 (thrust; 0 coasting),193,Life support — core deck,15:Water recycler
+SHIP-SUIREN,C9,37,Deck 37,115.2,,0.1 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",16:Fusion reactor
+SHIP-SUIREN,C9,38,Deck 38,118.4,,0.1 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",17:Radiators
+SHIP-SUIREN,C9,39,Deck 39,121.6,,0.1 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",
 SHIP-SUIREN,C10,40,Deck 40,124.8,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",18:Fuel tanks
 SHIP-SUIREN,C10,41,Deck 41,128,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-SUIREN,C10,42,Deck 42,131.2,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
@@ -234,9 +234,9 @@ SHIP-HONGYUN,C5,9,Deck 9,25.6,,0.05 (thrust; 0 coasting),193,Cargo hold,10:Cargo
 SHIP-HONGYUN,C5,10,Deck 10,28.8,,0.05 (thrust; 0 coasting),193,Cargo hold,11:Cargo crane
 SHIP-HONGYUN,C6,11,Deck 11,32,,0.05 (thrust; 0 coasting),193,Life support,12:Air plant
 SHIP-HONGYUN,C6,12,Deck 12,35.2,,0.05 (thrust; 0 coasting),193,Life support,13:Water recycler
-SHIP-HONGYUN,C7,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]","14:Fusion reactor, D-D, heavy neutron shield"
-SHIP-HONGYUN,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",15:Radiators
-SHIP-HONGYUN,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-HONGYUN,C7,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-D, heavy neutron shield"
+SHIP-HONGYUN,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-HONGYUN,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
 SHIP-HONGYUN,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
 SHIP-HONGYUN,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-HONGYUN,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
@@ -258,9 +258,9 @@ SHIP-MERIDIAN,C6,12,Deck 12,35.2,,0.1 (thrust; 0 coasting),193,Cargo hold,11:Car
 SHIP-MERIDIAN,C6,13,Deck 13,38.4,,0.1 (thrust; 0 coasting),193,Cargo hold,12:Cargo crane
 SHIP-MERIDIAN,C7,14,Deck 14,41.6,,0.1 (thrust; 0 coasting),193,Life support,13:Air plant
 SHIP-MERIDIAN,C7,15,Deck 15,44.8,,0.1 (thrust; 0 coasting),193,Life support,14:Water recycler
-SHIP-MERIDIAN,C8,16,Deck 16,48,,0.1 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]","15:Fusion reactor, D-D, heavy neutron shield"
-SHIP-MERIDIAN,C8,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",16:Radiators
-SHIP-MERIDIAN,C8,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-MERIDIAN,C8,16,Deck 16,48,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","15:Fusion reactor, D-D, heavy neutron shield"
+SHIP-MERIDIAN,C8,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",16:Radiators
+SHIP-MERIDIAN,C8,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
 SHIP-MERIDIAN,C9,19,Deck 19,57.6,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",17:Fuel tanks
 SHIP-MERIDIAN,C9,20,Deck 20,60.8,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-MERIDIAN,C9,21,Deck 21,64,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
@@ -284,9 +284,9 @@ SHIP-STONECHAT,C6,12,Deck 12,35.2,,0.05 (thrust; 0 coasting),146,Cargo hold,14:C
 SHIP-STONECHAT,C6,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),146,Cargo hold,15:Cargo crane
 SHIP-STONECHAT,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),146,Life support,16:Air plant
 SHIP-STONECHAT,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),146,Life support,17:Water recycler
-SHIP-STONECHAT,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),146,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]","18:Fusion reactor, D-D, heavy neutron shield"
-SHIP-STONECHAT,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),146,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",19:Radiators
-SHIP-STONECHAT,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),146,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-STONECHAT,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width","18:Fusion reactor, D-D, heavy neutron shield"
+SHIP-STONECHAT,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",19:Radiators
+SHIP-STONECHAT,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",
 SHIP-STONECHAT,C9,19,Deck 19,57.6,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",20:Fuel tanks
 SHIP-STONECHAT,C9,20,Deck 20,60.8,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-STONECHAT,C10,21,Deck 21,64,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","21:Main drive, fusion"
@@ -305,9 +305,9 @@ SHIP-MERLIN,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),146,Cargo hold,10:Cargo
 SHIP-MERLIN,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),146,Cargo hold,11:Cargo crane
 SHIP-MERLIN,C6,12,Deck 12,35.2,,0.3 (thrust; 0 coasting),146,Life support,12:Air plant
 SHIP-MERLIN,C6,13,Deck 13,38.4,,0.3 (thrust; 0 coasting),146,Life support,13:Water recycler
-SHIP-MERLIN,C7,14,Deck 14,41.6,,0.3 (thrust; 0 coasting),146,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]","14:Fusion reactor, D-He3"
-SHIP-MERLIN,C7,15,Deck 15,44.8,,0.3 (thrust; 0 coasting),146,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",15:Radiators
-SHIP-MERLIN,C7,16,Deck 16,48,,0.3 (thrust; 0 coasting),146,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-MERLIN,C7,14,Deck 14,41.6,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-He3"
+SHIP-MERLIN,C7,15,Deck 15,44.8,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-MERLIN,C7,16,Deck 16,48,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",
 SHIP-MERLIN,C8,17,Deck 17,51.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
 SHIP-MERLIN,C8,18,Deck 18,54.4,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-MERLIN,C8,19,Deck 19,57.6,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
@@ -329,9 +329,9 @@ SHIP-VIGIL,C6,11,Deck 11,32,,0.2 (thrust; 0 coasting),193,Cargo hold,12:Cargo
 SHIP-VIGIL,C6,12,Deck 12,35.2,,0.2 (thrust; 0 coasting),193,Cargo hold,13:Cargo crane
 SHIP-VIGIL,C7,13,Deck 13,38.4,,0.2 (thrust; 0 coasting),193,Life support,14:Air plant
 SHIP-VIGIL,C7,14,Deck 14,41.6,,0.2 (thrust; 0 coasting),193,Life support,15:Water recycler
-SHIP-VIGIL,C8,15,Deck 15,44.8,,0.2 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]","16:Fusion reactor, D-He3"
-SHIP-VIGIL,C8,16,Deck 16,48,,0.2 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",17:Radiators
-SHIP-VIGIL,C8,17,Deck 17,51.2,,0.2 (thrust; 0 coasting),193,"Reactor [reaktor] — machinery deck, full hull width [pokład maszynowy]",
+SHIP-VIGIL,C8,15,Deck 15,44.8,,0.2 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","16:Fusion reactor, D-He3"
+SHIP-VIGIL,C8,16,Deck 16,48,,0.2 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",17:Radiators
+SHIP-VIGIL,C8,17,Deck 17,51.2,,0.2 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
 SHIP-VIGIL,C9,18,Deck 18,54.4,,0.2 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",18:Fuel tanks
 SHIP-VIGIL,C9,19,Deck 19,57.6,,0.2 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-VIGIL,C9,20,Deck 20,60.8,,0.2 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
@@ -340,17 +340,17 @@ SHIP-VIGIL,C9,22,Deck 22,67.2,,0.2 (thrust; 0 coasting),0,"Fuel tank level, acce
 SHIP-VIGIL,C10,23,Deck 23,70.4,,0.2 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","19:Main drive, fusion"
 SHIP-VIGIL,C10,24,Deck 24,73.6,,0.2 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",20:Thrusters
 SHIP-VIGIL,C10,25,Deck 25,76.8,,0.2 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
-SHIP-VOYAGER,C1,1,Deck 1 [Pokład 1],0,,0.15 (thrust; 0 coasting),27,Cockpit and avionics [kokpit i awionika],1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Pilot's chair
-SHIP-VOYAGER,C2,2,Deck 2 [Pokład 2],3.2,,0.15 (thrust; 0 coasting),27,Passenger cabin [kabina pasażerska],5:Passenger berths ×4 (fold-flat couches); 6:Food and water station; 7:Washroom
-SHIP-VOYAGER,C3,3,Deck 3 [Pokład 3],6.4,,0.15 (thrust; 0 coasting),27,Pilot quarters [kwatera pilota],8:Pilot's cabin with berth; 9:First aid locker; 10:Repair locker
-SHIP-VOYAGER,C4,4,Deck 4 [Pokład 4],9.6,,0.15 (thrust; 0 coasting),27,EVA lock and docking collar [śluza EVA i kołnierz dokujący],11:EVA lock; 12:Docking collar
-SHIP-VOYAGER,C4,5,Deck 5 [Pokład 5],12.8,,0.15 (thrust; 0 coasting),27,EVA lock and docking collar [śluza EVA i kołnierz dokujący],13:Escape pod 1
-SHIP-VOYAGER,C5,6,Deck 6 [Pokład 6],16,,0.15 (thrust; 0 coasting),27,Cargo hold [ładownia],14:Cargo; 15:Parcel racks
-SHIP-VOYAGER,C6,7,Deck 7 [Pokład 7],19.2,,0.15 (thrust; 0 coasting),27,Environmental systems and power [systemy środowiskowe i zasilanie],16:Air plant; 17:Water recycler; 18:Battery and Brayton power converter
-SHIP-VOYAGER,C7,8,Deck 8 [Pokład 8],22.4,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]","19:Fuel tanks, liquid hydrogen"
-SHIP-VOYAGER,C7,9,Deck 9 [Pokład 9],25.6,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
-SHIP-VOYAGER,C7,10,Deck 10 [Pokład 10],28.8,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
-SHIP-VOYAGER,C7,11,Deck 11 [Pokład 11],32,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
-SHIP-VOYAGER,C7,12,Deck 12 [Pokład 12],35.2,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
-SHIP-VOYAGER,C8,13,Deck 13 [Pokład 13],38.4,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck [maszyneria, bez pokładu załogi]","20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield"
-SHIP-VOYAGER,C8,14,Deck 14 [Pokład 14],41.6,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck [maszyneria, bez pokładu załogi]",22:Radiators; 23:Thrusters
+SHIP-VOYAGER,C1,1,Deck 1,0,,0.15 (thrust; 0 coasting),27,Cockpit and avionics,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Pilot's chair
+SHIP-VOYAGER,C2,2,Deck 2,3.2,,0.15 (thrust; 0 coasting),27,Passenger cabin,5:Passenger berths ×4 (fold-flat couches); 6:Food and water station; 7:Washroom
+SHIP-VOYAGER,C3,3,Deck 3,6.4,,0.15 (thrust; 0 coasting),27,Pilot quarters,8:Pilot's cabin with berth; 9:First aid locker; 10:Repair locker
+SHIP-VOYAGER,C4,4,Deck 4,9.6,,0.15 (thrust; 0 coasting),27,EVA lock and docking collar,11:EVA lock; 12:Docking collar
+SHIP-VOYAGER,C4,5,Deck 5,12.8,,0.15 (thrust; 0 coasting),27,EVA lock and docking collar,13:Escape pod 1
+SHIP-VOYAGER,C5,6,Deck 6,16,,0.15 (thrust; 0 coasting),27,Cargo hold,14:Cargo; 15:Parcel racks
+SHIP-VOYAGER,C6,7,Deck 7,19.2,,0.15 (thrust; 0 coasting),27,Environmental systems and power,16:Air plant; 17:Water recycler; 18:Battery and Brayton power converter
+SHIP-VOYAGER,C7,8,Deck 8,22.4,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only","19:Fuel tanks, liquid hydrogen"
+SHIP-VOYAGER,C7,9,Deck 9,25.6,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-VOYAGER,C7,10,Deck 10,28.8,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-VOYAGER,C7,11,Deck 11,32,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-VOYAGER,C7,12,Deck 12,35.2,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-VOYAGER,C8,13,Deck 13,38.4,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck","20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield"
+SHIP-VOYAGER,C8,14,Deck 14,41.6,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck",22:Radiators; 23:Thrusters

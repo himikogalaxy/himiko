@@ -133,6 +133,6 @@ SHIP-VOYAGER,equipment condition,95,%,falls without parts
 SHIP-VOYAGER,medbay beds,1,beds,capacity: passenger berth used as a couch next to the first-aid kit
 SHIP-VOYAGER,crew cohesion,0,days together,new crew from the creator
 SHIP-VOYAGER,shield ice,0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-VOYAGER,shield ice [lód tarczy],0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-VOYAGER,shield ice,0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-HALLEY,radiation suits,113,pcs,radiation-absorbing suits in stock (Andrzej 06.12.2026: state institutions and warships have plenty of them); crew 90 + 25 % reserve: PROPOSAL; also covers the Tern and the shuttles
 SHIP-KITTIWAKE,radiation suits,19,pcs,radiation-absorbing suits in stock (Andrzej 06.12.2026: state institutions and warships have plenty of them); crew 15 + 25 % reserve: PROPOSAL

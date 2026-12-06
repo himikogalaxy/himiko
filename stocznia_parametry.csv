@@ -1,103 +1,103 @@
 klucz,wartosc,jednostka,zrodlo
-wysokosc_pokladu_m,3.2,m,"pokład z konstrukcją (2,5 m w świetle + 0,7 m strop i instalacje); Mistrz Gry 19.11.2026, do potwierdzenia"
-gestosc_D2_t_m3,0.1624,t/m3,ciekły deuter D2 w temperaturze wrzenia 23 K
-gestosc_He3_t_m3,0.0592,t/m3,"ciekły hel-3 w temperaturze wrzenia 3,2 K"
-udzial_D_masa,0.4,ułamek,"D-He3 1:1 atomów: D 2 u, He-3 3 u → deuter 40% masy (Ekonomia, decyzja 8)"
-zapas_zbiornikow,0.10,ułamek,"izolacja kriogeniczna, ścianki, wolna przestrzeń nad cieczą"
-rdzen_r_m,8.0,m,"standard Stoczni: rdzeń mieszkalny Ø 16 m (wariant Płaszcz, Andrzej 19.11.2026); mały statek bez płaszcza = kadłub Ø 16 m"
-szyb_m2,8.0,m2,"winda 2,4 × 2,4 m (5,8 m²) + 2 drabiny awaryjne po ok. 1,1 m²"
-maly_kadlub_r_m,4,m,"mały statek (kadłub Ø do 8 m, np. Orbital Taxi): bez windy, sama drabina; Linia Silnik 06.12.2026 (PROPOZYCJA)"
-szyb_maly_m2,1.5,m2,drabina i właz między pokładami małego statku (bez windy); Linia Silnik 06.12.2026 (PROPOZYCJA)
-ladunek_gestosc_t_m3,0.5,t/m3,"mieszany ładunek zaopatrzeniowy (woda 1,0; żywność pakowana ok. 0,6; części ok. 0,4)"
-ladunek_dostep,1.3,mnożnik,"przejścia, mocowania, dźwig: +30% objętości"
-kwatery_m2_na_osobe,10,m2,kajuta ok. 6 m² + udział w higienie i przejściach
-mesa_m2_na_osobe,1.0,m2,"pół załogi naraz przy stole, po 2 m²"
-mesa_kambuz_m2,40,m2,kuchnia i spiżarka podręczna
-funkcja_m2,100,m2,"każda inna funkcja w pierścieniu (izba chorych, laboratoria, zwierzętarnia) na start"
-korytarze_dodatek,0.25,ułamek,korytarze i ciągi komunikacyjne
-pierscien_pokoj_m,3.0,m,głębokość pomieszczenia po każdej stronie korytarza
-pierscien_korytarz_m,1.5,m,korytarz w osi pierścienia
-pierscien_poziomy,2,szt.,Andrzej 19.11.2026: 2 poziomy (propozycja Stoczni)
-poklady_min,2,szt.,"najmniejszy przedział: 2 pokłady (włazy, instalacje)"
-poklady_reaktor,3,szt.,reaktor z osłoną i radiatorami
-poklady_naped,3,szt.,"napęd: komora, dysza; bez stałej obsady"
-poklady_ladownia_min,2,szt.,ładownia z dźwigiem
-uprawy_m2_na_osobe,40,m2,"pełna dieta z upraw na osobę (bioregeneracja, rząd wielkości NASA BIO-Plex); potrzeba = osoby × pokrycie hydroponiki × ta liczba"
-pyl_gestosc_1au_kg_m3,1e-19,kg/m3,"pył międzyplanetarny przy 1 AU (Grün 1999; Grün, Zook, Giese 1985: 9,6e-20); rozkład mas: model Grüna 1985"
-pyl_wykladnik_wewn,1.3,,"gęstość ~ r^-1,3 do 5 AU (światło zodiakalne)"
-pyl_pas_kuipra_mnoznik,2.5,×,30–55 AU: New Horizons SDC widzi 2–3× więcej pyłu niż modele (Doner i in. 2024)
-tarcza_zderzaki_szt,3,szt.,"propozycja: zderzaki ofiarne (Whipple) przed lodem — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-tarcza_zderzak_mm,1.0,mm Al,"propozycja: grubość jednego zderzaka (aluminium 2,7 t/m3) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-tarcza_odstep_m,10,m,"propozycja: odstęp od pierwszego zderzaka do lodu (chmura plazmy rozchodzi się ok. 20°) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-tarcza_lod_min_m,0.10,m,"propozycja: najcieńszy lód tarczy (10 cm = 9 g/cm2) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-tarcza_zapas_erozji,3,×,"lód co najmniej 3× erozja jednego lotu — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-tarcza_prawdop_projektowe,0.01,na lot,"cząstka projektowa = taka, którą trafiamy z szansą 1% na lot; lód ≥ 2× jej krater — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-tarcza_energia_w_lod,0.5,ułamek,"propozycja: część energii trafienia, która idzie w lód (reszta: promieniowanie plazmy) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-tarcza_q_lod_J_kg,3.4e6,J/kg,"ogrzanie, stopienie i odparowanie lodu — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-tarcza_konstrukcja,0.10,ułamek,"kratownica wsporcza: +10% masy lodu i zderzaków — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-tarcza_margines_m,1.0,m,"tarcza wystaje poza obrys o tyle (pył wpada pod kątem) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-tarcza_lekka_odstep_m,0.3,m,"lekki zestaw osłon (Orbital Taxi): zderzaki Whipple 10–30 cm od ściany kadłuba jak na ISS (NASA Hypervelocity Impact Technology); Linia Silnik 06.12.2026, PROPOZYCJA"
-tarcza_lekka_margines_m,0.2,m,"lekki zestaw osłon: zderzak wystaje poza obrys kadłuba o tyle; Linia Silnik 06.12.2026, PROPOZYCJA"
-tarcza_cien_dyszy_r_m,8.0,m,"propozycja: przy hamowaniu wydech i pole dyszy magnetycznej chronią środek rufy do tego promienia; reszta rufy ma tarczę pierścieniową — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-radar_duzy_t,5,t,"propozycja: radar dziobowy statku powyżej 5000 t masy suchej (1 MW w impulsie, antena 10 m) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-radar_maly_t,1,t,"propozycja: radar małego statku — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-laser_duzy_t,20,t,"propozycja: laser obrony bliskiej (ok. 1 MW) dużego statku; działa tylko w wolnych fazach — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-laser_maly_t,3,t,"propozycja: laser małego statku (ok. 100 kW) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-radar_duzy_kw,1000,kW,"moc w impulsie — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-radar_maly_kw,200,kW,"moc w impulsie — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-laser_duzy_kw,1000,kW,"moc przy strzale — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-laser_maly_kw,100,kW,"moc przy strzale — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-cewka_BL_Tm,1.5,T·m,"cewka przeciwburzowa M1 (Andrzej 21.11.2026): odchyla burze słoneczne, promieniowanie kosmiczne tylko ok. −10% — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-cewka_t_m2_8Tm,0.819,t/m2,"skala z SR2S: 95,8 t na moduł 117 m2 przy 8 T·m; masa ~ (BL)^2 — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-cewka_kw_m2,0.04,kW/m2,"propozycja: chłodziarki nadprzewodnika (ok. 25 K), prąd stały bez strat — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
-dawka_gcr_msv_dzien,1.84,mSv/dzień,"promieniowanie kosmiczne w statku bez osłony (MSL, lot na Marsa); przy Szwie pewnie więcej: brak danej"
-cewka_gcr_redukcja,0.10,ułamek,"M1: o tyle mniej dawki z promieniowania kosmicznego — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-cewka_burza_redukcja,0.90,ułamek,"M1: o tyle mniej dawki z burzy słonecznej — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
-schron_maly_sciany_m2,24,m2,"lekki zestaw osłon (Orbital Taxi): ściany schronu burzowego = kąt ok. 2 × 2 × 2 m przy kojach (pilot + 4 pasażerów na leżąco, ciasno); Linia Silnik 06.12.2026, PROPOZYCJA"
-schron_maly_woda_g_cm2,10,g/cm2,"woda w płaszczu schronu burzowego: 10 g/cm² (10 cm) mocno tnie dawkę z burzy słonecznej (badania NASA schronów: 10–20 g/cm²); Linia Silnik 06.12.2026, PROPOZYCJA"
-gestosc_LH2_t_m3,0.0708,t/m3,ciekły wodór (20 K)
-gestosc_LOX_t_m3,1.141,t/m3,ciekły tlen (90 K)
-isp_h2o2_s,450,s,"silnik wodorowo-tlenowy w próżni (klasa RL10); paliwo z elektrolizy wody na Halleyu (produkty.csv: hydrogen, oxygen, od roku 0)"
-mieszanka_O_F,6,mnożnik,tlen : wodór masowo
-tlen_kg_osoba_dzien,0.84,kg,zużycie tlenu na osobę na dzień (rząd wielkości NASA BVAD); mała jednostka bez odzysku
-woda_kg_osoba_dzien,3.5,kg,"woda do picia i jedzenia na osobę na dzień; mała jednostka bez odzysku; także miara zapasu wody: 1 dzień zapasu = pełna załoga × 3,5 kg (woda w dniach i w tonach, Andrzej 22.11.2026)"
-jedzenie_kg_osoba_dzien,1.8,kg,racje z opakowaniem na osobę na dzień
-masa_osoby_t,0.1,t,człowiek ze skafandrem i rzeczami
-elektroliza_kwh_kg_h2,55,kWh,energia elektrolizy na 1 kg wodoru (dzisiejsze elektrolizery ok. 50–55 kWh/kg); 1 kg H2 = 9 kg wody → 8 kg tlenu (chemia)
-elektroliza_min_woda_dni,360,dni,"elektrolizer bierze tylko wodę ponad tę rezerwę picia (PROPOZYCJA, Zasady silnika 22.11.2026)"
-elektroliza_min_lod_proc,50,%,"każdy statek z elektrolizerem: gdy nie leci (brak manewru), elektrolizer bierze najpierw lód tarczy ponad ten % pojemności tarcz, potem wodę ponad rezerwę picia; w locie tylko wodę; w dniu startu manewru lód tarczy dolewany do pełna z wody do picia (tarcza ważniejsza; zostaje woda na lot: lot_woda_zapas_mnoznik) (Andrzej 22.11.2026; próg = granica ostrzeżenia kontroli, PROPOZYCJA)"
-lot_woda_zapas_mnoznik,1,mnożnik,"przed lotem tarcza dostaje wodę do picia, ale zostaje jej co najmniej dni lotu × mnożnik (Andrzej 22.11.2026: tarcza ważniejsza niż woda, bez wody do 3 dni, po przebiciu nikt; mnożnik PROPOZYCJA)"
-lot_min_tarcza_proc,50,%,"statek nie startuje, gdy po dolewce z wody lód tarczy jest poniżej tylu % pojemności tarcz; start przesuwa się z dnia na dzień, aż lodu będzie dość (ZATWIERDZONE przez Andrzeja 22.11.2026)"
-iss_czesci_t_rok,2.88,t/rok,"ISS 10.2017–12.2023: maintenance ok. 18 000 kg / 6,25 roku (NASA ICES-2024-132, Historical Review of Logistics Mass… ISS)"
-iss_zaloga,7,osób,mediana załogi ISS w tym okresie (to samo źródło)
-iss_masa_t,420,t,masa ISS (rząd wielkości)
-kadlub_udzial_iss,0.1,ułamek,"PROPOZYCJA: część konserwacji ISS przypadająca na kadłub (łaty, uszczelki, powłoki); reszta = urządzenia"
-technologia_2084,0.5,mnożnik,Andrzej 22.11.2026: sprzęt z 2084 psuje się 2 razy rzadziej niż na ISS
-szalupy_pokrycie_proc,100,%,"Stocznia, ZATWIERDZONE przez Andrzeja 30.11.2026 (reguła: każdy statek ma szalupy na całą pojemność): miejsca w szalupach ≥ pojemność statku (wszystkie mieszkania, też rezerwowe, + koje poza mieszkaniami)"
-szalupa_duza_od_pojemnosci,50,osoby,"PROPOZYCJA Stoczni 30.11.2026: od tej pojemności statek dostaje szalupy Lifeboat (24), poniżej kapsuły Escape pod (8); Halley 234 → Lifeboat, Kittiwake 21 → Escape pod"
-szalupa_duza_miejsca,24,osoby,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: Lifeboat [szalupa] Halleya, schron na 30 dni"
-szalupa_mala_miejsca,8,osoby,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: Escape pod [kapsuła] Kittiwake, schron na 30 dni"
-szalupa_duza_masa_t,14.67,t,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: walec Ø 4 × 11 m; sucha 8,5 t + zapasy 24 os. × 30 dni 5,85 t (tlen 0,84, woda 3,5, jedzenie 1,8, LiOH 1,09 kg/os/dzień, ogniwo paliwowe 2 kW: 648 kg) + hydrazyna 0,32 t (Δv 50 m/s, Isp 230 s)"
-szalupa_mala_masa_t,5.57,t,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: walec Ø 2,8 × 7 m; sucha 3,45 t + zapasy 8 os. × 30 dni 1,99 t + hydrazyna 0,12 t"
-szalupa_duza_stanowisko_m2,20,m²,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: przedsionek (właz, skafandry, zbiórka) na każdą szalupę; szalupa przycumowana z boku pierścienia na promieniu 54–58 m, w cieniu obręczy tarczy; odcumowana odlatuje z prędkością obrotu (Halley 17 m/s)"
-szalupa_mala_stanowisko_m2,20,m²,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: kapsuła Ø 2,8 × 7 m na prowadnicy w kadłubie, własny właz w burcie (w cieniu tarczy)"
-szalupa_gotowosc_mnoznik,0.25,mnożnik,"Stocznia, szalupy ZATWIERDZONE przez Andrzeja 25.11.2026 i 30.11.2026: części szalupy w gotowości (stoi, nie pracuje): punkty × 0,25; Lifeboat 10 pkt, Escape pod 9 pkt"
-naprawa_kg_lekkie,3,kg,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; domyślnie: urządzenie średnie 2 pkt (komplet 30 kg)"
-naprawa_kg_ciezkie,12,kg,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; domyślnie: urządzenie średnie 2 pkt (komplet 30 kg)"
-naprawa_kg_zniszczone,30,kg,"Stocznia, zlecenie Zasad silnika 25.11.2026; ZATWIERDZONE przez Andrzeja 25.11.2026: model czesci.py (ISS 30,1 kg/pkt/rok, kadłub 0,69 kg/t/rok, × technologia 2084 = 0,5); naprawa = 10 / 40 / 100 % rocznego kompletu urządzenia; domyślnie: urządzenie średnie 2 pkt (komplet 30 kg)"
-schron_miejsca,50,osoby,"ZATWIERDZONE przez Andrzeja 05.12.2026 (Stocznia): Refuge [schron] bazy na powierzchni, 30 dni zapasów, osobna śluza; min. 2 schrony w osobnych sekcjach, z dala od przerobu gazu"
-schron_m2,120,m²,"Stocznia 05.12.2026: 50 koi piętrowych + zapasy na 30 dni (tlen, woda, jedzenie, LiOH) + śluza"
-schron_dni,30,dni,ZATWIERDZONE przez Andrzeja 05.12.2026
-kwatery_stale_m2,80,m2,"stałe pomieszczenia przy kwaterach załogi niezależne od liczby osób: 5 koi pasażerskich (30 m²), koja Pieczętnika (6), stanowisko kapsuł ratunkowych (20), łazienki (ok. 24); tylko nowe statki z kreatora (Stocznia 05.12.2026, katalog statków cywilnych)"
-upakowanie,0.85,ułamek,"część pokładu, którą da się realnie zapełnić pokojami (reszta: kształt, szyb, nieregularne resztki); tylko przy liczeniu długości przedziałów nowych statków z kreatora (Stocznia 05.12.2026)"
-hangar_eskadra_m2,480,m2,"hangar na eskadrę 5 myśliwców + 4 drony (pokoje_wzorce: squadron hangar), 2 pokłady wysokości; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-eskadry_cruiser,1,eskadry,"krążownik: 1 eskadra; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-eskadry_carrier_min,3,eskadry,"lotniskowiec (przyszła klasa): 3–4 eskadry; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-eskadry_carrier_max,4,eskadry,"lotniskowiec (przyszła klasa): 3–4 eskadry; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-drony_frigate,4,drony,"fregata: tylko 4 drony, bez myśliwców (stojak 20 m² + operator); Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-operator_drony_naraz,2,drony,"1 operator prowadzi do 2 dronów naraz (pilot drona Reaper prowadzi jedną maszynę); Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-operator_kara_proc,10,%,"każdy dron ponad 2 u jednego operatora: −10 % do rzutu SCR; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-operator_konsole_frigate,2,konsole,"stanowisko kierowania dronami 15 m² (pokoje_wzorce: drone control); Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-operator_konsole_cruiser,2,konsole,"stanowisko kierowania dronami 15 m² (pokoje_wzorce: drone control); Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-operator_konsole_carrier,4,konsole,"stanowisko kierowania dronami 15 m² (pokoje_wzorce: drone control); Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
-operator_za_pilota_scr_min,3,poziom,"operator może zastąpić pilota myśliwca tylko z SCR ≥ 3; Stocznia, Andrzej 06.12.2026 („Pasi”); zlecenie Walki statków (myśliwce i drony)"
+wysokosc_pokladu_m,3.2,m,
+gestosc_D2_t_m3,0.1624,t/m3,
+gestosc_He3_t_m3,0.0592,t/m3,
+udzial_D_masa,0.4,ułamek,
+zapas_zbiornikow,0.10,ułamek,
+rdzen_r_m,8.0,m,
+szyb_m2,8.0,m2,
+maly_kadlub_r_m,4,m,
+szyb_maly_m2,1.5,m2,
+ladunek_gestosc_t_m3,0.5,t/m3,
+ladunek_dostep,1.3,mnożnik,
+kwatery_m2_na_osobe,10,m2,
+mesa_m2_na_osobe,1.0,m2,
+mesa_kambuz_m2,40,m2,
+funkcja_m2,100,m2,
+korytarze_dodatek,0.25,ułamek,
+pierscien_pokoj_m,3.0,m,
+pierscien_korytarz_m,1.5,m,
+pierscien_poziomy,2,szt.,
+poklady_min,2,szt.,
+poklady_reaktor,3,szt.,
+poklady_naped,3,szt.,
+poklady_ladownia_min,2,szt.,
+uprawy_m2_na_osobe,40,m2,
+pyl_gestosc_1au_kg_m3,1e-19,kg/m3,
+pyl_wykladnik_wewn,1.3,,
+pyl_pas_kuipra_mnoznik,2.5,×,
+tarcza_zderzaki_szt,3,szt.,
+tarcza_zderzak_mm,1.0,mm Al,
+tarcza_odstep_m,10,m,
+tarcza_lod_min_m,0.10,m,
+tarcza_zapas_erozji,3,×,
+tarcza_prawdop_projektowe,0.01,na lot,
+tarcza_energia_w_lod,0.5,ułamek,
+tarcza_q_lod_J_kg,3.4e6,J/kg,
+tarcza_konstrukcja,0.10,ułamek,
+tarcza_margines_m,1.0,m,
+tarcza_lekka_odstep_m,0.3,m,
+tarcza_lekka_margines_m,0.2,m,
+tarcza_cien_dyszy_r_m,8.0,m,
+radar_duzy_t,5,t,
+radar_maly_t,1,t,
+laser_duzy_t,20,t,
+laser_maly_t,3,t,
+radar_duzy_kw,1000,kW,
+radar_maly_kw,200,kW,
+laser_duzy_kw,1000,kW,
+laser_maly_kw,100,kW,
+cewka_BL_Tm,1.5,T·m,
+cewka_t_m2_8Tm,0.819,t/m2,
+cewka_kw_m2,0.04,kW/m2,
+dawka_gcr_msv_dzien,1.84,mSv/dzień,
+cewka_gcr_redukcja,0.10,ułamek,
+cewka_burza_redukcja,0.90,ułamek,
+schron_maly_sciany_m2,24,m2,
+schron_maly_woda_g_cm2,10,g/cm2,
+gestosc_LH2_t_m3,0.0708,t/m3,
+gestosc_LOX_t_m3,1.141,t/m3,
+isp_h2o2_s,450,s,
+mieszanka_O_F,6,mnożnik,
+tlen_kg_osoba_dzien,0.84,kg,
+woda_kg_osoba_dzien,3.5,kg,
+jedzenie_kg_osoba_dzien,1.8,kg,
+masa_osoby_t,0.1,t,
+elektroliza_kwh_kg_h2,55,kWh,
+elektroliza_min_woda_dni,360,dni,
+elektroliza_min_lod_proc,50,%,
+lot_woda_zapas_mnoznik,1,mnożnik,
+lot_min_tarcza_proc,50,%,
+iss_czesci_t_rok,2.88,t/rok,
+iss_zaloga,7,osób,
+iss_masa_t,420,t,
+kadlub_udzial_iss,0.1,ułamek,
+technologia_2084,0.5,mnożnik,
+szalupy_pokrycie_proc,100,%,
+szalupa_duza_od_pojemnosci,50,osoby,
+szalupa_duza_miejsca,24,osoby,
+szalupa_mala_miejsca,8,osoby,
+szalupa_duza_masa_t,14.67,t,
+szalupa_mala_masa_t,5.57,t,
+szalupa_duza_stanowisko_m2,20,m²,
+szalupa_mala_stanowisko_m2,20,m²,
+szalupa_gotowosc_mnoznik,0.25,mnożnik,
+naprawa_kg_lekkie,3,kg,
+naprawa_kg_ciezkie,12,kg,
+naprawa_kg_zniszczone,30,kg,
+schron_miejsca,50,osoby,
+schron_m2,120,m²,
+schron_dni,30,dni,
+kwatery_stale_m2,80,m2,
+upakowanie,0.85,ułamek,
+hangar_eskadra_m2,480,m2,
+eskadry_cruiser,1,eskadry,
+eskadry_carrier_min,3,eskadry,
+eskadry_carrier_max,4,eskadry,
+drony_frigate,4,drony,
+operator_drony_naraz,2,drony,
+operator_kara_proc,10,%,
+operator_konsole_frigate,2,konsole,
+operator_konsole_cruiser,2,konsole,
+operator_konsole_carrier,4,konsole,
+operator_za_pilota_scr_min,3,poziom,

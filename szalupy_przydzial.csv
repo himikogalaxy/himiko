@@ -1,387 +1,387 @@
 statek,osoba,szalupa,dowodca,od_data,od_atr,zrodlo
-SHIP-HALLEY,ES-0003,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0004,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,IE-0001,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,IE-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,JP-0005,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,MX-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NO-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PK-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0005,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,SN-0001,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,CO-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0010,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0012,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,JO-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,JP-0003,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0008,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0004,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0006,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,TW-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,ZA-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0006,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0007,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0011,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,KR-0002,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0004,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0006,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0007,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,RU-0002,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,RU-0003,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,RU-0006,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,BR-0002,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DE-0004,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DE-0005,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0005,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GH-0001,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,KR-0004,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NL-0002,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PK-0003,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PY-0001,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,EE-0001,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,EG-0001,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GH-0002,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GR-0002,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,HU-0003,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,IE-0003,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0007,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NO-0003,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,SE-0002,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,CZ-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DK-0002,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,ES-0002,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,HU-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,MX-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PE-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0002,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0008,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,SE-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,AR-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,CL-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DE-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,IL-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0003,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PK-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,SG-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,BD-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DE-0002,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DE-0003,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0002,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,IT-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,KR-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0002,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,BR-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DE-0006,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,DK-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GB-0003,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,JP-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,LB-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NG-0005,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,PL-0003,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,CN-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,ES-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,GR-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,HR-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,JP-0002,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NL-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,NO-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HALLEY,RU-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,EG-0002,Escape pod 1,US-29674,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-29674,Escape pod 1,US-29674,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-38065,Escape pod 1,US-29674,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-49392,Escape pod 1,US-29674,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-98699,Escape pod 1,US-29674,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-27031,Escape pod 2,US-32972,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-32972,Escape pod 2,US-32972,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-69129,Escape pod 2,US-32972,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-83486,Escape pod 2,US-32972,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-94216,Escape pod 2,US-32972,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-12889,Escape pod 3,US-72505,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-25662,Escape pod 3,US-72505,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-49572,Escape pod 3,US-72505,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-70338,Escape pod 3,US-72505,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-KITTIWAKE,US-72505,Escape pod 3,US-72505,2085-08-16,0·301 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-NIULANG,BD-42720,Escape pod 1,BD-42720,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-NIULANG,CN-36543,Escape pod 1,BD-42720,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-NIULANG,CN-17083,Escape pod 2,CN-17083,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-NIULANG,JO-80662,Escape pod 2,CN-17083,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-ZHINU,BD-18151,Escape pod 1,BD-18151,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-ZHINU,CN-83158,Escape pod 1,BD-18151,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-ZHINU,CN-62927,Escape pod 2,DE-85475,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-ZHINU,DE-85475,Escape pod 2,DE-85475,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,CN-42050,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,CN-92076,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,KR-30029,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,PL-10808,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,CN-53178,Escape pod 2,DE-80616,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,DE-80616,Escape pod 2,DE-80616,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,SE-83034,Escape pod 2,DE-80616,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,CN-57340,Escape pod 3,CN-57340,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,GH-80912,Escape pod 3,CN-57340,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,SG-76735,Escape pod 3,CN-57340,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,CN-78668,Escape pod 4,CN-78668,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,GR-71486,Escape pod 4,CN-78668,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-SUIREN,ZA-32736,Escape pod 4,CN-78668,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HONGYUN,CN-13099,Escape pod 1,CN-49247,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HONGYUN,CN-49247,Escape pod 1,CN-49247,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-HONGYUN,TW-25079,Escape pod 1,CN-49247,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,AR-54198,Escape pod 1,AR-54198,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,PL-81752,Escape pod 1,AR-54198,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,BD-73837,Escape pod 2,SG-99830,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,SG-99830,Escape pod 2,SG-99830,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,CN-45638,Escape pod 3,CN-45638,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,CN-67133,Escape pod 4,CN-67133,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,EG-49452,Escape pod 5,EG-49452,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERIDIAN,HR-48233,Escape pod 6,HR-48233,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-STONECHAT,CN-14524,Escape pod 1,CN-16857,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-STONECHAT,CN-16857,Escape pod 1,CN-16857,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-STONECHAT,PK-80144,Escape pod 1,CN-16857,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERLIN,CO-86875,Escape pod 1,CO-86875,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERLIN,ES-19335,Escape pod 1,CO-86875,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERLIN,DK-89755,Escape pod 2,DK-89755,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-MERLIN,SG-59067,Escape pod 2,DK-89755,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CN-10245,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CN-56384,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CN-78036,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CZ-15711,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,KR-93650,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CN-27551,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CN-61164,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,CO-26207,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,HU-60163,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,SG-33068,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VIGIL,MX-50854,Escape pod 3,MX-50854,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,AR-89224,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-74945,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-10987,Refuge 1,CN-19153,2085-08-23,0·308 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-11959,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-15665,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-19153,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-27990,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-30647,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-35435,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-38789,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-44779,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-53695,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-59729,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-68941,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-74765,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-78736,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-83756,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-91854,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-99634,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DE-66892,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-91071,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,EG-59945,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GB-28219,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GR-38590,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,HU-60502,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-82934,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IL-58436,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JO-63878,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JP-75976,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-46950,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-86261,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PE-34898,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-73413,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PY-71262,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SE-67356,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-99231,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-32760,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,US-16923,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ZA-37344,Refuge 1,CN-19153,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-24729,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-26817,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-78028,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-12825,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-16456,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-19468,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-31835,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-32560,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-39576,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-40659,Refuge 2,GR-64800,2085-08-23,0·308 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-45363,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-54235,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-61147,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-69152,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-75425,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-78778,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-84733,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-91975,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CO-18687,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DE-91590,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-96752,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,EG-63312,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GB-41370,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GR-64800,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-10648,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-91781,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IL-63162,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JO-95787,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JP-91047,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-49877,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,LB-15080,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-34229,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-90821,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,RU-32155,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-11603,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SN-21980,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-33679,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,US-27502,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ZA-47021,Refuge 2,GR-64800,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-29025,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-94942,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-12951,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-17013,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-19718,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-33056,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-35547,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-41489,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-46067,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-55029,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-57963,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-62110,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-70166,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-75954,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-81308,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-87181,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-95788,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CO-49488,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-18059,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-97277,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ES-72653,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GB-72208,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GR-81989,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-26577,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-98492,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IT-15213,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JP-33304,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-53687,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-84268,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,LB-50418,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-42728,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PL-18090,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,RU-51047,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-15616,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SN-39685,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-34689,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,US-48270,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ZA-63879,Refuge 3,BD-29025,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-44662,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BR-34502,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-12959,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-17063,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-24688,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-33586,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-42014,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-49315,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-55647,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-60257,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-63274,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-70958,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-76339,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-82194,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-88896,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-98760,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CZ-16261,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-35349,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,EE-40868,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ES-81127,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GH-25400,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,HR-13740,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-28042,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-99993,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IT-43083,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JP-73656,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-63400,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-85118,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,MX-46084,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-65326,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PL-37324,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,RU-67965,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-18342,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-24282,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SN-81509,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-48426,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,US-93540,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ZA-87500,Refuge 4,RU-67965,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-49149,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BR-24423,Refuge 5,CN-25739,2085-08-23,0·308 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CL-62574,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-12921,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-14044,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-18400,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-25739,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-36440,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-42563,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-49505,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-57389,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-65703,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-71223,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-72931,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-76819,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-82345,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-91518,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-98826,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CZ-36602,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-45329,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,EE-46849,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GB-17928,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GH-91828,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,HR-79580,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-30922,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IT-39434,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IT-52050,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-12271,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-69815,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,NL-47411,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-70646,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PL-44189,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,RU-22987,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SE-55882,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-57217,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SN-93111,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-64225,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,US-93747,Refuge 5,CN-25739,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,BD-68851,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-10923,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-14646,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-18647,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-23024,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-26996,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-36891,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-42896,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-52690,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-57598,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-67949,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-71834,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-78243,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-82036,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-82517,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-91846,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CN-98971,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,CZ-37840,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,DK-53909,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,EG-28842,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GB-22262,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,GR-26555,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,HR-86417,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IE-10278,Refuge 6,PE-18112,2085-08-23,0·308 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IL-19694,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,IT-43341,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,JO-33641,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-27783,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,KR-75781,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PE-18112,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PK-72231,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,PY-65377,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,RU-90408,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SE-59650,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,SG-63453,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-20069,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,TW-85187,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-STN-60846,ZA-20150,Refuge 6,PE-18112,2085-08-22,0·307 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
-SHIP-VOYAGER,PL-42057,Escape pod 1,PL-42057,2085-08-23,0·308 ATR,"Silnik życia, zlecenie Mistrza Gry, decyzja Andrzeja 25.11.2026"
+SHIP-HALLEY,ES-0003,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0004,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,IE-0001,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,IE-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,JP-0005,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,MX-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NO-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PK-0002,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0005,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,SN-0001,Lifeboat 1,NO-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,CO-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0010,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0012,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,JO-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,JP-0003,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0008,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0004,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0006,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,TW-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,ZA-0001,Lifeboat 2,PL-0004,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0006,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0007,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0011,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,KR-0002,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0004,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0006,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0007,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,RU-0002,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,RU-0003,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,RU-0006,Lifeboat 3,NG-0006,2085-08-16,0·301 ATR,
+SHIP-HALLEY,BR-0002,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DE-0004,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DE-0005,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0005,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GH-0001,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,KR-0004,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NL-0002,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PK-0003,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PY-0001,Lifeboat 4,DE-0005,2085-08-16,0·301 ATR,
+SHIP-HALLEY,EE-0001,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,EG-0001,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GH-0002,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GR-0002,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,HU-0003,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,IE-0003,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0007,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NO-0003,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,SE-0002,Lifeboat 5,NO-0003,2085-08-16,0·301 ATR,
+SHIP-HALLEY,CZ-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DK-0002,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,ES-0002,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,HU-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,MX-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PE-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0002,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0008,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,SE-0001,Lifeboat 6,PL-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,AR-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,CL-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DE-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,IL-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0003,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PK-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,SG-0001,Lifeboat 7,CL-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,BD-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DE-0002,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DE-0003,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0002,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,IT-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,KR-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0002,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0001,Lifeboat 8,DE-0002,2085-08-16,0·301 ATR,
+SHIP-HALLEY,BR-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DE-0006,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,DK-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GB-0003,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,JP-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,LB-0001,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NG-0005,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,PL-0003,Lifeboat 9,LB-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,CN-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,ES-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,GR-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,HR-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,JP-0002,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NL-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,NO-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-HALLEY,RU-0001,Lifeboat 10,NO-0001,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,EG-0002,Escape pod 1,US-29674,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-29674,Escape pod 1,US-29674,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-38065,Escape pod 1,US-29674,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-49392,Escape pod 1,US-29674,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-98699,Escape pod 1,US-29674,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-27031,Escape pod 2,US-32972,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-32972,Escape pod 2,US-32972,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-69129,Escape pod 2,US-32972,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-83486,Escape pod 2,US-32972,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-94216,Escape pod 2,US-32972,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-12889,Escape pod 3,US-72505,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-25662,Escape pod 3,US-72505,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-49572,Escape pod 3,US-72505,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-70338,Escape pod 3,US-72505,2085-08-16,0·301 ATR,
+SHIP-KITTIWAKE,US-72505,Escape pod 3,US-72505,2085-08-16,0·301 ATR,
+SHIP-NIULANG,BD-42720,Escape pod 1,BD-42720,2085-08-22,0·307 ATR,
+SHIP-NIULANG,CN-36543,Escape pod 1,BD-42720,2085-08-22,0·307 ATR,
+SHIP-NIULANG,CN-17083,Escape pod 2,CN-17083,2085-08-22,0·307 ATR,
+SHIP-NIULANG,JO-80662,Escape pod 2,CN-17083,2085-08-22,0·307 ATR,
+SHIP-ZHINU,BD-18151,Escape pod 1,BD-18151,2085-08-22,0·307 ATR,
+SHIP-ZHINU,CN-83158,Escape pod 1,BD-18151,2085-08-22,0·307 ATR,
+SHIP-ZHINU,CN-62927,Escape pod 2,DE-85475,2085-08-22,0·307 ATR,
+SHIP-ZHINU,DE-85475,Escape pod 2,DE-85475,2085-08-22,0·307 ATR,
+SHIP-SUIREN,CN-42050,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,
+SHIP-SUIREN,CN-92076,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,
+SHIP-SUIREN,KR-30029,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,
+SHIP-SUIREN,PL-10808,Escape pod 1,CN-42050,2085-08-22,0·307 ATR,
+SHIP-SUIREN,CN-53178,Escape pod 2,DE-80616,2085-08-22,0·307 ATR,
+SHIP-SUIREN,DE-80616,Escape pod 2,DE-80616,2085-08-22,0·307 ATR,
+SHIP-SUIREN,SE-83034,Escape pod 2,DE-80616,2085-08-22,0·307 ATR,
+SHIP-SUIREN,CN-57340,Escape pod 3,CN-57340,2085-08-22,0·307 ATR,
+SHIP-SUIREN,GH-80912,Escape pod 3,CN-57340,2085-08-22,0·307 ATR,
+SHIP-SUIREN,SG-76735,Escape pod 3,CN-57340,2085-08-22,0·307 ATR,
+SHIP-SUIREN,CN-78668,Escape pod 4,CN-78668,2085-08-22,0·307 ATR,
+SHIP-SUIREN,GR-71486,Escape pod 4,CN-78668,2085-08-22,0·307 ATR,
+SHIP-SUIREN,ZA-32736,Escape pod 4,CN-78668,2085-08-22,0·307 ATR,
+SHIP-HONGYUN,CN-13099,Escape pod 1,CN-49247,2085-08-22,0·307 ATR,
+SHIP-HONGYUN,CN-49247,Escape pod 1,CN-49247,2085-08-22,0·307 ATR,
+SHIP-HONGYUN,TW-25079,Escape pod 1,CN-49247,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,AR-54198,Escape pod 1,AR-54198,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,PL-81752,Escape pod 1,AR-54198,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,BD-73837,Escape pod 2,SG-99830,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,SG-99830,Escape pod 2,SG-99830,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,CN-45638,Escape pod 3,CN-45638,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,CN-67133,Escape pod 4,CN-67133,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,EG-49452,Escape pod 5,EG-49452,2085-08-22,0·307 ATR,
+SHIP-MERIDIAN,HR-48233,Escape pod 6,HR-48233,2085-08-22,0·307 ATR,
+SHIP-STONECHAT,CN-14524,Escape pod 1,CN-16857,2085-08-22,0·307 ATR,
+SHIP-STONECHAT,CN-16857,Escape pod 1,CN-16857,2085-08-22,0·307 ATR,
+SHIP-STONECHAT,PK-80144,Escape pod 1,CN-16857,2085-08-22,0·307 ATR,
+SHIP-MERLIN,CO-86875,Escape pod 1,CO-86875,2085-08-22,0·307 ATR,
+SHIP-MERLIN,ES-19335,Escape pod 1,CO-86875,2085-08-22,0·307 ATR,
+SHIP-MERLIN,DK-89755,Escape pod 2,DK-89755,2085-08-22,0·307 ATR,
+SHIP-MERLIN,SG-59067,Escape pod 2,DK-89755,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CN-10245,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CN-56384,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CN-78036,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CZ-15711,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,
+SHIP-VIGIL,KR-93650,Escape pod 1,KR-93650,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CN-27551,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CN-61164,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,
+SHIP-VIGIL,CO-26207,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,
+SHIP-VIGIL,HU-60163,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,
+SHIP-VIGIL,SG-33068,Escape pod 2,HU-60163,2085-08-22,0·307 ATR,
+SHIP-VIGIL,MX-50854,Escape pod 3,MX-50854,2085-08-22,0·307 ATR,
+STN-60846,AR-89224,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,BD-74945,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-10987,Refuge 1,CN-19153,2085-08-23,0·308 ATR,
+STN-60846,CN-11959,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-15665,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-19153,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-27990,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-30647,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-35435,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-38789,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-44779,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-53695,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-59729,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-68941,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-74765,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-78736,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-83756,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-91854,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,CN-99634,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,DE-66892,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,DK-91071,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,EG-59945,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,GB-28219,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,GR-38590,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,HU-60502,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,IE-82934,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,IL-58436,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,JO-63878,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,JP-75976,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,KR-46950,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,KR-86261,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,PE-34898,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,PK-73413,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,PY-71262,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,SE-67356,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,SG-99231,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,TW-32760,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,US-16923,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,ZA-37344,Refuge 1,CN-19153,2085-08-22,0·307 ATR,
+STN-60846,BD-24729,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,BD-26817,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,BD-78028,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-12825,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-16456,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-19468,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-31835,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-32560,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-39576,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-40659,Refuge 2,GR-64800,2085-08-23,0·308 ATR,
+STN-60846,CN-45363,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-54235,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-61147,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-69152,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-75425,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-78778,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-84733,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CN-91975,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,CO-18687,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,DE-91590,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,DK-96752,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,EG-63312,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,GB-41370,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,GR-64800,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,IE-10648,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,IE-91781,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,IL-63162,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,JO-95787,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,JP-91047,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,KR-49877,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,LB-15080,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,PK-34229,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,PK-90821,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,RU-32155,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,SG-11603,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,SN-21980,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,TW-33679,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,US-27502,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,ZA-47021,Refuge 2,GR-64800,2085-08-22,0·307 ATR,
+STN-60846,BD-29025,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,BD-94942,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-12951,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-17013,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-19718,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-33056,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-35547,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-41489,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-46067,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-55029,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-57963,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-62110,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-70166,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-75954,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-81308,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-87181,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CN-95788,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,CO-49488,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,DK-18059,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,DK-97277,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,ES-72653,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,GB-72208,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,GR-81989,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,IE-26577,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,IE-98492,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,IT-15213,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,JP-33304,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,KR-53687,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,KR-84268,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,LB-50418,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,PK-42728,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,PL-18090,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,RU-51047,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,SG-15616,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,SN-39685,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,TW-34689,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,US-48270,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,ZA-63879,Refuge 3,BD-29025,2085-08-22,0·307 ATR,
+STN-60846,BD-44662,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,BR-34502,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-12959,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-17063,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-24688,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-33586,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-42014,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-49315,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-55647,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-60257,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-63274,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-70958,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-76339,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-82194,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-88896,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CN-98760,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,CZ-16261,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,DK-35349,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,EE-40868,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,ES-81127,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,GH-25400,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,HR-13740,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,IE-28042,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,IE-99993,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,IT-43083,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,JP-73656,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,KR-63400,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,KR-85118,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,MX-46084,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,PK-65326,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,PL-37324,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,RU-67965,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,SG-18342,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,SG-24282,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,SN-81509,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,TW-48426,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,US-93540,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,ZA-87500,Refuge 4,RU-67965,2085-08-22,0·307 ATR,
+STN-60846,BD-49149,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,BR-24423,Refuge 5,CN-25739,2085-08-23,0·308 ATR,
+STN-60846,CL-62574,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-12921,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-14044,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-18400,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-25739,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-36440,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-42563,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-49505,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-57389,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-65703,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-71223,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-72931,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-76819,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-82345,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-91518,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CN-98826,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,CZ-36602,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,DK-45329,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,EE-46849,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,GB-17928,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,GH-91828,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,HR-79580,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,IE-30922,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,IT-39434,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,IT-52050,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,KR-12271,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,KR-69815,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,NL-47411,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,PK-70646,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,PL-44189,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,RU-22987,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,SE-55882,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,SG-57217,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,SN-93111,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,TW-64225,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,US-93747,Refuge 5,CN-25739,2085-08-22,0·307 ATR,
+STN-60846,BD-68851,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-10923,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-14646,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-18647,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-23024,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-26996,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-36891,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-42896,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-52690,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-57598,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-67949,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-71834,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-78243,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-82036,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-82517,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-91846,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CN-98971,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,CZ-37840,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,DK-53909,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,EG-28842,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,GB-22262,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,GR-26555,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,HR-86417,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,IE-10278,Refuge 6,PE-18112,2085-08-23,0·308 ATR,
+STN-60846,IL-19694,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,IT-43341,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,JO-33641,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,KR-27783,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,KR-75781,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,PE-18112,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,PK-72231,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,PY-65377,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,RU-90408,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,SE-59650,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,SG-63453,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,TW-20069,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,TW-85187,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+STN-60846,ZA-20150,Refuge 6,PE-18112,2085-08-22,0·307 ATR,
+SHIP-VOYAGER,PL-42057,Escape pod 1,PL-42057,2085-08-23,0·308 ATR,
