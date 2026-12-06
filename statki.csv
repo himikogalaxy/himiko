@@ -18,3 +18,4 @@ SHIP-MERIDIAN,Meridian,Passenger packet,SOLE-0002,8,Earth,przybysz carrier: wozi
 SHIP-STONECHAT,Stonechat,Prospecting vessel,SOLE-0003,3,Nereid,"przybysz prospector: działka na ciele okolicznym (np. Nereida), konkurent Zhao Helium",2085-08-22,,,w służbie,2085-08-22,30,235,329,10000
 SHIP-MERLIN,Merlin,Fast courier / yacht,CORP-0007,4,Lassell Station,"przybysz corporation: przedstawiciel dużej firmy, kontrola udziałów, biuro",2085-08-22,,,w porcie,2085-08-22,30,250,382,20000
 SHIP-VIGIL,Vigil,Patrol cutter,SOLE-0004,11,Earth,"przybysz mercenary: ochrona wynajęta przez firmę, kontrakt",2085-08-22,,,w drodze na Tryton,2085-08-23,0.0,529,723,20000
+SHIP-VOYAGER,Voyager,Orbital taxi and courier,SOLE-0005,1,Varnholt L1 Exchange,"przybysz taxi & courier: taksówka i kurier między bazami Układu, dorywczo drobny serwis (np. satelity)",2085-08-23,,,w porcie,2085-08-23,,30,57,8.8

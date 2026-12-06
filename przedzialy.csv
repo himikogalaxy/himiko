@@ -109,3 +109,11 @@ SHIP-VIGIL,C7,Life support,podtrzymanie życia,38.4,44.8,spine,Life support,60-6
 SHIP-VIGIL,C8,Reactor,reaktor,44.8,54.4,spine,Engine room,69-81,"16:Fusion reactor, D-He3; 17:Radiators",16:69-74; 17:75-81
 SHIP-VIGIL,C9,Fuel tanks,zbiorniki paliwa,54.4,70.4,spine,Engine room,82-92,18:Fuel tanks,18:82-92
 SHIP-VIGIL,C10,Main drive,napęd główny,70.4,80,spine,Engine room,93-100,"19:Main drive, fusion; 20:Thrusters",19:93-96; 20:97-100
+SHIP-VOYAGER,C1,Cockpit and avionics,kokpit i awionika,0,3.2,spine,Bridge,01-12,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Pilot's chair,1:01-03; 2:04-05; 3:06-09; 4:10-12
+SHIP-VOYAGER,C2,Passenger cabin,kabina pasażerska,3.2,6.4,spine,Galley and quarters,13-26,5:Passenger berths ×4 (fold-flat couches); 6:Food and water station; 7:Washroom,5:13-20; 6:21-23; 7:24-26
+SHIP-VOYAGER,C3,Pilot quarters,kwatera pilota,6.4,9.6,spine,Galley and quarters,27-33,8:Pilot's cabin with berth; 9:First aid locker; 10:Repair locker,8:27-29; 9:30-31; 10:32-33
+SHIP-VOYAGER,C4,EVA lock and docking collar,śluza EVA i kołnierz dokujący,9.6,16,spine,Corridors and airlocks,34-42,11:EVA lock; 12:Docking collar; 13:Escape pod 1,11:34-36; 12:37-40; 13:41-42
+SHIP-VOYAGER,C5,Cargo hold,ładownia,16,19.2,spine,Cargo hold,43-52,14:Cargo; 15:Parcel racks,14:43-48; 15:49-52
+SHIP-VOYAGER,C6,Environmental systems and power,systemy środowiskowe i zasilanie,19.2,22.4,spine,Life support,53-62,16:Air plant; 17:Water recycler; 18:Battery and Brayton power converter,16:53-55; 17:56-58; 18:59-62
+SHIP-VOYAGER,C7,Fuel tanks,zbiorniki paliwa,22.4,38.4,spine,Engine room,63-84,"19:Fuel tanks, liquid hydrogen",19:63-84
+SHIP-VOYAGER,C8,"Main drive, nuclear thermal",napęd główny jądrowo-cieplny,38.4,44.8,spine,Engine room,85-100,"20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield; 22:Radiators; 23:Thrusters",20:85-91; 21:92-94; 22:95-97; 23:98-100

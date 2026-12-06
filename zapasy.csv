@@ -121,3 +121,16 @@ SHIP-VIGIL,equipment condition,95,%,falls without parts
 SHIP-VIGIL,medbay beds,2,beds,capacity
 SHIP-VIGIL,crew cohesion,1,days together,new crew from the creator
 SHIP-VIGIL,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-VOYAGER,food,60,days,"szablon Orbital Taxi: dla pilota i pasażerów; kursy trwają dni, tankowanie i zakupy w porcie"
+SHIP-VOYAGER,fresh food,10,days,szablon; bez hydroponiki
+SHIP-VOYAGER,water (recycled),120,days,szablon
+SHIP-VOYAGER,air reserve,10,days,szablon; kursy krótkie
+SHIP-VOYAGER,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py)"
+SHIP-VOYAGER,spare parts,80,%,szablon
+SHIP-VOYAGER,medical supplies,90,%,szablon: apteczka
+SHIP-VOYAGER,food quality,5,1–10,affects morale
+SHIP-VOYAGER,equipment condition,95,%,falls without parts
+SHIP-VOYAGER,medbay beds,1,beds,pojemność: koja pasażerska jako leżanka przy apteczce
+SHIP-VOYAGER,crew cohesion,0,days together,new crew from the creator
+SHIP-VOYAGER,shield ice,0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-VOYAGER,shield ice [lód tarczy],0.0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"

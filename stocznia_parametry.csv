@@ -36,6 +36,8 @@ tarcza_energia_w_lod,0.5,ułamek,"propozycja: część energii trafienia, która
 tarcza_q_lod_J_kg,3.4e6,J/kg,"ogrzanie, stopienie i odparowanie lodu — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
 tarcza_konstrukcja,0.10,ułamek,"kratownica wsporcza: +10% masy lodu i zderzaków — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
 tarcza_margines_m,1.0,m,"tarcza wystaje poza obrys o tyle (pył wpada pod kątem) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
+tarcza_lekka_odstep_m,0.3,m,"lekki zestaw osłon (Orbital Taxi): zderzaki Whipple 10–30 cm od ściany kadłuba jak na ISS (NASA Hypervelocity Impact Technology); Linia Silnik 06.12.2026, PROPOZYCJA"
+tarcza_lekka_margines_m,0.2,m,"lekki zestaw osłon: zderzak wystaje poza obrys kadłuba o tyle; Linia Silnik 06.12.2026, PROPOZYCJA"
 tarcza_cien_dyszy_r_m,8.0,m,"propozycja: przy hamowaniu wydech i pole dyszy magnetycznej chronią środek rufy do tego promienia; reszta rufy ma tarczę pierścieniową — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
 radar_duzy_t,5,t,"propozycja: radar dziobowy statku powyżej 5000 t masy suchej (1 MW w impulsie, antena 10 m) — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
 radar_maly_t,1,t,"propozycja: radar małego statku — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia); ZATWIERDZONE (Andrzej 22.11.2026, przegląd liczb)"
@@ -51,6 +53,8 @@ cewka_kw_m2,0.04,kW/m2,"propozycja: chłodziarki nadprzewodnika (ok. 25 K), prą
 dawka_gcr_msv_dzien,1.84,mSv/dzień,"promieniowanie kosmiczne w statku bez osłony (MSL, lot na Marsa); przy Szwie pewnie więcej: brak danej"
 cewka_gcr_redukcja,0.10,ułamek,"M1: o tyle mniej dawki z promieniowania kosmicznego — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
 cewka_burza_redukcja,0.90,ułamek,"M1: o tyle mniej dawki z burzy słonecznej — Mistrz Gry, decyzja Andrzeja 21.11.2026 (osłony statków, Stocznia)"
+schron_maly_sciany_m2,24,m2,"lekki zestaw osłon (Orbital Taxi): ściany schronu burzowego = kąt ok. 2 × 2 × 2 m przy kojach (pilot + 4 pasażerów na leżąco, ciasno); Linia Silnik 06.12.2026, PROPOZYCJA"
+schron_maly_woda_g_cm2,10,g/cm2,"woda w płaszczu schronu burzowego: 10 g/cm² (10 cm) mocno tnie dawkę z burzy słonecznej (badania NASA schronów: 10–20 g/cm²); Linia Silnik 06.12.2026, PROPOZYCJA"
 gestosc_LH2_t_m3,0.0708,t/m3,ciekły wodór (20 K)
 gestosc_LOX_t_m3,1.141,t/m3,ciekły tlen (90 K)
 isp_h2o2_s,450,s,"silnik wodorowo-tlenowy w próżni (klasa RL10); paliwo z elektrolizy wody na Halleyu (produkty.csv: hydrogen, oxygen, od roku 0)"

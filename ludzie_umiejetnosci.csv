@@ -1142,3 +1142,9 @@ TW-85187,DRV,2,+20%,"Pojazdy naziemne 06.12.2026: przydział wg etatu (Ice miner
 US-93540,DRV,4,+40%,"Pojazdy naziemne 06.12.2026: przydział wg etatu (Mechanic), ziarno 7ff1479bad5f7483"
 US-93747,DRV,4,+40%,"Pojazdy naziemne 06.12.2026: przydział wg etatu (Logistics supervisor), ziarno 7ff1479bad5f7483"
 ZA-37344,DRV,2,+20%,"Pojazdy naziemne 06.12.2026: przydział wg etatu (Cargo handler), ziarno 7ff1479bad5f7483"
+PL-42057,HLM,7,+70%,
+PL-42057,NAV,4,+40%,
+PL-42057,ENG,3,+30%,
+PL-42057,EVA,2,+20%,
+PL-42057,SOC,4,+40%,
+PL-42057,CMD,2,+20%,

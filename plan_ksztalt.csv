@@ -724,3 +724,25 @@ VEH-0008,rok_budowy,2074,"Ekonomia galaktyki 06.12.2026 (pkt 7): rok produkcji =
 SHIP-NIULANG,czesci_100proc_t,0.6,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 32.6 pkt × 30.1 kg + kadłub 355 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
 SHIP-ZHINU,czesci_100proc_t,0.6,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 32.6 pkt × 30.1 kg + kadłub 355 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
 SHIP-SUIREN,czesci_100proc_t,1.5,"czesci.py (Stocznia, model Andrzeja 22.11.2026): urządzenia 58.3 pkt × 30.1 kg + kadłub 1761 t × 0.69 kg, × technologia 2084 = 0.5; kalibracja ISS (zlozonosc_iss.csv: 86 pkt, 2,88 t/rok); 100% = komplet na rok; PROPOZYCJA wag i udziału kadłuba 10%"
+SHIP-VOYAGER,ladunek_t,3,kreator z szablonu Orbital Taxi (szablony.csv ladunek_t)
+SHIP-VOYAGER,ciag,0.15 g,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; Linia Silnik (dawna Stocznia), polecenie Andrzeja 06.12.2026 (Andree Nomada) (73 kN na ok. 50 t z osłonami))"
+SHIP-VOYAGER,kadlub_r_m,3.00,poklady.py (Stocznia 19.11.2026)
+SHIP-VOYAGER,naped,NTR,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; SNRE (Small Nuclear Rocket Engine, NASA/Los Alamos 1972): ok. 2,5 t, 73 kN, Isp 875 s → ve 8,8 km/s jak NERVA w drabince napędów; masa robocza ciekły wodór 0,0708 t/m³; tylko wewnętrzny Układ)"
+SHIP-VOYAGER,paliwo_produkt,hydrogen,kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; produkty.csv)
+SHIP-VOYAGER,paliwo_m3_t,14.12,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; SNRE (Small Nuclear Rocket Engine, NASA/Los Alamos 1972): ok. 2,5 t, 73 kN, Isp 875 s → ve 8,8 km/s jak NERVA w drabince napędów; masa robocza ciekły wodór 0,0708 t/m³; tylko wewnętrzny Układ)"
+SHIP-VOYAGER,kwatery_dodatkowe_m2,0,kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; bez stanowisk szalup w kwaterach: kapsuła w przedziale śluzy (C4))
+SHIP-VOYAGER,ladowanie,no,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; nie ląduje: kursy orbita–orbita, stacje i punkty L (Linia Silnik (dawna Stocznia), polecenie Andrzeja 06.12.2026 (Andree Nomada)))"
+SHIP-VOYAGER,oslony_zestaw,light,"kreator z szablonu Orbital Taxi (szablony_ksztalt.csv; Andrzej 06.12.2026 („lekko, ale realistycznie”): zderzaki Whipple jak na ISS + radar + schron wodny; bez lodu, cewki i lasera (statek wewnętrznego Układu, ok. 5 km/s); oslony.py)"
+SHIP-VOYAGER,wariant,New build,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VOYAGER,producent,Sagan Dock Cooperative,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VOYAGER,rok_budowy,2085,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VOYAGER,awarie_mnoznik,1,"kreator, szablony_warianty.csv (ziarno 2d88a38d00058cb1|statek; Stocznia, decyzja Andrzeja 05.12.2026)"
+SHIP-VOYAGER,zbiorniki_uklad,Barrel [Beczka],poklady.py (Stocznia 19.11.2026)
+SHIP-VOYAGER,zbiorniki_m3,419,poklady.py (Stocznia 19.11.2026)
+SHIP-VOYAGER,zbiorniki_przedzialy,C7,poklady.py (Stocznia 19.11.2026)
+SHIP-VOYAGER,rdzen_r_m,8,poklady.py (Stocznia 19.11.2026)
+SHIP-VOYAGER,wysokosc_pokladu_m,3.2,poklady.py (Stocznia 19.11.2026)
+SHIP-VOYAGER,szalupy_liczba,1,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
+SHIP-VOYAGER,szalupa_miejsca,8,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
+SHIP-VOYAGER,szalupa_nazwa,Escape pod,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"
+SHIP-VOYAGER,szalupy_masa_t,5.6,"Stocznia (szalupy.py, reguła Andrzeja 30.11.2026): pojemność 5 (mieszkania 1 + koje 4) × 100% / 8 miejsc"

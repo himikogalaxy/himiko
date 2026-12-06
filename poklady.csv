@@ -340,3 +340,17 @@ SHIP-VIGIL,C9,22,Deck 22,67.2,,0.2 (thrust; 0 coasting),0,"Fuel tank level, acce
 SHIP-VIGIL,C10,23,Deck 23,70.4,,0.2 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","19:Main drive, fusion"
 SHIP-VIGIL,C10,24,Deck 24,73.6,,0.2 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",20:Thrusters
 SHIP-VIGIL,C10,25,Deck 25,76.8,,0.2 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-VOYAGER,C1,1,Deck 1 [Pokład 1],0,,0.15 (thrust; 0 coasting),27,Cockpit and avionics [kokpit i awionika],1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Pilot's chair
+SHIP-VOYAGER,C2,2,Deck 2 [Pokład 2],3.2,,0.15 (thrust; 0 coasting),27,Passenger cabin [kabina pasażerska],5:Passenger berths ×4 (fold-flat couches); 6:Food and water station; 7:Washroom
+SHIP-VOYAGER,C3,3,Deck 3 [Pokład 3],6.4,,0.15 (thrust; 0 coasting),27,Pilot quarters [kwatera pilota],8:Pilot's cabin with berth; 9:First aid locker; 10:Repair locker
+SHIP-VOYAGER,C4,4,Deck 4 [Pokład 4],9.6,,0.15 (thrust; 0 coasting),27,EVA lock and docking collar [śluza EVA i kołnierz dokujący],11:EVA lock; 12:Docking collar
+SHIP-VOYAGER,C4,5,Deck 5 [Pokład 5],12.8,,0.15 (thrust; 0 coasting),27,EVA lock and docking collar [śluza EVA i kołnierz dokujący],13:Escape pod 1
+SHIP-VOYAGER,C5,6,Deck 6 [Pokład 6],16,,0.15 (thrust; 0 coasting),27,Cargo hold [ładownia],14:Cargo; 15:Parcel racks
+SHIP-VOYAGER,C6,7,Deck 7 [Pokład 7],19.2,,0.15 (thrust; 0 coasting),27,Environmental systems and power [systemy środowiskowe i zasilanie],16:Air plant; 17:Water recycler; 18:Battery and Brayton power converter
+SHIP-VOYAGER,C7,8,Deck 8 [Pokład 8],22.4,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]","19:Fuel tanks, liquid hydrogen"
+SHIP-VOYAGER,C7,9,Deck 9 [Pokład 9],25.6,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-VOYAGER,C7,10,Deck 10 [Pokład 10],28.8,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-VOYAGER,C7,11,Deck 11 [Pokład 11],32,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-VOYAGER,C7,12,Deck 12 [Pokład 12],35.2,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only [poziom zbiornika, tylko drabina]",
+SHIP-VOYAGER,C8,13,Deck 13 [Pokład 13],38.4,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck [maszyneria, bez pokładu załogi]","20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield"
+SHIP-VOYAGER,C8,14,Deck 14 [Pokład 14],41.6,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck [maszyneria, bez pokładu załogi]",22:Radiators; 23:Thrusters
