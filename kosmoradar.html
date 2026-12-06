@@ -105,7 +105,7 @@ const L=window.HIMIKO_LANG||(D&&D.pub?'en':'pl'), T=(pl,en)=>L==='pl'?pl:en;
 const $=i=>document.getElementById(i), cv=$('c'), g=cv.getContext('2d');
 const N=D.dni.length; let di=N-1;                       // indeks dnia (suwak czasu: tylko wstecz do dziś gry)
 let sc=8, cx=0, cy=0, logm=false, follow=null, sel=null, ruler=false, rp=[], play=null, dpr=1;
-let tryb=(Math.min(innerWidth,innerHeight)<700||!window.THREE)?'2d':'3d', realna=false;   // telefon: 2D (lżejsze), komputer: 3D (sprawa nr 6)
+let tryb=!window.THREE?'2d':'3d', realna=false;   // zawsze 3D, także na telefonie (Andrzej 06.12.2026); 2D tylko przyciskiem albo gdy brak three.js
 const UKR=new Set();                                     // właściciele ukryci w legendzie
 const NAZ={'PLAN-0001':T('Ziemia','Earth'),'PLAN-78405':T('Neptun','Neptune'),'SEAM':T('Szew','the Seam'),'SUN':T('Słońce','Sun')};
 const PCOL={Mercury:'#b9b2a6',Venus:'#e8d3a2',Earth:'#5fa8ff',Mars:'#e0704a',Jupiter:'#e3c08f',Saturn:'#e8d48a',Uranus:'#9fe0e6',Neptune:'#5f86ff'};
