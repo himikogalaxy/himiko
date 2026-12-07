@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Himiko · Market</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--hk-bg:#0c0e11;--hk-panel:#15181d;--hk-ink:#e9ecef;--hk-dim:#9aa3ad;--hk-line:#2c323a;--hk-acc:#e0642f}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--hk-bg);color:var(--hk-ink);font:16px/1.5 Barlow,system-ui,sans-serif}
+.s{max-width:960px;margin:0 auto;padding:18px max(14px,env(safe-area-inset-left)) 56px}
+h1{font:700 32px/1.1 'Barlow Condensed',sans-serif;margin:6px 0 2px}
+.pod{color:var(--hk-dim);margin:0 0 16px;font-size:15px}
+h2{font:700 22px/1.15 'Barlow Condensed',sans-serif;margin:30px 0 4px}
+.op{color:var(--hk-dim);font-size:14px;margin:0 0 10px;max-width:68ch}
+.pig{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 10px;padding-bottom:2px}
+.pig::-webkit-scrollbar{display:none}
+.pig button{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--hk-line);background:#1b1f25;color:var(--hk-ink);font:600 15px 'Barlow Condensed',sans-serif;cursor:pointer;white-space:nowrap}
+.pig button[aria-pressed=true]{background:var(--hk-ink);border-color:var(--hk-ink);color:var(--hk-bg)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--hk-acc);outline-offset:2px}
+.lista{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:12px;overflow:hidden}
+.w{border-top:1px solid var(--hk-line)}.w:first-child{border-top:0}
+.w>button{display:grid;grid-template-columns:minmax(0,1fr) 108px auto;gap:12px;align-items:center;width:100%;min-height:56px;padding:8px 14px;background:none;border:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.w>button:hover{background:#1a1e24}
+.w .nz{font:600 18px/1.2 'Barlow Condensed',sans-serif;overflow-wrap:anywhere}
+.w .nz small{display:block;font:400 13px/1.3 Barlow,sans-serif;color:var(--hk-dim)}
+.w .cn{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.w .cn b{display:block;font:700 18px/1.2 'Barlow Condensed',sans-serif}
+.w .cn small{font-size:13px;color:var(--hk-dim)}
+.w svg.sp{width:108px;height:30px;display:block}
+.szcz{padding:4px 14px 16px}
+.szcz dl{display:grid;grid-template-columns:minmax(110px,34%) minmax(0,1fr);gap:4px 12px;margin:12px 0 0;font-size:14px}
+.szcz dt{color:var(--hk-dim)}.szcz dd{margin:0;overflow-wrap:anywhere}
+.wyk{position:relative;margin-top:6px}
+.wyk svg{width:100%;height:auto;display:block;touch-action:pan-y}
+.tip{position:absolute;pointer-events:none;background:#1b2129;border:1px solid var(--hk-line);border-radius:8px;padding:6px 10px;font-size:13px;line-height:1.35;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.5);transform:translate(-50%,-100%)}
+.tip b{display:block;font:700 17px/1.2 'Barlow Condensed',sans-serif;font-variant-numeric:tabular-nums}
+.tip span{color:var(--hk-dim)}
+table.tb{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px;font-variant-numeric:tabular-nums}
+table.tb th,table.tb td{padding:4px 8px;border-top:1px solid var(--hk-line);text-align:left}table.tb th{color:var(--hk-dim);font-weight:500}table.tb td:nth-child(2),table.tb th:nth-child(2){text-align:right}
+details.tv{margin-top:8px}details.tv summary{cursor:pointer;color:var(--hk-dim);font-size:13px;min-height:32px;display:flex;align-items:center}
+.karty{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.karta{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:12px;padding:12px 14px}
+.karta b{display:block;font:700 19px/1.2 'Barlow Condensed',sans-serif}
+.karta .cena{font:700 22px/1.2 'Barlow Condensed',sans-serif;font-variant-numeric:tabular-nums;margin-top:4px}
+.karta small{color:var(--hk-dim);font-size:13px;display:block}
+.miara{height:8px;border-radius:999px;background:#262c34;overflow:hidden;margin:6px 0 4px}
+.miara i{display:block;height:100%;background:var(--hk-acc);border-radius:999px}
+.cel{display:block;padding:10px 14px;border-top:1px solid var(--hk-line);color:inherit;text-decoration:none}
+.cel:first-child{border-top:0}.cel:hover{background:#1a1e24}
+.cel .g{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.cel .g b{font:700 18px/1.2 'Barlow Condensed',sans-serif}.cel .g span{color:var(--hk-dim);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cel small{color:var(--hk-dim);font-size:13px}
+#cq{width:100%;min-height:46px;border-radius:10px;border:1px solid var(--hk-line);background:var(--hk-panel);color:var(--hk-ink);padding:0 12px;font:16px Barlow,sans-serif;margin:0 0 10px}
+.wiecej{margin:10px 0 0;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-line);background:#1b1f25;color:var(--hk-ink);font:600 15px 'Barlow Condensed',sans-serif;cursor:pointer}
+.zd{padding:10px 14px;border-top:1px solid var(--hk-line);font-size:14px}.zd:first-child{border-top:0}
+.zd b{font:700 17px/1.2 'Barlow Condensed',sans-serif}.zd span{color:var(--hk-dim)}
+.pusto{color:var(--hk-dim);padding:14px;font-size:14px}
+.chipy{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.chip{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:10px;padding:8px 12px;font-size:13px;color:var(--hk-dim)}
+.chip b{display:block;color:var(--hk-ink);font:700 17px/1.2 'Barlow Condensed',sans-serif}
+@media (max-width:640px){.w>button{grid-template-columns:minmax(0,1fr) 72px auto;gap:8px;padding:8px 12px}.w svg.sp{width:72px}h1{font-size:28px}.szcz dl{grid-template-columns:1fr;gap:0}.szcz dt{margin-top:6px}}
+@media (prefers-reduced-motion:no-preference){.w>button{transition:background .12s}}
+</style><style id="hk-css">
+:root{--hk-bg:#0c0e11;--hk-panel:#15181d;--hk-ink:#e9ecef;--hk-dim:#9aa3ad;--hk-line:#2c323a;--hk-acc:#e0642f;--hkh:0px}
+#hk-nav{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding:8px max(10px,env(safe-area-inset-left)) 8px max(10px,env(safe-area-inset-left));background:var(--hk-bg);border-bottom:1px solid var(--hk-line);
+  font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;position:relative;z-index:40;box-sizing:border-box;width:100%}
+#hk-nav::-webkit-scrollbar{display:none}
+#hk-nav a,#hk-nav button{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--hk-line);
+  background:#1b1f25;color:var(--hk-ink);text-decoration:none;white-space:nowrap;font:inherit;cursor:pointer}
+#hk-nav a[aria-current=page]{background:var(--hk-acc);border-color:var(--hk-acc);color:#fff}
+#hk-nav .hk-jez{margin-left:auto;padding:0 4px;gap:0}
+#hk-nav .hk-jez span{padding:0 10px;min-height:32px;display:inline-flex;align-items:center;border-radius:999px;color:var(--hk-dim)}
+#hk-nav .hk-jez span.on{background:var(--hk-ink);color:var(--hk-bg)}
+#hk-nav a:focus-visible,#hk-nav button:focus-visible{outline:2px solid var(--hk-acc);outline-offset:2px}
+.hk-akcje{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:6px}
+.hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
+  background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
+.hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
+td.hk-akcje-td{white-space:nowrap}
+abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
+.hk-tip{position:absolute;z-index:99;max-width:min(320px,90vw);background:#1b2129;color:var(--hk-ink);border:1px solid var(--hk-acc);border-radius:8px;padding:6px 10px;font:14px/1.35 Barlow,system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+img,svg,video,canvas{max-width:100%}
+@media (max-width:640px){
+  table.hk-tab,table.hk-tab tbody,table.hk-tab tr,table.hk-tab td{display:block;width:100%;box-sizing:border-box}
+  table.hk-tab thead{display:none}
+  table.hk-tab tr{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:10px;margin:0 0 8px;padding:6px 12px}
+  table.hk-tab td{border:0!important;padding:4px 0!important;white-space:normal!important;min-width:0!important;display:grid;grid-template-columns:minmax(84px,36%) minmax(0,1fr);gap:10px;
+    text-align:left!important;overflow-wrap:anywhere}
+  table.hk-tab td::before{content:attr(data-label);color:var(--hk-dim);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;align-self:start;padding-top:2px}
+  table.hk-tab td:empty{display:none}
+  table.hk-tab td.hk-akcje-td{display:block}table.hk-tab td.hk-akcje-td::before{display:none}
+  table.hk-tab td.hk-akcje-td .hk-akcje{margin:4px 0 2px}
+}
+</style><script>(function(){var L='en';window.HIMIKO_LANG=L;window.HK_PUB=true;document.documentElement.dataset.theme='dark';document.documentElement.lang=L})();window.HK_DZIALY=[["start", "index.html", "🏠", "Start", "Start"], ["people", "ludzie.html", "👥", "People", "Ludzie"], ["units", "jednostki.html", "🌳", "Units", "Jednostki"], ["records", "kartoteka.html", "🗂️", "Records", "Kartoteka"], ["ships", "statek.html", "📁", "Ship files", "Teczki statków"], ["models", "modele3d.html", "🧊", "3D models", "Modele 3D"], ["tree", "drzewko.html", "🔬", "Tech tree", "Drzewko technologii"], ["radar", "kosmoradar.html", "🛰️", "Kosmoradar", "Kosmoradar"], ["market", "rynek.html", "💱", "Market", "Rynek"], ["glossary", "slowniczek.html", "🔤", "Glossary", "Słowniczek"]];window.HK_MAP={"SHIP-HALLEY": {"m": "modele3d.html#halley", "t": "statek.html#halley"}, "SHIP-TERN": {"m": "modele3d.html#tern", "t": "statek.html#tern"}, "SHIP-HALLEY-S1": {"m": "modele3d.html#halley-s1", "t": "statek.html#halley-s1"}, "SHIP-HALLEY-S2": {"m": "modele3d.html#halley-s2", "t": "statek.html#halley-s2"}, "SHIP-KITTIWAKE": {"m": "modele3d.html#kittiwake", "t": "statek.html#kittiwake"}, "SHIP-BIFANG": {"m": "modele3d.html#bifang", "t": "statek.html#bifang"}, "SHIP-ZHUQUE": {"m": "modele3d.html#zhuque", "t": "statek.html#zhuque"}, "SHIP-JINGWEI": {"m": "modele3d.html#jingwei", "t": "statek.html#jingwei"}, "SHIP-FENGHUANG": {"m": "modele3d.html#fenghuang", "t": "statek.html#fenghuang"}, "SHIP-NIULANG": {"m": "modele3d.html#niulang", "t": "statek.html#niulang"}, "SHIP-ZHINU": {"m": "modele3d.html#zhinu", "t": "statek.html#zhinu"}, "SHIP-HOUTU": {"m": "modele3d.html#houtu", "t": "statek.html#houtu"}, "SHIP-TUDI": {"m": "modele3d.html#tudi", "t": "statek.html#tudi"}, "SHIP-SUIREN": {"m": "modele3d.html#suiren", "t": "statek.html#suiren"}, "SHIP-HONGYUN": {"m": "modele3d.html#hongyun", "t": "statek.html#hongyun"}, "SHIP-MERIDIAN": {"m": "modele3d.html#meridian", "t": "statek.html#meridian"}, "SHIP-STONECHAT": {"m": "modele3d.html#stonechat", "t": "statek.html#stonechat"}, "SHIP-MERLIN": {"m": "modele3d.html#merlin", "t": "statek.html#merlin"}, "SHIP-VIGIL": {"m": "modele3d.html#vigil", "t": "statek.html#vigil"}, "SHIP-VOYAGER": {"m": "modele3d.html#voyager", "t": "statek.html#voyager"}, "STN-60846": {"m": "modele3d.html#stn-60846"}, "VEH-0001": {"m": "modele3d.html#veh-0001"}, "VEH-0002": {"m": "modele3d.html#veh-0002"}, "VEH-0003": {"m": "modele3d.html#veh-0003"}, "VEH-0004": {"m": "modele3d.html#veh-0004"}, "VEH-0005": {"m": "modele3d.html#veh-0005"}, "VEH-0006": {"m": "modele3d.html#veh-0006"}, "VEH-0007": {"m": "modele3d.html#veh-0007"}, "VEH-0008": {"m": "modele3d.html#veh-0008"}};</script></head>
+<body data-hk="market"><main class="s">
+<h1 id="tyt"></h1><p class="pod" id="pod"></p>
+<section aria-labelledby="h-ceny"><h2 id="h-ceny"></h2><p class="op" id="o-ceny"></p><div class="pig" id="miejsca" role="group"></div><div class="lista" id="ceny"></div></section>
+<section aria-labelledby="h-cz"><h2 id="h-cz"></h2><p class="op" id="o-cz"></p><div class="lista" id="czarter"></div></section>
+<section aria-labelledby="h-of"><h2 id="h-of"></h2><p class="op" id="o-of"></p><div id="oferty"></div></section>
+<section aria-labelledby="h-ce"><h2 id="h-ce"></h2><p class="op" id="o-ce"></p><div class="chipy" id="cele-podsum"></div><input id="cq" type="search" autocomplete="off"><div class="lista" id="cele"></div><div id="cele-wiecej"></div></section>
+<section aria-labelledby="h-wy"><h2 id="h-wy"></h2><p class="op" id="o-wy"></p><div class="lista" id="wypadki"></div></section>
+</main>
+<script>
+(function(){
+var D={"atr":"0·309 ATR","ziemia":"2085-08-24","miejsca":[{"id":"STN-60846","n":"Lassell Station","sp":"Lassell Company Store"},{"id":"STN-21713","n":"Varnholt L1 Exchange","sp":"Varnholt L1 Trading House"},{"id":"PLAN-0001","n":"Earth","sp":""},{"id":"PLAN-14498","n":"Moon","sp":""},{"id":"PLAN-78405","n":"Neptune","sp":""},{"id":"PLAN-41760","n":"Triton","sp":""}],"ceny":[{"m":"PLAN-0001","id":"radiation_suit","n":"Radiation-absorbing suit","npl":"kombinezon pochłaniający promieniowanie","j":"szt.","c":39000,"h":[{"d":"2085-08-23","a":"0·308 ATR","c":39000,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"radiation_suit","n":"Radiation-absorbing suit","npl":"kombinezon pochłaniający promieniowanie","j":"szt.","c":45105,"h":[{"d":"2085-08-23","a":"0·308 ATR","c":45105,"p":""}],"zr":"Earth","nz":15.0,"fr":255,"ev":"","sp":"Varnholt L1 Trading House","st":6,"stj":"pcs"},{"m":"PLAN-0001","id":"rations","n":"Rations","npl":"Racje","j":"t","c":5230,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":5230,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"rations","n":"Rations","npl":"Racje","j":"t","c":23014,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":23014,"p":""}],"zr":"Earth","nz":15.0,"fr":17000,"ev":"","sp":"Varnholt L1 Trading House","st":6000,"stj":"kg"},{"m":"PLAN-0001","id":"fresh_food","n":"Fresh food","npl":"Świeża żywność","j":"t","c":1390,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1390,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"fresh_food","n":"Fresh food","npl":"Świeża żywność","j":"t","c":18598,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":18598,"p":""}],"zr":"Earth","nz":15.0,"fr":17000,"ev":"","sp":"Varnholt L1 Trading House","st":3000,"stj":"kg"},{"m":"PLAN-0001","id":"water","n":"Water","npl":"Woda","j":"t","c":2,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"water","n":"Water","npl":"Woda","j":"t","c":17002,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":17002,"p":""}],"zr":"Earth","nz":15.0,"fr":17000,"ev":"","sp":"Varnholt L1 Trading House","st":12000,"stj":"kg"},{"m":"PLAN-0001","id":"medical_kits","n":"Medical kits","npl":"Apteczki","j":"t","c":17430,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":17430,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"medical_kits","n":"Medical kits","npl":"Apteczki","j":"t","c":37044,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":37044,"p":""}],"zr":"Earth","nz":15.0,"fr":17000,"ev":"","sp":"Varnholt L1 Trading House","st":400,"stj":"kg"},{"m":"PLAN-0001","id":"spare_parts","n":"Spare parts","npl":"części zamienne","j":"t","c":1725000,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1725000,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"spare_parts","n":"Spare parts","npl":"części zamienne","j":"t","c":2000750,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2000750,"p":""}],"zr":"Earth","nz":15.0,"fr":17000,"ev":"","sp":"Varnholt L1 Trading House","st":2000,"stj":"kg"},{"m":"PLAN-14498","id":"hydrogen","n":"Hydrogen","npl":"Wodór","j":"t","c":7300,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":7300,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-21713","id":"hydrogen","n":"Hydrogen","npl":"Wodór","j":"t","c":17395,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":17395,"p":""}],"zr":"Moon","nz":15.0,"fr":9000,"ev":"","sp":"Varnholt L1 Trading House","st":120000,"stj":"kg"},{"m":"STN-60846","id":"rations","n":"Rations","npl":"Racje","j":"t","c":2376014,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2376014,"p":""}],"zr":"Earth","nz":15.0,"fr":2370000,"ev":"","sp":"Lassell Company Store","st":3000,"stj":"kg"},{"m":"STN-60846","id":"medical_kits","n":"Medical kits","npl":"Apteczki","j":"t","c":2390044,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2390044,"p":""}],"zr":"Earth","nz":15.0,"fr":2370000,"ev":"","sp":"Lassell Company Store","st":300,"stj":"kg"},{"m":"STN-60846","id":"spare_parts","n":"Spare parts","npl":"części zamienne","j":"t","c":4353750,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":4353750,"p":""}],"zr":"Earth","nz":15.0,"fr":2370000,"ev":"","sp":"Lassell Company Store","st":4000,"stj":"kg"},{"m":"PLAN-41760","id":"fresh_food","n":"Fresh food","npl":"Świeża żywność","j":"t","c":1356000,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1356000,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-60846","id":"fresh_food","n":"Fresh food","npl":"Świeża żywność","j":"t","c":1559400,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1559400,"p":""}],"zr":"Triton","nz":15.0,"fr":0,"ev":"","sp":"Lassell Company Store","st":1500,"stj":"kg"},{"m":"PLAN-41760","id":"water","n":"Water","npl":"Woda","j":"t","c":280,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":280,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-60846","id":"water","n":"Water","npl":"Woda","j":"t","c":322,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":322,"p":""}],"zr":"Triton","nz":15.0,"fr":0,"ev":"","sp":"Lassell Company Store","st":6000,"stj":"kg"},{"m":"PLAN-78405","id":"deuterium","n":"Deuterium","npl":"Deuter","j":"t","c":1526000,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1526000,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-60846","id":"deuterium","n":"Deuterium","npl":"Deuter","j":"t","c":1754899,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1754899,"p":""}],"zr":"Neptune","nz":15.0,"fr":0,"ev":"","sp":"Lassell Company Store","st":6000,"stj":"kg"},{"m":"PLAN-78405","id":"hydrogen","n":"Hydrogen","npl":"Wodór","j":"t","c":2000,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2000,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"STN-60846","id":"hydrogen","n":"Hydrogen","npl":"Wodór","j":"t","c":2300,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2300,"p":""}],"zr":"Neptune","nz":15.0,"fr":0,"ev":"","sp":"Lassell Company Store","st":20000,"stj":"kg"}],"czarter":[{"m":"PLAN-0001","id":"charter_fk","n":"Colony Freighter","npl":"frachtowiec kolonijny","j":"dzien","c":4945168,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":4945168,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_ln","n":"Liner","npl":"liniowiec","j":"dzien","c":4886223,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":4886223,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_fc","n":"Charter Freighter","npl":"frachtowiec czarterowy","j":"dzien","c":3160428,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":3160428,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_ht","n":"Helium Tanker","npl":"","j":"dzien","c":2079014,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":2079014,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_pk","n":"Passenger Packet","npl":"","j":"dzien","c":1496324,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1496324,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_fs","n":"Slow Freighter","npl":"wolny frachtowiec","j":"dzien","c":1454827,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1454827,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_eb","n":"Electric Barge","npl":"","j":"dzien","c":1262783,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":1262783,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_nh","n":"Nuclear Hauler","npl":"","j":"dzien","c":475079,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":475079,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_lf","n":"Light Freighter","npl":"","j":"dzien","c":376629,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":376629,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_cy","n":"Fast Courier","npl":"","j":"dzien","c":322059,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":322059,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""},{"m":"PLAN-0001","id":"charter_pr","n":"Prospector","npl":"prospektor","j":"dzien","c":190779,"h":[{"d":"2085-08-24","a":"0·309 ATR","c":190779,"p":""}],"zr":"","nz":0.0,"fr":0,"ev":""}],"oferty":[],"cele":[{"nr":"PL-42057","kto":"Andree Nomada","n":"Radiation-absorbing suit","npl":"kombinezon pochłaniający promieniowanie","c":39000,"z":0,"od":"2085-08-23","w":1}],"cele_podsum":[{"n":"Radiation-absorbing suit","npl":"kombinezon pochłaniający promieniowanie","saving":1,"done":0}],"wypadki":[],"wypadki_ile":0},PL=window.HIMIKO_LANG==='pl';
+var T=PL?{tyt:'Rynek',pod:function(a,z){return 'Ceny na dzień '+a+' (Ziemia: '+z+'). Wszystko liczy silnik gry: nic tu nie jest wpisane ręcznie.'},
+  ceny:'Ceny towarów',oceny:'Cena dnia w każdym miejscu, gdzie da się kupić. Daleko od źródła towar jest droższy o narzut i fracht. Dotknij wiersza, żeby zobaczyć wykres.',
+  cz:'Stawki czarteru statków',ocz:'Czarter na czas: armator daje statek z załogą, paliwo płaci czarterujący. Stawka za dzień, osobno dla każdej klasy statku.',
+  of:'Giełda rzeczy używanych',oof:'Oferty wystawione dziś. Cena zależy od stanu rzeczy.',
+  ce:'Na co ludzie zbierają',oce:'Każdy dorosły ma jeden cel i odkłada na niego z pensji. Dotknij osoby, żeby otworzyć jej teczkę.',
+  wy:'Wypadki rynku',owy:'Zdarzenia, które ruszyły cenę mocniej niż zwykle.',
+  jed:{t:'Kr / t',szt:'Kr / szt.',dzien:'Kr / dzień'},zr:'Źródło',nz:'Narzut handlowy',fr:'Fracht',sp:'Sprzedawca',st:'Na półce',pusta:'pusta półka',ev:'Wypadek rynku w tym miesiącu',
+  kotw:'cena u źródła',tab:'Pokaż jako tabelę',data:'Data',cena:'Cena',brakh:'Historia zacznie się przy pierwszej wypłacie (1. dzień miesiąca).',
+  stan:'stan',pryw:'sprzedaje osoba prywatna',diler:'ze składu giełdy',wyst:'wystawione',brakof:'Dziś nie ma żadnej oferty.',brakce:'Nikt jeszcze nie ma celu: cele losują się przy pierwszej wypłacie.',
+  brakwy:'Jeszcze nic się nie wydarzyło.',szuk:'Szukaj: osoba albo cel…',wiecej:'Pokaż więcej',zb:'zbiera',zr2:'zrealizowane',z:'z',od:'od',zmiana:'od poprzedniego notowania',szt:'szt.',wszy:'Razem zdarzeń: '}
+ :{tyt:'Market',pod:function(a,z){return 'Prices as of '+a+' (Earth: '+z+'). Everything is computed by the game engine: nothing here is typed in by hand.'},
+  ceny:'Commodity prices',oceny:'Price of the day at every place where you can buy. Far from the source, goods cost more by the markup and freight. Tap a row to see the chart.',
+  cz:'Ship charter rates',ocz:'Time charter: the owner provides the ship with crew, the charterer pays for fuel. Rate per day, by ship class.',
+  of:'Used goods exchange',oof:'Offers listed today. The price depends on condition.',
+  ce:'What people are saving for',oce:'Every adult has one goal and puts money aside from pay. Tap a person to open their file.',
+  wy:'Market events',owy:'Events that moved a price more than usual.',
+  jed:{t:'Kr / t',szt:'Kr each',dzien:'Kr / day'},zr:'Source',nz:'Trade markup',fr:'Freight',sp:'Seller',st:'In stock',pusta:'empty shelf',ev:'Market event this month',
+  kotw:'price at source',tab:'Show as table',data:'Date',cena:'Price',brakh:'History starts at the first payday (1st day of the month).',
+  stan:'condition',pryw:'private seller',diler:'from exchange stock',wyst:'listed',brakof:'No offers today.',brakce:'Nobody has a goal yet: goals are drawn at the first payday.',
+  brakwy:'Nothing has happened yet.',szuk:'Search: person or goal…',wiecej:'Show more',zb:'saving',zr2:'achieved',z:'of',od:'since',zmiana:'since previous quote',szt:'pcs',wszy:'Events in total: '};
+var $=function(i){return document.getElementById(i)};
+function el(t,k,x){var e=document.createElement(t);if(k)e.className=k;if(x!=null)e.textContent=x;return e}
+function kr(x){return String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
+function nz(x){return PL&&x.npl?x.npl:x.n}
+function jed(j){return T.jed[j==='szt.'?'szt':j]||'Kr'}
+var NS='http://www.w3.org/2000/svg';
+function sv(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function zakres(h){var mn=Infinity,mx=-Infinity;h.forEach(function(p){mn=Math.min(mn,p.c);mx=Math.max(mx,p.c)});if(mn===mx){mn=mn*0.95;mx=mx*1.05||1}var z=(mx-mn)*0.12;return [mn-z,mx+z]}
+function iskra(h){var W=108,H=30,s=sv('svg',{viewBox:'0 0 '+W+' '+H,'class':'sp','aria-hidden':'true',preserveAspectRatio:'none'});
+  if(h.length<2){s.appendChild(sv('line',{x1:4,x2:W-10,y1:H/2,y2:H/2,stroke:'var(--hk-line)','stroke-width':1}));s.appendChild(sv('circle',{cx:W-6,cy:H/2,r:3,fill:'var(--hk-acc)'}));return s}
+  var r=zakres(h),X=function(i){return 3+i*(W-10)/(h.length-1)},Y=function(c){return H-3-(c-r[0])/(r[1]-r[0])*(H-6)};
+  s.appendChild(sv('polyline',{points:h.map(function(p,i){return X(i).toFixed(1)+','+Y(p.c).toFixed(1)}).join(' '),fill:'none',stroke:'var(--hk-acc)','stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round','vector-effect':'non-scaling-stroke'}));
+  return s}
+function tik(v){return v>=1e6?(v/1e6).toFixed(v>=1e7?0:1).replace('.',PL?',':'.')+' M':v>=1e4?Math.round(v/1e3)+' k':kr(v)}
+function wykres(h,j){var box=el('div','wyk');
+  if(h.length<2){box.appendChild(el('p','pusto',T.brakh));return box}
+  var W=Math.max(300,Math.min(640,(document.documentElement.clientWidth||640)-58)),H=Math.round(Math.max(190,W*0.38)),L=50,Rr=14,Tp=14,B=30,r=zakres(h),X=function(i){return L+i*(W-L-Rr)/(h.length-1)},Y=function(c){return Tp+(1-(c-r[0])/(r[1]-r[0]))*(H-Tp-B)};
+  var s=sv('svg',{viewBox:'0 0 '+W+' '+H,role:'img','aria-label':T.cena+': '+kr(h[0].c)+' → '+kr(h[h.length-1].c)+' Kr'});
+  for(var g=0;g<4;g++){var v=r[0]+(r[1]-r[0])*g/3,y=Y(v);s.appendChild(sv('line',{x1:L,x2:W-Rr,y1:y,y2:y,stroke:'var(--hk-line)','stroke-width':1}));
+    var t=sv('text',{x:L-8,y:y+4,'text-anchor':'end','font-size':12,fill:'var(--hk-dim)'});t.textContent=tik(v);s.appendChild(t)}
+  [0,h.length-1].forEach(function(i){var t=sv('text',{x:X(i),y:H-8,'text-anchor':i?'end':'start','font-size':12,fill:'var(--hk-dim)'});t.textContent=h[i].a||h[i].d;s.appendChild(t)});
+  var pts=h.map(function(p,i){return X(i).toFixed(1)+','+Y(p.c).toFixed(1)}).join(' ');
+  s.appendChild(sv('polygon',{points:L+','+(H-B)+' '+pts+' '+(W-Rr)+','+(H-B),fill:'var(--hk-acc)','fill-opacity':.1}));
+  s.appendChild(sv('polyline',{points:pts,fill:'none',stroke:'var(--hk-acc)','stroke-width':2,'stroke-linejoin':'round','stroke-linecap':'round'}));
+  h.forEach(function(p,i){if(p.p)s.appendChild(sv('circle',{cx:X(i),cy:Y(p.c),r:4,fill:'var(--hk-panel)',stroke:'var(--hk-acc)','stroke-width':2}))});   // wypadek rynku: pusty znacznik
+  var n=h.length-1;s.appendChild(sv('circle',{cx:X(n),cy:Y(h[n].c),r:5,fill:'var(--hk-acc)',stroke:'var(--hk-panel)','stroke-width':2}));
+  var kur=sv('line',{y1:Tp,y2:H-B,stroke:'var(--hk-dim)','stroke-width':1,visibility:'hidden'}),kro=sv('circle',{r:5,fill:'var(--hk-acc)',stroke:'var(--hk-panel)','stroke-width':2,visibility:'hidden'});
+  s.appendChild(kur);s.appendChild(kro);box.appendChild(s);
+  var tip=el('div','tip');tip.hidden=true;box.appendChild(tip);
+  function pokaz(ev){var b=s.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width*W,i=Math.max(0,Math.min(n,Math.round((x-L)/((W-L-Rr)/n)))),p=h[i];
+    kur.setAttribute('x1',X(i));kur.setAttribute('x2',X(i));kur.setAttribute('visibility','visible');kro.setAttribute('cx',X(i));kro.setAttribute('cy',Y(p.c));kro.setAttribute('visibility','visible');
+    tip.textContent='';tip.appendChild(el('b',null,kr(p.c)+' '+jed(j)));tip.appendChild(el('span',null,p.a||p.d));if(p.p){tip.appendChild(document.createElement('br'));tip.appendChild(el('span',null,p.p))}
+    tip.hidden=false;var px=X(i)/W*b.width;tip.style.left=Math.max(70,Math.min(b.width-70,px))+'px';tip.style.top=(Y(p.c)/H*b.height-10)+'px'}
+  s.addEventListener('pointermove',pokaz);s.addEventListener('pointerdown',pokaz);
+  s.addEventListener('pointerleave',function(){tip.hidden=true;kur.setAttribute('visibility','hidden');kro.setAttribute('visibility','hidden')});
+  var dt=el('details','tv');dt.appendChild(el('summary',null,T.tab));var tb=el('table','tb'),tr=el('tr');tr.appendChild(el('th',null,T.data));tr.appendChild(el('th',null,T.cena+' ('+jed(j)+')'));tr.appendChild(el('th',null,''));tb.appendChild(tr);
+  h.slice().reverse().forEach(function(p){var r=el('tr');r.appendChild(el('td',null,p.a||p.d));r.appendChild(el('td',null,kr(p.c)));r.appendChild(el('td',null,p.p||''));tb.appendChild(r)});
+  dt.appendChild(tb);box.appendChild(dt);return box}
+function zmiana(h){if(h.length<2)return '';var a=h[h.length-2].c,b=h[h.length-1].c;if(!a||a===b)return '';var p=(b-a)/a*100;return (p>0?'▲ +':'▼ −')+Math.abs(p).toFixed(1).replace('.',PL?',':'.')+' %'}
+function wiersz(x,czart){var w=el('div','w'),b=el('button');b.type='button';b.setAttribute('aria-expanded','false');
+  var n=el('span','nz',nz(x));var pod=czart?'':(x.zr?x.zr+' → ':'')+(x.sp||(x.zr?'':T.kotw));if(pod)n.appendChild(el('small',null,pod));
+  var c=el('span','cn');c.appendChild(el('b',null,kr(x.c)));c.appendChild(el('small',null,jed(x.j)+(zmiana(x.h)?' · '+zmiana(x.h):'')));
+  b.appendChild(n);b.appendChild(iskra(x.h));b.appendChild(c);w.appendChild(b);
+  var sz=null;b.onclick=function(){if(sz){sz.hidden=!sz.hidden;b.setAttribute('aria-expanded',String(!sz.hidden));return}
+    sz=el('div','szcz');sz.appendChild(wykres(x.h,x.j));var dl=el('dl');function d(k,v){dl.appendChild(el('dt',null,k));dl.appendChild(el('dd',null,v))}
+    if(x.zr){d(T.zr,x.zr);if(x.nz)d(T.nz,String(x.nz).replace('.',PL?',':'.')+' %');if(x.fr)d(T.fr,kr(x.fr)+' '+jed(x.j))}
+    if(x.sp)d(T.sp,x.sp);if(x.st!=null)d(T.st,x.st>0?kr(x.st)+' '+(x.stj==='kg'?'kg':T.szt):T.pusta);if(x.ev)d(T.ev,x.ev);
+    if(dl.children.length)sz.appendChild(dl);w.appendChild(sz);b.setAttribute('aria-expanded','true')};
+  return w}
+$('tyt').textContent=T.tyt;document.title='Himiko · '+T.tyt;$('pod').textContent=T.pod(D.atr,D.ziemia);
+[['h-ceny','ceny'],['o-ceny','oceny'],['h-cz','cz'],['o-cz','ocz'],['h-of','of'],['o-of','oof'],['h-ce','ce'],['o-ce','oce'],['h-wy','wy'],['o-wy','owy']].forEach(function(p){$(p[0]).textContent=T[p[1]]});
+var akt=(D.miejsca[0]||{}).id;
+function rysCeny(){var c=$('ceny');c.textContent='';D.ceny.filter(function(x){return x.m===akt}).forEach(function(x){c.appendChild(wiersz(x))});
+  [].forEach.call($('miejsca').children,function(b){b.setAttribute('aria-pressed',String(b.dataset.m===akt))})}
+D.miejsca.forEach(function(m){var b=el('button',null,m.n);b.type='button';b.dataset.m=m.id;b.onclick=function(){akt=m.id;rysCeny()};$('miejsca').appendChild(b)});rysCeny();
+D.czarter.forEach(function(x){$('czarter').appendChild(wiersz(x,true))});
+(function(){var o=$('oferty');if(!D.oferty.length){var l=el('div','lista');l.appendChild(el('p','pusto',T.brakof));o.appendChild(l);return}
+  var k=el('div','karty');D.oferty.forEach(function(x){var a=el('div','karta');a.appendChild(el('b',null,nz(x)));a.appendChild(el('small',null,x.m+' · '+T.wyst+' '+x.a));
+    var m=el('div','miara');m.setAttribute('role','img');m.setAttribute('aria-label',T.stan+' '+x.s+' %');var i=el('i');i.style.width=x.s+'%';m.appendChild(i);a.appendChild(m);
+    a.appendChild(el('small',null,T.stan+' '+x.s+' % · '+(x.pr?T.pryw:T.diler)));a.appendChild(el('div','cena',kr(x.c)+' Kr'));k.appendChild(a)});o.appendChild(k)})();
+(function(){var ps=$('cele-podsum');D.cele_podsum.forEach(function(x){var c=el('div','chip');c.appendChild(el('b',null,nz(x)));c.appendChild(document.createTextNode(T.zb+': '+x.saving+' · '+T.zr2+': '+x.done));ps.appendChild(c)});
+  var q=$('cq'),ile=40;q.placeholder=T.szuk;q.setAttribute('aria-label',T.szuk);
+  function rys(){var t=q.value.trim().toLowerCase(),c=$('cele'),w=$('cele-wiecej');c.textContent='';w.textContent='';
+    var L=D.cele.filter(function(x){return !t||(x.kto+' '+x.n+' '+x.npl+' '+x.nr).toLowerCase().indexOf(t)>=0});
+    if(!L.length){c.appendChild(el('p','pusto',D.cele.length?'—':T.brakce));return}
+    L.slice(0,ile).forEach(function(x){var a=el('a','cel');a.href='kartoteka.html#'+encodeURIComponent(x.nr);var g=el('div','g');g.appendChild(el('b',null,x.kto));
+      g.appendChild(el('span',null,x.c?kr(x.z)+' '+T.z+' '+kr(x.c)+' Kr':kr(x.z)+' Kr'));a.appendChild(g);
+      if(x.c){var m=el('div','miara'),i=el('i'),p=Math.max(0,Math.min(100,x.z/x.c*100));i.style.width=p+'%';m.setAttribute('role','img');m.setAttribute('aria-label',Math.round(p)+' %');m.appendChild(i);a.appendChild(m)}
+      a.appendChild(el('small',null,nz(x)+(x.od?' · '+T.od+' '+x.od:'')));c.appendChild(a)});
+    if(L.length>ile){var b=el('button','wiecej',T.wiecej+' ('+(L.length-ile)+')');b.type='button';b.onclick=function(){ile+=40;rys()};w.appendChild(b)}}
+  q.oninput=function(){ile=40;rys()};rys()})();
+(function(){var w=$('wypadki');if(!D.wypadki.length){w.appendChild(el('p','pusto',T.brakwy));return}
+  D.wypadki.forEach(function(x){var z=el('div','zd');z.appendChild(el('b',null,x.p));z.appendChild(document.createElement('br'));
+    z.appendChild(el('span',null,x.a+' · '+x.m+' · '+nz(x)+' · '+kr(x.c)+' Kr'));w.appendChild(z)});
+  if(D.wypadki_ile>D.wypadki.length)w.appendChild(el('p','pusto',T.wszy+D.wypadki_ile))})();
+})();
+</script><script>
+(function(){
+var L=window.HIMIKO_LANG||'en', D=document.body.getAttribute('data-hk')||'', M=window.HK_MAP||{}, $=function(s,r){return (r||document).querySelector(s)};
+var EMB=/(^|[#&])embed(&|$)/.test(location.hash);
+function nav(){
+  if(EMB||$('#hk-nav'))return;
+  var n=document.createElement('div');n.id='hk-nav';n.setAttribute('role','navigation');n.setAttribute('aria-label',L==='pl'?'Działy':'Sections');
+  n.innerHTML=window.HK_DZIALY.map(function(d){return '<a href="'+d[1]+'"'+(d[0]===D?' aria-current="page"':'')+'><span aria-hidden="true">'+d[2]+'</span>'+(L==='pl'?d[4]:d[3])+'</a>'}).join('')
+    +'';   // bez przełącznika EN · PL: strona publiczna tylko po angielsku (Andrzej 06.12.2026)
+  document.body.insertBefore(n,document.body.firstChild);
+
+  var a=n.querySelector('[aria-current]');if(a&&a.scrollIntoView)try{a.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}
+  var h=function(){document.documentElement.style.setProperty('--hkh',(D==='models'?n.offsetHeight:0)+'px')};h();addEventListener('resize',h);
+}
+window.HK_LINKI=function(id,bez){var x=M[id];if(!x)return '';var s='';
+  if(x.t&&bez!=='t')s+='<a class="hk-glowny" href="'+x.t+'">📁 '+(L==='pl'?'Teczka':'File')+'</a>';
+  if(x.m&&bez!=='m')s+='<a href="'+x.m+'">🧊 '+(L==='pl'?'Model 3D':'3D model')+'</a>';
+  return s?'<span class="hk-akcje">'+s+'</span>':''};
+// tabele: na telefonie jeden wiersz = jedna karta (podpisy z nagłówków); wiersz z jednostką dostaje przyciski Teczka / Model 3D
+function tabele(root){
+  [].forEach.call((root||document).querySelectorAll('table'),function(t){
+    if(t.closest('#karta')&&D==='models')return;
+    var th=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.trim()});
+    if(th.length<3)return; t.classList.add('hk-tab');
+    [].forEach.call(t.querySelectorAll('tbody tr'),function(tr){
+      if(tr.getAttribute('data-hk'))return; tr.setAttribute('data-hk','1');
+      var id=null;[].forEach.call(tr.children,function(td,i){if(!td.getAttribute('data-label'))td.setAttribute('data-label',th[i]||'');var v=td.textContent.trim();if(!id&&M[v])id=v});
+      if(id&&/^(records|people|units)$/.test(D)){var c=document.createElement('td');c.className='hk-akcje-td';c.innerHTML=window.HK_LINKI(id);tr.appendChild(c)}
+    });
+    var hr=t.querySelector('thead tr');if(hr&&t.querySelector('td.hk-akcje-td')&&!hr.querySelector('.hk-akcje-th')){var e=document.createElement('th');e.className='hk-akcje-th';hr.appendChild(e)}
+  })}
+// język: EN = napisy strony po angielsku (kartoteka ma napisy po polsku); PL = wolne teksty i terminy z publicznych tlumaczenia_pl.csv i slownik.csv
+var SL={},PLT=window.HK_UI||{},RE=(window.HK_RE||[]).map(function(r){return [new RegExp(r[0]),r[1]]});
+function tekst(root){
+  var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,zm=[];
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav'))continue;
+    var s=n.nodeValue,t=s.trim();if(!t)continue;var y=PLT[t]||SL[t];
+    if(!y&&RE.length){var z=t;RE.forEach(function(r){z=z.replace(r[0],r[1])});if(z!==t)y=z}
+    if(y&&y!==t)zm.push([n,s.replace(t,y)])}
+  zm.forEach(function(z){z[0].nodeValue=z[1]});
+  [].forEach.call((root||document).querySelectorAll?(root||document).querySelectorAll('input[placeholder],option'):[],function(e){
+    if(e.placeholder&&PLT[e.placeholder])e.placeholder=PLT[e.placeholder]});
+  [].forEach.call((root||document).querySelectorAll?(root||document).querySelectorAll('[aria-label],[title]'):[],function(e){['aria-label','title'].forEach(function(a){var v=e.getAttribute(a);if(v&&PLT[v])e.setAttribute(a,PLT[v])})})}
+function csvP(s){var R=[],r=[],c='',q=false;for(var i=0;i<s.length;i++){var ch=s[i];if(q){if(ch==='"'){if(s[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}else if(ch==='"')q=true;else if(ch===','){r.push(c);c=''}else if(ch==='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!=='\r')c+=ch}if(c!==''||r.length){r.push(c);R.push(r)}return R}
+function wczytaj(){
+  if(L!=='pl'||D==='tree')return Promise.resolve();
+  var pl=[fetch('tlumaczenia_pl.csv').then(function(r){return r.ok?r.text():''}).then(function(t){csvP(t).slice(1).forEach(function(r){if(r[0]&&r[1])SL[r[0]]=r[1]})}).catch(function(){})];
+  if(D!=='records')pl.push(fetch('slownik.csv').then(function(r){return r.ok?r.text():''}).then(function(t){var a=csvP(t),h=a[0]||[],ie=h.indexOf('en'),ip=h.indexOf('pl'),ik=h.indexOf('kontekst');
+    a.slice(1).forEach(function(r){if(r[ie]&&r[ip]&&!r[ik]&&!SL[r[ie]])SL[r[ie]]=r[ip]})}).catch(function(){}));
+  return Promise.all(pl)}
+function bezKroniki(){if(!/^(records|people|units)$/.test(D))return;[].forEach.call(document.querySelectorAll('.sec h3'),function(h){if(/^(📖|🧵)/.test(h.textContent.trim()))h.parentNode.remove()})}
+// SKRÓTY (sprawa nr 7): skrót w tekście = podpowiedź z pełną nazwą (myszka albo dotknięcie), kropkowane podkreślenie
+var SK=null;function skrotyWczytaj(){return fetch('slowniczek.csv').then(function(r){return r.ok?r.text():''}).then(function(t){SK={};var a=csvP(t),h=a[0]||[],i={};h.forEach(function(k,j){i[k]=j});
+  a.slice(1).forEach(function(r){var k=r[i.skrot];if(!k)return;var t1=L==='pl'?(r[i.en]+(r[i.pl]&&r[i.pl]!==r[i.en]?' ['+r[i.pl]+']':'')+(r[i.opis_pl]?' · '+r[i.opis_pl]:'')):(r[i.en]+(r[i.opis_en]?' · '+r[i.opis_en]:''));SK[k]=SK[k]?SK[k]+' / '+t1:t1})}).catch(function(){SK={}})}
+function skroty(root){if(!SK||D==='glossary')return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,5}|Kr|mSv|k100)(?![A-Za-z0-9]|-\d)/g;
+  var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,lst=[];
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip'))continue;re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
+  lst.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
+    while(m=re.exec(s)){var k=m[2],st=m.index+m[1].length;if(!SK[k])continue;f.appendChild(document.createTextNode(s.slice(last,st)));
+      var a=document.createElement('abbr');a.className='hk-skr';a.title=SK[k];a.tabIndex=0;a.textContent=k;f.appendChild(a);last=st+k.length}
+    if(last){f.appendChild(document.createTextNode(s.slice(last)));n.parentNode.replaceChild(f,n)}})}
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('abbr.hk-skr'),t=document.querySelector('.hk-tip');if(t)t.remove();if(!a)return;
+  t=document.createElement('div');t.className='hk-tip';t.textContent=a.textContent+': '+a.title;document.body.appendChild(t);var r=a.getBoundingClientRect();
+  t.style.left=Math.max(8,Math.min(innerWidth-t.offsetWidth-8,r.left))+'px';t.style.top=(r.bottom+6+scrollY)+'px';setTimeout(function(){t&&t.remove()},6000)});
+var czeka=null;function poprawki(){czeka=null;bezKroniki();tekst();tabele();skroty()}
+function obserwuj(){new MutationObserver(function(){if(!czeka)czeka=setTimeout(poprawki,60)}).observe(document.body,{childList:true,subtree:true,characterData:false})}
+// strona modeli: przycisk „Teczka” dla wybranej jednostki; teczka statku: przycisk „Model 3D”
+function modele(){var g=$('.gora');if(!g)return;var s=document.createElement('span');s.id='hk-model-akcje';g.appendChild(s);
+  var u=function(){var v=($('#wybor')||{}).value||'';s.innerHTML=window.HK_LINKI(v,'m')};u();
+  ($('#wybor')||{}).addEventListener&&$('#wybor').addEventListener('change',u);addEventListener('hashchange',function(){setTimeout(u,50)})}
+function teczka(){var u=function(){var h=decodeURIComponent(location.hash.slice(1)).toLowerCase().split('&')[0];var id=null;for(var k in M)if(M[k].t&&M[k].t.split('#')[1]===h)id=k;
+  var hd=[].filter.call(document.querySelectorAll('header'),function(x){return x.offsetParent!==null})[0];var s=$('#hk-teczka-akcje');
+  if(!hd||!id){if(s)s.remove();return}if(!s||s.parentNode!==hd){if(s)s.remove();s=document.createElement('span');s.id='hk-teczka-akcje';hd.appendChild(s)}s.innerHTML=window.HK_LINKI(id,'t')};
+  setTimeout(u,80);addEventListener('hashchange',function(){setTimeout(u,120)})}
+function grupyModeli(){var s=$('#wybor'),W=window.HK_WLASC||{};if(!s)return;var g=s.querySelector('optgroup');if(!g)return;var v=s.value,gr={},kol=[];
+  [].slice.call(g.querySelectorAll('option')).forEach(function(o){var k=W[o.value]||'—';if(!gr[k]){gr[k]=[];kol.push(k)}gr[k].push(o)});if(kol.length<2)return;
+  kol.forEach(function(k){var n=document.createElement('optgroup');n.label=(L==='pl'?'Statki · ':'Ships · ')+k;gr[k].forEach(function(o){n.appendChild(o)});s.insertBefore(n,g)});g.remove();s.value=v}
+function doTeczki(){if(!/^(people|units)$/.test(D))return;addEventListener('hashchange',function(){setTimeout(function(){var t=$('#tw');if(t&&t.firstChild&&t.scrollIntoView)t.scrollIntoView({behavior:'smooth',block:'start'})},350)})}
+function start(){doTeczki();if(L==='pl')[].forEach.call(document.querySelectorAll('[data-pl]'),function(e){e.textContent=e.getAttribute('data-pl')});nav();if(D==='models')grupyModeli();if(D==='models')modele();if(D==='ships')teczka();Promise.all([wczytaj(),skrotyWczytaj()]).then(function(){poprawki();obserwuj()})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script></body></html>

@@ -163,3 +163,14 @@ Orbital Taxi,food quality,5,1–10,affects morale
 Orbital Taxi,equipment condition,95,%,falls without parts
 Orbital Taxi,medbay beds,1,beds,capacity: passenger berth used as a couch next to the first-aid kit
 Orbital Taxi,crew cohesion,0,days together,new crew from the creator
+Orbital Tug,food,60,days,"holownik orbitalny: kursy trwają dni, zapasy z bazy; jak Orbital Taxi (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,fresh food,10,days,"szablon; bez hydroponiki (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,water (recycled),120,days,"szablon (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,air reserve,10,days,"szablon; kursy krótkie (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,fuel,100,%,"liczone z fizyki (szablony.csv, oslony.py) (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,spare parts,80,%,"szablon (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,medical supplies,90,%,"szablon: apteczka (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,food quality,7,1–10,"wpływa na morale (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,equipment condition,95,%,"spada bez części (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,medbay beds,1,beds,"pojemność (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"
+Orbital Tug,crew cohesion,0,days together,"nowa załoga z kreatora (PROPOZYCJA Himiko Architekt 3, 07.12.2026: holowniki liczone w pełni)"

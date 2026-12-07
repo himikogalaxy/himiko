@@ -166,9 +166,9 @@ prom_rak_leczenie_dni_od,120,"treatment of radiation-induced cancer: shortest in
 prom_rak_leczenie_dni_do,240,"treatment of radiation-induced cancer: longest in days; PROPOSAL; Andrzej 06.12.2026: “the doctor treats the disease, but some die; in 2084 far fewer die than today, a few percent” (Himiko Silnik 1)"
 prom_komb_panstwowe_wlasciciele,UN + Compact of Charters;US Navy,"state owners: their warships keep radiation-absorbing suits in stock, no fewer than the crew (zapasy.csv radiation suits); Andrzej 06.12.2026: “state institutions, warships and so on keep such suits in stock, and plenty of them” (Himiko Silnik 1)"
 prom_komb_panstwowe_zapas_proc,25,stock of suits above crew size on state units: PROPOSAL (Himiko Silnik 1)
-bog_udzial_proc,10,"decyzje życiowe: % dużych rozdroży (size large), które idą do Andrzeja (tryb Boga, decyzje_boga.csv) zamiast losowania; ruchomy: później np. 1 (Andrzej 07.12.2026: 10 % na czas testów)"
-bog_limit_tydzien,0,"decyzje życiowe: najwyżej tyle decyzji dla Boga na 7 dni; 0 = bez limitu (na czas testu; potem np. 3) (Andrzej 07.12.2026, faworyt Mistrza Gry)"
-bog_bezpiecznik_dni,7,"decyzje życiowe: po tylu dniach bez odpowiedzi Andrzeja silnik bierze swoją propozycję (automat) (Andrzej 07.12.2026, faworyt Mistrza Gry)"
-rozdroze_max_mies,1,"decyzje życiowe: najwyżej tyle rozdroży na człowieka w miesiącu kalendarzowym („żeby życie nie było serialem”; Andrzej 07.12.2026, faworyt Mistrza Gry)"
-rozdroze_prog_glodu,6,decyzje życiowe: rozdroże z potrzeby (trigger need) tylko przy głodzie potrzeby ≥ tyle (głód = 10 − potrzeba 0–10); faworyt Mistrza Gry
-decyzje_szum,0.3,decyzje życiowe: odchylenie szumu użyteczności opcji (softmax); PROPOZYCJA Himiko Silnik 2
+bog_udzial_proc,10,"life decisions: % of large crossroads (size large) that go to Andrzej (God mode, decyzje_boga.csv) instead of a draw; adjustable: later e.g. 1 (Andrzej 07.12.2026: 10 % for the test period)"
+bog_limit_tydzien,0,"life decisions: at most this many decisions for God per 7 days; 0 = no limit (for the test; later e.g. 3) (Andrzej 07.12.2026, Game Master favourite)"
+bog_bezpiecznik_dni,7,"life decisions: after this many days without an answer from Andrzej the engine takes its own proposal (automatic) (Andrzej 07.12.2026, Game Master favourite)"
+rozdroze_max_mies,1,"life decisions: at most this many crossroads per person per calendar month (""so that life is not a soap opera""; Andrzej 07.12.2026, Game Master favourite)"
+rozdroze_prog_glodu,6,life decisions: a need-triggered crossroads (trigger need) only when hunger for the need ≥ this (hunger = 10 − need 0–10); Game Master favourite
+decyzje_szum,0.3,life decisions: noise deviation of option utility (softmax); PROPOSAL of Himiko Silnik 2
