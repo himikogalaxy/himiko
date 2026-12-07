@@ -1,8 +1,8 @@
 id,nazwa,typ,wlasciciel,zaloga_liczba,lokalizacja,cel,start_data,przylot_data,uszkodzenia,status,data_zmiany,odleglosc_od_ziemi_au,masa_sucha_t,masa_pelna_t,predkosc_spalin_kms
-SHIP-HALLEY,Halley,Long-Range Survey Vessel,UN + Compact of Charters,90,route to the Seam,"Szew (Szczelina): 75 AU od Ziemi, postój 100 km od Szwu",2085-08-15 (0·300 ATR),2085-09-19 (0·335 ATR),,w drodze do Szwu,2085-08-23,7.837,23409,49419,20000
-SHIP-TERN,Tern,Survey craft,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,7.837,11.24,14.10,4.41
-SHIP-HALLEY-S1,Shuttle 1,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,7.837,25.57,40.23,4.41
-SHIP-HALLEY-S2,Shuttle 2,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,7.837,25.57,40.23,4.41
+SHIP-HALLEY,Halley,Long-Range Survey Vessel,UN + Compact of Charters,90,route to the Seam,"Szew (Szczelina): 75 AU od Ziemi, postój 100 km od Szwu",2085-08-15 (0·300 ATR),2085-09-19 (0·335 ATR),,w drodze do Szwu,2085-08-24,9.918,23409,49419,20000
+SHIP-TERN,Tern,Survey craft,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,9.918,11.24,14.10,4.41
+SHIP-HALLEY-S1,Shuttle 1,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,9.918,25.57,40.23,4.41
+SHIP-HALLEY-S2,Shuttle 2,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,9.918,25.57,40.23,4.41
 SHIP-KITTIWAKE,Kittiwake,Supply Tender,US Navy,15,Earth port,"Halley przy Szwie: 75 AU, 0,1 g, 78 dni w jedną stronę, cykl 185 dni (78 lot + 7 rozładunek + 78 powrót + 21 załadunek); ładunek 150 t, wraca pusty",2085-10-01 (0·347 ATR),2085-12-18 (1·060 ATR),,w porcie (załadunek),2085-08-15,0,729,1653,20000
 SHIP-BIFANG,Bifang,Atmospheric mining aerospacecraft,Zhao Helium Corporation,0,Neptune atmosphere / low Neptune orbit,zbieranie helu-3 i deuteru w atmosferze Neptuna,before mission,,,w służbie,2085-08-16,30,421.79,1309.65,17.65
 SHIP-ZHUQUE,Zhuque,Atmospheric mining aerospacecraft,Zhao Helium Corporation,0,Neptune atmosphere / low Neptune orbit,zbieranie helu-3 i deuteru w atmosferze Neptuna,before mission,,,w służbie,2085-08-16,30,421.79,1309.65,17.65
@@ -12,10 +12,10 @@ SHIP-NIULANG,Niulang,Orbital tug,Zhao Helium Corporation,4,Triton orbit,kursy: n
 SHIP-ZHINU,Zhinü,Orbital tug,Zhao Helium Corporation,4,Triton orbit,kursy: niska orbita Neptuna ↔ orbita Trytona,before mission,,,w służbie,2085-08-16,30,355,357,20000
 SHIP-HOUTU,Houtu,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before mission,,,zadokowany,2085-08-16,30,91.42,184.55,4.41
 SHIP-TUDI,Tudi,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before mission,,,zadokowany,2085-08-16,30,91.42,184.55,4.41
-SHIP-SUIREN,Suiren,Helium tanker,Zhao Helium Corporation,13,Triton orbit,"kurier bazy: Tryton ↔ Ziemia, 0,1 g do 600 km/s, 94 dni w jedną stronę, cykl 209 dni (94 lot + 7 rozładunek + 94 powrót + 14 załadunek); na Tryton zaopatrzenie bazy ok. 150 t, na Ziemię hel-3 i deuter ok. 1 130 t; tankuje na obu końcach",before mission,,,w drodze na Ziemię,2085-08-23,30.0,1761,2001,20000
+SHIP-SUIREN,Suiren,Helium tanker,Zhao Helium Corporation,13,Triton orbit,"kurier bazy: Tryton ↔ Ziemia, 0,1 g do 600 km/s, 94 dni w jedną stronę, cykl 209 dni (94 lot + 7 rozładunek + 94 powrót + 14 załadunek); na Tryton zaopatrzenie bazy ok. 150 t, na Ziemię hel-3 i deuter ok. 1 130 t; tankuje na obu końcach",before mission,,,w drodze na Ziemię,2085-08-24,29.993,1761,2001,20000
 SHIP-HONGYUN,Hongyun,Light freighter,SOLE-0001,3,Lassell Station,,2085-08-22,,,w porcie,2085-08-22,30,359,634,10000
 SHIP-MERIDIAN,Meridian,Passenger packet,SOLE-0002,8,Earth,przybysz carrier: wozi ludzi i pocztę,2085-08-22,,,w porcie,2085-08-22,0,1050,1458,10000
 SHIP-STONECHAT,Stonechat,Prospecting vessel,SOLE-0003,3,Nereid,"przybysz prospector: działka na ciele okolicznym (np. Nereida), konkurent Zhao Helium",2085-08-22,,,w służbie,2085-08-22,30,235,329,10000
 SHIP-MERLIN,Merlin,Fast courier / yacht,CORP-0007,4,Lassell Station,"przybysz corporation: przedstawiciel dużej firmy, kontrola udziałów, biuro",2085-08-22,,,w porcie,2085-08-22,30,250,382,20000
-SHIP-VIGIL,Vigil,Patrol cutter,SOLE-0004,11,Earth,"przybysz mercenary: ochrona wynajęta przez firmę, kontrakt",2085-08-22,,,w drodze na Tryton,2085-08-23,0.0,529,723,20000
-SHIP-VOYAGER,Voyager,Orbital taxi and courier,SOLE-0005,1,Varnholt L1 Exchange,"przybysz taxi & courier: taksówka i kurier między bazami Układu, dorywczo drobny serwis (np. satelity)",2085-08-23,,,w porcie,2085-08-23,,30,57,8.8
+SHIP-VIGIL,Vigil,Patrol cutter,SOLE-0004,11,Earth,"przybysz mercenary: ochrona wynajęta przez firmę, kontrakt",2085-08-22,,,w drodze na Tryton,2085-08-24,0.052,529,723,20000
+SHIP-VOYAGER,Voyager,Orbital taxi and courier,SOLE-0005,1,Varnholt L1 Exchange,"przybysz taxi & courier: taksówka i kurier między bazami Układu, dorywczo drobny serwis (np. satelity)",2085-08-23,,,w porcie,2085-08-23,0,30,57,8.8
