@@ -1339,3 +1339,14 @@ Workshop supervisor,Workshop supervisor,kierowniczka warsztatów,kierowniczka wa
 Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
+deck,deck,pokład,,pokoje_wzorce m2 (sprawa nr 9)
+fill,fill,wypełnienie,,pokoje_wzorce m2 (sprawa nr 9)
+skill icon,skill icon,ikona umiejętności,,insygnia_v2 grupa (sprawa nr 9)
+Defense rank,Defense rank,stopień Obrony,,insygnia_v2 grupa
+Warden rank (Order),Warden rank (Order),stopień Wartowników (Zakon),,insygnia_v2 grupa
+fleet rank,fleet rank,stopień floty,,insygnia_v2 grupa
+office of the Order,office of the Order,urząd Zakonu,,insygnia_v2 grupa
+mSv/day,mSv/day,mSv/dzień,,stocznia_parametry jednostka
+multiplier,multiplier,mnożnik,,stocznia_parametry jednostka
+people,people,osób,,stocznia_parametry jednostka
+fraction,fraction,ułamek,,stocznia_parametry jednostka

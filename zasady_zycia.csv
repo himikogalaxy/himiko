@@ -29,7 +29,7 @@ hydroponika_pokrycie,0.9,"part of the daily need for fresh food covered by hydro
 leki_zuzycie_na_30_dni,1,% of medical supplies used routinely every 30 days; to be confirmed
 leki_na_chorego_dziennie,0.3,% of supplies per wounded or sick person (status ranny/chory in ludzie.csv) per day; after a battle or an epidemic usage rises on its own; to be confirmed
 rezerwa_powietrza,tylko przy awarii,"used only when life support is not working (event/failure), not with the passage of time"
-paliwo,z fizyki (manewry.csv),Tsiolkovsky rocket equation: mass after = mass before × e^(−Δv / exhaust velocity); fuel % = (mass − dry mass) / (full mass − dry mass); masses and exhaust velocity in statki.csv; the maneuver is spread evenly over the days from–to; combat and story maneuvers = a new row in manewry.csv
+fuel,z fizyki (manewry.csv),Tsiolkovsky rocket equation: mass after = mass before × e^(−Δv / exhaust velocity); fuel % = (mass − dry mass) / (full mass − dry mass); masses and exhaust velocity in statki.csv; the maneuver is spread evenly over the days from–to; combat and story maneuvers = a new row in manewry.csv
 nalog_morale,-1,addiction lowers the morale target by 1
 nalog_szkody_po_miesiacach,12,after this many months of addiction the risk of health damage begins
 nalog_szkody_szansa_k100,5,every month d100 ≤ 5 → health damage +1 (max 3); each level = −5% to d100 rolls; story hook in the log
