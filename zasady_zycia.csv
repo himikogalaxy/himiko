@@ -172,3 +172,4 @@ bog_bezpiecznik_dni,7,"life decisions: after this many days without an answer fr
 rozdroze_max_mies,1,"life decisions: at most this many crossroads per person per calendar month (""so that life is not a soap opera""; Andrzej 07.12.2026, Game Master favourite)"
 rozdroze_prog_glodu,6,life decisions: a need-triggered crossroads (trigger need) only when hunger for the need ≥ this (hunger = 10 − need 0–10); Game Master favourite
 decyzje_szum,0.3,life decisions: noise deviation of option utility (softmax); PROPOSAL of Himiko Silnik 2
+poduszka_przed_lotem_max_drozej,10,"statek w porcie nie dopełnia „przed lotem” zapasu, który tu kosztuje ponad tyle razy więcej niż u źródła (rynek.csv; np. racje i leki przy Trytonie są ok. 140–450 × droższe niż na Ziemi przez fracht): kupuje je tylko do minimum, a przed lotem dopełnia na tanim końcu trasy; PROPOZYCJA Himiko Architekt 4, 07.12.2026"

@@ -27,6 +27,8 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "IBM Ple
 #legenda button.wl i{width:16px;height:16px;border-radius:50%;justify-self:center}
 #legenda button.wl.off{opacity:.4;text-decoration:line-through}
 #legenda button.wl small{display:block;color:var(--mut);font-size:13px;line-height:1.3;font-weight:400}#legenda button.wl b{display:block}
+#idz{color:var(--ink);font:inherit;appearance:none;-webkit-appearance:none;padding-right:12px;width:7.6em}
+#legenda li .em{font-size:22px;text-align:center;line-height:1}
 #legenda .hint{color:var(--mut);font-size:13px;margin:8px 0 0}
 canvas{position:absolute;inset:0;display:block;width:100%;height:100%}
 #c{touch-action:none;cursor:grab}#c.ruler{cursor:crosshair}
@@ -98,6 +100,7 @@ img,svg,video,canvas{max-width:100%}
 <canvas id="c" aria-label="Mapa Układu Słonecznego"></canvas>
 <div class="gora">
   <h1>🛰️ Kosmoradar</h1>
+  <select class="btn" id="idz"></select>
   <span class="data" id="data"></span>
   <button class="btn" id="tryb"></button>
   <button class="btn" id="vIn"></button><button class="btn" id="vAll"></button><button class="btn" id="vSeam"></button>
@@ -303,10 +306,32 @@ function znak(c,k,W,H){c.scale(2,2);W/=2;H/=2;const x=W/2,y=H/2,u=1;c.lineWidth=
   else if(k==='delay'){c.fillStyle='#cfd6df';c.font='20px sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText('⏱',x,y+1)}
   else if(k==='sun'){const gs=c.createRadialGradient(x,y,0,x,y,14);gs.addColorStop(0,'#fff6d0');gs.addColorStop(.3,'#ffd36b');gs.addColorStop(1,'rgba(255,180,60,0)');c.fillStyle=gs;c.beginPath();c.arc(x,y,14,0,7);c.fill()}
   else if(k==='ruler'){c.fillStyle='#fff';c.strokeStyle='#fff';[[10,y],[W-10,y]].forEach(p=>{c.beginPath();c.arc(p[0],p[1],3,0,7);c.fill()});c.setLineDash([3,3]);c.beginPath();c.moveTo(10,y);c.lineTo(W-10,y);c.stroke();c.setLineDash([])}}
+const OBS=[   // sterowanie mapą (Andrzej 07.12.2026: „ludziom podawać wszystko na tacy”); pierwszy blok legendy
+  ['📱',['Telefon','Phone'],null],
+  ['☝️',['Jeden palec','One finger'],['3D: obraca widok; 2D: przesuwa mapę','3D: rotates the view; 2D: moves the map']],
+  ['✌️',['Dwa palce','Two fingers'],['przesuwają mapę w dowolne miejsce Układu','move the map to any place in the Solar System']],
+  ['🤏',['Szczypanie','Pinch'],['przybliża i oddala','zooms in and out']],
+  ['👆',['Dotknięcie statku lub planety','Tap a ship or planet'],['karta z opisem; mapa ustawia się na tym miejscu','opens its card; the map centres on it']],
+  ['🖥️',['Komputer','Computer'],null],
+  ['🖱️',['Lewy przycisk + przeciąganie','Left button + drag'],['przesuwa mapę','moves the map']],
+  ['🔄',['Prawy przycisk albo Shift + przeciąganie','Right button or Shift + drag'],['obraca widok 3D','rotates the 3D view']],
+  ['🛞',['Kółko myszy','Mouse wheel'],['przybliża i oddala','zooms in and out']],
+  ['🔘',['Przyciski','Buttons'],null],
+  ['📍',['Idź do…','Go to…'],['skok do Słońca, planety, księżyca, bazy, Szwu albo pasa','jump to the Sun, a planet, a moon, a base, the Seam or a belt']],
+  ['⌖',['Środek','Centre'],['wraca do Słońca','back to the Sun']],
+  ['➕',['+ / − i suwak','+ / − and slider'],['przybliżenie','zoom']],
+  ['🎯',['Śledź (na karcie statku)','Follow (on a ship card)'],['mapa jedzie razem ze statkiem','the map moves with the ship']],
+  ['🌐',['3D / 2D','3D / 2D'],['przełącza widok przestrzenny i płaski','switches between the space view and the flat view']],
+  ['🔭',['Wewnętrzny, Planety, Do Szwu','Inner, Planets, To the Seam'],['gotowe widoki od Słońca','ready views centred on the Sun']],
+  ['📏',['Linijka','Ruler'],['dotknij dwóch punktów: odległość i czas sygnału','tap two points: distance and signal time']],
+  ['▶️',['Suwak czasu, ▶️ i Dziś','Time slider, ▶️ and Today'],['oglądanie minionych dni i powrót do dziś','replay past days and come back to today']]];
+function legObs(){let h='<section><h2>🖐️ '+T('Jak obsługiwać mapę','How to use the map')+'</h2><ul>';
+  for(const [e,t,o] of OBS)h+=o?`<li><span class="em">${e}</span><span><b>${T(...t)}</b><small>${T(...o)}</small></span></li>`:`<li><span class="em">${e}</span><span><b style="color:var(--acc)">${T(...t)}</b></span></li>`;
+  return h+'</ul></section>'}
 function legenda(){   // trzy bloki pod mapą: rodzaje statków, właściciele (klik = pokaż / ukryj), inne znaki
   const m=new Map();for(const id in D.statki){const s=D.statki[id];if(!m.has(s.wl))m.set(s.wl,{k:s.kol,pl:s.wl_pl,n:[]});m.get(s.wl).n.push(s.nazwa.replace(/^[A-Z]{2,4} /,''))}
   const lg=$('legenda');
-  lg.innerHTML='<h2 class="lgh">🧭 '+T('Legenda','Legend')+' <small>'+T('co znaczą kształty, kolory i znaki na mapie','what the shapes, colours and marks on the map mean')+'</small></h2>'+legKsz()
+  lg.innerHTML='<h2 class="lgh">🧭 '+T('Legenda','Legend')+' <small>'+T('co znaczą kształty, kolory i znaki na mapie','what the shapes, colours and marks on the map mean')+'</small></h2>'+legObs()+legKsz()
    +'<section><h2>🎨 '+T('Właściciele','Owners')+'</h2>'+[...m].map(([wl,v])=>`<button class="wl${UKR.has(wl)?' off':''}" data-w="${esc(wl)}" aria-pressed="${!UKR.has(wl)}"><i style="background:${v.k}"></i><span><b>${esc(L==='pl'?v.pl:wl)}</b><small>${esc(v.n.slice(0,4).join(', ')+(v.n.length>4?' …':''))}</small></span></button>`).join('')
    +'<p class="hint">'+T('Kolor konturu ikonki i napisu = właściciel. Dotknij, żeby ukryć albo pokazać jego statki.','Icon outline and label colour = owner. Tap to hide or show their ships.')+'</p></section>'
    +'<section><h2>✳️ '+T('Inne znaki','Other symbols')+'</h2><ul>'+INNE.map(([k,t,o])=>`<li><canvas data-z="${k}" width="68" height="52"></canvas><span><b>${T(...t)}</b><small>${T(...o)}</small></span></li>`).join('')+'</ul></section>';
@@ -337,7 +362,7 @@ function przesun(dx,dy){follow=null;if(tryb==='2d'){cx-=dx/sc;cy+=dy/sc;return}
   const k=dist*2*Math.tan(C3.fov*Math.PI/360)/cv.clientHeight,X=new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld,0),Y=new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld,1);tgt.addScaledVector(X,-dx*k).addScaledVector(Y,dy*k)}
 const pt=new Map();let pin=0,ruch=0,obr=false;
 cv.addEventListener('contextmenu',e=>e.preventDefault());
-cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);ruch=0;obr=(e.pointerType==='mouse'&&(e.button===2||e.shiftKey))||(e.pointerType!=='mouse'&&tryb==='3d')});
+cv.addEventListener('pointerdown',e=>{lot0=null;cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);ruch=0;obr=(e.pointerType==='mouse'&&(e.button===2||e.shiftKey))||(e.pointerType!=='mouse'&&tryb==='3d')});
 cv.addEventListener('pointermove',e=>{if(!pt.has(e.pointerId))return;const p=pt.get(e.pointerId),dx=e.clientX-p[0],dy=e.clientY-p[1];
   if(pt.size===1){ruch+=Math.abs(dx)+Math.abs(dy);if(ruch>4){
     if(tryb==='2d'){follow=null;cx-=dx/sc;cy+=dy/sc}
@@ -362,11 +387,33 @@ function klik(e){const r=cv.getBoundingClientRect(),px=(e.clientX-r.left)*dpr,py
   if(best){sel=best.ids;karta(sel);
     if(tryb==='2d'){if(sc<20){const p=odSkr(best.s[0],best.s[1]);cx=p[0];cy=p[1];ustawZ(Math.max(sc*3,6))}else rys()}
     else{tgt.copy(v3(...best.xyz));ustawZ(Math.min(dist,12))}}else{sel=null;karta(null)}}
+// SKOKI DO MIEJSC (Andrzej 07.12.2026): lista „Idź do…”, płynny przelot; środek = to miejsce, nie Słońce
+function cele(){const c=[['',T('📍 Idź do…','📍 Go to…')],['S',T('☀️ Słońce','☀️ Sun')]];
+  for(const n in D.planety){c.push(['P:'+n,'🪐 '+(L==='pl'?D.planety[n].pl:n)]);if(D.planety[n].id==='PLAN-0001')c.push(['M:'+n,'🌙 '+T('Księżyc','Moon')]);if(D.planety[n].id==='PLAN-78405')c.push(['M:'+n,'🌙 '+T('Tryton','Triton')])}
+  for(const b in D.bazy)c.push(['B:'+b,'🏗️ '+D.bazy[b].nazwa]);
+  c.push(['Z',T('✨ Szew','✨ the Seam')],['A',T('🪨 Pas planetoid','🪨 Asteroid belt')],['K',T('🧊 Pas Kuipera','🧊 Kuiper belt')]);return c}
+function idzDo(k){let x=0,y=0,z=0,r=1;const pl=n=>D.planety[n].xy[di];
+  if(k==='S')r=0.6;
+  else if(k[0]==='P'){[x,y,z]=pl(k.slice(2));r=D.planety[k.slice(2)].a<6?0.25:1.2}
+  else if(k[0]==='M'){[x,y,z]=pl(k.slice(2));r=0.03}
+  else if(k[0]==='B'){const n=Object.keys(D.planety).find(n=>D.planety[n].id===D.bazy[k.slice(2)].przy);if(!n)return;[x,y,z]=pl(n);r=0.03}
+  else if(k==='Z'){[x,y,z]=D.szew.xyz;r=6}
+  else if(k==='A')r=3.6;else if(k==='K')r=52;
+  follow=null;lec(x,y,z,r)}
+let lot0=null;
+function lec(x,y,z,rAU){const ms=matchMedia('(prefers-reduced-motion:reduce)').matches?0:700,t0=performance.now();
+  if(tryb==='2d'){const p=tr(x,y),a=[cx,cy,sc],m=Math.min(cv.clientWidth,cv.clientHeight)/2,b=Math.max(SMIN,Math.min(SMAX,m/(logm?Math.max(0.05,LOGK*Math.log10(1+rAU/0.5)):rAU)*0.92));
+    const f=u=>{cx=a[0]+(p[0]-a[0])*u;cy=a[1]+(p[1]-a[1])*u;sc=a[2]*Math.pow(b/a[2],u)};lot0={f,t0,ms,kon:()=>ustawZ(b)}}
+  else{const a=tgt.clone(),c=v3(x,y,z),d0=dist,d1=Math.max(DMIN,Math.min(DMAX,rAU*2.4));
+    const f=u=>{tgt.copy(a).lerp(c,u);dist=d0*Math.pow(d1/d0,u)};lot0={f,t0,ms,kon:()=>ustawZ(d1)}}
+  const krok=t=>{if(!lot0)return;const u=lot0.ms?Math.min(1,(t-lot0.t0)/lot0.ms):1,e=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;lot0.f(e);rys();if(u<1)requestAnimationFrame(krok);else{const k=lot0.kon;lot0=null;k()}};
+  requestAnimationFrame(krok)}
 function widok(rAU){follow=null;cx=0;cy=0;
   if(tryb==='2d')ustawZ(Math.min(cv.clientWidth,cv.clientHeight)/2/(logm?LOGK*Math.log10(1+rAU/0.5):rAU)*0.92);
   else{tgt.set(0,0,0);ustawZ(rAU*2.4)}}
 function ustawTryb(t){if(t==='3d'&&!window.THREE)t='2d';tryb=t;$('tryb').textContent=t==='3d'?'🧭 2D':'🌐 3D';$('g3').style.display=t==='3d'?'block':'none';$('log').hidden=t==='3d';$('real').hidden=t!=='3d';
   rp=[];if(t==='3d'&&!R3){init3();rozmiar3()}widok(32)}
+$('idz').innerHTML=cele().map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join('');$('idz').onchange=e=>{const k=e.target.value;e.target.value='';if(k)idzDo(k)};
 $('tryb').onclick=()=>ustawTryb(tryb==='3d'?'2d':'3d');
 $('vIn').textContent=T('Wewnętrzny','Inner');$('vIn').onclick=()=>widok(5.5);
 $('vAll').textContent=T('Planety','Planets');$('vAll').onclick=()=>widok(32);
@@ -378,7 +425,7 @@ const cz=$('czas');cz.max=N-1;cz.value=N-1;cz.oninput=()=>{di=+cz.value;rys()};
 $('dzis').textContent=T('Dziś','Today');$('dzis').onclick=()=>{di=N-1;cz.value=di;stop();rys()};
 function stop(){if(play){clearInterval(play);play=null;$('play').textContent='▶️'}}
 $('play').onclick=()=>{if(play)return stop();if(di>=N-1)di=0;$('play').textContent='⏸';play=setInterval(()=>{di++;cz.value=di;rys();if(di>=N-1)stop()},90)};
-[['zIn',T('Przybliż','Zoom in')],['zOut',T('Oddal','Zoom out')],['zC',T('Wyśrodkuj na Słońcu','Centre on the Sun')],['zoomSuw',T('Przybliżenie','Zoom')],['play',T('Odtwarzaj dzień po dniu','Play day by day')],['czas',T('Data (tylko wstecz)','Date (backwards only)')],['tryb',T('Przełącz widok 2D / 3D (w 3D: lewy przycisk albo dwa palce przesuwają, prawy albo jeden palec obraca)','Switch 2D / 3D view (in 3D: left button or two fingers pan, right button or one finger rotates)')]].forEach(([i,t])=>{$(i).setAttribute('aria-label',t);$(i).title=t});
+[['zIn',T('Przybliż','Zoom in')],['zOut',T('Oddal','Zoom out')],['zC',T('Wyśrodkuj na Słońcu','Centre on the Sun')],['idz',T('Idź do miejsca','Go to a place')],['zoomSuw',T('Przybliżenie','Zoom')],['play',T('Odtwarzaj dzień po dniu','Play day by day')],['czas',T('Data (tylko wstecz)','Date (backwards only)')],['tryb',T('Przełącz widok 2D / 3D (w 3D: lewy przycisk albo dwa palce przesuwają, prawy albo jeden palec obraca)','Switch 2D / 3D view (in 3D: left button or two fingers pan, right button or one finger rotates)')]].forEach(([i,t])=>{$(i).setAttribute('aria-label',t);$(i).title=t});
 document.documentElement.lang=L;
 function rozmiar(){dpr=Math.min(devicePixelRatio||1,2);const nav=document.getElementById('hk-nav');document.documentElement.style.setProperty('--hktop',(nav?nav.offsetHeight:0)+'px');
   cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;if(R3){R3.setPixelRatio(dpr);rozmiar3()}rys()}
