@@ -173,3 +173,9 @@ rozdroze_max_mies,1,"life decisions: at most this many crossroads per person per
 rozdroze_prog_glodu,6,life decisions: a need-triggered crossroads (trigger need) only when hunger for the need ≥ this (hunger = 10 − need 0–10); Game Master favourite
 decyzje_szum,0.3,life decisions: noise deviation of option utility (softmax); PROPOSAL of Himiko Silnik 2
 poduszka_przed_lotem_max_drozej,10,"statek w porcie nie dopełnia „przed lotem” zapasu, który tu kosztuje ponad tyle razy więcej niż u źródła (rynek.csv; np. racje i leki przy Trytonie są ok. 140–450 × droższe niż na Ziemi przez fracht): kupuje je tylko do minimum, a przed lotem dopełnia na tanim końcu trasy; PROPOZYCJA Himiko Architekt 4, 07.12.2026"
+dzien_ciszy,11-03,"life decisions O05: the Day of Silence every year on this day (MM-DD); Andrzej 07.12.2026: 3 November (Prologue, Week of Silence 2029: Saturday 3.11.2029)"
+loteria_przejscia_dzien,03-21,"life decisions M04: the Passage Lottery once a year in spring, on this day (MM-DD); Andrzej 07.12.2026: in spring; 21 March = PROPOSAL (the canon has no day)"
+loteria_przejscia_od,2088-03-21,"life decisions M04: the first Passage Lottery (Book One, Year Three: the first lottery in spring on the port square; Year Three from 2087-10-20) = PROPOSAL of Himiko Silnik 2: the first spring of Year Three"
+loteria_szansa_los,0.000001,life decisions M04: chance to win per ticket (canon: millions of entries for every place); PROPOSAL of Himiko Silnik 2
+kontrakt_lata,5,life decisions W11: an ordinary space work contract lasts this many years and can be extended (Andrzej 07.12.2026)
+dlug_modyfikacji_lata,10,life decisions W11: the body-modification debt is repaid over this many years (repair is expensive; Andrzej 07.12.2026); the contract start is derived from it
