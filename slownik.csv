@@ -362,6 +362,7 @@ Damage control station,Damage control station,stanowisko ratownicze,,
 Damage reports runner,Damage reports runner,goniec meldunków o uszkodzeniach,,
 De-extinction,De-extinction,przywracanie wymarłych gatunków,,
 Debris radar and laser defence,Debris radar and laser defence,radar i laser przeciw odłamkom,,
+deck,deck,pokład,,pokoje_wzorce m2 (sprawa nr 9)
 Deck 1,Deck 1,Pokład 1,,
 Deck 10,Deck 10,Pokład 10,,
 Deck 11,Deck 11,Pokład 11,,
@@ -463,6 +464,7 @@ Defence housing,Defence housing,mieszkania Obrony,,
 Defence quarters and armory,Defence quarters and armory,kwatery Obrony i zbrojownia,,
 Defence ready room,Defence ready room,pokój dyżurny Obrony,,
 Defense Bureau,Defense Bureau,Biuro Obrony,,
+Defense rank,Defense rank,stopień Obrony,,insygnia_v2 grupa
 Defense Service Medal,Defense Service Medal,Medal Służby Obrony,,
 demanding,demanding,wymagająca,,
 Deuterium,Deuterium,Deuter,,
@@ -529,12 +531,14 @@ Fabricator,Fabricator,fabrykator,,
 Family photo,Family photo,zdjęcie rodziny,,
 Fertilizer,Fertilizer,Nawozy,,
 Field Expedition Badge,Field Expedition Badge,Odznaka Wyprawy Terenowej,,
+fill,fill,wypełnienie,,pokoje_wzorce m2 (sprawa nr 9)
 Fire,Fire,pożar,,
 Fire and damage control team,Fire and damage control team,zespół gaśniczo-ratowniczy,,
 Firefighting,Firefighting,"gaszenie pożarów, płomień",,
 First officer,First officer,pierwszy oficer,pierwsza oficer,
 First sergeant,First sergeant,pierwszy sierżant,,
 fixes everything,fixes everything,naprawia wszystko,,
+fleet rank,fleet rank,stopień floty,,insygnia_v2 grupa
 Flexible screens and e-paper,Flexible screens and e-paper,elastyczne ekrany,,
 Flight jacket,Flight jacket,kurtka lotnicza,,
 Floating offshore wind farms,Floating offshore wind farms,pływające morskie farmy wiatrowe,,
@@ -546,6 +550,7 @@ Forward radar,Forward radar,radar dziobowy,,
 Forward thruster room,Forward thruster room,silniki manewrowe dziobowe,,
 Founder and Chairman,Founder and Chairman,Założyciel i Prezes,,
 Fountain pen,Fountain pen,pióro wieczne,,
+fraction,fraction,ułamek,,stocznia_parametry jednostka
 Free trader,Free trader,wolny handlarz,wolna handlarka,role.csv
 Free trader,Free trader,wolny handlarz,wolna handlarka,role.csv
 Freelance journalist,Freelance journalist,wolny dziennikarz,wolna dziennikarka,role.csv
@@ -890,6 +895,8 @@ Mirror Net,Mirror Net,Lustrzana Sieć,,
 Missiles,Missiles,Pociski,,
 modification debt,modification debt,dług za modyfikację,,
 mortgage,mortgage,kredyt hipoteczny,,
+mSv/day,mSv/day,mSv/dzień,,stocznia_parametry jednostka
+multiplier,multiplier,mnożnik,,stocznia_parametry jednostka
 Music room,Music room,sala muzyczna,,
 "Myopia, corrected by implant","Myopia, corrected by implant","krótkowzroczność, skorygowana implantem",,
 Named Net (identity login),Named Net (identity login),Sieć Imienna,,
@@ -909,6 +916,7 @@ Nickel,Nickel,Nikiel,,
 night owl,night owl,nocny marek,,
 Nitric acid,Nitric acid,Kwas azotowy,,
 Nitrogen,Nitrogen,Azot,,
+no,no,nie,,
 Non-lethal incapacitating weapons,Non-lethal incapacitating weapons,broń obezwładniająca,,
 none,none,brak,,
 "none, one of the Bare","none, one of the Bare",Nadzy,,
@@ -922,6 +930,7 @@ number pedant,number pedant,pedant liczb,,
 Nurse,Nurse,pielęgniarka,,
 Nutrient and water room,Nutrient and water room,pożywki i woda,,
 Oceanian,Oceanian,oceaniczna,,kraje.csv (region)
+office of the Order,office of the Order,urząd Zakonu,,insygnia_v2 grupa
 Officer,Officer,oficer,,
 Officer of the watch,Officer of the watch,oficer wachtowy,,
 Officer's cabins,Officer's cabins,kajuty oficerskie,,
@@ -965,6 +974,7 @@ patient,patient,cierpliwy,cierpliwa,
 Payroll officer,Payroll officer,płacowa,płacowa,
 Pearl earrings,Pearl earrings,perłowe kolczyki,,
 Pebble from a home beach,Pebble from a home beach,kamyk z plaży rodzinnej,,
+people,people,osób,,stocznia_parametry jednostka
 perfectionist,perfectionist,perfekcjonistka,,
 Perovskite solar panels,Perovskite solar panels,panele perowskitowe,,
 Persistent full-immersion worlds,Persistent full-immersion worlds,wirtualne światy trwałe,,
@@ -1183,6 +1193,7 @@ Sintered regolith,Sintered regolith,Spiek regolitowy,,
 sister,sister,siostra,,
 skeptic,skeptic,sceptyk,,
 Sketchbook and pencils,Sketchbook and pencils,szkicownik i ołówki,,
+skill icon,skill icon,ikona umiejętności,,insygnia_v2 grupa (sprawa nr 9)
 Slide rule,Slide rule,suwak logarytmiczny,,
 Slow Berths (torpor),Slow Berths (torpor),Powolne Koje,,
 Slow Freighter,Slow Freighter,wolny frachtowiec,,
@@ -1312,6 +1323,7 @@ Viewing lounge,Viewing lounge,salon widokowy,,
 "Violin, old","Violin, old",stare skrzypce,,
 Warden,Warden,Wartownik,,
 Warden of the Order,Warden of the Order,wartownik Zakonu,wartowniczka Zakonu,
+Warden rank (Order),Warden rank (Order),stopień Wartowników (Zakon),,insygnia_v2 grupa
 Warm Archive,Warm Archive,Ciepłe Archiwum,,
 Waste processing,Waste processing,przetwarzanie odpadów,,
 Watch leader,Watch leader,przodownik straży,,
@@ -1339,14 +1351,3 @@ Workshop supervisor,Workshop supervisor,kierowniczka warsztatów,kierowniczka wa
 Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
-deck,deck,pokład,,pokoje_wzorce m2 (sprawa nr 9)
-fill,fill,wypełnienie,,pokoje_wzorce m2 (sprawa nr 9)
-skill icon,skill icon,ikona umiejętności,,insygnia_v2 grupa (sprawa nr 9)
-Defense rank,Defense rank,stopień Obrony,,insygnia_v2 grupa
-Warden rank (Order),Warden rank (Order),stopień Wartowników (Zakon),,insygnia_v2 grupa
-fleet rank,fleet rank,stopień floty,,insygnia_v2 grupa
-office of the Order,office of the Order,urząd Zakonu,,insygnia_v2 grupa
-mSv/day,mSv/day,mSv/dzień,,stocznia_parametry jednostka
-multiplier,multiplier,mnożnik,,stocznia_parametry jednostka
-people,people,osób,,stocznia_parametry jednostka
-fraction,fraction,ułamek,,stocznia_parametry jednostka

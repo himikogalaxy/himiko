@@ -93,3 +93,14 @@ luxury_goods,Luxury goods,goods,Z,szt.,,,unit to be confirmed
 street_chips,Street chips,goods,Z,szt.,,,unit to be confirmed; contraband
 argon,Argon,processed,0,kg,,0.38,paliwo barki elektrycznej (VASIMR)
 radiation_suit,Radiation-absorbing suit,goods,Z,szt.,,39000,"radiation-absorbing suit (technology radiation_suit): −30 % dose; price PROPOSAL: about 15 kg × 1,725 Kr/kg × 1.5 (like space equipment and ships) = 38,800 Kr; made only on Earth (companies in the fog, supply chain: Architekt line); Andrzej 06.12.2026 (Himiko Silnik 1)"
+charter_ln,Time charter: Liner (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_fk,Time charter: Colony Freighter (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_cy,Time charter: Fast Courier (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_pk,Time charter: Passenger Packet (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_fc,Time charter: Charter Freighter (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_fs,Time charter: Slow Freighter (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_lf,Time charter: Light Freighter (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_pr,Time charter: Prospector (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_nh,Time charter: Nuclear Hauler (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_eb,Time charter: Electric Barge (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+charter_ht,Time charter: Helium Tanker (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
