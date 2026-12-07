@@ -291,8 +291,11 @@ async function drzewo(){
   // WIRTUALNE KATALOGI (Mistrz Gry, decyzja Andrzeja 05.12.2026): podległe jednostki według rodzaju z kodu numeru; wszystkie katalogi zwinięte (rozwijane po kolei; otwarty tylko korzeń); licznik w nawiasie; dane bez zmian
   const KAT=[['HOME','🏠 Households [gospodarstwa domowe]'],['CORP|BANK|CLR|SOLE|PART','🏢 Firms [firmy]'],['SHIP','🚀 Ships and craft [statki i pojazdy]'],['STN|CITY','🏗️ Stations and cities [stacje i miasta]'],['PLAN|ROCK','🪐 Bodies [ciała niebieskie]'],['ITEM|MOD','📦 Items [przedmioty]']];
   const kod=n=>(n||'').split('-')[0];let w='';const reszta=dz.slice();
+  const pod=(n,h=0)=>h>20?0:J.filter(y=>y.nadrzedna===n).reduce((s,y)=>s+1+pod(y.numer,h+1),0);
   KAT.forEach(([k,naz])=>{const ks=k.split('|');const gr=reszta.filter(y=>ks.includes(kod(y.numer)));if(!gr.length)return;gr.forEach(y=>reszta.splice(reszta.indexOf(y),1));
-   w+=`<li><details><summary>${naz} (${gr.length})</summary><ul>${gr.map(y=>wezel(y,g+1)).join('')}</ul></details></li>`});
+   // licznik: bezpośrednio + wszystko w środku; katalogi pod korzeniem otwarte (Andrzej 07.12.2026: „są tylko 4 rzeczy”, choć w środku jest wszystko)
+   const wsz=gr.reduce((s,y)=>s+1+pod(y.numer),0);
+   w+=`<li><details${g===0?' open':''}><summary>${naz} (${gr.length}${wsz>gr.length?' · '+wsz+' inside [w środku]':''})</summary><ul>${gr.map(y=>wezel(y,g+1)).join('')}</ul></details></li>`});
   w+=reszta.map(y=>wezel(y,g+1)).join('');
   if(lu.length){const dzialy={};lu.forEach(p=>{(dzialy[p.dzial||'—']=dzialy[p.dzial||'—']||[]).push(p)});const kl=Object.keys(dzialy).sort();
    const li=p=>`<li>${lnk(p.numer,p.numer+' '+p.imie+' '+p.nazwisko)} <span class="note">${esc(p.stopien||'')}</span></li>`;
