@@ -115,7 +115,7 @@ SHIP-HALLEY,loga,research_bureau;compact_of_charters;charter_bank;third_signatur
 SHIP-HALLEY,flagi_zalogi,yes,
 SHIP-HALLEY,naklejki_wyglad,decal band between the ring and the hangar on both sides; markings on by default,
 SHIP-HALLEY,swiatla_pierscienia,12 small red warning lights around the outer rim of the ring,
-SHIP-HALLEY,okna_podlogi,"4 small floor windows in the Viewing lounge (R1-L1, pomieszczenia.csv: okna na kosmos)",
+SHIP-HALLEY,okna_podlogi,"4 small floor windows in the Viewing lounge (R1-L1, pomieszczenia.csv: windows to space)",
 SHIP-KITTIWAKE,flaga,US,
 SHIP-NIULANG,kolor_kadluba,#c4c8cd,
 SHIP-NIULANG,material_kadluba,satin metal with panel plating (metallic sheen),
