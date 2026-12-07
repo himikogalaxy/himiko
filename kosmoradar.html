@@ -325,13 +325,16 @@ function karta(ids){
   k.innerHTML='<button class="x" aria-label="'+T('Zamknij','Close')+'">✕</button>'+h;k.style.display='block';k.style.borderLeftColor=(D.statki[ids[0]]||{}).kol||'var(--shp)';
   k.querySelector('.x').onclick=()=>{sel=null;karta(null)};
   k.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{follow=follow===b.dataset.f?null:b.dataset.f;if(follow){if(tryb==='2d'&&sc<3)ustawZ(3);if(tryb==='3d'&&dist>8)dist=8}rys()})}
-// sterowanie: 2D przeciąganie = przesuwanie; 3D lewy = przesuwanie, prawy / Shift / palec = obrót; kółko, szczypanie, suwak = przybliżenie
+// sterowanie: 2D przeciąganie = przesuwanie; 3D lewy = przesuwanie, prawy / Shift / jeden palec = obrót, dwa palce = przesuwanie; kółko, szczypanie, suwak = przybliżenie
 const SMIN=0.6,SMAX=20000,DMIN=0.002,DMAX=400;
 function ustawZ(v){if(tryb==='2d'){sc=Math.max(SMIN,Math.min(SMAX,v));$('zoomSuw').value=Math.round(100*Math.log(sc/SMIN)/Math.log(SMAX/SMIN))}
   else{dist=Math.max(DMIN,Math.min(DMAX,v));$('zoomSuw').value=Math.round(100*(1-Math.log(dist/DMIN)/Math.log(DMAX/DMIN)))}rys()}
 const zoomK=f=>tryb==='2d'?ustawZ(sc*f):ustawZ(dist/f);
 $('zoomSuw').oninput=e=>{const v=e.target.value/100;if(tryb==='2d')sc=SMIN*Math.pow(SMAX/SMIN,v);else dist=DMIN*Math.pow(DMAX/DMIN,1-v);rys()};
 $('zIn').onclick=()=>zoomK(1.5);$('zOut').onclick=()=>zoomK(1/1.5);$('zC').onclick=()=>{follow=null;cx=0;cy=0;tgt&&tgt.set(0,0,0);rys()};
+// przesuwanie widoku (Andrzej 07.12.2026: oglądać dowolne miejsce Układu, nie tylko wokół Słońca; na telefonie dwoma palcami)
+function przesun(dx,dy){follow=null;if(tryb==='2d'){cx-=dx/sc;cy+=dy/sc;return}
+  const k=dist*2*Math.tan(C3.fov*Math.PI/360)/cv.clientHeight,X=new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld,0),Y=new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld,1);tgt.addScaledVector(X,-dx*k).addScaledVector(Y,dy*k)}
 const pt=new Map();let pin=0,ruch=0,obr=false;
 cv.addEventListener('contextmenu',e=>e.preventDefault());
 cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);pt.set(e.pointerId,[e.clientX,e.clientY]);ruch=0;obr=(e.pointerType==='mouse'&&(e.button===2||e.shiftKey))||(e.pointerType!=='mouse'&&tryb==='3d')});
@@ -339,10 +342,10 @@ cv.addEventListener('pointermove',e=>{if(!pt.has(e.pointerId))return;const p=pt.
   if(pt.size===1){ruch+=Math.abs(dx)+Math.abs(dy);if(ruch>4){
     if(tryb==='2d'){follow=null;cx-=dx/sc;cy+=dy/sc}
     else if(obr){az-=dx*0.006;el=Math.max(-1.5,Math.min(1.5,el+dy*0.006))}
-    else{follow=null;const k=dist*2*Math.tan(C3.fov*Math.PI/360)/cv.clientHeight,X=new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld,0),Y=new THREE.Vector3().setFromMatrixColumn(C3.matrixWorld,1);tgt.addScaledVector(X,-dx*k).addScaledVector(Y,dy*k)}
+    else przesun(dx,dy);
     rys()}}
   pt.set(e.pointerId,[e.clientX,e.clientY]);
-  if(pt.size===2){const[a,b]=[...pt.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pin)zoomK(d/pin);pin=d;ruch=99;if(tryb==='3d'){az-=dx*0.003;el=Math.max(-1.5,Math.min(1.5,el+dy*0.003))}}});
+  if(pt.size===2){const[a,b]=[...pt.values()],d=Math.hypot(a[0]-b[0],a[1]-b[1]);if(pin)zoomK(d/pin);pin=d;ruch=99;przesun(dx/2,dy/2);rys()}});
 const kon=e=>{const p=pt.get(e.pointerId);pt.delete(e.pointerId);if(pt.size<2)pin=0;if(p&&ruch<=4&&e.type==='pointerup'&&e.button!==2)klik(e)};
 cv.addEventListener('pointerup',kon);cv.addEventListener('pointercancel',kon);
 cv.addEventListener('wheel',e=>{e.preventDefault();zoomK(Math.exp(-e.deltaY*0.0015))},{passive:false});
@@ -375,7 +378,7 @@ const cz=$('czas');cz.max=N-1;cz.value=N-1;cz.oninput=()=>{di=+cz.value;rys()};
 $('dzis').textContent=T('Dziś','Today');$('dzis').onclick=()=>{di=N-1;cz.value=di;stop();rys()};
 function stop(){if(play){clearInterval(play);play=null;$('play').textContent='▶️'}}
 $('play').onclick=()=>{if(play)return stop();if(di>=N-1)di=0;$('play').textContent='⏸';play=setInterval(()=>{di++;cz.value=di;rys();if(di>=N-1)stop()},90)};
-[['zIn',T('Przybliż','Zoom in')],['zOut',T('Oddal','Zoom out')],['zC',T('Wyśrodkuj na Słońcu','Centre on the Sun')],['zoomSuw',T('Przybliżenie','Zoom')],['play',T('Odtwarzaj dzień po dniu','Play day by day')],['czas',T('Data (tylko wstecz)','Date (backwards only)')],['tryb',T('Przełącz widok 2D / 3D (w 3D: lewy przycisk przesuwa, prawy obraca)','Switch 2D / 3D view (in 3D: left button pans, right rotates)')]].forEach(([i,t])=>{$(i).setAttribute('aria-label',t);$(i).title=t});
+[['zIn',T('Przybliż','Zoom in')],['zOut',T('Oddal','Zoom out')],['zC',T('Wyśrodkuj na Słońcu','Centre on the Sun')],['zoomSuw',T('Przybliżenie','Zoom')],['play',T('Odtwarzaj dzień po dniu','Play day by day')],['czas',T('Data (tylko wstecz)','Date (backwards only)')],['tryb',T('Przełącz widok 2D / 3D (w 3D: lewy przycisk albo dwa palce przesuwają, prawy albo jeden palec obraca)','Switch 2D / 3D view (in 3D: left button or two fingers pan, right button or one finger rotates)')]].forEach(([i,t])=>{$(i).setAttribute('aria-label',t);$(i).title=t});
 document.documentElement.lang=L;
 function rozmiar(){dpr=Math.min(devicePixelRatio||1,2);const nav=document.getElementById('hk-nav');document.documentElement.style.setProperty('--hktop',(nav?nav.offsetHeight:0)+'px');
   cv.width=cv.clientWidth*dpr;cv.height=cv.clientHeight*dpr;if(R3){R3.setPixelRatio(dpr);rozmiar3()}rys()}
