@@ -12,11 +12,12 @@ CL,0001,random
 CLR,0001,seq
 CN,0001,random
 CO,0001,random
-CORP,0010,seq
+CORP,0012,seq
 CZ,0001,random
 DE,0006,random
 DK,0003,random
 DNB,0000,random
+DRK,0003,seq
 EE,0001,random
 EG,0002,random
 ES,0003,random
