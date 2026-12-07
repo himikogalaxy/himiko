@@ -1,6 +1,10 @@
 id,nazwa,typ,symulacja,budzet_badan_kr,budzet_rok,budzet_wydany_kr,jednostki,instytucja,kasa,zasoby,flota,technologie,relacje,data_zmiany,nazwa_krotka
 FAC-0001,Solar Research Bureau,international organisation,full,30000000000,2085,0,SHIP-HALLEY,,,,,,owner of Halley with Compact of Charters,2085-08-22,Research Bureau
-FAC-0002,United States,state,fog,50000000000,2085,0,,,,,,,boycotted the UN mission; runs Kittiwake supply line for Seam research results,2085-08-22,
+FAC-0002,United States,state,fog,50000000000,2085,0,,,,,,,boycotted the UN mission; runs Kittiwake supply line for Seam research results; union with Canada and Mexico; Mexico keeps the right to send its own people (3 Mexicans on Halley despite the US boycott: US–Mexico dispute),2085-08-24,
 FAC-0003,Compact of Charters,charter alliance,fog,20000000000,2085,0,,,,,,,co-owner of Halley,2085-08-22,
 FAC-0004,The Order,order,fog,500000000,2085,0,,,,,,,keeper of cold patterns and archives,2085-08-22,
 FAC-0005,Charter Bank,bank,fog,0,2085,0,,BANK-0001,,,,,no own research; buys licences and finances others,2085-08-22,
+FAC-0006,European Union,state bloc,fog,60000000000,2085,0,,,,,,,European Union with the United Kingdom (returned to the Union for security after the fall of the US empire); its states are not separate groups,2085-08-24,EU
+FAC-0007,Chinese bloc,state bloc,fog,70000000000,2085,0,,,,,,,Chinese bloc; its states are not separate groups; opposes US hegemony at Himiko,2085-08-24,
+FAC-0008,Russian bloc,state bloc,fog,15000000000,2085,0,,,,,,,Russian bloc; its states are not separate groups; opposes US hegemony at Himiko,2085-08-24,
+FAC-0009,Indian bloc,state bloc,fog,30000000000,2085,0,,,,,,,Indian bloc; its states are not separate groups,2085-08-24,

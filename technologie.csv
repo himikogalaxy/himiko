@@ -131,3 +131,18 @@ seed_ship,Seed ship (pathfinder),space_probes,medium,AST;ENG,nuclear_electric,no
 gw_detectors,Space gravitational-wave detectors,space_probes,giant,PHY;AST,laser_links,no,2040,,,,,,,,,,,2085-08-22
 rift_detectors,Rift detectors,space_probes,large,PHY;AST,gw_detectors;quantum_computers,no,2079,,,,,,,,,,,2085-08-22
 radiation_suit,Radiation-absorbing suit,space_life,medium,LSU;ENG,advanced_eva;radiation_shielding,no,2081,,,,,,,osoba z kombinezonem (przedmioty.csv: Radiation-absorbing suit) dostaje o prom_kombinezon_proc (30 %) mniej dawki promieniowania (promieniowanie.py),,,,2085-08-23
+regolith_oxygen,In-situ oxygen from regolith,space_resources,medium,ENG;LSU,lunar_bases,no,2055,,,,,,,,,,,2085-08-24
+asteroid_ice,Asteroid ice harvesting,space_resources,large,ENG,asteroid_mining,no,2065,,,,,,,,,,,2085-08-24
+orbital_smelting,Orbital smelting,space_resources,large,ENG;PHY,asteroid_mining;orbital_printing,no,2070,,,,,,,,,,,2085-08-24
+bioregenerative_ls,Bioregenerative life support,space_life,large,BIO;LSU,closed_loop;space_hydroponics,no,2074,,,,,,,,,,,2085-08-24
+mcp_suits,Mechanical counter-pressure suits,space_life,medium,EVA;ENG,advanced_eva,no,2066,,,,,,,,,,,2085-08-24
+bone_loss_therapy,Microgravity bone-loss therapy,medicine,medium,BIO;DOC,orbital_adaptation,no,2060,,,,,,,,,,,2085-08-24
+dna_repair_drugs,Radiation DNA-repair drugs,medicine,medium,BIO;DOC,quiet_cure;radiation_shielding,no,2076,,,,,,,,,,,2085-08-24
+mini_magnetosphere,Mini-magnetosphere,space_shield,large,PHY;ELE,storm_coil,no,,,,,,,,,,,,2085-08-24
+magsail_braking,Magnetic sail braking,space_drive,large,PHY;ENG,storm_coil;ion_drives,no,,,,,,,,,,,,2085-08-24
+dtn,Delay-tolerant networking,communications,small,COM,deep_laser_comm,no,2040,,,,,,,,,,,2085-08-24
+zero_g_factories,Zero-g fibre and crystal factories,production,medium,ENG;PHY,commercial_stations,no,2045,,,,,,,,,,,2085-08-24
+direct_air_capture,Direct air capture,climate,large,ENG,smr,no,2035,,,,,,,,,,,2085-08-24
+suborbital_p2p,Suborbital point-to-point rockets,transport,medium,ENG,reusable_rockets,no,2042,,,,,,,,,,,2085-08-24
+antimatter_fusion,Antimatter-catalysed fusion,space_drive,giant,PHY;ENG,pulsed_fusion,no,,,,,,,,,,,,2085-08-24
+metallic_hydrogen,Metallic hydrogen fuel,space_drive,giant,PHY;ENG,rt_superconductors,no,,,,,,,,,,,,2085-08-24

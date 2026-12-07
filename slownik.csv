@@ -1351,3 +1351,22 @@ Workshop supervisor,Workshop supervisor,kierowniczka warsztatów,kierowniczka wa
 Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
+European Union,European Union,Unia Europejska,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
+Chinese bloc,Chinese bloc,Blok chiński,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
+Russian bloc,Russian bloc,Blok rosyjski,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
+Indian bloc,Indian bloc,Blok indyjski,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
+In-situ oxygen from regolith,In-situ oxygen from regolith,tlen z regolitu,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Asteroid ice harvesting,Asteroid ice harvesting,lód z planetoid na paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Orbital smelting,Orbital smelting,wytop metali na orbicie,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Bioregenerative life support,Bioregenerative life support,rośliny i mikroby zamiast filtrów,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Mechanical counter-pressure suits,Mechanical counter-pressure suits,obcisłe skafandry,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Microgravity bone-loss therapy,Microgravity bone-loss therapy,ochrona kości w nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Radiation DNA-repair drugs,Radiation DNA-repair drugs,leki naprawiające DNA po promieniowaniu,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Mini-magnetosphere,Mini-magnetosphere,plazmowa tarcza wokół statku,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Magnetic sail braking,Magnetic sail braking,hamowanie żaglem magnetycznym,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Delay-tolerant networking,Delay-tolerant networking,sieć odporna na opóźnienia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Zero-g fibre and crystal factories,Zero-g fibre and crystal factories,włókna i kryształy z nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Direct air capture,Direct air capture,wychwyt CO₂ z powietrza,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Suborbital point-to-point rockets,Suborbital point-to-point rockets,rakiety Ziemia–Ziemia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Antimatter-catalysed fusion,Antimatter-catalysed fusion,fuzja zapalana antymaterią,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Metallic hydrogen fuel,Metallic hydrogen fuel,metaliczny wodór jako paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
