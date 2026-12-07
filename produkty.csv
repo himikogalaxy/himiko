@@ -104,3 +104,5 @@ charter_pr,Time charter: Prospector (per day),service,0,dzien,,,"czarter statku 
 charter_nh,Time charter: Nuclear Hauler (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
 charter_eb,Time charter: Electric Barge (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
 charter_ht,Time charter: Helium Tanker (per day),service,0,dzien,,,"czarter statku z załogą na czas, paliwo płaci czarterujący; stawka bazowa: ekonomia.czarter_wzorzec"
+general_cargo,General cargo,goods,0,t,,,"cargo of a charter voyage (ladunki.csv, direction charter): what it carries is told by the route description in czarter_trasy.csv; no price, because the goods belong to the charterer in the mist; PROPOSAL Himiko Architekt 6, 07.12.2026"
+passengers,Passengers,service,0,kg,,,"mass of passengers with baggage and provisions for the voyage in the ship's cargo (ladunki.csv, direction charter): czarter_pasazer_kg per person; people in the mist, not in ludzie.csv; PROPOSAL Himiko Architekt 6, 07.12.2026"
