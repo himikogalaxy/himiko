@@ -1,11 +1,9 @@
 skrot,en,pl,opis_en,opis_pl,rodzaj
-ANIM,animal,zwierzę,register of animals,rejestr zwierząt,unit code
 AR,Argentina,Argentyna,country code (people numbers),kod kraju (numery ludzi),country
 AST,Astronomy,astronomia,skill (level 1–10),umiejętność (poziom 1–10),skill
 ATR,After the Rift,po Szczelinie,game calendar: year·day counted from the Opening (0·000 ATR = 19 Oct 2084),kalendarz gry: rok·dzień od Otwarcia (0·000 ATR = 19.10.2084),time
 AU,astronomical unit,jednostka astronomiczna,"distance Earth–Sun, about 150 million km (also: country code Australia)","odległość Ziemia–Słońce, ok. 150 mln km (też: kod kraju Australia)",measure
 AU,Australia,Australia,country code (people numbers),kod kraju (numery ludzi),country
-BANK,bank,bank,company code,kod firmy,unit code
 BD,Bangladesh,Bangladesz,country code (people numbers),kod kraju (numery ludzi),country
 BIO,Biology,biologia,skill (level 1–10),umiejętność (poziom 1–10),skill
 BR,Brazil,Brazylia,country code (people numbers),kod kraju (numery ludzi),country
@@ -14,16 +12,13 @@ CA,Canada,Kanada,country code (people numbers),kod kraju (numery ludzi),country
 CAR,Care,"opieka i ratownictwo (pielęgniarki, sanitariusze)",skill (level 1–10),umiejętność (poziom 1–10),skill
 CBT,Close combat,walka wręcz,skill (level 1–10),umiejętność (poziom 1–10),skill
 CD,DR Congo,DR Konga,country code (people numbers),kod kraju (numery ludzi),country
-CITY,city,miasto,unit code,kod jednostki,unit code
 CIV,Civil piloting,"pilotaż jednostek cywilnych (promy, transportowce)",skill (level 1–10),umiejętność (poziom 1–10),skill
 CL,Chile,Chile,country code (people numbers),kod kraju (numery ludzi),country
-CLR,Clearing Union,Unia Rozliczeniowa,issuer of the Credit,wydawca Kredytu,unit code
 CMD,Command,dowodzenie,skill (level 1–10),umiejętność (poziom 1–10),skill
 CN,China,Chiny,country code (people numbers),kod kraju (numery ludzi),country
 CO,Colombia,Kolumbia,country code (people numbers),kod kraju (numery ludzi),country
 COM,Communications,łączność,skill (level 1–10),umiejętność (poziom 1–10),skill
 COO,Cooking,gotowanie,skill (level 1–10),umiejętność (poziom 1–10),skill
-CORP,corporation,korporacja,company code,kod firmy,unit code
 CRY,Ciphers,szyfry,skill (level 1–10),umiejętność (poziom 1–10),skill
 CY,Fast courier / yacht,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 CZ,Czechia,Czechy,country code (people numbers),kod kraju (numery ludzi),country
@@ -42,8 +37,6 @@ ES,Spain,Hiszpania,country code (people numbers),kod kraju (numery ludzi),countr
 ET,Ethiopia,Etiopia,country code (people numbers),kod kraju (numery ludzi),country
 EVA,extravehicular activity,wyjście w próżnię,work outside the ship (also a skill),praca poza statkiem (też umiejętność),technology
 EVA,Spacewalk,praca w próżni,skill (level 1–10),umiejętność (poziom 1–10),skill
-EXT,external account,konto zewnętrzne,money of someone outside the fully counted world,pieniądze kogoś spoza świata liczonego w pełni,unit code
-FAC,faction,frakcja,"state, organisation or alliance","państwo, organizacja albo sojusz",unit code
 FC,Charter Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 FIR,Firefighting,gaszenie pożarów (dodatkowa funkcja: strażak pokładowy),skill (level 1–10),umiejętność (poziom 1–10),skill
 FK,Colony Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
@@ -55,7 +48,6 @@ GCR,galactic cosmic rays,promieniowanie kosmiczne,the radiation of deep space,pr
 GH,Ghana,Ghana,country code (people numbers),kod kraju (numery ludzi),country
 GR,Greece,Grecja,country code (people numbers),kod kraju (numery ludzi),country
 HLM,Ship helm,sterowanie okrętem,skill (level 1–10),umiejętność (poziom 1–10),skill
-HOME,household,gospodarstwo domowe,shared money of a couple,wspólne pieniądze pary,unit code
 HR,Croatia,Chorwacja,country code (people numbers),kod kraju (numery ludzi),country
 HT,Helium tanker,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 HU,Hungary,Węgry,country code (people numbers),kod kraju (numery ludzi),country
@@ -66,12 +58,9 @@ IN,India,Indie,country code (people numbers),kod kraju (numery ludzi),country
 INV,Investigation,śledztwo,skill (level 1–10),umiejętność (poziom 1–10),skill
 IR,Iran,Iran,country code (people numbers),kod kraju (numery ludzi),country
 IT,Italy,Włochy,country code (people numbers),kod kraju (numery ludzi),country
-ITEM,item,sprzęt,equipment tracked one by one,sprzęt śledzony pojedynczo,unit code
 JO,Jordan,Jordania,country code (people numbers),kod kraju (numery ludzi),country
 JP,Japan,Japonia,country code (people numbers),kod kraju (numery ludzi),country
 KE,Kenya,Kenia,country code (people numbers),kod kraju (numery ludzi),country
-KOP,envelope,koperta,sealed envelope (secret),zapieczętowana koperta (tajna),unit code
-KOT,anchor,kotwica,canon event the engine steers to,"zdarzenie kanonu, do którego zmierza silnik",unit code
 KR,South Korea,Korea Południowa,country code (people numbers),kod kraju (numery ludzi),country
 Kr,Credit,Kredyt,the one currency of the world,jedyna waluta świata,measure
 L1,Lagrange point 1,punkt Lagrange'a L1,balance point between Earth and Moon,punkt równowagi między Ziemią a Księżycem,place
@@ -83,7 +72,6 @@ LN,Liner,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (n
 LOG,Logistics,logistyka,skill (level 1–10),umiejętność (poziom 1–10),skill
 LSU,Life support,podtrzymanie życia,skill (level 1–10),umiejętność (poziom 1–10),skill
 MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pikowana folia na zbiornikach,technology
-MOD,module,moduł,unit code,kod jednostki,unit code
 MX,Mexico,Meksyk,country code (people numbers),kod kraju (numery ludzi),country
 MY,Malaysia,Malezja,country code (people numbers),kod kraju (numery ludzi),country
 NAV,Navigation,nawigacja,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -94,7 +82,6 @@ NL,Netherlands,Holandia,country code (people numbers),kod kraju (numery ludzi),c
 NO,Norway,Norwegia,country code (people numbers),kod kraju (numery ludzi),country
 NTR,nuclear thermal rocket,napęd jądrowo-cieplny,drive heating hydrogen in a reactor,napęd grzejący wodór w reaktorze,technology
 OT,Orbital tug,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-PART,partnership,spółka osobowa,company code,kod firmy,unit code
 PC,Patrol cutter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 PE,Peru,Peru,country code (people numbers),kod kraju (numery ludzi),country
 PH,Philippines,Filipiny,country code (people numbers),kod kraju (numery ludzi),country
@@ -102,31 +89,23 @@ PHY,Physics,fizyka,skill (level 1–10),umiejętność (poziom 1–10),skill
 PK,Pakistan,Pakistan,country code (people numbers),kod kraju (numery ludzi),country
 PK,Passenger packet,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 PL,Poland,Polska,country code (people numbers),kod kraju (numery ludzi),country
-PLAN,planet or moon,planeta albo księżyc,unit code,kod jednostki,unit code
 PR,Prospecting vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 PSV,Private Space Vessel,prywatny statek kosmiczny,hull prefix of every private company,przedrostek burtowy wszystkich firm prywatnych,ship prefix
 PY,Paraguay,Paragwaj,country code (people numbers),kod kraju (numery ludzi),country
 RCS,reaction control system,silniczki manewrowe,small thrusters for turning and docking,małe silniczki do obracania i dokowania,technology
 REC,Records,zapis i archiwa,skill (level 1–10),umiejętność (poziom 1–10),skill
 RES,Research,badania naukowe,skill (level 1–10),umiejętność (poziom 1–10),skill
-RND,RND,RND,sequential code (meaning: no data),kod po kolei (znaczenie: nie mam tej danej),unit code
-ROCK,rock / asteroid,skała / planetoida,unit code,kod jednostki,unit code
 RU,Russia,Rosja,country code (people numbers),kod kraju (numery ludzi),country
 SA,Saudi Arabia,Arabia Saudyjska,country code (people numbers),kod kraju (numery ludzi),country
 SC,Atmospheric mining aerospacecraft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 SCR,Small craft and fighters,pilotaż małych jednostek i myśliwców,skill (level 1–10),umiejętność (poziom 1–10),skill
 SE,Sweden,Szwecja,country code (people numbers),kod kraju (numery ludzi),country
-SEAL,seal of the Order,pieczęć Zakonu,register of seals,rejestr pieczęci,unit code
 SEC,Security,ochrona,skill (level 1–10),umiejętność (poziom 1–10),skill
 SG,Singapore,Singapur,country code (people numbers),kod kraju (numery ludzi),country
-SHIP,ship,statek,unit code (also ship's boats and craft),kod jednostki (też jednostki pokładowe),unit code
 SN,Senegal,Senegal,country code (people numbers),kod kraju (numery ludzi),country
 SOC,People,ludzie i rozmowa,skill (level 1–10),umiejętność (poziom 1–10),skill
-SOLE,sole trader,firma jednoosobowa,company code,kod firmy,unit code
 ST,Supply Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-STN,station or base,stacja albo baza,unit code,kod jednostki,unit code
 SV,Long-Range Survey Vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-SYS,star system,układ gwiezdny,top of the unit tree,szczyt drzewa jednostek,unit code
 TH,Thailand,Tajlandia,country code (people numbers),kod kraju (numery ludzi),country
 TN,Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 TR,Turkey,Turcja,country code (people numbers),kod kraju (numery ludzi),country
@@ -136,9 +115,7 @@ UA,Ukraine,Ukraina,country code (people numbers),kod kraju (numery ludzi),countr
 UNS,United Nations Ship,statek ONZ,hull prefix: UN + Compact of Charters,przedrostek burtowy: ONZ + Compact of Charters,ship prefix
 US,United States,Stany Zjednoczone,country code (people numbers),kod kraju (numery ludzi),country
 USS,United States Ship,statek USA,hull prefix: US Navy,przedrostek burtowy: US Navy,ship prefix
-VEH,ground vehicle,pojazd naziemny,unit code,kod jednostki,unit code
 VN,Vietnam,Wietnam,country code (people numbers),kod kraju (numery ludzi),country
-WAT,thread,wątek,story thread from the chronicle,wątek fabularny z kroniki,unit code
 WRI,Writing,pisanie,skill (level 1–10),umiejętność (poziom 1–10),skill
 Z,relative on Earth,krewny na Ziemi,family member who stayed on Earth,"członek rodziny, który został na Ziemi",unit code
 ZA,South Africa,Republika Południowej Afryki,country code (people numbers),kod kraju (numery ludzi),country
