@@ -455,6 +455,8 @@ CN-75954,2038-10-22,46·009 BTR,birth,1,Born (CN)
 CN-75954,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-75954,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-072
 CN-75954,2085-08-22,0·307 ATR,work,1,Post: Gas plant shift supervisor (Lassell Station)
+CN-75954,2085-08-25,0·310 ATR,health,1,Illness
+CN-75954,2085-08-25,0·310 ATR,decision,1,Decision: Strange symptoms → ignore
 CN-76339,2031-09-01,53·062 BTR,birth,1,Born (CN)
 CN-76339,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-76339,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-055
@@ -1206,6 +1208,7 @@ LB-50418,2047-12-25,36·308 BTR,birth,1,Born (LB)
 LB-50418,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 LB-50418,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-100
 LB-50418,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
+LB-50418,2085-08-25,0·310 ATR,health,1,Illness
 MX-0001,2044-12-25,39·308 BTR,birth,1,Born (MX)
 MX-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Anselm Okwu
 MX-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-029
@@ -1552,6 +1555,7 @@ SHIP-VOYAGER,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living wo
 SHIP-VOYAGER,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,1,"Registered: ship (Andree Nomada, sole trader)"
 SHIP-VOYAGER,2085-08-24,0·309 ATR,work,1,"Voyager: evacuation drill — Evacuation drill: present 1, lifeboats 1"
+SHIP-VOYAGER,2085-08-25,0·310 ATR,failure,1,Shield hit
 SHIP-ZHINU,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Zhinü: evacuation drill — Evacuation drill: present 4, lifeboats 2"
@@ -1719,6 +1723,8 @@ VEH-0003,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0004,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0005,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0006,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
+VEH-0006,2085-08-25,0·310 ATR,failure,1,Minor vehicle failure
+VEH-0006,2085-08-25,0·310 ATR,failure,1,Failure: Drive
 VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0008,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0008,2085-08-24,0·309 ATR,failure,1,"LS-TG-1: minor vehicle failure — FAILURE VEH-0008 Drive: minor (working), 10 working days: slower, higher energy use"

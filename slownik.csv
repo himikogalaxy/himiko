@@ -765,6 +765,7 @@ Hyperscale data centers,Hyperscale data centers,hiperskalowe centra danych,,
 Hypersonic missiles,Hypersonic missiles,pociski hipersoniczne,,
 Ice miner,Ice miner,górnik lodu,górniczka lodu,
 Ice Whipple shields,Ice Whipple shields,tarcze Whipple'a z lodu,,
+illness,illness,choroba,,
 Implants,Implants,Implanty,,
 Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
 Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
@@ -959,6 +960,7 @@ Organic tar,Organic tar,Smoła organiczna,,
 organizer,organizer,organizator,,
 Orrin-Hale Fund,Orrin-Hale Fund,Fundusz Orrin-Hale,,jednostki.csv:nazwa (Wielki audyt O12)
 Outbreak,Outbreak,epidemia,,
+overdraft loan,overdraft loan,pożyczka na debet,,
 Oxygen,Oxygen,Tlen,,
 oxygen,oxygen,tlen,,
 Paper copies of the record,Paper copies of the record,kopie papierowe zapisu,,
@@ -1177,6 +1179,7 @@ Shelter supplies,Shelter supplies,zapasy schronu,,
 Shelter warden,Shelter warden,opiekun schronu,,
 shield ice,shield ice,lód tarczy,,
 Shield water tank,Shield water tank,woda osłonowa,,
+shield_strike,shield_strike,trafienie tarczy,,
 Shielding,Shielding,osłona reaktora,,
 ship,ship,okręt,,
 ship loan,ship loan,kredyt na statek,,dlugi.csv

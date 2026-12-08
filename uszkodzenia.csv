@@ -1,2 +1,3 @@
 statek,przedzial,urzadzenie,od_kiedy,zdarzenie,status,stopien,roboczodni,postep,czesci,sprzet_pkt,naprawione_dnia,uwaga,czesci_kg
-VEH-0008,DRIVE,Drive,2085-08-24,awaria pojazdu naziemnego (praca),w naprawie,lekkie,10,4.00,nie potrzeba,0,,"slower, higher energy use",5
+VEH-0008,DRIVE,Drive,2085-08-24,awaria pojazdu naziemnego (praca),w naprawie,lekkie,10,8.00,nie potrzeba,0,,"slower, higher energy use",5
+VEH-0006,DRIVE,Drive,2085-08-25,awaria pojazdu naziemnego (praca),uszkodzone,lekkie,10,0,nie potrzeba,0,,"slower, higher energy use",
