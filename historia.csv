@@ -72,6 +72,7 @@ BD-78028,2056-04-28,28·181 BTR,birth,1,Born (BD)
 BD-78028,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 BD-78028,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-084
 BD-78028,2085-08-22,0·307 ATR,work,1,Post: Senior life support technician (Lassell Station)
+BD-78028,2085-08-26,0·311 ATR,money,2,Large transaction
 BD-94942,2050-07-05,34·115 BTR,birth,1,Born (BD)
 BD-94942,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 BD-94942,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-016
@@ -161,6 +162,7 @@ CN-15665,2032-03-10,52·236 BTR,birth,1,Born (CN)
 CN-15665,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-15665,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-022
 CN-15665,2085-08-22,0·307 ATR,work,1,Post: Mining foreman (Lassell Station)
+CN-15665,2085-08-26,0·311 ATR,money,2,Large transaction
 CN-16456,2048-06-12,36·138 BTR,birth,1,Born (CN)
 CN-16456,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-16456,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-023
@@ -251,6 +253,8 @@ CN-35435,2036-11-09,47·356 BTR,birth,1,Born (CN)
 CN-35435,2085-08-22,0·307 ATR,arrival,2,Arrived
 CN-35435,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-004
 CN-35435,2085-08-22,0·307 ATR,work,1,Post: Archivist of the Order (Lassell Station)
+CN-35435,2085-08-26,0·311 ATR,money,2,Large transaction
+CN-35435,2085-08-26,0·311 ATR,money,2,Large transaction
 CN-35547,2060-03-03,24·236 BTR,birth,1,Born (CN)
 CN-35547,2081-03-21,3·213 BTR,relations,1,Became friends with Arif Ahmed
 CN-35547,2085-08-22,0·307 ATR,arrival,2,"Wei Liu (CN-35547), Arif Ahmed (BD-24729): new people — CN-35547: assignment C5 Archive / Archive does not exist at STN-60846: to be decided; BD-24729: assignment C5 Archive / Archive does not exist at STN-60846: to be decided"
@@ -1064,6 +1068,8 @@ IL-63162,2047-03-03,37·240 BTR,birth,1,Born (IL)
 IL-63162,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 IL-63162,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-006
 IL-63162,2085-08-22,0·307 ATR,work,1,"Post: Branch manager, Charter Bank (Lassell Station)"
+IL-63162,2085-08-26,0·311 ATR,money,2,Large transaction
+IL-63162,2085-08-26,0·311 ATR,money,2,Large transaction
 IT-0001,2039-12-30,44·305 BTR,birth,1,Born (IT)
 IT-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-026
 IT-0001,2085-08-15,0·300 ATR,work,1,Post: Optics (Halley)
@@ -1532,6 +1538,7 @@ SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Merlin: evacuation drill — Evacuatio
 SHIP-NIULANG,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"Sabbir Ahmed (BD-42720), Wei Li (CN-17083), Dana Zoubi (JO-80662) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, BD 1, JO 1"
 SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Niulang: evacuation drill — Evacuation drill: present 4, lifeboats 2"
+SHIP-NIULANG,2085-08-26,0·311 ATR,money,2,Large transaction
 SHIP-STONECHAT,2050-01-01,34·300 BTR,arrival,1,Registered: ship (Stonechat Prospecting)
 SHIP-STONECHAT,2085-08-22,0·307 ATR,arrival,2,"Mei Liu (CN-14524), Usman Butt (PK-80144), Ling Zhang (CN-16857): new unit — variant: Old hull, refitted (35 years old, built 2050), builder: Sagan Dock Cooperative, refit: Ceres Salvage & Refit; new ship SHIP-STONECHAT in statki.csv (masses and exhaust velocity from the Prospector template);… (Tsai)"
 SHIP-STONECHAT,2085-08-22,0·307 ATR,record,2,"Ling Zhang (CN-16857): Living world: newcomer at PLAN-78365: Ling Zhang — Ling Zhang (CN-16857), prospector, 45, company SOLE-0003; aim: a claim on a nearby body (e.g. Nereid), a competitor of Zhao Helium; ship: SHIP-STONECHAT (Prospector, crew of 3 with the newcomer); stays for good (story… (Tsai)"
@@ -1559,6 +1566,7 @@ SHIP-VOYAGER,2085-08-25,0·310 ATR,failure,1,Shield hit
 SHIP-ZHINU,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Zhinü: evacuation drill — Evacuation drill: present 4, lifeboats 2"
+SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,Large transaction
 SHIP-ZHUQUE,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SN-0001,2048-10-05,36·023 BTR,birth,1,Born (SN)
 SN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-034
@@ -1726,9 +1734,12 @@ VEH-0006,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Minor vehicle failure
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Failure: Drive
 VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
+VEH-0007,2085-08-26,0·311 ATR,failure,2,Heavy vehicle failure
+VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool
 VEH-0008,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0008,2085-08-24,0·309 ATR,failure,1,"LS-TG-1: minor vehicle failure — FAILURE VEH-0008 Drive: minor (working), 10 working days: slower, higher energy use"
 VEH-0008,2085-08-24,0·309 ATR,failure,1,Failure: Drive
+VEH-0008,2085-08-26,0·311 ATR,failure,1,Repaired: Drive
 ZA-0001,2044-06-04,40·147 BTR,birth,1,Born (ZA)
 ZA-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-002
 ZA-0001,2085-08-15,0·300 ATR,work,1,Post: Geophysics (Halley)

@@ -1,3 +1,4 @@
 statek,przedzial,urzadzenie,od_kiedy,zdarzenie,status,stopien,roboczodni,postep,czesci,sprzet_pkt,naprawione_dnia,uwaga,czesci_kg
-VEH-0008,DRIVE,Drive,2085-08-24,awaria pojazdu naziemnego (praca),w naprawie,lekkie,10,8.00,nie potrzeba,0,,"slower, higher energy use",5
+VEH-0008,DRIVE,Drive,2085-08-24,awaria pojazdu naziemnego (praca),naprawione,lekkie,10,10.00,nie potrzeba,0,2085-08-26,"slower, higher energy use",5
 VEH-0006,DRIVE,Drive,2085-08-25,awaria pojazdu naziemnego (praca),uszkodzone,lekkie,10,0,nie potrzeba,0,,"slower, higher energy use",
+VEH-0007,WORK,Work tool,2085-08-26,awaria pojazdu naziemnego (praca),uszkodzone,ciężkie,30,0,nie potrzeba,0,,"osprzęt stoi (łyżka, bęben, hak), maszyna uziemiona do naprawy",
