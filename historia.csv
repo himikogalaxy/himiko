@@ -121,6 +121,7 @@ CN-10987,2077-06-05,7·138 BTR,relations,1,Rivalry with Thiago Santos
 CN-10987,2077-06-05,7·138 BTR,relations,1,Mentor and student: Thiago Santos
 CN-10987,2085-08-22,0·307 ATR,work,1,Post: Lander co-pilot (Lassell Station)
 CN-10987,2085-08-23,0·308 ATR,home,1,Quarters assigned: Lassell B2-L1-050
+CN-10987,2085-08-29,0·314 ATR,family,1,Birthday
 CN-11959,2058-10-12,26·014 BTR,birth,1,Born (CN)
 CN-11959,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-11959,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-018
@@ -290,6 +291,8 @@ CN-41489,2029-03-06,55·241 BTR,birth,1,Born (CN)
 CN-41489,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-41489,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-090
 CN-41489,2085-08-22,0·307 ATR,work,1,Post: Mechanic (Lassell Station)
+CN-41489,2085-08-29,0·314 ATR,health,1,Illness
+CN-41489,2085-08-29,0·314 ATR,decision,1,Decision: Strange symptoms → ask for leave
 CN-42014,2048-08-28,36·061 BTR,birth,1,Born (CN)
 CN-42014,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-42014,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-038
@@ -1243,6 +1246,8 @@ NG-0003,2050-07-30,34·090 BTR,birth,1,Born (NG)
 NG-0003,2084-10-19,0·000 ATR,relations,1,Rivalry with Chidi Okafor
 NG-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-002
 NG-0003,2085-08-15,0·300 ATR,work,1,"Post: Navigation, tables (Halley)"
+NG-0003,2085-08-29,0·314 ATR,health,1,Illness
+NG-0003,2085-08-29,0·314 ATR,decision,1,Decision: Strange symptoms → see the doctor
 NG-0004,2047-09-20,37·039 BTR,birth,1,Born (NG)
 NG-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 NG-0004,2085-08-15,0·300 ATR,work,1,Post: Sensors (Halley)
@@ -1736,6 +1741,7 @@ VEH-0005,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0006,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Minor vehicle failure
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Failure: Drive
+VEH-0006,2085-08-29,0·314 ATR,failure,1,Repaired: Drive
 VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Heavy vehicle failure
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool

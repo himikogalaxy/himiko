@@ -7,6 +7,6 @@ zapis_daty,"Year·Day ATR, e.g. 0·300 ATR; before the Rift BTR"
 doba,"24 hours, midnight to midnight Port time (an ATR day = the whole calendar date)"
 tydzien,"7 days, Earth names, continuous with Earth"
 krok,dowolny (dni); bez tur
-teraz_atr,0·313 ATR
-teraz_ziemia,2085-08-28
-teraz_dzien_tygodnia,wtorek
+teraz_atr,0·314 ATR
+teraz_ziemia,2085-08-29
+teraz_dzien_tygodnia,środa
