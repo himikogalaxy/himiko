@@ -16,7 +16,7 @@ nowi_w_zalodze,-5,% penalty to cohesion for every 10% of new people (for 90 days
 izba_chorych_lozka,6,"how many wounded are treated at once; the rest wait, and the risk of death rises"
 dyscyplina_prog,3,morale ≤ this and debt > dyscyplina_dlug_pensji net salaries → roll for mutiny/desertion (bunt_szansa_k100)
 dyscyplina_dlug_pensji,6,debt larger than this many net salaries (together with low morale) → roll for mutiny/desertion
-opoznienie_lacznosci,distance / speed of light,"calculated by script from the odleglosc_od_ziemi_au column in statki.csv (1 AU ≈ 8,3 min one way); canon (Book One): Halley at the Seam approx. 75 AU from Earth, the radio signal takes 10,5 h; radio does NOT pass through the Seam/Line: a message from beyond the Seam returns only by ship (courier)"
+opoznienie_lacznosci,distance / speed of light,"calculated by script from the odleglosc_od_ziemi_au column in statki.csv (1 AU ≈ 8.3 min one way); canon (Book One): Halley at the Rift, about 75 AU away (75 AU from the Sun; 74–76 AU from Earth, depending on the date), the radio signal takes about 10.5 h; radio does NOT pass through the Rift/Line: a message from beyond the Rift returns only by ship (courier)"
 jakosc_bazowa,7,food quality with full stocks (the ship's galley); penalties for lack of fresh food and of any food are subtracted from this value
 morale_bazowe,indywidualne,"everyone has their own starting point (character), column morale_bazowe in ludzie_zycie.csv; at start = morale at 0·300 ATR"
 umiejetnosci_skala,1–10,"each level = +10% to the d100 roll, result at most 95%; on the card level/2 department icons, an odd level = half an icon (e.g. level 5 = 2,5 icons, level 10 = 5 icons)"

@@ -149,7 +149,7 @@ const N=D.dni.length; let di=N-1;                       // indeks dnia (suwak cz
 let sc=8, cx=0, cy=0, logm=false, follow=null, sel=null, ruler=false, rp=[], play=null, dpr=1;
 let tryb=!window.THREE?'2d':'3d', realna=false;   // zawsze 3D, także na telefonie (Andrzej 06.12.2026); 2D tylko przyciskiem albo gdy brak three.js
 const UKR=new Set();                                     // właściciele ukryci w legendzie
-const NAZ={'PLAN-0001':T('Ziemia','Earth'),'PLAN-78405':T('Neptun','Neptune'),'SEAM':T('Szew','the Seam'),'SUN':T('Słońce','Sun')};
+const NAZ={'PLAN-0001':T('Ziemia','Earth'),'PLAN-78405':T('Neptun','Neptune'),'SEAM':T('Szczelina','the Rift'),'SUN':T('Słońce','Sun')};
 const PCOL={Mercury:'#b9b2a6',Venus:'#e8d3a2',Earth:'#5fa8ff',Mars:'#e0704a',Jupiter:'#e3c08f',Saturn:'#e8d48a',Uranus:'#9fe0e6',Neptune:'#5f86ff'};
 const PR={Mercury:3,Venus:4,Earth:4.5,Mars:3.5,Jupiter:7,Saturn:6.5,Uranus:5.5,Neptune:5.5};
 const PRKM={Mercury:2440,Venus:6052,Earth:6371,Mars:3390,Jupiter:69911,Saturn:58232,Uranus:25362,Neptune:24622};   // prawdziwe promienie [km]
@@ -256,7 +256,7 @@ function rys2(){
   {const [x,y,z]=D.szew.xyz,s=scr(x,y),r=Math.hypot(x,y),ux=-y/r,uy=x/r,h=D.szew.dl/2,a=scr(x-ux*h,y-uy*h),b=scr(x+ux*h,y+uy*h);
     const gr=g.createLinearGradient(a[0],a[1],b[0],b[1]);gr.addColorStop(0,'rgba(207,227,255,0)');gr.addColorStop(0.5,'rgba(235,245,255,1)');gr.addColorStop(1,'rgba(207,227,255,0)');
     g.save();g.shadowColor='#cfe3ff';g.shadowBlur=14*dpr;g.strokeStyle=gr;g.lineWidth=3*dpr;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.restore();
-    OB.push({x:s[0],y:s[1],w:waz('seam'),p:3,t:T('Szew','the Seam')+' · '+D.szew.sektor+' · +'+fmt(z,0)+' AU',c:'#dfeaff',r:0,keep:goCel==='Z',xyz:[x,y,z]})}
+    OB.push({x:s[0],y:s[1],w:waz('seam'),p:3,t:T('Szczelina','the Rift')+' · '+D.szew.sektor+' · '+fmt(Math.hypot(x,y,z),0)+T(' AU od Słońca',' AU from the Sun')+' · +'+fmt(z,0)+T(' AU nad ekliptyką',' AU above the ecliptic'),c:'#dfeaff',r:0,keep:goCel==='Z',xyz:[x,y,z]})}
   HIT.length=0;
   for(const gp of grupy(di)){const s=scr(gp.x,gp.y),kol=D.statki[gp.ids[0]].kol;let ang=-Math.PI/2;
     for(const id of gp.ids){const r=shipAt(id,di);const lot=r&&r[4];if(!lot)continue;const a=scr(lot.s[0],lot.s[1]),c=scr(lot.c[0],lot.c[1]),ob=scr(lot.o[0],lot.o[1]);
@@ -336,7 +336,7 @@ function rys3(){
   const OB=[];
   for(const n in D.planety){const s=pr3(O3.pl[n].position),q=D.planety[n].xy[di];if(s){const o={x:s[0],y:s[1],w:waz('planet'),p:2,t:L==='pl'?D.planety[n].pl:n,c:LAB_PLAN,r:PR[n]*1.1*dpr,keep:goCel==='P:'+n,xyz:q,id:'P:'+n};OB.push(o);HIT3.pl.push(o)}}
   HIT3.slonce=pr3(new THREE.Vector3());if(HIT3.slonce)OB.push({x:HIT3.slonce[0],y:HIT3.slonce[1],w:waz('sun'),p:9,t:'',c:'',r:10*dpr,keep:true});
-  {const [x,y,z]=D.szew.xyz,s=pr3(v3(x,y,z));if(s)OB.push({x:s[0],y:s[1],w:waz('seam'),p:3,t:T('Szew','the Seam')+' · '+D.szew.sektor+' · +'+fmt(z,0)+' AU',c:'#dfeaff',r:0,keep:goCel==='Z',xyz:[x,y,z]})}
+  {const [x,y,z]=D.szew.xyz,s=pr3(v3(x,y,z));if(s)OB.push({x:s[0],y:s[1],w:waz('seam'),p:3,t:T('Szczelina','the Rift')+' · '+D.szew.sektor+' · '+fmt(Math.hypot(x,y,z),0)+T(' AU od Słońca',' AU from the Sun')+' · +'+fmt(z,0)+T(' AU nad ekliptyką',' AU above the ecliptic'),c:'#dfeaff',r:0,keep:goCel==='Z',xyz:[x,y,z]})}
   if(dist<4)for(const n in D.planety){const P=D.planety[n],s=pr3(O3.pl[n].position);if(!s)continue;let ib=0;
     for(const b in D.bazy)if(D.bazy[b].przy===P.id){const kb=D.bazy[b].kol||'#cfd6df',ka=Math.PI*0.5+ib++*Math.PI/3;
       OB.push({x:s[0]+Math.cos(ka)*22*dpr,y:s[1]+Math.sin(ka)*22*dpr,w:waz('base'),p:4,t:D.bazy[b].nazwa,c:kb,r:9*dpr,keep:goCel==='B:'+b,xyz:P.xy[di],ring:true,ik:(x,y)=>ikona(g,'station',x,y,0,kb)})}}
@@ -367,7 +367,7 @@ const INNE=[['flip',['Punkt obrotu (flip)','Flip point'],['statek obraca się i 
   ['ahead',['Trasa do celu','Track ahead'],['linia przerywana od statku do celu','dashed line from the ship to the destination']],
   ['planet',['Planeta','Planet'],['kolorowa kropka; księżyce i bazy pojawiają się po przybliżeniu','coloured dot; moons and bases appear when you zoom in']],
   ['orbit',['Orbita planety','Planet orbit'],['cienki okrąg','thin circle']],
-  ['seam',['Szew (Szczelina)','the Seam'],['świecąca rysa w sektorze R-12, ok. 63 AU nad ekliptyką','glowing rift in sector R-12, about 63 AU above the ecliptic']],
+  ['seam',['Szczelina','the Rift'],['świecąca linia w sektorze R-12: 75 AU od Słońca, 63 AU nad ekliptyką (w rzucie na ekliptykę ok. 40 AU); od Ziemi 74–76 AU, zależnie od daty','glowing line in sector R-12: 75 AU from the Sun, 63 AU above the ecliptic (about 40 AU out along it); 74–76 AU from Earth, depending on the date']],
   ['belts',['Pas planetoid i Pas Kuipera','Asteroid belt and Kuiper belt'],['mgiełka między orbitami','haze between the orbits']],
   ['grid',['Siatka i sektory','Grid and sectors'],['pierścienie (litery) × 12 wycinków: np. N-7 = pierścień Neptuna, wycinek 7; okręgi co 1–75 AU','rings (letters) × 12 slices: e.g. N-7 = Neptune ring, slice 7; circles every 1–75 AU']],
   ['delay',['Opóźnienie sygnału','Signal delay'],['w karcie statku: ile godzin światło leci z Ziemi; mapa pokazuje ostatnią znaną pozycję','in a ship card: hours of light from Earth; the map shows the last known position']],
@@ -397,12 +397,12 @@ const OBS=[   // sterowanie mapą (Andrzej 07.12.2026: „ludziom podawać wszys
   ['🛞',['Kółko myszy','Mouse wheel'],['przybliża i oddala','zooms in and out']],
   ['🔍',['Przybliżanie','Zooming in'],['przybliż, żeby zobaczyć mniejsze miejsca i statki; mniej ważne chowają się, gdy brakuje miejsca; „+N” = tyle schowanych tutaj, dotknięcie przybliża','zoom in to see smaller places and ships; less important ones hide when there is no room; “+N” = that many hidden here, tap to zoom in']],
   ['🔘',['Przyciski','Buttons'],null],
-  ['📍',['Idź do…','Go to…'],['skok do Słońca, planety, księżyca, bazy, Szwu albo pasa','jump to the Sun, a planet, a moon, a base, the Seam or a belt']],
+  ['📍',['Idź do…','Go to…'],['skok do Słońca, planety, księżyca, bazy, Szczeliny albo pasa','jump to the Sun, a planet, a moon, a base, the Rift or a belt']],
   ['⌖',['Środek','Centre'],['wraca do Słońca','back to the Sun']],
   ['➕',['+ / − i suwak','+ / − and slider'],['przybliżenie','zoom']],
   ['🎯',['Śledź (na karcie statku)','Follow (on a ship card)'],['mapa jedzie razem ze statkiem','the map moves with the ship']],
   ['🌐',['3D / 2D','3D / 2D'],['przełącza widok przestrzenny i płaski','switches between the space view and the flat view']],
-  ['🔭',['Wewnętrzny, Planety, Do Szwu','Inner, Planets, To the Seam'],['gotowe widoki od Słońca','ready views centred on the Sun']],
+  ['🔭',['Wewnętrzny, Planety, Do Szczeliny','Inner, Planets, To the Rift'],['gotowe widoki od Słońca','ready views centred on the Sun']],
   ['📏',['Linijka','Ruler'],['dotknij dwóch punktów: odległość i czas sygnału','tap two points: distance and signal time']],
   ['▶️',['Suwak czasu, ▶️ i Dziś','Time slider, ▶️ and Today'],['oglądanie minionych dni i powrót do dziś','replay past days and come back to today']]];
 function legObs(){let h='<section><h2>🖐️ '+T('Jak obsługiwać mapę','How to use the map')+'</h2><ul>';
@@ -473,7 +473,7 @@ function klik(e){const r=cv.getBoundingClientRect(),px=(e.clientX-r.left)*dpr,py
 function cele(){const c=[['',T('📍 Idź do…','📍 Go to…')],['S',T('☀️ Słońce','☀️ Sun')]];
   for(const n in D.planety){c.push(['P:'+n,'🪐 '+(L==='pl'?D.planety[n].pl:n)]);if(D.planety[n].id==='PLAN-0001')c.push(['M:'+n,'🌙 '+T('Księżyc','Moon')]);if(D.planety[n].id==='PLAN-78405')c.push(['M:'+n,'🌙 '+T('Tryton','Triton')])}
   for(const b in D.bazy)c.push(['B:'+b,'🏗️ '+D.bazy[b].nazwa]);
-  c.push(['Z',T('✨ Szew','✨ the Seam')],['A',T('🪨 Pas planetoid','🪨 Asteroid belt')],['K',T('🧊 Pas Kuipera','🧊 Kuiper belt')]);return c}
+  c.push(['Z',T('✨ Szczelina','✨ the Rift')],['A',T('🪨 Pas planetoid','🪨 Asteroid belt')],['K',T('🧊 Pas Kuipera','🧊 Kuiper belt')]);return c}
 function idzDo(k){let x=0,y=0,z=0,r=1;const pl=n=>D.planety[n].xy[di];
   if(k==='S')r=0.6;
   else if(k[0]==='P'){[x,y,z]=pl(k.slice(2));r=D.planety[k.slice(2)].a<6?0.25:1.2}
@@ -499,7 +499,7 @@ $('idz').innerHTML=cele().map(([k,t])=>`<option value="${k}">${esc(t)}</option>`
 $('tryb').onclick=()=>ustawTryb(tryb==='3d'?'2d':'3d');
 $('vIn').textContent=T('Wewnętrzny','Inner');$('vIn').onclick=()=>widok(5.5);
 $('vAll').textContent=T('Planety','Planets');$('vAll').onclick=()=>widok(32);
-$('vSeam').textContent=T('Do Szwu','To the Seam');$('vSeam').onclick=()=>widok(80);
+$('vSeam').textContent=T('Do Szczeliny','To the Rift');$('vSeam').onclick=()=>widok(80);
 $('log').textContent=T('Skala log','Log scale');$('log').onclick=e=>{logm=!logm;e.target.classList.toggle('on',logm);rp=[];widok(logm?80:32)};
 $('real').textContent=T('Prawdziwa skala','True scale');$('real').onclick=e=>{realna=!realna;e.target.classList.toggle('on',realna);rys()};
 $('ruler').textContent=T('📏 Linijka','📏 Ruler');$('ruler').onclick=e=>{ruler=!ruler;rp=[];e.target.classList.toggle('on',ruler);cv.classList.toggle('ruler',ruler);rys()};
