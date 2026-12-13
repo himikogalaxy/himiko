@@ -1405,6 +1405,7 @@ PLAN-0001,2085-08-15,0·300 ATR,arrival,1,Registered: planet
 PLAN-14498,2085-08-16,0·301 ATR,arrival,1,Registered: moon
 PLAN-41418,2085-08-30,0·315 ATR,arrival,1,Registered: planet
 PLAN-41760,2085-08-16,0·301 ATR,arrival,1,Registered: moon
+PLAN-50776,2085-08-30,0·315 ATR,arrival,1,Registered: planet
 PLAN-52836,2085-08-30,0·315 ATR,arrival,1,Registered: moon
 PLAN-68226,2085-08-30,0·315 ATR,arrival,1,Registered: planet
 PLAN-78365,2085-08-22,0·307 ATR,arrival,1,Registered: moon
@@ -1617,7 +1618,9 @@ STN-14191,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-21713,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 STN-21713,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 STN-21713,2085-08-23,0·308 ATR,arrival,1,Registered: base (Varnholt Consortium)
+STN-34912,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-41015,2085-08-16,0·301 ATR,arrival,1,Registered: base
+STN-59798,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-60846,2074-01-01,10·294 BTR,arrival,1,Registered: base
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Kenta Kobayashi (JP-75976), Orla Kelly (IE-99993), Eoin O’Brien (IE-82934) and 17 others: new people —"
