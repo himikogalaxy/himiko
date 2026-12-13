@@ -174,3 +174,14 @@ Orbital Tug,food quality,7,1–10,"affects morale (PROPOSAL by Himiko Architekt 
 Orbital Tug,equipment condition,95,%,"drops without spare parts (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
 Orbital Tug,medbay beds,1,beds,"capacity (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
 Orbital Tug,crew cohesion,0,days together,"new crew from the creator (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
+Mining Barge,food,500,days,szablon Mining Barge: rok lotu + praca na planetoidzie
+Mining Barge,fresh food,20,days,szablon; bez hydroponiki
+Mining Barge,water (recycled),400,days,szablon
+Mining Barge,air reserve,30,days,szablon
+Mining Barge,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
+Mining Barge,spare parts,70,%,szablon (PROPOZYCJA)
+Mining Barge,medical supplies,90,%,szablon
+Mining Barge,food quality,5,1–10,affects morale
+Mining Barge,equipment condition,85,%,falls without parts
+Mining Barge,medbay beds,2,beds,capacity
+Mining Barge,crew cohesion,0,days together,new crew from the creator

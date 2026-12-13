@@ -71,6 +71,7 @@ LF,Light freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy
 LN,Liner,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 LOG,Logistics,logistyka,skill (level 1–10),umiejętność (poziom 1–10),skill
 LSU,Life support,podtrzymanie życia,skill (level 1–10),umiejętność (poziom 1–10),skill
+MB,Mining barge,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pikowana folia na zbiornikach,technology
 MX,Mexico,Meksyk,country code (people numbers),kod kraju (numery ludzi),country
 MY,Malaysia,Malezja,country code (people numbers),kod kraju (numery ludzi),country

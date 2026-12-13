@@ -352,3 +352,7 @@ Liner,DECK2,rdzen,Civil Fleet,Crew,Supply,Crewman,Deckhand,,,EVA,2-4,ENG:1-2;FIR
 Liner,DECK3,rdzen,Civil Fleet,Crew,Supply,Crewman,Deckhand,,,EVA,2-4,ENG:1-2;FIR:1-3,20-45,Vocational school,C6 Airlock and docking collar,Damage control party,Corridors and airlocks,1,
 Liner,MAA,rdzen,Civil Fleet,Crew,Security,Specialist,Master-at-arms,,,SEC,4-6,CBT:3-5;EVA:1-3;FIR:1-3,22-48,Security academy,C2 Crew quarters and galley,Damage control party,Corridors and airlocks,1,
 Orbital Taxi,CAPT,rdzen,Civil Fleet,Crew,Pilots,Captain,Pilot and owner of the {nazwa},,,HLM,5-7,NAV:3-5;ENG:2-4;EVA:2-4;SOC:3-5;CMD:2-4,25-62,Merchant fleet academy,C1 Cockpit and avionics,Commanding officer,Bridge,1,
+Mining Barge,CAPT,rdzen,Civil Fleet,Crew,Command,Captain,Master of the {nazwa},,,CMD,4-6,NAV:3-5;EVA:2-4;LOG:2-4,30-62,Merchant fleet academy,C1 Bridge and sensors,Commanding officer,Bridge,2,
+Mining Barge,ENG1,rdzen,Civil Fleet,Crew,Engineering,Specialist,"Engineer, reactor and thrusters",,,ENG,4-6,ELE:2-4;EVA:1-3;FIR:2-4,24-58,Fleet technical school,C8 Reactor,Damage control party,Corridors and airlocks,1,
+Mining Barge,FORE,rdzen,Civil Fleet,Crew,Science,Specialist,"Mining foreman, driller",,,EVA,4-6,ENG:2-4;PHY:1-3;LOG:1-3,26-60,Mining school,C5 Mining bay,Damage control party,Corridors and airlocks,1,
+Mining Barge,MINE,rdzen,Civil Fleet,Crew,Supply,Specialist,Miner and loadmaster,,,EVA,3-5,LOG:2-4;ENG:1-3,22-55,Mining school,C6 Ore hold,Damage control party,Corridors and airlocks,1,

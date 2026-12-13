@@ -162,3 +162,13 @@ Orbital Taxi,C5,Cargo hold,,16,19.2,spine,Cargo hold,43-52,14:Cargo; 15:Parcel r
 Orbital Taxi,C6,Environmental systems and power,,19.2,22.4,spine,Life support,53-62,16:Air plant; 17:Water recycler; 18:Battery and Brayton power converter,16:53-55; 17:56-58; 18:59-62
 Orbital Taxi,C7,Fuel tanks,,22.4,35.2,spine,Engine room,63-84,"19:Fuel tanks, liquid hydrogen",19:63-84
 Orbital Taxi,C8,"Main drive, nuclear thermal",,35.2,41.6,spine,Engine room,85-100,"20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield; 22:Radiators; 23:Thrusters",20:85-91; 21:92-94; 22:95-97; 23:98-100
+Mining Barge,C1,Bridge and sensors,,,,spine,Bridge,01-10,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-10
+Mining Barge,C2,Crew quarters and galley,,,,spine,Galley and quarters,11-20,5:Crew quarters; 6:Galley and mess,5:11-16; 6:17-20
+Mining Barge,C3,Medbay,,,,spine,Medbay,21-23,"7:Medbay, 2 beds",7:21-23
+Mining Barge,C4,Airlock and docking collar,,,,spine,Corridors and airlocks,24-28,8:Airlock; 9:Docking collar,8:24-26; 9:27-28
+Mining Barge,C5,Mining bay,,,,spine,Cargo hold,29-42,10:Drill rig; 11:Grapple arms; 12:Ore crusher; 13:Anchor harpoons; 14:Assay bench,10:29-31; 11:32-34; 12:35-37; 13:38-40; 14:41-42
+Mining Barge,C6,Ore hold,,,,spine,Cargo hold,43-56,15:Cargo; 16:Cargo crane,15:43-51; 16:52-56
+Mining Barge,C7,Life support,,,,spine,Life support,57-63,17:Air plant; 18:Water recycler,17:57-60; 18:61-63
+Mining Barge,C8,Reactor,,,,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
+Mining Barge,C9,Fuel tanks,,,,spine,Engine room,78-92,21:Fuel tanks,21:78-92
+Mining Barge,C10,Main drive,,,,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
