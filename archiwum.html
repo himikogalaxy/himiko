@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Himiko · engine</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500&display=swap">
+<script>(function(){var h=decodeURIComponent(location.hash.slice(1));if(/^[A-Za-z]+-[A-Za-z0-9-]+$/.test(h))location.replace('kartoteka.html'+location.hash)})();</script>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--hk-bg);color:var(--hk-ink);font:16px/1.5 Barlow,system-ui,sans-serif}
+.s{max-width:960px;margin:0 auto;padding:18px max(14px,env(safe-area-inset-left)) 48px}
+.data{background:var(--hk-panel);border:1px solid var(--hk-line);border-left:4px solid var(--hk-acc);border-radius:12px;padding:16px 18px;margin:8px 0 18px}
+.data small{display:block;color:var(--hk-dim);font:600 13px 'Barlow Condensed',sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.data b{display:block;font:700 clamp(38px,9vw,56px)/1 'Barlow Condensed',sans-serif;letter-spacing:.5px;margin:6px 0 4px;font-variant-numeric:tabular-nums}
+.data .z{color:var(--hk-dim);font-size:15px}.data .st{margin-top:10px;font-size:15px}
+.k{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.k a{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:12px;padding:16px;color:var(--hk-ink);text-decoration:none;display:flex;flex-direction:column;gap:6px;min-height:132px}
+.k a:hover,.k a:focus-visible{border-color:var(--hk-acc);outline:none}
+.k i{font-style:normal;font-size:30px;line-height:1}
+.k b{font:700 22px/1.1 'Barlow Condensed',sans-serif}
+.k span{color:var(--hk-dim);font-size:14px;line-height:1.35}
+@media (max-width:640px){.k{grid-template-columns:1fr 1fr;gap:10px}.k a{padding:12px;min-height:118px}.k b{font-size:19px}.k span{font-size:13px}}
+</style><style id="hk-css">
+:root{--hk-bg:#0c0e11;--hk-panel:#15181d;--hk-ink:#e9ecef;--hk-dim:#9aa3ad;--hk-line:#2c323a;--hk-acc:#e0642f;--hkh:0px}
+#hk-nav{display:flex;gap:6px;align-items:center;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+  padding:8px max(10px,env(safe-area-inset-left)) 8px max(10px,env(safe-area-inset-left));background:var(--hk-bg);border-bottom:1px solid var(--hk-line);
+  font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;position:relative;z-index:40;box-sizing:border-box;width:100%}
+#hk-nav::-webkit-scrollbar{display:none}
+#hk-nav a,#hk-nav button{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--hk-line);
+  background:#1b1f25;color:var(--hk-ink);text-decoration:none;white-space:nowrap;font:inherit;cursor:pointer}
+#hk-nav a[aria-current=page]{background:var(--hk-acc);border-color:var(--hk-acc);color:#fff}
+#hk-nav .hk-jez{margin-left:auto;padding:0 4px;gap:0}
+#hk-nav .hk-jez span{padding:0 10px;min-height:32px;display:inline-flex;align-items:center;border-radius:999px;color:var(--hk-dim)}
+#hk-nav .hk-jez span.on{background:var(--hk-ink);color:var(--hk-bg)}
+#hk-nav a:focus-visible,#hk-nav button:focus-visible{outline:2px solid var(--hk-acc);outline-offset:2px}
+.hk-akcje{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:6px}
+.hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
+  background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
+.hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
+td.hk-akcje-td{white-space:nowrap}
+abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
+.hk-tip{position:absolute;z-index:99;max-width:min(320px,90vw);background:#1b2129;color:var(--hk-ink);border:1px solid var(--hk-acc);border-radius:8px;padding:6px 10px;font:14px/1.35 Barlow,system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.hk-i{cursor:help}.hk-i::after{content:'\24D8';margin-left:.3em;color:var(--hk-acc);font-weight:400;font-size:.92em;letter-spacing:0;text-transform:none;font-style:normal}
+.hk-i:focus-visible{outline:2px solid var(--hk-acc);outline-offset:2px}
+.hk-iv{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
+#hk-about{margin:0;background:var(--hk-panel);border-bottom:1px solid var(--hk-line);color:var(--hk-ink);font:15px/1.45 Barlow,system-ui,sans-serif;position:relative;z-index:39;text-align:left}
+#hk-about>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:44px;padding:6px max(12px,env(safe-area-inset-left));font:600 16px/1.2 'Barlow Condensed','Arial Narrow',system-ui,sans-serif}
+#hk-about>summary::-webkit-details-marker{display:none}
+#hk-about>summary::after{content:'\25BE';margin-left:auto;color:var(--hk-acc);font-size:18px;transition:transform .15s}
+#hk-about[open]>summary::after{transform:rotate(180deg)}
+#hk-about .hk-abt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;min-width:0}#hk-about .hk-abt b{font-weight:600}
+#hk-about>summary small{color:var(--hk-dim);font:400 14px/1.3 Barlow,system-ui,sans-serif}
+#hk-about>summary:focus-visible{outline:2px solid var(--hk-acc);outline-offset:-2px}
+#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
+#hk-about section{background:#1b1f25;border:1px solid var(--hk-line);border-radius:12px;padding:10px 12px;display:block;margin:0}
+#hk-about h2{font:600 17px/1.2 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;margin:0 0 8px;padding:0;color:var(--hk-ink);letter-spacing:0;text-transform:none;border:0}
+#hk-about ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+#hk-about li{display:grid;grid-template-columns:minmax(30px,auto) minmax(0,1fr);gap:8px;align-items:start;margin:0;padding:0}
+#hk-about li.b{grid-template-columns:minmax(0,1fr)}
+#hk-about li .z{text-align:center;font-size:18px;line-height:1.25;white-space:nowrap}
+#hk-about li .z.t{font:600 12px/1.7 Barlow,system-ui,sans-serif;border:1px solid var(--hk-line);border-radius:6px;padding:0 6px;color:var(--hk-dim)}
+#hk-about li .z i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px}
+#hk-about a{color:var(--hk-ink);text-decoration:underline;text-underline-offset:2px}
+#hk-about .hk-abz{grid-column:1/-1;display:flex;justify-content:flex-end}
+#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:#fff;font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
+body[data-hk=models] #hk-about{position:fixed;left:0;right:0;top:var(--hknav,56px);max-height:calc(100vh - var(--hknav,56px));max-height:calc(100dvh - var(--hknav,56px));overflow-y:auto}
+img,svg,video,canvas{max-width:100%}
+[data-hkp]{display:none!important}
+@media (max-width:640px){
+  table.hk-tab,table.hk-tab tbody,table.hk-tab tr,table.hk-tab td{display:block;width:100%;box-sizing:border-box}
+  table.hk-tab thead{display:none}
+  table.hk-tab tr{background:var(--hk-panel);border:1px solid var(--hk-line);border-radius:10px;margin:0 0 8px;padding:6px 12px}
+  table.hk-tab td{border:0!important;padding:4px 0!important;white-space:normal!important;min-width:0!important;display:grid;grid-template-columns:minmax(84px,36%) minmax(0,1fr);gap:10px;
+    text-align:left!important;overflow-wrap:anywhere}
+  table.hk-tab td::before{content:attr(data-label);color:var(--hk-dim);font-size:.75rem;letter-spacing:.04em;text-transform:uppercase;align-self:start;padding-top:2px}
+  table.hk-tab td:empty{display:none}
+  table.hk-tab td[data-hkl]::before{content:attr(data-label) " \24D8";cursor:help}
+  table.hk-tab td.hk-akcje-td{display:block}table.hk-tab td.hk-akcje-td::before{display:none}
+  table.hk-tab td.hk-akcje-td .hk-akcje{margin:4px 0 2px}
+}
+</style><script>(function(){var L='en';window.HIMIKO_LANG=L;window.HK_PUB=true;document.documentElement.dataset.theme='dark';document.documentElement.lang=L})();window.HK_DZIALY=[["start", "index.html", "🏠", "Start", "Start"], ["people", "ludzie.html", "👥", "People", "Ludzie"], ["units", "jednostki.html", "🌳", "Units", "Jednostki"], ["records", "kartoteka.html", "🗂️", "Records", "Kartoteka"], ["ships", "statek.html", "📁", "Ship files", "Teczki statków"], ["models", "modele3d.html", "🧊", "3D models", "Modele 3D"], ["tree", "drzewko.html", "🔬", "Tech tree", "Drzewko technologii"], ["radar", "kosmoradar.html", "🛰️", "Kosmoradar", "Kosmoradar"], ["market", "rynek.html", "💱", "Market", "Rynek"], ["glossary", "slowniczek.html", "🔤", "Glossary", "Słowniczek"]];window.HK_MAP={"SHIP-HALLEY": {"m": "modele3d.html#halley", "t": "statek.html#halley"}, "SHIP-TERN": {"m": "modele3d.html#tern", "t": "statek.html#tern"}, "SHIP-HALLEY-S1": {"m": "modele3d.html#halley-s1", "t": "statek.html#halley-s1"}, "SHIP-HALLEY-S2": {"m": "modele3d.html#halley-s2", "t": "statek.html#halley-s2"}, "SHIP-KITTIWAKE": {"m": "modele3d.html#kittiwake", "t": "statek.html#kittiwake"}, "SHIP-BIFANG": {"m": "modele3d.html#bifang", "t": "statek.html#bifang"}, "SHIP-ZHUQUE": {"m": "modele3d.html#zhuque", "t": "statek.html#zhuque"}, "SHIP-JINGWEI": {"m": "modele3d.html#jingwei", "t": "statek.html#jingwei"}, "SHIP-FENGHUANG": {"m": "modele3d.html#fenghuang", "t": "statek.html#fenghuang"}, "SHIP-NIULANG": {"m": "modele3d.html#niulang", "t": "statek.html#niulang"}, "SHIP-ZHINU": {"m": "modele3d.html#zhinu", "t": "statek.html#zhinu"}, "SHIP-HOUTU": {"m": "modele3d.html#houtu", "t": "statek.html#houtu"}, "SHIP-TUDI": {"m": "modele3d.html#tudi", "t": "statek.html#tudi"}, "SHIP-SUIREN": {"m": "modele3d.html#suiren", "t": "statek.html#suiren"}, "SHIP-HONGYUN": {"m": "modele3d.html#hongyun", "t": "statek.html#hongyun"}, "SHIP-MERIDIAN": {"m": "modele3d.html#meridian", "t": "statek.html#meridian"}, "SHIP-STONECHAT": {"m": "modele3d.html#stonechat", "t": "statek.html#stonechat"}, "SHIP-MERLIN": {"m": "modele3d.html#merlin", "t": "statek.html#merlin"}, "SHIP-VIGIL": {"m": "modele3d.html#vigil", "t": "statek.html#vigil"}, "SHIP-VOYAGER": {"m": "modele3d.html#voyager", "t": "statek.html#voyager"}, "STN-60846": {"m": "modele3d.html#stn-60846", "t": "statek.html#stn-60846"}, "VEH-0001": {"m": "modele3d.html#veh-0001", "t": "statek.html#veh-0001"}, "VEH-0002": {"m": "modele3d.html#veh-0002", "t": "statek.html#veh-0002"}, "VEH-0003": {"m": "modele3d.html#veh-0003", "t": "statek.html#veh-0003"}, "VEH-0004": {"m": "modele3d.html#veh-0004", "t": "statek.html#veh-0004"}, "VEH-0005": {"m": "modele3d.html#veh-0005", "t": "statek.html#veh-0005"}, "VEH-0006": {"m": "modele3d.html#veh-0006", "t": "statek.html#veh-0006"}, "VEH-0007": {"m": "modele3d.html#veh-0007", "t": "statek.html#veh-0007"}, "VEH-0008": {"m": "modele3d.html#veh-0008", "t": "statek.html#veh-0008"}, "STN-21713": {"t": "statek.html#stn-21713"}, "STN-41015": {"t": "statek.html#stn-41015"}};window.HK_ABOUT="<summary><span class=\"hk-abt\"><span aria-hidden=\"true\">ℹ️<\/span><b>About this page<\/b><small>what it is, how to use it, what the symbols mean<\/small><\/span><\/summary><div class=\"hk-ab\"><section data-cz=\"what\"><h2><span aria-hidden=\"true\">🧭<\/span> What is this?<\/h2><ul><li><span class=\"z\" aria-hidden=\"true\">🌌<\/span><span>Himiko is a hard science fiction world that runs on a game engine: every person, ship, base and price you see here is counted day by day, not typed in by hand.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🗄️<\/span><span>These pages are the public window into the Warm Archive, the living records of that world.<\/span><\/li><\/ul><\/section><section data-cz=\"how\"><h2><span aria-hidden=\"true\">🖐️<\/span> How to use<\/h2><ul><li><span class=\"z\" aria-hidden=\"true\">👆<\/span><span>Tap a tile below, or a tab in the bar at the top, to open a section. On a phone the bar scrolls sideways.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">ℹ️<\/span><span>Every section starts with a panel like this one. Tap its header to fold or unfold it.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">ⓘ<\/span><span>A small ⓘ next to a name, or a dotted underline, means there is an explanation. Tap it (or point at it with a mouse); tap again or tap elsewhere to close.<\/span><\/li><\/ul><\/section><section data-cz=\"symbols\"><h2><span aria-hidden=\"true\">🔣<\/span> Symbols<\/h2><ul><li><span class=\"z t\">ATR<\/span><span>Game date: year·day After the Rift. 0·000 ATR is 19 Oct 2084, the day of the Opening.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🌍<\/span><span>Earth: the same day in the Earth calendar.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🔢<\/span><span>The line under the date counts what is in the public records today: people, ships, craft (small vessels carried by ships), bases, ground vehicles and technologies.<\/span><\/li><\/ul><\/section><section data-cz=\"why\"><h2><span aria-hidden=\"true\">❓<\/span> Why like this<\/h2><ul><li><span class=\"z\" aria-hidden=\"true\">🕛<\/span><span>The game date moves forward by one day every night, by itself. The world lives on even when nobody is looking.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🔒<\/span><span>Some things are missing on purpose: secret roles, hidden accounts, sealed envelopes and the Game Master&#x27;s notes are never published.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🌫️<\/span><span>Not everything is counted in detail. What is outside the counted world is &quot;in the fog&quot;: known to exist, shown as a black box.<\/span><\/li><\/ul><\/section><section data-cz=\"guide\"><h2><span aria-hidden=\"true\">🗺️<\/span> Guide to the tabs<\/h2><ul><li><span class=\"z\" aria-hidden=\"true\">👥<\/span><span><a href=\"ludzie.html\"><b>People<\/b><\/a>: everyone alive, grouped by ship, base or Earth; tap a card for the personal file.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🌳<\/span><span><a href=\"jednostki.html\"><b>Units<\/b><\/a>: the tree of the world from the Solar System down to single ships, firms and animals.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🗂️<\/span><span><a href=\"kartoteka.html\"><b>Records<\/b><\/a>: the raw public registers as tables, and a lookup of any person, ship, base or firm.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">📁<\/span><span><a href=\"statek.html\"><b>Ship files<\/b><\/a>: one page per ship: 3D model, interior, data, crew, history, gallery.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🧊<\/span><span><a href=\"modele3d.html\"><b>3D models<\/b><\/a>: turn and cut open every ship, base and ground vehicle in 3D.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🔬<\/span><span><a href=\"drzewko.html\"><b>Tech tree<\/b><\/a>: what the world knows how to build, and how far each group has got.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🛰️<\/span><span><a href=\"kosmoradar.html\"><b>Kosmoradar<\/b><\/a>: where every known ship is today, on a map of the Solar System.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">💱<\/span><span><a href=\"rynek.html\"><b>Market<\/b><\/a>: prices, charter rates and voyages, print shops, used goods, savings goals.<\/span><\/li><li><span class=\"z\" aria-hidden=\"true\">🔤<\/span><span><a href=\"slowniczek.html\"><b>Glossary<\/b><\/a>: every abbreviation and code explained.<\/span><\/li><\/ul><\/section><div class=\"hk-abz\"><button type=\"button\">Got it<\/button><\/div><\/div>";window.HK_TIPS={"hull number": ["The number painted on the hull: owner prefix (UNS, USS or PSV), class code, number. Example: UNS-SV-9153.", "p"]};window.HK_KODY={"p":{"AR":"z","BD":"z","BR":"z","CL":"z","CN":"z","CO":"z","CZ":"z","DE":"z","DK":"z","EE":"z","EG":"z","ES":"z","GB":"z","GH":"z","GR":"z","HR":"z","HU":"z","IE":"z","IL":"z","IT":"z","JO":"z","JP":"z","KR":"z","LB":"z","MX":"z","NG":"z","NL":"z","NO":"z","PE":"z","PK":"z","PL":"z","PY":"z","RU":"z","SE":"z","SG":"z","SN":"z","TW":"z","US":"z","ZA":"z","IN":"z","VN":"z","ID":"z","PH":"z","TR":"z","IR":"z","ET":"z","TH":"z","CD":"z","FR":"z","CA":"z","AU":"z","UA":"z","KE":"z","MY":"z","SA":"z","Z":"z","DNB":"z","UNS":"z","USS":"z","PSV":"z","LS":"z","SYS":"n","PLAN":"n","STN":"n","CITY":"n","ROCK":"n","SHIP":"n","VEH":"n","MOD":"n","CORP":"n","SOLE":"n","PART":"n","BANK":"n","CLR":"n","HOME":"n","DRK":"n","FAC":"n","ANIM":"n","EXT:":"n","ETAT":"u","ROLA":"u","ITEM":"u","SEAL":"u","KOP":"u","WAT":"u","KOT":"u","RND":"u","FOG":"u","MF":"u","MM":"u","FF":"u","WZR":"u","KLASA":"u","DEF":"u","FLEET":"u","ORDER":"u","WARD":"u","MEDAL":"u","ICON":"u","PILOT":"u","DRIVE":"u","CIVIL":"u","UNP":"u"},"re":[["^[A-Z]-\\d{1,2}$","z"],["^D-(D|T|HE3?)$","z"],["^(MM-DD|YYYY-MM-DD|MAN-DAYS?|UTF-8)$","z"],["^TR-\\d{1,3}$","u"],["^(ICES-\\d{4}-\\d+|SR-\\d+[A-Z]*|SP-\\d+)$","z"]],"rm":["\\s*\\((?:see |patrz )?[a-z_0-9]+\\.(?:csv|py)\\)"],"x":{"EXT:MARKET":"the Earth market","EXT:BUYER":"buyers on Earth","EXT:CLIENT":"outside clients","EXT:CARRIER":"an outside carrier","EXT:STAFF":"outside staff","EXT:SUPPLIERS":"outside suppliers","EXT:CHARTERER":"the charterer","EXT:REGISTRY":"the ship registry","EXT:PORT":"the port authority","EXT:LENDER":"the lender"},"N":{"SYS-0001":["Solar System"],"PLAN-0001":["Earth"],"PLAN-14498":["Moon"],"PLAN-78405":["Neptune"],"PLAN-41760":["Triton"],"PLAN-78365":["Nereid"],"STN-41015":["Lunar Recruitment Center"],"STN-60846":["Lassell Station"],"STN-21713":["Varnholt L1 Exchange"],"SHIP-HALLEY":["UNS Halley","Halley"],"SHIP-0001":["UNS Halley","Halley"],"SHIP-KITTIWAKE":["USS Kittiwake","Kittiwake"],"SHIP-0002":["USS Kittiwake","Kittiwake"],"SHIP-TERN":["UNS Tern","Tern"],"SHIP-0003":["UNS Tern","Tern"],"SHIP-HALLEY-S1":["Shuttle 1"],"SHIP-0004":["Shuttle 1"],"SHIP-HALLEY-S2":["Shuttle 2"],"SHIP-0005":["Shuttle 2"],"SHIP-BIFANG":["PSV Bifang","Bifang"],"SHIP-0006":["PSV Bifang","Bifang"],"SHIP-ZHUQUE":["PSV Zhuque","Zhuque"],"SHIP-0007":["PSV Zhuque","Zhuque"],"SHIP-JINGWEI":["PSV Jingwei","Jingwei"],"SHIP-0008":["PSV Jingwei","Jingwei"],"SHIP-FENGHUANG":["PSV Fenghuang","Fenghuang"],"SHIP-0009":["PSV Fenghuang","Fenghuang"],"SHIP-NIULANG":["PSV Niulang","Niulang"],"SHIP-0010":["PSV Niulang","Niulang"],"SHIP-ZHINU":["PSV Zhinü","Zhinü"],"SHIP-0011":["PSV Zhinü","Zhinü"],"SHIP-HOUTU":["PSV Houtu","Houtu"],"SHIP-0012":["PSV Houtu","Houtu"],"SHIP-TUDI":["PSV Tudi","Tudi"],"SHIP-0013":["PSV Tudi","Tudi"],"SHIP-SUIREN":["PSV Suiren","Suiren"],"SHIP-0014":["PSV Suiren","Suiren"],"SHIP-HONGYUN":["PSV Hongyun","Hongyun"],"SHIP-0015":["PSV Hongyun","Hongyun"],"SHIP-MERIDIAN":["PSV Meridian","Meridian"],"SHIP-0016":["PSV Meridian","Meridian"],"SHIP-STONECHAT":["PSV Stonechat","Stonechat"],"SHIP-0017":["PSV Stonechat","Stonechat"],"SHIP-MERLIN":["PSV Merlin","Merlin"],"SHIP-0018":["PSV Merlin","Merlin"],"SHIP-VIGIL":["PSV Vigil","Vigil"],"SHIP-0019":["PSV Vigil","Vigil"],"SHIP-VOYAGER":["PSV Voyager","Voyager"],"SHIP-0020":["PSV Voyager","Voyager"],"VEH-0001":["LS Kuafu","Kuafu"],"VEH-0002":["LS Xuanwu","Xuanwu"],"VEH-0003":["LS-UR-1"],"VEH-0004":["LS-UR-2"],"VEH-0005":["LS-EX-1"],"VEH-0006":["LS-LD-1"],"VEH-0007":["LS-LD-2"],"VEH-0008":["LS-TG-1"],"CORP-0001":["Halley Canteen"],"CORP-0002":["Third Signature Assurance"],"CORP-0003":["Zhao Helium Corporation"],"CORP-0004":["Lassell Canteen"],"CORP-0005":["Lassell Company Store"],"CORP-0006":["Varnholt Consortium"],"CORP-0007":["Kestrel Deep Capital"],"CORP-0008":["Orrin-Hale Fund"],"CORP-0009":["Varnholt L1 Canteen"],"CORP-0010":["Varnholt L1 Trading House"],"CORP-0011":["Harlow Additive Works"],"CORP-0012":["Harlow Print Works L1"],"SOLE-0001":["Hongyun Trading"],"SOLE-0002":["Meridian Passenger Line"],"SOLE-0003":["Stonechat Prospecting"],"SOLE-0004":["Kovács Security"],"SOLE-0005":["Andree Nomada, sole trader"],"BANK-0001":["Charter Bank"],"BANK-0002":["Charter Bank, Lassell branch"],"CLR-0001":["Clearing Union"],"HOME-0001":["Household Dahl / Dąbrowska"],"HOME-0002":["Household Varga"],"HOME-0003":["Household Brenner / Müller"],"HOME-0004":["Household Wolska / Wolski"],"HOME-0005":["Household Aoki"],"HOME-0006":["Household Evans / Mercer"],"HOME-0007":["Household Oyelaran"],"HOME-0008":["Household Olsen / Vik"],"HOME-0009":["Household Siddiqui"],"HOME-0010":["Household Lindqvist"],"HOME-0011":["Household Ferreyra / González"],"HOME-0012":["Household Rahman"],"HOME-0013":["Household Hargrove"],"HOME-0014":["Household Hasegawa"],"HOME-0015":["Household Szymańska / Szymański"],"HOME-0016":["Household Diallo"],"HOME-0017":["Household Calloway"],"HOME-0018":["Household Petrov / Petrova"],"HOME-0019":["Household Gajda / Lewandowska"],"HOME-0020":["Household Nilsson / Strand"],"HOME-0021":["Household Quintana / Ramírez"],"HOME-0022":["Household Volkov / Volkova"],"HOME-0023":["Household Garcia / Jackson"],"HOME-0024":["Household Wilson"],"HOME-0025":["Household Anderson"],"HOME-0026":["Household White / Clark"],"HOME-0027":["Household Moore"],"HOME-0028":["Household Allen"],"HOME-0029":["Household Rodriguez / Thompson"],"HOME-0030":["Household Schmidt / Schneider"],"HOME-0031":["Household Kozlov / Kozlova"],"HOME-0032":["Household Becker / Kobayashi"],"HOME-0033":["Household Ivanov / Kukk"],"HOME-0034":["Household Huang / Kelly"],"HOME-0035":["Household Li / Park"],"HOME-0036":["Household Ma / Wang"],"HOME-0037":["Household Rizk / Yang"],"HOME-0038":["Household Mamani / Ricci"],"HOME-0039":["Household Lu / Ren"],"HOME-0040":["Household Huang / Ng"],"HOME-0041":["Household Ma / Vlachou"],"HOME-0042":["Household Johansson / Liu"],"HOME-0043":["Household Ahmed / Yuan"],"HOME-0044":["Household Flores / Yuan"],"HOME-0045":["Household Murphy / Sheikh"],"HOME-0046":["Household Sokolova / Wang"],"HOME-0047":["Household Wang"],"HOME-0048":["Household Ding / Esposito"],"HOME-0049":["Household Andersen / Chen"],"HOME-0050":["Household Fahmy / Larsen"],"HOME-0051":["Household Dvořáková / Uddin"],"HOME-0052":["Household Hughes / Procházka"],"HOME-0053":["Household Dong / Song"],"HOME-0054":["Household Jones / Wu"],"HOME-0055":["Household Andersson / Kim"],"HOME-0056":["Household Huang / Nikolaidis"],"HOME-0057":["Household Dong / Huang"],"HOME-0058":["Household Knežević / Lee"],"HOME-0059":["Household Lewis / Zheng"],"HOME-0060":["Household Wiśniewska / Wiśniewski"],"HOME-0061":["Household Li / Zheng"],"HOME-0062":["Household Yoon"],"HOME-0063":["Household Li"],"HOME-0064":["Household Huang / Su"],"HOME-0065":["Household Byrne"],"HOME-0066":["Household Liu"],"HOME-0067":["Household Appiah"],"HOME-0068":["Household Davis / Smith"],"HOME-0069":["Household Gueye / Sow"],"HOME-0070":["Household Ayala"],"HOME-0071":["Household Georgiou / Papadopoulos"],"HOME-0072":["Household Chen"],"HOME-0073":["Household Yang"],"HOME-0074":["Household Wang"],"HOME-0075":["Household Sørensen"],"HOME-0076":["Household Colombo"],"HOME-0077":["Household Yang / Zhu"],"HOME-0078":["Household Castro / Martínez"],"HOME-0079":["Household Chen"],"HOME-0080":["Household Li / Wang"],"HOME-0081":["Household Wong"],"HOME-0082":["Household Brown / Turner"],"HOME-0083":["Household Fischer / Hoffmann"],"HOME-0084":["Household Wang / Wu"],"HOME-0085":["Household Yang / Zhao"],"HOME-0086":["Household Cao / Wang"],"HOME-0087":["Household Zhang"],"HOME-0088":["Household Jung"],"HOME-0089":["Household Chen"],"HOME-0090":["Household Ba / Diop"],"HOME-0091":["Household Dlamini / Naidoo"],"HOME-0092":["Household Goh"],"HOME-0093":["Household Lin / Wang"],"HOME-0094":["Household Li"],"HOME-0095":["Household Zoubi"],"HOME-0096":["Household Das / Uddin"],"HOME-0097":["Household Chen"],"HOME-0098":["Household Jang / Kang"],"HOME-0099":["Household Agyeman"],"HOME-0100":["Household Li"],"HOME-0101":["Household Das / Haque"],"HOME-0102":["Household Liu / Zhang"],"HOME-0103":["Household Jensen / Nielsen"],"HOME-0104":["Household Lee"],"HOME-0105":["Household Deng / Huang"],"HOME-0106":["Household Chen / Li"],"FAC-0001":["Solar Research Bureau"],"FAC-0002":["United States"],"FAC-0003":["Compact of Charters"],"FAC-0004":["The Order"],"FAC-0005":["Charter Bank"],"FAC-0006":["European Union"],"FAC-0007":["Chinese bloc"],"FAC-0008":["Russian bloc"],"FAC-0009":["Indian bloc"],"ANIM-0001":["Zero"],"ANIM-0002":["Maple"],"ANIM-0003":["Fennel"],"ANIM-0004":["Biscotti"],"ANIM-0005":["Mice"],"ANIM-0006":["Rats"],"ANIM-0007":["Fruit flies"],"ANIM-0008":["Cress, barley, moss"],"ANIM-0009":["Yeast"],"ANIM-0010":["Bacterial cultures"]}};</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700&display=swap" rel="stylesheet"><style id="hk-oprawa">:root{--black:#060504;--coal:#0d0a07;--brown:#3a2817;--brown2:#241708;--gold:#c9a45c;--gold-bright:#e8c987;--gold-dim:#8a6f3c;--parchment:#e9dcc0;--cream:#f2ead8;--muted-dark:#b8a888;--line-gold:rgba(201,164,92,.45)}
+:root{--nav-h:54px}
+@media(min-width:1100px){:root{--nav-h:58px}}
+.gnav{position:sticky;top:0;z-index:60;height:var(--nav-h);
+  display:flex;align-items:stretch;gap:6px;padding:0 14px;
+  background:linear-gradient(180deg,#14100a,#0d0a07);
+  border-bottom:1px solid var(--line-gold);color:var(--cream)}
+.gnav-brand{display:flex;align-items:center;gap:10px;cursor:pointer;background:none;border:0;
+  color:var(--parchment);padding:0 6px 0 2px;text-align:left;white-space:nowrap}
+.gnav-brand .seal{color:var(--gold);font-size:1rem}
+.gnav-brand .bname{font-family:"Cinzel",serif;font-weight:600;font-size:.92rem;letter-spacing:.16em;line-height:1.15}
+.gnav-brand .bname small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:400;
+  font-size:.56rem;letter-spacing:.26em;color:var(--gold-dim);margin-top:2px}
+.gnav-brand:hover .bname,.gnav-brand:focus-visible .bname{color:var(--gold-bright)}
+.gnav-links{display:none;align-items:stretch;margin-left:auto}
+.gnav-link{position:relative;cursor:pointer;background:none;border:0;color:var(--muted-dark);
+  font-family:"Cinzel",serif;font-weight:600;font-size:.8rem;letter-spacing:.09em;
+  padding:0 11px;white-space:nowrap;transition:color .15s}
+.gnav-link:hover,.gnav-link:focus-visible{color:var(--gold-bright)}
+.gnav-link[aria-current="page"]{color:var(--gold-bright)}
+.gnav-link[aria-current="page"]::after{content:"";position:absolute;left:11px;right:11px;bottom:0;
+  height:2px;background:var(--gold)}
+.gnav-inst{position:relative;display:flex;align-items:stretch}
+.gnav-inst .caret{color:var(--gold-dim);font-size:.62rem;margin-left:5px}
+.inst-menu{position:absolute;top:100%;right:0;min-width:300px;padding:10px 0 12px;
+  background:linear-gradient(180deg,#171208,#0d0a07);border:1px solid var(--line-gold);
+  border-top:0;box-shadow:0 24px 44px rgba(0,0,0,.55);
+  opacity:0;visibility:hidden;transform:translateY(-4px);transition:opacity .15s,transform .15s,visibility .15s}
+.gnav-inst:hover .inst-menu,.gnav-inst:focus-within .inst-menu{opacity:1;visibility:visible;transform:none}
+.inst-menu .im-head{padding:8px 20px 6px;font-family:"IBM Plex Mono",monospace;
+  font-size:.6rem;letter-spacing:.26em;color:var(--gold-dim)}
+.inst-menu button{display:block;width:100%;text-align:left;cursor:pointer;background:none;border:0;
+  color:var(--parchment);font-family:"EB Garamond",serif;font-size:1.06rem;line-height:1.3;padding:7px 20px}
+.inst-menu button:hover,.inst-menu button:focus-visible{background:rgba(201,164,92,.12);color:var(--gold-bright)}
+.inst-menu button small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.6rem;
+  letter-spacing:.18em;color:var(--gold-dim);margin-top:1px}
+.gnav-burger{margin-left:auto;align-self:center;display:inline-flex;align-items:center;gap:10px;
+  cursor:pointer;background:rgba(36,23,8,.55);border:1px solid var(--line-gold);color:var(--cream);
+  padding:9px 14px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.2em}
+.gnav-burger:hover,.gnav-burger:focus-visible{border-color:var(--gold-bright)}
+.gnav-burger .bars{display:inline-flex;flex-direction:column;gap:4px}
+.gnav-burger .bars i{display:block;width:18px;height:2px;background:var(--gold-bright)}
+@media(min-width:1100px){
+  .gnav{padding:0 22px}
+  .gnav-links{display:flex}
+  .gnav-burger{display:none}
+}
+@media(max-width:480px){
+  .gnav{padding:0 10px}
+  .gnav-brand .bname{font-size:.8rem;letter-spacing:.12em}
+  .gnav-brand .bname small{display:none}
+  .gnav-burger{padding:8px 11px;letter-spacing:.14em}
+}
+/* the side drawer, on the phone and the narrow screen */
+.drawer-scrim{position:fixed;inset:0;z-index:65;background:rgba(4,3,2,.66);
+  opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.drawer-scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;left:0;bottom:0;z-index:70;width:min(330px,88vw);
+  display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;
+  background:linear-gradient(180deg,#171208,#0a0705 30%,#060504);
+  border-right:1px solid var(--gold-dim);box-shadow:28px 0 54px rgba(0,0,0,.55);
+  transform:translateX(-102%);visibility:hidden;
+  transition:transform .24s ease,visibility 0s .24s;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.drawer.open{transform:none;visibility:visible;transition:transform .24s ease}
+.drawer-head{display:flex;align-items:center;gap:12px;padding:16px 18px 14px;
+  border-bottom:1px solid var(--line-gold)}
+.drawer-head .seal{color:var(--gold);font-size:1.15rem}
+.drawer-head .dname{font-family:"Cinzel",serif;font-weight:600;font-size:.95rem;
+  letter-spacing:.14em;color:var(--parchment);line-height:1.25}
+.drawer-head .dname small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:400;
+  font-size:.58rem;letter-spacing:.24em;color:var(--gold-dim);margin-top:3px}
+.drawer-close{margin-left:auto;flex:none;cursor:pointer;width:40px;height:40px;border-radius:50%;
+  background:none;border:1px solid var(--line-gold);color:var(--cream);font-size:.95rem;line-height:1}
+.drawer-close:hover,.drawer-close:focus-visible{border-color:var(--gold-bright)}
+.drawer nav{padding:8px 0 6px}
+.drawer .d-head{padding:16px 20px 7px;font-family:"IBM Plex Mono",monospace;
+  font-size:.62rem;letter-spacing:.28em;color:var(--gold-dim)}
+.drawer .d-link{display:flex;align-items:baseline;gap:12px;width:100%;text-align:left;cursor:pointer;
+  background:none;border:0;border-left:3px solid transparent;color:var(--cream);
+  font-family:"Cinzel",serif;font-weight:600;font-size:1.06rem;letter-spacing:.05em;
+  padding:11px 20px 11px 17px;transition:background .15s,color .15s}
+.drawer .d-link .rn{flex:none;width:2.7em;white-space:nowrap;font-family:"IBM Plex Mono",monospace;font-weight:400;
+  font-size:.64rem;letter-spacing:.14em;color:var(--gold-dim)}
+.drawer .d-link:hover,.drawer .d-link:focus-visible{background:rgba(201,164,92,.1);color:var(--gold-bright)}
+.drawer .d-link[aria-current="page"]{border-left-color:var(--gold);color:var(--gold-bright);
+  background:rgba(201,164,92,.12)}
+.drawer .d-inst{font-family:"EB Garamond",serif;font-weight:500;font-size:1.12rem;letter-spacing:.01em;
+  padding-top:8px;padding-bottom:8px}
+.drawer .d-inst small{display:block;font-family:"IBM Plex Mono",monospace;font-size:.58rem;
+  letter-spacing:.18em;color:var(--gold-dim);margin-top:1px}
+.drawer-foot{margin-top:auto;padding:18px 20px 22px;border-top:1px solid rgba(201,164,92,.28);
+  font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.2em;line-height:2;color:#7d6c4f}
+@media(min-width:1100px){.drawer,.drawer-scrim{display:none}}
+
+/* ---------- Heroes, Devices, Tech Tree, Market, Glossary ----------
+   The engine's other shelves. Heroes are gathered as story pages,
+   not register cards; devices are browsed by kind; the tech tree
+   shows its great branches; the market keeps its boards beside the
+   institutions that seal them; the glossary keeps the words. */
+[hidden]{display:none!important}
+.way{display:flex;align-items:center;gap:6px;min-width:0}
+.way-btn{display:inline-flex;align-items:center;gap:7px;align-self:center;min-height:38px;
+  cursor:pointer;background:rgba(36,23,8,.55);border:1px solid var(--line-gold);color:var(--cream);
+  padding:8px 13px;font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;
+  letter-spacing:.12em;white-space:nowrap;transition:border-color .15s,background .15s,color .15s}
+.way-btn:hover:not(:disabled),.way-btn:focus-visible{border-color:var(--gold-bright);color:var(--gold-bright)}
+.way-btn:disabled{opacity:.38;cursor:default}
+.way-btn .wic{font-size:.95rem;line-height:1;color:var(--gold-bright)}
+.way-btn:disabled .wic{color:inherit}
+.way-cat{background:rgba(201,164,92,.16);border-color:var(--gold-dim);color:var(--gold-bright);
+  min-width:0;flex:0 1 auto}
+.way-cat #way-cat-label{overflow:hidden;text-overflow:ellipsis}
+.way-cat[aria-current="page"]{border-color:var(--gold-bright);background:rgba(201,164,92,.24)}
+@media(max-width:1279px){
+  .gnav-links{display:none}
+  .gnav-burger{display:inline-flex}
+  .drawer{display:flex}
+  .drawer-scrim{display:block}
+}
+@media(min-width:1280px){
+  .gnav-links{display:flex}
+  .gnav-burger{display:none}
+  .drawer,.drawer-scrim{display:none}
+}
+@media(max-width:560px){
+  .gnav{padding:0 8px;gap:5px}
+  .way{gap:5px;flex:1 1 auto}
+  .way-btn{padding:8px 8px;font-size:.68rem;letter-spacing:.04em;gap:5px;min-height:40px}
+  .way-btn .wic{font-size:.9rem}
+  .gnav-burger{padding:9px 10px;letter-spacing:.1em;gap:8px;flex:none}
+}
+
+/* strony silnika: zawsze menu w szufladzie (Andrzej 13.12.2026: nawigacja jak na stronie głównej, kolorystyka działu zostaje) */
+.gnav{display:flex;align-items:center;gap:8px;padding:0 14px;background:linear-gradient(180deg,#0d0a07,#060504);border-bottom:1px solid var(--line-gold);box-sizing:border-box}
+.gnav *{box-sizing:border-box}
+.gnav-links{display:none!important}.gnav-burger{display:inline-flex!important}
+.drawer{display:flex}.drawer-scrim{display:block}
+.gnav-burger{font-family:"IBM Plex Mono",monospace;color:var(--cream);background:rgba(36,23,8,.55);border:1px solid var(--line-gold);cursor:pointer;padding:9px 14px;font-size:.72rem;letter-spacing:.16em;font-weight:600}
+.drawer a.d-link{text-decoration:none}
+
+/* odnośniki w pasku */
+.gnav a.way-btn{text-decoration:none}
+#top{position:absolute;top:0}
+.gnav .way-btn,.gnav .gnav-burger,.drawer .drawer-close{border-radius:0;font-family:"IBM Plex Mono",monospace;box-shadow:none}
+.drawer .drawer-close{border-radius:50%}
+/* na stronach silnika pasek nie jest przyklejony: strony mają własne przyklejone zakładki (teczka statku) */
+.gnav{position:relative!important}
+</style><style id="hk-motyw" data-motyw="zakon">/* Motyw Zakonu dla stron archiwalnych silnika (Andrzej 13.12.2026): Units, Records, People, teczki, Glossary.
+   W świecie gry to Ciepłe Archiwum Zakonu Archiwistów: czerń, złoto, pergamin, czcionki strony głównej. */
+:root{--bg:#0a0806!important;--panel:#14100a!important;--fg:#e9dcc0!important;--ink:#e9dcc0!important;--mute:#a8977a!important;--dim:#a8977a!important;
+ --line:#3a2c18!important;--accent:#c9a45c!important;--acc:#c9a45c!important;color-scheme:dark!important;
+ --hk-bg:#0a0806!important;--hk-panel:#14100a!important;--hk-ink:#e9dcc0!important;--hk-dim:#a8977a!important;--hk-line:#3a2c18!important;--hk-acc:#c9a45c!important}
+html,body{background:#0a0806!important;color:#e9dcc0!important}
+body{background:radial-gradient(120% 60% at 50% 0%,#1a1209 0%,#0a0806 60%) fixed!important}
+body>:not(.gnav):not(.drawer):not(.drawer-scrim),body>:not(.gnav):not(.drawer):not(.drawer-scrim) *{font-family:"EB Garamond",Georgia,serif!important;font-variant-numeric:lining-nums tabular-nums}
+body>:not(.gnav):not(.drawer) :is(h1,h2,h3,h4){font-family:Cinzel,Georgia,serif!important;font-weight:600!important;letter-spacing:.05em;color:#f2ead8}
+body>:not(.gnav):not(.drawer) h2{color:#c9a45c!important}
+body>:not(.gnav):not(.drawer) h1{font-size:clamp(26px,7vw,36px)!important;line-height:1.15!important}
+body>:not(.gnav):not(.drawer) :is(button,input,select,th,.stat span,.badge,.chip,nav button,.btn,.grupuj button,.pig button,.sec h3,.kv dt,.dim,small){font-family:"IBM Plex Mono",ui-monospace,monospace!important;letter-spacing:.03em}
+body>:not(.gnav):not(.drawer) :is(button,input,select){font-size:.86rem}
+body>:not(.gnav):not(.drawer) :is(.teczka,.stat,.wrap,.karta,.osoba,details,dl,.chip,.lista,#hk-about>div,.hk-k){border-radius:2px!important;border-color:#3a2c18!important;background-color:#14100a!important}
+body>:not(.gnav):not(.drawer) :is(.teczka,.karta,.wrap){box-shadow:inset 0 0 0 1px rgba(201,164,92,.08),0 0 0 1px rgba(0,0,0,.4)}
+body>:not(.gnav):not(.drawer) :is(button,.btn,select,input,nav button,.grupuj button){border-radius:0!important;background:rgba(36,23,8,.55)!important;color:#f2ead8!important;border:1px solid rgba(201,164,92,.45)!important}
+body>:not(.gnav):not(.drawer) :is(button[aria-selected=true],button[aria-pressed=true],.teczka button){background:#c9a45c!important;color:#140d05!important;border-color:#c9a45c!important}
+body>:not(.gnav):not(.drawer) a{color:#e8c987}
+body>:not(.gnav):not(.drawer) th{color:#8a6f3c!important;background:#14100a!important}
+body>:not(.gnav):not(.drawer) .stat b{color:#e8c987!important;font-family:Cinzel,serif!important}
+body>:not(.gnav):not(.drawer) nav{background:linear-gradient(#0a0806 80%,transparent)!important}
+body>:not(.gnav):not(.drawer) .os li::before{background:#c9a45c!important;border-radius:0!important;transform:rotate(45deg)}
+#hk-about summary,#hk-about{font-family:"EB Garamond",Georgia,serif!important}
+#hk-about :is(h2,h3,b){font-family:Cinzel,serif!important}
+#hk-about button{background:#c9a45c!important;color:#140d05!important;border-radius:0!important}
+::selection{background:#c9a45c;color:#140d05}
+body>:not(.gnav):not(.drawer) nav button{flex:none!important}
+body>:not(.gnav):not(.drawer) .sub{font-size:1.05rem}
+body>:not(.gnav):not(.drawer) summary{font-family:Cinzel,Georgia,serif!important;letter-spacing:.04em}
+#hk-about summary small,#hk-about summary span{font-family:"EB Garamond",Georgia,serif!important;letter-spacing:0}
+</style></head>
+<body data-hk="start"><script>window.HK_SITE="index.html";window.HK_STOPKA="";/* Nagłówek strony świata na stronach silnika (Andrzej 13.12.2026: silnik ma być częścią strony, bez ramek).
+   Ten sam pasek co na stronie głównej: BACK · HOME · kategoria + MENU z szufladą. Kolorystyka działu silnika zostaje.
+   Wstawiany przez strona/buduj.py; window.HK_SITE = adres strony głównej (np. "../index.html"). */
+(function(){
+if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez paska */
+var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
+var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
+  glossary:'slowniczek.html',kosmoradar:'kosmoradar.html',models:'modele3d.html'};
+var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
+  units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
+  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],glossary:['glossary','GLOSSARY']};
+var TU={people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',glossary:'glossary'}[D]||'';
+function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function link(v,rn,t,sm){var cur=(v===TU)?' aria-current="page"':'';
+  return '<a class="d-link'+(sm?' d-inst':'')+'" href="'+esc(url(v))+'"'+cur+'>'+(sm?'<span>'+t+'<small>'+sm+'<\/small><\/span>':'<span class="rn">'+rn+'<\/span>'+t)+'<\/a>'}
+var cat=NAZWA[D]||['archive','THE WARM ARCHIVE'];
+var catUrl=(cat[0]===TU)?'#top':url(cat[0]);
+var h=document.createElement('div');h.className='gnav';h.id='hk-gnav';h.setAttribute('role','banner');   /* nie <header>: strony silnika szukają swojego <header> */
+h.innerHTML='<nav class="way" aria-label="Back, home and category">'
+ +'<button class="way-btn" type="button" id="way-back" aria-label="Back to the previous page"><span class="wic" aria-hidden="true">←<\/span>BACK<\/button>'
+ +'<a class="way-btn" id="way-home" href="'+esc(SITE)+'" aria-label="Home — the main page"><span class="wic" aria-hidden="true">⌂<\/span>HOME<\/a>'
+ +'<a class="way-btn way-cat" id="way-cat" href="'+esc(catUrl)+'"'+(cat[0]===TU?' aria-current="page"':'')+'><span id="way-cat-label">'+cat[1]+'<\/span><\/a><\/nav>'
+ +'<button class="gnav-burger" type="button" id="drawer-open" aria-expanded="false" aria-controls="drawer" aria-label="Open the menu"><span class="bars" aria-hidden="true"><i><\/i><i><\/i><i><\/i><\/span>MENU<\/button>';
+var dr=document.createElement('aside');dr.className='drawer';dr.id='drawer';dr.setAttribute('aria-label','Menu');dr.setAttribute('aria-hidden','true');
+dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦<\/span><span class="dname">CHRONICLES OF HIMIKO<small>ORDER OF ARCHIVISTS<\/small><\/span>'
+ +'<button class="drawer-close" type="button" id="drawer-close" aria-label="Close the menu">✕<\/button><\/div><nav aria-label="The whole road">'
+ +'<div class="d-head">THE ROAD<\/div>'+link('home','✦','Home')+link('books','I','The Books')+link('apocrypha','II','Apocrypha')
+ +link('register','III','The Registers')+link('archive','IV','The Warm Archive')
+ +'<div class="d-head">THE WORLD<\/div>'+link('institutions','·','Institutions')+link('kosmoradar','·','Kosmoradar')+link('timeline','·','Timeline')+link('models','·','3D Models')
+ +'<div class="d-head">PEOPLE<\/div>'+link('heroes','·','Heroes')+link('people','·','People')
+ +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')
+ +link('records','·','Records')+link('glossary','·','Glossary')
+ +'<div class="d-head">INSTITUTIONS · THEIR OWN DOORS<\/div>'+link('bureau','','Solar Research Bureau','OBSERVARE · METIRI · SCIRE')
+ +link('cwn','','Concord World News','CWN · ON AIR NOW')+link('compact','','Compact of Charters','BY CHARTER AND CONSENT')
+ +link('bank','','Charter Bank','BANKING FOR THE ROAD OUT')+link('assurance','','Third Signature Assurance','THREE SIGNATURES · ONE PROMISE')
+ +'<\/nav><div class="drawer-foot">'+esc(window.HK_STOPKA||'WWW.HIMIKO.WORLD')+'<\/div>';
+var sc=document.createElement('div');sc.className='drawer-scrim';sc.id='drawer-scrim';
+var b=document.body;b.insertBefore(dr,b.firstChild);b.insertBefore(sc,b.firstChild);b.insertBefore(h,b.firstChild);
+var a0=document.createElement('a');a0.id='top';b.insertBefore(a0,b.firstChild);
+/* stary pasek działów silnika nie powstaje: RUNTIME widzi już #hk-nav (pusty, ukryty) i dokłada tylko panel „About” */
+var st=document.createElement('div');st.id='hk-nav';st.hidden=true;h.parentNode.insertBefore(st,h.nextSibling);
+var back=document.getElementById('way-back'), zSamej=false;
+try{zSamej=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+if(!zSamej&&history.length<2)back.disabled=true;
+back.addEventListener('click',function(){if(zSamej||history.length>1)history.back();else location.href=SITE});
+if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
+var ob=document.getElementById('drawer-open');
+function zamknij(){dr.classList.remove('open');sc.classList.remove('open');dr.setAttribute('aria-hidden','true');ob.setAttribute('aria-expanded','false');b.style.overflow=''}
+ob.addEventListener('click',function(){dr.classList.add('open');sc.classList.add('open');dr.setAttribute('aria-hidden','false');ob.setAttribute('aria-expanded','true');b.style.overflow='hidden';try{document.getElementById('drawer-close').focus()}catch(e){}});
+document.getElementById('drawer-close').addEventListener('click',zamknij);sc.addEventListener('click',zamknij);
+addEventListener('keydown',function(e){if(e.key==='Escape')zamknij()});
+/* wysokość paska: strony z warstwami „fixed” (modele 3D) liczą od niej */
+function wys(){var ab=document.querySelector('#hk-about>summary'),n=h.offsetHeight;
+  document.documentElement.style.setProperty('--hknav',n+'px');
+  document.documentElement.style.setProperty('--hkh',(D==='models'?n+(ab?ab.offsetHeight:0):0)+'px')}
+wys();addEventListener('resize',wys);addEventListener('load',wys);
+})();
+</script>
+<main class="s">
+<section class="data" aria-label="Game date"><small data-pl="Data gry">Game date</small><b>0·315 ATR</b><div class="z" data-pl="Ziemia: 2085-08-30">Earth: 2085-08-30</div><div class="st" data-pl="386 ludzi · 11 statków · 9 jednostek pokładowych · 3 bazy · 8 pojazdów naziemnych · 147 technologii">386 people · 11 ships · 9 craft · 3 bases · 8 ground vehicles · 147 technologies</div></section>
+<nav class="k" aria-label="Sections">
+<a href="ludzie.html"><i aria-hidden="true">👥</i><b data-pl="Ludzie">People</b><span data-pl="Wszyscy z rejestru: szukaj, otwórz teczkę osoby.">Everyone in the registry: search, open a personal file.</span></a>
+<a href="jednostki.html"><i aria-hidden="true">🌳</i><b data-pl="Jednostki">Units</b><span data-pl="Drzewo jednostek: planety, bazy, statki, pojazdy.">Tree of units: planets, bases, ships, vehicles.</span></a>
+<a href="kartoteka.html"><i aria-hidden="true">🗂️</i><b data-pl="Kartoteka">Records</b><span data-pl="Wszystkie jawne rejestry w jednym miejscu.">Every public register in one place.</span></a>
+<a href="statek.html"><i aria-hidden="true">📁</i><b data-pl="Teczki statków">Ship files</b><span data-pl="Jedna strona na statek: model, wnętrze, dane, załoga, historia.">One page per ship: model, interior, data, crew, history.</span></a>
+<a href="modele3d.html"><i aria-hidden="true">🧊</i><b data-pl="Modele 3D">3D models</b><span data-pl="Obracaj w 3D każdy statek, bazę i pojazd naziemny.">Rotate every ship, base and ground vehicle in 3D.</span></a>
+<a href="drzewko.html"><i aria-hidden="true">🔬</i><b data-pl="Drzewko technologii">Tech tree</b><span data-pl="Wspólne drzewko technologii i postęp każdej grupy.">Shared technology tree and progress of each group.</span></a>
+<a href="kosmoradar.html"><i aria-hidden="true">🛰️</i><b data-pl="Kosmoradar">Kosmoradar</b><span data-pl="Mapa Układu Słonecznego na żywo: planety, Szew i każdy znany statek.">Live map of the Solar System: planets, the Seam and every known ship.</span></a>
+<a href="rynek.html"><i aria-hidden="true">💱</i><b data-pl="Rynek">Market</b><span data-pl="Ceny z wykresem, stawki czarteru statków, giełda rzeczy używanych, na co ludzie zbierają.">Prices with charts, ship charter rates, the used goods exchange, what people save for.</span></a>
+<a href="slowniczek.html"><i aria-hidden="true">🔤</i><b data-pl="Słowniczek">Glossary</b><span data-pl="Każdy skrót wyjaśniony: umiejętności, kody, jednostki miary.">Every abbreviation explained: skills, codes, units.</span></a>
+</nav>
+</main>
+<script>if(window.HIMIKO_LANG==='pl'){document.documentElement.lang='pl';[].forEach.call(document.querySelectorAll('[data-pl]'),function(e){e.textContent=e.getAttribute('data-pl')})}</script>
+<script>
+(function(){
+var L=window.HIMIKO_LANG||'en', D=document.body.getAttribute('data-hk')||'', M=window.HK_MAP||{}, $=function(s,r){return (r||document).querySelector(s)};
+var EMB=/(^|[#&])embed(&|$)/.test(location.hash);
+function nav(){
+  if(EMB||$('#hk-nav'))return;
+  var n=document.createElement('div');n.id='hk-nav';n.setAttribute('role','navigation');n.setAttribute('aria-label',L==='pl'?'Działy':'Sections');
+  n.innerHTML=window.HK_DZIALY.map(function(d){return '<a href="'+d[1]+'"'+(d[0]===D?' aria-current="page"':'')+'><span aria-hidden="true">'+d[2]+'</span>'+(L==='pl'?d[4]:d[3])+'</a>'}).join('')
+    +'';   // bez przełącznika EN · PL: strona publiczna tylko po angielsku (Andrzej 06.12.2026)
+  document.body.insertBefore(n,document.body.firstChild);
+
+  var a=n.querySelector('[aria-current]');if(a&&a.scrollIntoView)try{a.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}
+  var h=function(){var ab=$('#hk-about>summary');document.documentElement.style.setProperty('--hknav',n.offsetHeight+'px');
+    document.documentElement.style.setProperty('--hkh',(D==='models'?n.offsetHeight+(ab?ab.offsetHeight:0):0)+'px')};h();addEventListener('resize',h);
+}
+// PANEL „About this page” (Andrzej 07.12.2026): treść z strony_opisy.csv; przy pierwszej wizycie zakładki otwarty, potem zwinięty (pamięć przeglądarki, gdy jest)
+function about(){
+  if(EMB||!window.HK_ABOUT||$('#hk-about'))return;
+  var d=document.createElement('details');d.id='hk-about';d.innerHTML=window.HK_ABOUT;
+  var k='hk-about:'+D,byl=null;try{byl=localStorage.getItem(k)}catch(e){}
+  d.open=byl!=='1';try{localStorage.setItem(k,'1')}catch(e){}
+  var n=$('#hk-nav');if(n&&n.parentNode)n.parentNode.insertBefore(d,n.nextSibling);else document.body.insertBefore(d,document.body.firstChild);
+  var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{d.querySelector('summary').focus()}catch(e){}});
+  d.addEventListener('toggle',function(){try{dispatchEvent(new Event('resize'))}catch(e){}});
+  try{dispatchEvent(new Event('resize'))}catch(e){}
+}
+window.HK_LINKI=function(id,bez){var x=M[id];if(!x)return '';var s='';
+  if(x.t&&bez!=='t')s+='<a class="hk-glowny" href="'+x.t+'">📁 '+(L==='pl'?'Teczka':'File')+'</a>';
+  if(x.m&&bez!=='m')s+='<a href="'+x.m+'">🧊 '+(L==='pl'?'Model 3D':'3D model')+'</a>';
+  return s?'<span class="hk-akcje">'+s+'</span>':''};
+// tabele: na telefonie jeden wiersz = jedna karta (podpisy z nagłówków); wiersz z jednostką dostaje przyciski Teczka / Model 3D
+function tabele(root){
+  [].forEach.call((root||document).querySelectorAll('table'),function(t){
+    if(t.closest('#karta')&&D==='models')return;
+    var th=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent.replace(/\u24D8/g,'').trim()});
+    if(th.length<3)return; t.classList.add('hk-tab');
+    [].forEach.call(t.querySelectorAll('tbody tr'),function(tr){
+      if(tr.getAttribute('data-hk'))return; tr.setAttribute('data-hk','1');
+      var id=null;[].forEach.call(tr.children,function(td,i){if(!td.getAttribute('data-label'))td.setAttribute('data-label',th[i]||'');var v=td.getAttribute('data-kod')||td.textContent.trim();if(!id&&M[v])id=v});
+      if(id&&/^(records|people|units)$/.test(D)){var c=document.createElement('td');c.className='hk-akcje-td';c.innerHTML=window.HK_LINKI(id);tr.appendChild(c)}
+    });
+    var hr=t.querySelector('thead tr');if(hr&&t.querySelector('td.hk-akcje-td')&&!hr.querySelector('.hk-akcje-th')){var e=document.createElement('th');e.className='hk-akcje-th';hr.appendChild(e)}
+  })}
+// język: EN = napisy strony po angielsku (kartoteka ma napisy po polsku); PL = wolne teksty i terminy z publicznych tlumaczenia_pl.csv i slownik.csv
+var SL={},PLT=window.HK_UI||{},RE=(window.HK_RE||[]).map(function(r){return [new RegExp(r[0]),r[1]]});
+function tekst(root){
+  var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,zm=[];
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav'))continue;
+    var s=n.nodeValue,t=s.trim();if(!t)continue;var y=PLT[t]||SL[t];
+    if(!y&&RE.length){var z=t;RE.forEach(function(r){z=z.replace(r[0],r[1])});if(z!==t)y=z}
+    if(y&&y!==t)zm.push([n,s.replace(t,y)])}
+  zm.forEach(function(z){z[0].nodeValue=z[1]});
+  [].forEach.call((root||document).querySelectorAll?(root||document).querySelectorAll('input[placeholder],option'):[],function(e){
+    if(e.placeholder&&PLT[e.placeholder])e.placeholder=PLT[e.placeholder]});
+  [].forEach.call((root||document).querySelectorAll?(root||document).querySelectorAll('[aria-label],[title]'):[],function(e){['aria-label','title'].forEach(function(a){var v=e.getAttribute(a);if(v&&PLT[v])e.setAttribute(a,PLT[v])})})}
+function csvP(s){var R=[],r=[],c='',q=false;for(var i=0;i<s.length;i++){var ch=s[i];if(q){if(ch==='"'){if(s[i+1]==='"'){c+='"';i++}else q=false}else c+=ch}else if(ch==='"')q=true;else if(ch===','){r.push(c);c=''}else if(ch==='\n'){r.push(c);R.push(r);r=[];c=''}else if(ch!=='\r')c+=ch}if(c!==''||r.length){r.push(c);R.push(r)}return R}
+function wczytaj(){
+  if(L!=='pl'||D==='tree')return Promise.resolve();
+  var pl=[fetch('tlumaczenia_pl.csv').then(function(r){return r.ok?r.text():''}).then(function(t){csvP(t).slice(1).forEach(function(r){if(r[0]&&r[1])SL[r[0]]=r[1]})}).catch(function(){})];
+  if(D!=='records')pl.push(fetch('slownik.csv').then(function(r){return r.ok?r.text():''}).then(function(t){var a=csvP(t),h=a[0]||[],ie=h.indexOf('en'),ip=h.indexOf('pl'),ik=h.indexOf('kontekst');
+    a.slice(1).forEach(function(r){if(r[ie]&&r[ip]&&!r[ik]&&!SL[r[ie]])SL[r[ie]]=r[ip]})}).catch(function(){}));
+  return Promise.all(pl)}
+function bezKroniki(){if(!/^(records|people|units)$/.test(D))return;[].forEach.call(document.querySelectorAll('.sec h3'),function(h){if(/^(📖|🧵)/.test(h.textContent.trim()))h.parentNode.remove()});
+  [].forEach.call(document.querySelectorAll('section[aria-label="Kronika fabularna"],section[aria-label="Wątki"],section[aria-label="Chronicle"],section[aria-label="Threads"]'),function(s){s.style.setProperty('display','none','important')})}   // ukrycie, nie usunięcie: skrypt kartoteki dalej sięga do pól kroniki
+// SKRÓTY (sprawa nr 7): skrót w tekście = podpowiedź z pełną nazwą (myszka albo dotknięcie), kropkowane podkreślenie
+var SK=null;function skrotyWczytaj(){return fetch('slowniczek.csv').then(function(r){return r.ok?r.text():''}).then(function(t){SK={};var a=csvP(t),h=a[0]||[],i={};h.forEach(function(k,j){i[k]=j});
+  a.slice(1).forEach(function(r){var k=r[i.skrot];if(!k)return;var t1=L==='pl'?(r[i.en]+(r[i.pl]&&r[i.pl]!==r[i.en]?' ['+r[i.pl]+']':'')+(r[i.opis_pl]?' · '+r[i.opis_pl]:'')):(r[i.en]+(r[i.opis_en]?' · '+r[i.opis_en]:''));SK[k]=SK[k]?SK[k]+' / '+t1:t1})}).catch(function(){SK={}})}
+function skroty(root){if(!SK||D==='glossary')return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,5}|Kr|mSv|k100)(?![A-Za-z0-9]|-\d)/g;
+  var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,lst=[];
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip'))continue;re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
+  lst.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
+    while(m=re.exec(s)){var k=m[2],st=m.index+m[1].length;if(!SK[k])continue;f.appendChild(document.createTextNode(s.slice(last,st)));
+      var a=document.createElement('abbr');a.className='hk-skr';a.title=SK[k];a.tabIndex=0;a.textContent=k;f.appendChild(a);last=st+k.length}
+    if(last){f.appendChild(document.createTextNode(s.slice(last)));n.parentNode.replaceChild(f,n)}})}
+// PODPOWIEDZI „ⓘ” (Andrzej 07.12.2026): nazwy pól, nagłówki i wartości z podpowiedzi.csv; pole = znak ⓘ, wartość = kropkowane podkreślenie
+var TP=window.HK_TIPS||{},WM=new WeakMap(),WL=new WeakMap(),RL=null;try{RL=new RegExp('^[^\\p{L}\\p{N}(]+','u')}catch(e){RL=/^[^A-Za-z0-9(]+/}
+function nrm(s){return s.replace(/\u24D8/g,'').replace(/\s+/g,' ').trim().replace(RL,'').replace(/:$/,'').trim().toLowerCase()}
+function tipK(s){var k=nrm(s);if(!k)return null;if(TP[k])return TP[k];var k2=k.replace(/\s*(\(|·).*$/,'').trim();return k2&&k2!==k&&TP[k2]?TP[k2]:null}
+function podp(root){
+  var L=(root||document.body).querySelectorAll('th,dt,dd,td,h2,h3,h4,legend,small,span,b,i,em,strong,p,div,li'),i,e,c,ok,tx,h;
+  for(i=0;i<L.length;i++){e=L[i];ok=true;for(c=e.firstElementChild;c;c=c.nextElementSibling)if(c.nodeName!=='ABBR'){ok=false;break}if(!ok)continue;
+    tx=e.textContent;if(WM.get(e)===tx)continue;WM.set(e,tx);if(tx.length<1||tx.length>90)continue;
+    if(e.closest('#hk-nav,#hk-about,.hk-tip,a,button,select,summary,label,svg,[contenteditable]'))continue;
+    h=tipK(tx);if(!h){if(e.classList.contains('hk-i')||e.classList.contains('hk-iv')){e.classList.remove('hk-i','hk-iv');e.removeAttribute('data-tip')}continue}
+    e.setAttribute('data-tip',h[0]);if(h[1]==='v')e.classList.add('hk-iv');else{e.classList.add('hk-i');e.tabIndex=0;e.setAttribute('aria-description',h[0])}}
+  L=(root||document.body).querySelectorAll('table.hk-tab td[data-label]');
+  for(i=0;i<L.length;i++){e=L[i];tx=e.getAttribute('data-label');if(WL.get(e)===tx)continue;WL.set(e,tx);h=tipK(tx);if(h&&h[1]!=='v')e.setAttribute('data-hkl',h[0])}}
+var TIP=null,TA=null,HOV=false;
+function tipZ(){if(TIP)TIP.remove();TIP=null;TA=null;HOV=false}
+function tipO(a,txt){tipZ();var t=document.createElement('div');t.className='hk-tip';t.setAttribute('role','tooltip');t.textContent=txt;document.body.appendChild(t);
+  var r=a.getBoundingClientRect(),x=Math.max(8,Math.min(innerWidth-t.offsetWidth-8,r.left)),y=r.bottom+6;
+  if(y+t.offsetHeight>innerHeight-8&&r.top-6-t.offsetHeight>8)y=r.top-6-t.offsetHeight;   // nie mieści się pod spodem: nad elementem
+  t.style.left=(x+(window.scrollX||0))+'px';t.style.top=(y+(window.scrollY||0))+'px';TIP=t;TA=a}
+function tipT(a){return a.classList.contains('hk-skr')?a.textContent+': '+a.title:(a.nodeName==='TD'&&a.hasAttribute('data-hkl')&&!a.hasAttribute('data-tip')?a.getAttribute('data-label')+': '+a.getAttribute('data-hkl'):nrmE(a)+': '+a.getAttribute('data-tip'))}
+function nrmE(a){return a.textContent.replace(/\u24D8/g,'').replace(/\s+/g,' ').trim()}
+document.addEventListener('click',function(e){var t=e.target;if(!t.closest||t.closest('.hk-tip'))return;var a=t.closest('abbr.hk-skr,.hk-i,.hk-iv');
+  if(!a){var td=t.closest('td[data-hkl]');if(td&&t===td){var r=td.getBoundingClientRect();if(getComputedStyle(td).display==='grid'&&e.clientX<r.left+r.width*.38)a=td}}
+  if(!a){tipZ();return}if(TA===a){if(HOV){HOV=false;return}tipZ();return}   // drugie dotknięcie zamyka; kliknięcie myszą przypina okienko otwarte najechaniem
+  tipO(a,tipT(a))});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){tipZ();return}var a=e.target.closest&&e.target.closest('.hk-i');if(a&&(e.key==='Enter'||e.key===' ')){e.preventDefault();if(TA===a)tipZ();else tipO(a,tipT(a))}});
+if(window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+  document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('.hk-i,.hk-iv');if(a&&TA!==a){tipO(a,tipT(a));HOV=true}});
+  document.addEventListener('mouseout',function(e){var a=e.target.closest&&e.target.closest('.hk-i,.hk-iv');if(a&&HOV&&TA===a&&!a.contains(e.relatedTarget))tipZ()})}
+// KODY SYSTEMOWE (Andrzej 07.12.2026: „żeby to normalnie jak w grze wyglądało”): w widocznym tekście zamiast kodu technicznego nazwa albo nic; numery ludzi i numery burtowe zostają.
+// Reguły: strony_kody.csv → window.HK_KODY {p: przedrostek → z|n|u, re: [[wzór, z|u]], rm: [wzory do usunięcia], x: {kod: nazwa}, N: {kod: [nazwa na stronie, nazwa z rejestru]}}; kod zostaje w danych, adresach i wyszukiwarce.
+var KD=window.HK_KODY||null,KTOK=/(^|[^A-Za-z0-9-])(EXT:[A-Z][A-Z0-9-]*|[A-Z]{1,6}-[A-Z0-9][A-Z0-9\/-]*)(?![a-z])/g,KZAK='tr,summary,h1,h2,h3,h4,p,li,dl,label,caption,figcaption';
+if(KD){KD.re=(KD.re||[]).map(function(r){return [new RegExp(r[0]),r[1]]});KD.rm=(KD.rm||[]).map(function(r){return new RegExp(r,'g')})}
+function kodKl(t){var i,r;if(KD.x[t])return ['n',KD.x[t],KD.x[t]];for(i=0;i<KD.re.length;i++)if(KD.re[i][0].test(t))return [KD.re[i][1]];
+  var p=t.indexOf('EXT:')===0?'EXT:':t.split('-')[0],w=KD.p[p];if(!w||w==='z')return ['z'];if(w==='u')return ['u'];
+  r=KD.N[p==='EXT:'?t.slice(4):t];return r?['n',r[0],r[1]||r[0]]:['u']}
+function kodyS(s,jest){var zm=false,i,uz={},s2;
+  for(i=0;i<KD.rm.length;i++){s2=s.replace(KD.rm[i],'');if(s2!==s){s=s2;zm=true}}
+  s=s.replace(/\s*\(([^()]*)\)/g,function(m,w){var sys=0,inne=0;KTOK.lastIndex=0;   // nawias, w którym są same kody systemowe: znika cały (nazwa stoi przed nim)
+    var r=w.replace(KTOK,function(a,b,t){if(kodKl(t)[0]==='z')inne++;else sys++;return b});if(!sys||inne||r.replace(/[\s·;,|→\/+&]/g,'')!=='')return m;zm=true;return ''});
+  var src=s;KTOK.lastIndex=0;
+  var out=src.replace(KTOK,function(m,pre,t,off){var k=kodKl(t);if(k[0]==='z')return m;zm=true;
+    var a=off+pre.length,Lw=src.slice(0,a).replace(/\s+$/,''),Rw=src.slice(a+t.length).replace(/^\s+/,'');
+    var sam=(Lw===''||'·;,|→/(:'.indexOf(Lw.slice(-1))>=0)&&(Rw===''||'·;,|→/)'.indexOf(Rw.charAt(0))>=0);   // kod stoi sam (pole, lista), nie w zdaniu
+    if(k[0]==='n'&&!(sam&&(uz[k[1]]||(jest&&jest(k[2],k[1]))))){uz[k[1]]=1;return pre+k[1]}
+    return pre+'\u0001'});
+  if(!zm)return null;
+  if(out.indexOf('\u0001')>=0)out=out.replace(/\(\s*\u0001\s*\)/g,'\u0001').replace(/\s*[·;,|→\/]\s*\u0001/g,'\u0001').replace(/^(\s*)\u0001+\s*[·;,|→\/:]\s*/,'$1').replace(/\u0001/g,'');
+  return out.replace(/ {2,}/g,' ').replace(/ +([,;:.)])/g,'$1').replace(/\( +/g,'(')}
+function kodyT(n){var p=n.parentNode,s=n.nodeValue;if(!p||s.length<4||(s.indexOf('-')<0&&s.indexOf('EXT:')<0&&s.indexOf('.csv')<0&&s.indexOf('.py')<0))return;
+  if(/^(SCRIPT|STYLE|TEXTAREA|CANVAS)$/.test(p.nodeName)||(p.closest&&p.closest('#hk-nav,textarea,[contenteditable]')))return;
+  var t=s.trim();if(PLT[t])return;   // napis strony czeka na tłumaczenie (tekst()): kody zdejmie następne przejście
+  var z=null,jest=function(b,d){if(z===null){z=[];var e=p.closest?p.closest(KZAK):null;if(e){var w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT,null),x;
+      while(x=w.nextNode())if(x!==n){var v=x.nodeValue.replace(RL,'').trim().toLowerCase();if(v)z.push(v)}}}
+    b=b.toLowerCase();d=d.toLowerCase();for(var i=0;i<z.length;i++)if(z[i]===b||z[i]===d||z[i].indexOf(d+' (')===0||z[i].indexOf(b+' (')===0)return true;return false};
+  var o=kodyS(s,jest);if(o===null||o===s)return;
+  var td=p.closest?p.closest('td'):null;if(td&&!td.hasAttribute('data-kod'))td.setAttribute('data-kod',td.textContent.trim());
+  n.nodeValue=o;
+  if(!o.trim()){var e=p;while(e&&e!==document.body&&/^(SPAN|A|B|I|EM|SMALL|STRONG|DD|TD|ABBR)$/.test(e.nodeName)&&!e.textContent.trim()&&!e.querySelector('img,svg,canvas,input,button')){
+      if(e.nodeName==='TD'){e.setAttribute('data-hkp0','1');break}
+      e.setAttribute('data-hkp','1');if(e.nodeName==='DD'){var dt=e.previousElementSibling;if(dt&&dt.nodeName==='DT')dt.setAttribute('data-hkp','1');break}
+      e=e.parentNode}}}
+function kodyN(r){if(!KD||!r)return;if(r.nodeType===3){kodyT(r);return}if(r.nodeType!==1)return;
+  var w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT,null),n,L=[];while(n=w.nextNode())L.push(n);L.forEach(kodyT);
+  var A=r.querySelectorAll?r.querySelectorAll('[title],[placeholder]'):[];for(var i=0;i<A.length;i++)['title','placeholder'].forEach(function(a){var v=A[i].getAttribute(a);if(v&&!PLT[v]){var o=kodyS(v,null);if(o!==null&&o!==v)A[i].setAttribute(a,o)}})}
+// kolumna tabeli, w której po zdjęciu kodów nic nie zostało, znika razem z nagłówkiem (na telefonie puste pole karty znika samo)
+function kolumny(root){[].forEach.call((root||document).querySelectorAll('td[data-hkp0]'),function(td){var t=td.closest('table');if(!t||t.getAttribute('data-hkk')===String(t.rows.length))return;t.setAttribute('data-hkk',String(t.rows.length));
+  var R=[].slice.call(t.tBodies[0]?t.tBodies[0].rows:[]),H=t.tHead&&t.tHead.rows[0]?t.tHead.rows[0].cells:[],c,i;
+  for(c=0;c<H.length;c++){var pusta=R.length>0;for(i=0;i<R.length;i++){var x=R[i].cells[c];if(x&&(x.textContent.trim()||x.querySelector('img,svg,a,button'))){pusta=false;break}}
+    if(pusta){H[c].setAttribute('data-hkp','1');for(i=0;i<R.length;i++)if(R[i].cells[c])R[i].cells[c].setAttribute('data-hkp','1')}}})}
+var czeka=null;function poprawki(){czeka=null;bezKroniki();tekst();kodyN(document.body);tabele();kolumny();skroty();podp()}
+function obserwuj(){new MutationObserver(function(ms){if(KD)for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++)kodyN(ms[i].addedNodes[j]);   // kody zdejmowane od razu, zanim przeglądarka narysuje stronę
+  if(!czeka)czeka=setTimeout(poprawki,60)}).observe(document.body,{childList:true,subtree:true,characterData:false})}
+// strona modeli: przycisk „Teczka” dla wybranej jednostki; teczka statku: przycisk „Model 3D”
+function modele(){var g=$('.gora');if(!g)return;var s=document.createElement('span');s.id='hk-model-akcje';g.appendChild(s);
+  var u=function(){var v=($('#wybor')||{}).value||'';s.innerHTML=window.HK_LINKI(v,'m')};u();
+  ($('#wybor')||{}).addEventListener&&$('#wybor').addEventListener('change',u);addEventListener('hashchange',function(){setTimeout(u,50)})}
+function teczka(){var u=function(){var h=decodeURIComponent(location.hash.slice(1)).toLowerCase().split('&')[0];var id=null;for(var k in M)if(M[k].t&&M[k].t.split('#')[1]===h)id=k;
+  var hd=[].filter.call(document.querySelectorAll('header'),function(x){return x.offsetParent!==null})[0];var s=$('#hk-teczka-akcje');
+  if(!hd||!id){if(s)s.remove();return}if(!s||s.parentNode!==hd){if(s)s.remove();s=document.createElement('span');s.id='hk-teczka-akcje';hd.appendChild(s)}s.innerHTML=window.HK_LINKI(id,'t')};
+  setTimeout(u,80);addEventListener('hashchange',function(){setTimeout(u,120)})}
+function grupyModeli(){var s=$('#wybor'),W=window.HK_WLASC||{};if(!s)return;var g=s.querySelector('optgroup');if(!g)return;var v=s.value,gr={},kol=[];
+  [].slice.call(g.querySelectorAll('option')).forEach(function(o){var k=W[o.value]||'—';if(!gr[k]){gr[k]=[];kol.push(k)}gr[k].push(o)});if(kol.length<2)return;
+  kol.forEach(function(k){var n=document.createElement('optgroup');n.label=(L==='pl'?'Statki · ':'Ships · ')+k;gr[k].forEach(function(o){n.appendChild(o)});s.insertBefore(n,g)});g.remove();s.value=v}
+function doTeczki(){if(!/^(people|units)$/.test(D))return;addEventListener('hashchange',function(){setTimeout(function(){var t=$('#tw');if(t&&t.firstChild&&t.scrollIntoView)t.scrollIntoView({behavior:'smooth',block:'start'})},350)})}
+function start(){doTeczki();if(L==='pl')[].forEach.call(document.querySelectorAll('[data-pl]'),function(e){e.textContent=e.getAttribute('data-pl')});nav();about();if(D==='models')grupyModeli();if(D==='models')modele();if(D==='ships')teczka();kodyN(document.body);obserwuj();Promise.all([wczytaj(),skrotyWczytaj()]).then(function(){poprawki()})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script></body></html>
