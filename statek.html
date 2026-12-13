@@ -38,7 +38,8 @@ summary{cursor:pointer;padding:10px 12px;font:500 16px 'Barlow Condensed',sans-s
 details ul{margin:0;padding:0 14px 10px 34px;font-size:14px;color:var(--dim)}
 .kropka{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .osoby{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
-.osoba{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 11px;display:flex;gap:10px;align-items:flex-start}
+.osoba{color:inherit;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 11px;display:flex;gap:10px;align-items:flex-start}
+.osoba:hover,.osoba:focus-visible{border-color:var(--acc)}   /* osoba w załodze = link do teczki (Linia Silnik 09.12.2026, Andrzej) */
 .osoba img{width:27px;height:18px;border:1px solid var(--line);border-radius:2px;margin-top:3px;flex:none;background:#fff}
 .osoba b{font:600 17px 'Barlow Condensed',sans-serif;display:block;line-height:1.15}
 .osoba span{display:block;font-size:13px;color:var(--dim)}
@@ -455,7 +456,7 @@ function rysuj(t){
   // załoga
   const dz={}; t.zaloga.forEach(p=>(dz[p.dzial||'—']=dz[p.dzial||'—']||[]).push(p));
   $('z-zaloga').innerHTML=t.zaloga.length?`<h2>${T('Załoga','Crew')} · ${t.zaloga.length}</h2>`+Object.entries(dz).map(([d,ps])=>`<h3>${esc(d)} · ${ps.length}</h3><div class="osoby">${ps.map(p=>
-      `<div class="osoba">${t.flagi[p.kraj]?`<img src="${t.flagi[p.kraj]}" alt="${esc(p.kraj)}">`:''}<div><b>${esc(p.imie)} ${esc(p.nazwisko)}</b><span>${esc([p.stopien,p.stanowisko].filter(Boolean).join(' · '))}</span>${p.status&&p.status!=='alive'?`<span>${esc(p.status)}</span>`:''}</div></div>`).join('')}</div>`).join('')
+      `<a class="osoba" href="kartoteka.html#${esc(p.nr)}" title="${T('Otwórz teczkę','Open the personal file')}">${t.flagi[p.kraj]?`<img src="${t.flagi[p.kraj]}" alt="${esc(p.kraj)}">`:''}<div><b>${esc(p.imie)} ${esc(p.nazwisko)}</b><span>${esc([p.stopien,p.stanowisko].filter(Boolean).join(' · '))}</span>${p.status&&p.status!=='alive'?`<span>${esc(p.status)}</span>`:''}</div></a>`).join('')}</div>`).join('')
     :`<h2>${T('Załoga','Crew')}</h2><p class="dim">${T('Brak stałej załogi (jednostka pokładowa albo dane jeszcze nie wpisane).','No permanent crew listed.')}</p>`;
   // historia
   $('z-historia').innerHTML=`<h2>${T('Historia i misje','History and missions')}</h2>`+(t.historia.length?`<ul class="os">${t.historia.map(x=>`<li><b>${esc(x.atr)}</b> <span class="dim">${esc(x.ziemia)}</span><br>${esc(x.co||T(x.co_pl,x.co_en))}</li>`).join('')}</ul>`
