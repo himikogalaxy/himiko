@@ -309,12 +309,12 @@ body>:not(.gnav):not(.drawer) .w .nz{font-size:16px!important}
 (function(){
 if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez paska */
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
-var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
+var PLIK={overview:'archiwum.html',people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
   glossary:'slowniczek.html',kosmoradar:'kosmoradar.html',models:'modele3d.html'};
 var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
   radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],glossary:['glossary','GLOSSARY']};
-var TU={people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',glossary:'glossary'}[D]||'';
+var TU={start:'overview',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',glossary:'glossary'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function link(v,rn,t,sm){var cur=(v===TU)?' aria-current="page"':'';
@@ -334,7 +334,7 @@ dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦
  +link('register','III','The Registers')+link('archive','IV','The Warm Archive')
  +'<div class="d-head">THE WORLD<\/div>'+link('institutions','·','Institutions')+link('kosmoradar','·','Kosmoradar')+link('timeline','·','Timeline')+link('models','·','3D Models')
  +'<div class="d-head">PEOPLE<\/div>'+link('heroes','·','Heroes')+link('people','·','People')
- +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')
+ +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('overview','·','Engine Overview')+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')
  +link('records','·','Records')+link('glossary','·','Glossary')
  +'<div class="d-head">INSTITUTIONS · THEIR OWN DOORS<\/div>'+link('bureau','','Solar Research Bureau','OBSERVARE · METIRI · SCIRE')
  +link('cwn','','Concord World News','CWN · ON AIR NOW')+link('compact','','Compact of Charters','BY CHARTER AND CONSENT')

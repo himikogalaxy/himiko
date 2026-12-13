@@ -261,12 +261,12 @@ body>:not(.gnav):not(.drawer) summary{font-family:Cinzel,Georgia,serif!important
 (function(){
 if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez paska */
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
-var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
+var PLIK={overview:'archiwum.html',people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
   glossary:'slowniczek.html',kosmoradar:'kosmoradar.html',models:'modele3d.html'};
 var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
   radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],glossary:['glossary','GLOSSARY']};
-var TU={people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',glossary:'glossary'}[D]||'';
+var TU={start:'overview',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',glossary:'glossary'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function link(v,rn,t,sm){var cur=(v===TU)?' aria-current="page"':'';
@@ -286,7 +286,7 @@ dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦
  +link('register','III','The Registers')+link('archive','IV','The Warm Archive')
  +'<div class="d-head">THE WORLD<\/div>'+link('institutions','·','Institutions')+link('kosmoradar','·','Kosmoradar')+link('timeline','·','Timeline')+link('models','·','3D Models')
  +'<div class="d-head">PEOPLE<\/div>'+link('heroes','·','Heroes')+link('people','·','People')
- +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')
+ +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('overview','·','Engine Overview')+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')
  +link('records','·','Records')+link('glossary','·','Glossary')
  +'<div class="d-head">INSTITUTIONS · THEIR OWN DOORS<\/div>'+link('bureau','','Solar Research Bureau','OBSERVARE · METIRI · SCIRE')
  +link('cwn','','Concord World News','CWN · ON AIR NOW')+link('compact','','Compact of Charters','BY CHARTER AND CONSENT')
@@ -323,7 +323,7 @@ wys();addEventListener('resize',wys);addEventListener('load',wys);
 <a href="statek.html"><i aria-hidden="true">📁</i><b data-pl="Teczki statków">Ship files</b><span data-pl="Jedna strona na statek: model, wnętrze, dane, załoga, historia.">One page per ship: model, interior, data, crew, history.</span></a>
 <a href="modele3d.html"><i aria-hidden="true">🧊</i><b data-pl="Modele 3D">3D models</b><span data-pl="Obracaj w 3D każdy statek, bazę i pojazd naziemny.">Rotate every ship, base and ground vehicle in 3D.</span></a>
 <a href="drzewko.html"><i aria-hidden="true">🔬</i><b data-pl="Drzewko technologii">Tech tree</b><span data-pl="Wspólne drzewko technologii i postęp każdej grupy.">Shared technology tree and progress of each group.</span></a>
-<a href="kosmoradar.html"><i aria-hidden="true">🛰️</i><b data-pl="Kosmoradar">Kosmoradar</b><span data-pl="Mapa Układu Słonecznego na żywo: planety, Szew i każdy znany statek.">Live map of the Solar System: planets, the Seam and every known ship.</span></a>
+<a href="kosmoradar.html"><i aria-hidden="true">🛰️</i><b data-pl="Kosmoradar">Kosmoradar</b><span data-pl="Mapa Układu Słonecznego na żywo: planety, Szczelina i każdy znany statek.">Live map of the Solar System: planets, the Rift and every known ship.</span></a>
 <a href="rynek.html"><i aria-hidden="true">💱</i><b data-pl="Rynek">Market</b><span data-pl="Ceny z wykresem, stawki czarteru statków, giełda rzeczy używanych, na co ludzie zbierają.">Prices with charts, ship charter rates, the used goods exchange, what people save for.</span></a>
 <a href="slowniczek.html"><i aria-hidden="true">🔤</i><b data-pl="Słowniczek">Glossary</b><span data-pl="Każdy skrót wyjaśniony: umiejętności, kody, jednostki miary.">Every abbreviation explained: skills, codes, units.</span></a>
 </nav>

@@ -1191,6 +1191,7 @@ img{max-width:100%}
         <span class="im-head">COUNTED BY THE WARM ARCHIVE</span>
         <button type="button" data-page="people" data-nav="people">People<small>386 PEOPLE IN THE REGISTRY</small></button>
         <button type="button" data-page="heroes" data-nav="heroes">Heroes<small>MAIN CHARACTERS</small></button>
+        <button type="button" data-page="overview" data-nav="overview">Engine Overview<small>TODAY IN THE ENGINE</small></button>
         <button type="button" data-page="units" data-nav="units">Units<small>163 UNITS COUNTED</small></button>
         <button type="button" data-page="devices">Devices<small>EQUIPMENT, BY KIND</small></button>
         <button type="button" data-page="tech" data-nav="tech">Tech Tree<small>147 TECHNOLOGIES</small></button>
@@ -1231,6 +1232,7 @@ img{max-width:100%}
     <button class="d-link" type="button" data-page="heroes" data-nav="heroes"><span class="rn">·</span>Heroes</button>
     <button class="d-link" type="button" data-page="people" data-nav="people"><span class="rn">·</span>People</button>
     <div class="d-head">COUNTED BY THE ENGINE</div>
+    <button class="d-link" type="button" data-page="overview" data-nav="overview"><span class="rn">·</span>Engine Overview</button>
     <button class="d-link" type="button" data-page="units" data-nav="units"><span class="rn">·</span>Units</button>
     <button class="d-link" type="button" data-page="devices" data-nav="devices"><span class="rn">·</span>Devices</button>
     <button class="d-link" type="button" data-page="tech" data-nav="tech"><span class="rn">·</span>Tech Tree</button>
@@ -4349,7 +4351,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
     showView("chapter",{entryId:"ch:"+id+":"+i,noPush:!!o.noPush,scroll:o.scroll||0}); hash(id+"-"+(i+1));
   }
   /* strony silnika są częścią strony (bez ramek): przejście na stronę silnika z tym samym paskiem BACK · HOME · kategoria */
-  var ENG={people:"ludzie.html",units:"jednostki.html",tech:"drzewko.html",market:"rynek.html",records:"kartoteka.html",
+  var ENG={overview:"archiwum.html",people:"ludzie.html",units:"jednostki.html",tech:"drzewko.html",market:"rynek.html",records:"kartoteka.html",
     glossary:"slowniczek.html",kosmoradar:"kosmoradar.html",models:"modele3d.html"};
   var KLUCZ="hk-strona-stan";
   function zapisz(){try{sessionStorage.setItem(KLUCZ,JSON.stringify({hash:location.hash,stack:navStack,
