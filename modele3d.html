@@ -77,6 +77,7 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 .hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
 td.hk-akcje-td{white-space:nowrap}
 abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
+a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-acc);text-underline-offset:2px}
 .hk-tip{position:absolute;z-index:99;max-width:min(320px,90vw);background:#1b2129;color:var(--hk-ink);border:1px solid var(--hk-acc);border-radius:8px;padding:6px 10px;font:14px/1.35 Barlow,system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.5)}
 .hk-i{cursor:help}.hk-i::after{content:'\24D8';margin-left:.3em;color:var(--hk-acc);font-weight:400;font-size:.92em;letter-spacing:0;text-transform:none;font-style:normal}
 .hk-i:focus-visible{outline:2px solid var(--hk-acc);outline-offset:2px}
@@ -1607,7 +1608,15 @@ function kolumny(root){[].forEach.call((root||document).querySelectorAll('td[dat
   var R=[].slice.call(t.tBodies[0]?t.tBodies[0].rows:[]),H=t.tHead&&t.tHead.rows[0]?t.tHead.rows[0].cells:[],c,i;
   for(c=0;c<H.length;c++){var pusta=R.length>0;for(i=0;i<R.length;i++){var x=R[i].cells[c];if(x&&(x.textContent.trim()||x.querySelector('img,svg,a,button'))){pusta=false;break}}
     if(pusta){H[c].setAttribute('data-hkp','1');for(i=0;i<R.length;i++)if(R[i].cells[c])R[i].cells[c].setAttribute('data-hkp','1')}}})}
-var czeka=null;function poprawki(){czeka=null;bezKroniki();tekst();kodyN(document.body);tabele();kolumny();skroty();podp()}
+// numer osoby z publicznego rejestru = link do jej teczki (Andrzej 09.12.2026: „wszystko klikalne, jeżeli gdzieś może prowadzić”); tylko numery z publicznego ludzie.csv
+var OS=null;function osobyWczytaj(){if(!/^(people|units|records|ships|start|market)$/.test(D))return Promise.resolve();return fetch('ludzie.csv').then(function(r){return r.ok?r.text():''}).then(function(t){OS={};csvP(t).slice(1).forEach(function(r){if(r[0])OS[r[0]]=1})}).catch(function(){OS={}})}
+function linkiOsob(root){if(!OS)return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,3}-\d{4,5})(?![A-Za-z0-9-])/g,w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,L2=[];
+  while(n=w.nextNode()){var p=n.parentElement;if(!p||!/[A-Z]{2,3}-\d{4}/.test(n.nodeValue)||p.closest('a,button,input,textarea,select,option,script,style,summary,abbr,label,#hk-gnav,#drawer,.hk-tip,[contenteditable]'))continue;L2.push(n)}
+  L2.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m,ok=false;re.lastIndex=0;
+    while(m=re.exec(s)){if(!OS[m[2]])continue;ok=true;var a0=m.index+m[1].length;f.appendChild(document.createTextNode(s.slice(last,a0)));
+      var a=document.createElement('a');a.className='hk-os';a.href='kartoteka.html#'+m[2];a.textContent=m[2];f.appendChild(a);last=a0+m[2].length}
+    if(!ok)return;f.appendChild(document.createTextNode(s.slice(last)));n.parentNode.replaceChild(f,n)})}
+var czeka=null;function poprawki(){czeka=null;bezKroniki();tekst();kodyN(document.body);tabele();kolumny();skroty();linkiOsob();podp()}
 function obserwuj(){new MutationObserver(function(ms){if(KD)for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++)kodyN(ms[i].addedNodes[j]);   // kody zdejmowane od razu, zanim przeglądarka narysuje stronę
   if(!czeka)czeka=setTimeout(poprawki,60)}).observe(document.body,{childList:true,subtree:true,characterData:false})}
 // strona modeli: przycisk „Teczka” dla wybranej jednostki; teczka statku: przycisk „Model 3D”
@@ -1622,7 +1631,7 @@ function grupyModeli(){var s=$('#wybor'),W=window.HK_WLASC||{};if(!s)return;var 
   [].slice.call(g.querySelectorAll('option')).forEach(function(o){var k=W[o.value]||'—';if(!gr[k]){gr[k]=[];kol.push(k)}gr[k].push(o)});if(kol.length<2)return;
   kol.forEach(function(k){var n=document.createElement('optgroup');n.label=(L==='pl'?'Statki · ':'Ships · ')+k;gr[k].forEach(function(o){n.appendChild(o)});s.insertBefore(n,g)});g.remove();s.value=v}
 function doTeczki(){if(!/^(people|units)$/.test(D))return;addEventListener('hashchange',function(){setTimeout(function(){var t=$('#tw');if(t&&t.firstChild&&t.scrollIntoView)t.scrollIntoView({behavior:'smooth',block:'start'})},350)})}
-function start(){doTeczki();if(L==='pl')[].forEach.call(document.querySelectorAll('[data-pl]'),function(e){e.textContent=e.getAttribute('data-pl')});nav();about();if(D==='models')grupyModeli();if(D==='models')modele();if(D==='ships')teczka();kodyN(document.body);obserwuj();Promise.all([wczytaj(),skrotyWczytaj()]).then(function(){poprawki()})}
+function start(){doTeczki();if(L==='pl')[].forEach.call(document.querySelectorAll('[data-pl]'),function(e){e.textContent=e.getAttribute('data-pl')});nav();about();if(D==='models')grupyModeli();if(D==='models')modele();if(D==='ships')teczka();kodyN(document.body);obserwuj();Promise.all([wczytaj(),skrotyWczytaj(),osobyWczytaj()]).then(function(){poprawki()})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script></body>
