@@ -1,28 +1,28 @@
 statek,zasob,ilosc,jednostka,uwaga
-SHIP-HALLEY,food,344.47,days,to be confirmed
-SHIP-HALLEY,fresh food,20.083,days,to be confirmed
-SHIP-HALLEY,water (recycled),525,days,to be confirmed
+SHIP-HALLEY,food,343.436,days,to be confirmed
+SHIP-HALLEY,fresh food,19.539,days,to be confirmed
+SHIP-HALLEY,water (recycled),524,days,to be confirmed
 SHIP-HALLEY,air reserve,60,days,to be confirmed
-SHIP-HALLEY,fuel,48.262,%,"calculated from physics (manewry.csv, statki.csv)"
-SHIP-HALLEY,spare parts,78.995,%,to be confirmed
-SHIP-HALLEY,medical supplies,89.205,%,to be confirmed
+SHIP-HALLEY,fuel,45.363,%,"calculated from physics (manewry.csv, statki.csv)"
+SHIP-HALLEY,spare parts,78.928,%,to be confirmed
+SHIP-HALLEY,medical supplies,88.872,%,to be confirmed
 SHIP-HALLEY,food quality,7,1–10,affects morale
 SHIP-HALLEY,equipment condition,95,%,falls without parts
 SHIP-HALLEY,medbay beds,6,beds,capacity
-SHIP-HALLEY,crew cohesion,315,days together,from the first preparations; to be confirmed
-SHIP-HALLEY,animal feed,345,days,approved by Andrzej 16.11.2026; silnik.py uses 1 day per day (zasady_zycia.csv: zuzycie_karmy)
+SHIP-HALLEY,crew cohesion,316,days together,from the first preparations; to be confirmed
+SHIP-HALLEY,animal feed,344,days,approved by Andrzej 16.11.2026; silnik.py uses 1 day per day (zasady_zycia.csv: zuzycie_karmy)
 SHIP-KITTIWAKE,fuel,100,%,"calculated from physics (manewry.csv, statki.csv); refuelling in port via dostawy.csv"
-SHIP-KITTIWAKE,food,199.7,days,"template Supply Tender: courier, approx. 200 days for a full crew"
-SHIP-KITTIWAKE,fresh food,14.772,days,szablon; bez hydroponiki
+SHIP-KITTIWAKE,food,199.68,days,"template Supply Tender: courier, approx. 200 days for a full crew"
+SHIP-KITTIWAKE,fresh food,14.477,days,szablon; bez hydroponiki
 SHIP-KITTIWAKE,water (recycled),300,days,szablon
 SHIP-KITTIWAKE,air reserve,30,days,szablon
-SHIP-KITTIWAKE,spare parts,78.995,%,szablon
-SHIP-KITTIWAKE,medical supplies,89.505,%,szablon
+SHIP-KITTIWAKE,spare parts,78.928,%,szablon
+SHIP-KITTIWAKE,medical supplies,89.472,%,szablon
 SHIP-KITTIWAKE,food quality,7,1–10,affects morale
 SHIP-KITTIWAKE,equipment condition,95,%,falls without parts
 SHIP-KITTIWAKE,medbay beds,2,beds,capacity
-SHIP-KITTIWAKE,crew cohesion,15,days together,new crew from the creator
-SHIP-HALLEY,shield ice,1067.645,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
+SHIP-KITTIWAKE,crew cohesion,16,days together,new crew from the creator
+SHIP-HALLEY,shield ice,1067.568,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-KITTIWAKE,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-TERN,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.csv); full tanks at start: PROPOSAL for Andrzej to approve (Engine Rules 22.11.2026); depletes in flight (silnik.py --lot, manewry.csv), refuelled after return from the mother ship's hydrogen and oxygen stores"
 SHIP-HALLEY-S1,fuel,100,%,"H2/O2; 100% = paliwo_t from craft.py (plan_ksztalt.csv); full tanks at start: PROPOSAL for Andrzej to approve (Engine Rules 22.11.2026); depletes in flight (silnik.py --lot, manewry.csv), refuelled after return from the mother ship's hydrogen and oxygen stores"
@@ -31,17 +31,17 @@ SHIP-HALLEY,hydrogen,9.19,t,"starting stock: 2 full refuellings of Tern and both
 SHIP-HALLEY,oxygen,55.17,t,starting stock: 2 full refuellings of Tern and both shuttles; from electrolysis; surplus to the air system; Andrzej's decision 22.11.2026 (amount: PROPOSAL)
 SHIP-NIULANG,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-ZHINU,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-SUIREN,food,191.843,days,"Supply Tender template: courier, about 200 days for a full crew; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
-SHIP-SUIREN,fresh food,9.704,days,"szablon; bez hydroponiki; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,water (recycled),292,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,food,190.824,days,"Supply Tender template: courier, about 200 days for a full crew; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
+SHIP-SUIREN,fresh food,8.53,days,"szablon; bez hydroponiki; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,water (recycled),291,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,air reserve,30,days,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,fuel,94.122,%,"calculated from physics (manewry.csv, statki.csv); the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
-SHIP-SUIREN,spare parts,79.464,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
-SHIP-SUIREN,medical supplies,89.736,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,fuel,93.284,%,"calculated from physics (manewry.csv, statki.csv); the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
+SHIP-SUIREN,spare parts,79.397,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
+SHIP-SUIREN,medical supplies,89.703,%,"szablon; tankowiec Suiren (szablon Helium Tanker, Zasady silnika 05.12.2026)"
 SHIP-SUIREN,food quality,7,1–10,"affects morale; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
 SHIP-SUIREN,equipment condition,95,%,"drops without spare parts; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
 SHIP-SUIREN,medbay beds,2,beds,"capacity; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
-SHIP-SUIREN,crew cohesion,8,days together,"new crew from the creator; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
+SHIP-SUIREN,crew cohesion,9,days together,"new crew from the creator; the tanker Suiren (Helium Tanker template, Engine Rules 05.12.2026)"
 SHIP-SUIREN,shield ice,87,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-BIFANG,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); hydrogen from Neptune's atmosphere: the scoop refuels itself while collecting"
 SHIP-ZHUQUE,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); hydrogen from Neptune's atmosphere: the scoop refuels itself while collecting"
@@ -51,110 +51,110 @@ SHIP-HOUTU,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Te
 SHIP-TUDI,fuel,100,%,"full tanks at the start (Shipyard 05.12.2026, like the Tern); H2/O2; refueling after return from the Lassell Station hydrogen and oxygen store"
 STN-60846,hydrogen,53.2,t,"starting stock: 2 full refuelings of both landers (2 × 2 × 13.30 t H2), like the Halley (Shipyard 05.12.2026); the electrolyzer makes more from water ice"
 STN-60846,oxygen,319.32,t,starting stock: 2 full refuelings of both landers (2 × 2 × 79.83 t O2); surplus goes to the base's air
-STN-60846,food,391.683,days,"base: courier (the tanker Suiren) about 1.8 runs a year, supplies for more than half a year with a reserve"
-STN-60846,fresh food,17.77,days,hydroponika 400 m² (sektor B3)
+STN-60846,food,390.644,days,"base: courier (the tanker Suiren) about 1.8 runs a year, supplies for more than half a year with a reserve"
+STN-60846,fresh food,16.47,days,hydroponika 400 m² (sektor B3)
 STN-60846,water (recycled),600,days,"water from Triton's ice (ISRU, B7)"
 STN-60846,air reserve,60,days,oxygen from electrolysis (B7)
-STN-60846,spare parts,78.707,%,szablon bazy
-STN-60846,medical supplies,88.09,%,szablon bazy
+STN-60846,spare parts,78.583,%,szablon bazy
+STN-60846,medical supplies,87.587,%,szablon bazy
 STN-60846,food quality,7,1–10,a mining town; affects morale
 STN-60846,equipment condition,90,%,falls without parts
 STN-60846,medbay beds,4,beds,"clinic with 4 beds (Shipyard, B3)"
-STN-60846,crew cohesion,3008,days together,baza od 2074
-SHIP-HONGYUN,food,119.904,days,Light Freighter template: for a full crew and passengers
-SHIP-HONGYUN,fresh food,17.016,days,szablon; bez hydroponiki
+STN-60846,crew cohesion,3009,days together,baza od 2074
+SHIP-HONGYUN,food,119.892,days,Light Freighter template: for a full crew and passengers
+SHIP-HONGYUN,fresh food,16.676,days,szablon; bez hydroponiki
 SHIP-HONGYUN,water (recycled),300,days,szablon
 SHIP-HONGYUN,air reserve,30,days,szablon
 SHIP-HONGYUN,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-SHIP-HONGYUN,spare parts,69.464,%,"template; a cheap class, a modest spare-parts store (PROPOSAL)"
-SHIP-HONGYUN,medical supplies,89.736,%,szablon
+SHIP-HONGYUN,spare parts,69.397,%,"template; a cheap class, a modest spare-parts store (PROPOSAL)"
+SHIP-HONGYUN,medical supplies,89.703,%,szablon
 SHIP-HONGYUN,food quality,7,1–10,affects morale
 SHIP-HONGYUN,equipment condition,85,%,falls without parts
 SHIP-HONGYUN,medbay beds,2,beds,capacity
-SHIP-HONGYUN,crew cohesion,8,days together,new crew from the creator
+SHIP-HONGYUN,crew cohesion,9,days together,new crew from the creator
 SHIP-HONGYUN,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-MERIDIAN,food,149.88,days,Passenger Packet template: for a full crew and passengers
-SHIP-MERIDIAN,fresh food,17.016,days,szablon; bez hydroponiki
+SHIP-MERIDIAN,food,149.865,days,Passenger Packet template: for a full crew and passengers
+SHIP-MERIDIAN,fresh food,16.676,days,szablon; bez hydroponiki
 SHIP-MERIDIAN,water (recycled),300,days,szablon
 SHIP-MERIDIAN,air reserve,30,days,szablon
 SHIP-MERIDIAN,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-SHIP-MERIDIAN,spare parts,69.464,%,szablon
-SHIP-MERIDIAN,medical supplies,89.736,%,szablon
+SHIP-MERIDIAN,spare parts,69.397,%,szablon
+SHIP-MERIDIAN,medical supplies,89.703,%,szablon
 SHIP-MERIDIAN,food quality,7,1–10,affects morale
 SHIP-MERIDIAN,equipment condition,85,%,falls without parts
 SHIP-MERIDIAN,medbay beds,6,beds,capacity
-SHIP-MERIDIAN,crew cohesion,8,days together,new crew from the creator
+SHIP-MERIDIAN,crew cohesion,9,days together,new crew from the creator
 SHIP-MERIDIAN,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-STONECHAT,food,171.859,days,Prospector template: for a full crew and passengers
-SHIP-STONECHAT,fresh food,9.704,days,szablon; bez hydroponiki
-SHIP-STONECHAT,water (recycled),292,days,szablon
+SHIP-STONECHAT,food,170.842,days,Prospector template: for a full crew and passengers
+SHIP-STONECHAT,fresh food,8.53,days,szablon; bez hydroponiki
+SHIP-STONECHAT,water (recycled),291,days,szablon
 SHIP-STONECHAT,air reserve,30,days,szablon
 SHIP-STONECHAT,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-SHIP-STONECHAT,spare parts,54.464,%,szablon
-SHIP-STONECHAT,medical supplies,89.736,%,szablon
+SHIP-STONECHAT,spare parts,54.397,%,szablon
+SHIP-STONECHAT,medical supplies,89.703,%,szablon
 SHIP-STONECHAT,food quality,7,1–10,affects morale
 SHIP-STONECHAT,equipment condition,70,%,falls without parts
 SHIP-STONECHAT,medbay beds,2,beds,capacity
-SHIP-STONECHAT,crew cohesion,8,days together,new crew from the creator
+SHIP-STONECHAT,crew cohesion,9,days together,new crew from the creator
 SHIP-STONECHAT,shield ice,33.3,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-MERLIN,food,359.748,days,Fast Courier template: for a full crew and passengers
-SHIP-MERLIN,fresh food,17.016,days,szablon; bez hydroponiki
+SHIP-MERLIN,food,359.712,days,Fast Courier template: for a full crew and passengers
+SHIP-MERLIN,fresh food,16.676,days,szablon; bez hydroponiki
 SHIP-MERLIN,water (recycled),300,days,szablon
 SHIP-MERLIN,air reserve,30,days,szablon
 SHIP-MERLIN,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-SHIP-MERLIN,spare parts,79.464,%,szablon
-SHIP-MERLIN,medical supplies,89.736,%,szablon
+SHIP-MERLIN,spare parts,79.397,%,szablon
+SHIP-MERLIN,medical supplies,89.703,%,szablon
 SHIP-MERLIN,food quality,7,1–10,affects morale
 SHIP-MERLIN,equipment condition,95,%,falls without parts
 SHIP-MERLIN,medbay beds,2,beds,capacity
-SHIP-MERLIN,crew cohesion,8,days together,new crew from the creator
+SHIP-MERLIN,crew cohesion,9,days together,new crew from the creator
 SHIP-MERLIN,shield ice,33.3,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-VIGIL,food,111.907,days,Patrol Cutter template: for a full crew and passengers
-SHIP-VIGIL,fresh food,9.704,days,szablon; bez hydroponiki
-SHIP-VIGIL,water (recycled),292,days,szablon
+SHIP-VIGIL,food,110.896,days,Patrol Cutter template: for a full crew and passengers
+SHIP-VIGIL,fresh food,8.53,days,szablon; bez hydroponiki
+SHIP-VIGIL,water (recycled),291,days,szablon
 SHIP-VIGIL,air reserve,30,days,szablon
-SHIP-VIGIL,fuel,79.848,%,"calculated from physics (szablony.csv, oslony.py)"
-SHIP-VIGIL,spare parts,79.464,%,szablon
-SHIP-VIGIL,medical supplies,89.736,%,szablon
+SHIP-VIGIL,fuel,77.06,%,"calculated from physics (szablony.csv, oslony.py)"
+SHIP-VIGIL,spare parts,79.397,%,szablon
+SHIP-VIGIL,medical supplies,89.703,%,szablon
 SHIP-VIGIL,food quality,7,1–10,affects morale
 SHIP-VIGIL,equipment condition,95,%,falls without parts
 SHIP-VIGIL,medbay beds,2,beds,capacity
-SHIP-VIGIL,crew cohesion,8,days together,new crew from the creator
+SHIP-VIGIL,crew cohesion,9,days together,new crew from the creator
 SHIP-VIGIL,shield ice,42,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
-SHIP-VOYAGER,food,359.784,days,"Orbital Taxi template: for the pilot and passengers; runs last days, refuelling and shopping in port"
-SHIP-VOYAGER,fresh food,8.682,days,szablon; bez hydroponiki
+SHIP-VOYAGER,food,359.748,days,"Orbital Taxi template: for the pilot and passengers; runs last days, refuelling and shopping in port"
+SHIP-VOYAGER,fresh food,8.508,days,szablon; bez hydroponiki
 SHIP-VOYAGER,water (recycled),540,days,szablon
 SHIP-VOYAGER,air reserve,10,days,template; short runs
 SHIP-VOYAGER,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-SHIP-VOYAGER,spare parts,79.531,%,szablon
-SHIP-VOYAGER,medical supplies,89.769,%,szablon: apteczka
+SHIP-VOYAGER,spare parts,79.464,%,szablon
+SHIP-VOYAGER,medical supplies,89.736,%,szablon: apteczka
 SHIP-VOYAGER,food quality,7,1–10,affects morale
 SHIP-VOYAGER,equipment condition,95,%,falls without parts
 SHIP-VOYAGER,medbay beds,1,beds,capacity: passenger berth used as a couch next to the first-aid kit
-SHIP-VOYAGER,crew cohesion,7,days together,new crew from the creator
+SHIP-VOYAGER,crew cohesion,8,days together,new crew from the creator
 SHIP-VOYAGER,shield ice,0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-VOYAGER,shield ice,0,t,"oslony.py: ice of the bow and stern shields (Shipyard, Andrzej's decision 21.11.2026); depletes in flight (dust erosion), topped up at rest"
 SHIP-HALLEY,radiation suits,113,pcs,radiation-absorbing suits in stock (Andrzej 06.12.2026: state institutions and warships have plenty of them); crew 90 + 25 % reserve: PROPOSAL; also covers the Tern and the shuttles
 SHIP-KITTIWAKE,radiation suits,19,pcs,radiation-absorbing suits in stock (Andrzej 06.12.2026: state institutions and warships have plenty of them); crew 15 + 25 % reserve: PROPOSAL
-SHIP-NIULANG,food,354.82,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-NIULANG,fresh food,18.62,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-NIULANG,water (recycled),535,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-NIULANG,food,353.785,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-NIULANG,fresh food,17.268,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-NIULANG,water (recycled),534,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-NIULANG,air reserve,10,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-NIULANG,fuel,100,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-NIULANG,spare parts,79.598,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-NIULANG,medical supplies,89.802,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-NIULANG,spare parts,79.531,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-NIULANG,medical supplies,89.769,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-NIULANG,food quality,7,1–10,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-NIULANG,equipment condition,95,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-NIULANG,medbay beds,1,beds,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-NIULANG,crew cohesion,6,days together,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-ZHINU,food,354.82,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-ZHINU,fresh food,18.62,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-ZHINU,water (recycled),535,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-NIULANG,crew cohesion,7,days together,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-ZHINU,food,353.785,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-ZHINU,fresh food,17.268,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-ZHINU,water (recycled),534,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-ZHINU,air reserve,10,days,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-ZHINU,fuel,100,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-ZHINU,spare parts,79.598,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-ZHINU,medical supplies,89.802,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-ZHINU,spare parts,79.531,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-ZHINU,medical supplies,89.769,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-ZHINU,food quality,7,1–10,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-ZHINU,equipment condition,95,%,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
 SHIP-ZHINU,medbay beds,1,beds,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
-SHIP-ZHINU,crew cohesion,6,days together,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
+SHIP-ZHINU,crew cohesion,7,days together,"Orbital Tug template (Himiko Architekt 3, 07.12.2026: tugs fully counted, work queue no. 5)"
