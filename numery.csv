@@ -12,7 +12,7 @@ CL,0001,random
 CLR,0001,seq
 CN,0001,random
 CO,0001,random
-CORP,0015,seq
+CORP,0016,seq
 CZ,0001,random
 DE,0006,random
 DK,0003,random
@@ -56,7 +56,7 @@ PK,0003,random
 PL,0009,random
 PLAN,0001,random
 PY,0001,random
-RND,0000,seq
+RND,0001,seq
 ROCK,0000,random
 RU,0006,random
 SA,0000,random
@@ -75,5 +75,5 @@ UA,0000,random
 US,0000,random
 VEH,0008,seq
 VN,0000,random
-WAT,0016,seq
+WAT,0034,seq
 ZA,0001,random

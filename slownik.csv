@@ -850,6 +850,7 @@ Life support stores,Life support stores,magazyn podtrzymania życia,,
 Life support technician,Life support technician,technik podtrzymania życia,techniczka podtrzymania życia,
 Life support watch,Life support watch,wachta podtrzymania życia,,
 "Life support, air and water","Life support, air and water","systemy życia, powietrze i woda",,
+life_decision,life_decision,decyzja życiowa,,
 Lifeboat 1,Lifeboat 1,szalupa 1,,szalupy (Silnik życia 25.11.2026)
 Lifeboat 2,Lifeboat 2,szalupa 2,,szalupy (Silnik życia 25.11.2026)
 Lifeboat 3,Lifeboat 3,szalupa 3,,szalupy (Silnik życia 25.11.2026)
@@ -1397,7 +1398,13 @@ Window computer room,Window computer room,serwerownia obliczeń okna,,
 "Work gloves, good","Work gloves, good",dobre rękawice robocze,,
 works at night,works at night,pracuje nocą,,
 Workshop supervisor,Workshop supervisor,kierowniczka warsztatów,kierowniczka warsztatów,
+worn,worn,noszony,noszony,
 Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
 Zero-g fibre and crystal factories,Zero-g fibre and crystal factories,włókna i kryształy z nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Suit designer and owner,Suit designer and owner,projektantka kombinezonów i właścicielka,,Ruach Suitworks (Andrzej 14.12.2026)
+Suit assembler,Suit assembler,monter kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
+Suit workshop stores and sales,Suit workshop stores and sales,magazyn i sprzedaż kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
+Polyethylene shielding plates,Polyethylene shielding plates,płyty osłonowe z polietylenu,,Ruach Suitworks (Andrzej 14.12.2026)
+Suit workshop,Suit workshop,warsztat kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)

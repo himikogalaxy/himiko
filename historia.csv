@@ -12,15 +12,18 @@ ANIM-0010,2085-08-15,0·300 ATR,arrival,1,In the registry: Bacterial cultures
 AR-0001,2046-06-13,38·138 BTR,birth,1,Born (AR)
 AR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-010
 AR-0001,2085-08-15,0·300 ATR,work,1,Post: Materials engineering (Halley)
+AR-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 AR-54198,2035-08-27,49·066 BTR,birth,1,Born (AR)
 AR-54198,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-004
 AR-54198,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN in statki.csv (masses and exhaust velocity from the Passenger Packet template); jednostki.csv: SHIP-MERIDIAN = SHIP-0016;… (Chowdhury)"
 AR-54198,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor (Meridian)"
+AR-54198,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → ask
 AR-89224,2050-07-27,34·093 BTR,birth,1,Born (AR)
 AR-89224,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 AR-89224,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-012
 AR-89224,2085-08-22,0·307 ATR,work,1,Post: Station security officer (Lassell Station)
 AR-89224,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Mateo Martínez (AR-89224): large transaction — (entry 777, 176,212 Kr, port supplies: fresh food 113 kg for SHIP-NIULANG): card SET-0005, signatures: bank IL-63162, Order CN-35435, witness AR-89224 → complete (Niulang)"
+AR-89224,2085-09-01,0·317 ATR,decision,2,"Decision: Unexpected money (inheritance, prize, find) → give it away"
 BANK-0001,2085-08-15,0·300 ATR,arrival,1,Registered: bank
 BANK-0002,2085-08-22,0·307 ATR,arrival,1,Registered: bank
 BD-0001,2051-06-22,33·128 BTR,birth,1,Born (BD)
@@ -28,6 +31,7 @@ BD-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Rasmus Holm
 BD-0001,2084-10-19,0·000 ATR,relations,1,Rivalry with Emil Strand
 BD-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-011
 BD-0001,2085-08-15,0·300 ATR,work,1,Post: Instrument power supply (Halley)
+BD-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 BD-18151,2036-05-11,48·173 BTR,birth,1,Born (BD)
 BD-18151,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 BD-18151,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-003
@@ -101,6 +105,7 @@ BR-52358,2033-03-11,51·235 BTR,birth,1,Born (BR)
 BR-52358,2085-08-31,0·316 ATR,arrival,2,Entered service
 BR-52358,2085-08-31,0·316 ATR,home,1,Quarters assigned: Sokolov D3-002
 BR-52358,2085-08-31,0·316 ATR,work,1,"Post: Mining foreman, driller (Sokolov)"
+BR-52358,2085-09-01,0·317 ATR,record,2,Story hook
 CITY-22272,2085-08-30,0·315 ATR,arrival,1,Registered: city
 CITY-73264,2085-08-30,0·315 ATR,arrival,1,Registered: city
 CL-0001,2047-12-12,36·321 BTR,birth,1,Born (CL)
@@ -115,6 +120,7 @@ CLR-0001,2085-08-15,0·300 ATR,arrival,1,Registered: clearing union
 CN-0001,2041-10-20,43·010 BTR,birth,1,Born (CN)
 CN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-013
 CN-0001,2085-08-15,0·300 ATR,work,1,"Post: Cold Machines, data archive (Halley)"
+CN-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-10245,2046-11-14,37·349 BTR,birth,1,Born (CN)
 CN-10245,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-005
 CN-10245,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
@@ -153,15 +159,18 @@ CN-13099,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-002
 CN-13099,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN in statki.csv (masses and exhaust velocity from the Light Freighter template); jednostki.csv: SHIP-HONGYUN = SHIP-0015;… (Hongyun)"
 CN-13099,2085-08-22,0·307 ATR,work,1,Post: Cargo hand (Hongyun)
 CN-13099,2085-08-22,0·307 ATR,relations,1,Became friends with Hsin-yi Li
+CN-13099,2085-09-01,0·317 ATR,record,2,Story hook
 CN-14044,2038-03-15,46·230 BTR,birth,1,Born (CN)
 CN-14044,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-14044,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-020
 CN-14044,2085-08-22,0·307 ATR,work,1,Post: Reactor technician (Lassell Station)
+CN-14044,2085-09-01,0·317 ATR,decision,2,"Decision: Unexpected money (inheritance, prize, find) → give it away"
 CN-14524,2037-12-07,46·328 BTR,birth,1,Born (CN)
 CN-14524,2085-08-15,0·300 ATR,home,1,Quarters assigned: Stonechat D4-002
 CN-14524,2085-08-22,0·307 ATR,arrival,2,"Mei Liu (CN-14524), Usman Butt (PK-80144), Ling Zhang (CN-16857): new unit — variant: Old hull, refitted (35 years old, built 2050), builder: Sagan Dock Cooperative, refit: Ceres Salvage & Refit; new ship SHIP-STONECHAT in statki.csv (masses and exhaust velocity from the Prospector template);… (Tsai)"
 CN-14524,2085-08-22,0·307 ATR,work,1,"Post: Prospector, geologist (Stonechat)"
 CN-14524,2085-08-22,0·307 ATR,relations,1,Became friends with Ling Zhang
+CN-14524,2085-09-01,0·317 ATR,record,2,Story hook
 CN-14646,2031-05-14,53·172 BTR,birth,1,Born (CN)
 CN-14646,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-14646,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-021
@@ -191,6 +200,8 @@ CN-17063,2046-04-06,38·206 BTR,birth,1,Born (CN)
 CN-17063,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-17063,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-025
 CN-17063,2085-08-22,0·307 ATR,work,1,Post: Life support shift supervisor (Lassell Station)
+CN-17063,2085-09-01,0·317 ATR,decision,1,Decision: Take on an apprentice → mentor them
+CN-17063,2085-09-01,0·317 ATR,relations,1,Mentor and student: Natalia Sokolova
 CN-17083,2036-04-10,48·204 BTR,birth,1,Born (CN)
 CN-17083,2085-08-22,0·307 ATR,arrival,2,"Sabbir Ahmed (BD-42720), Wei Li (CN-17083), Dana Zoubi (JO-80662) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, BD 1, JO 1"
 CN-17083,2085-08-22,0·307 ATR,home,1,Quarters assigned: Niulang D3-003
@@ -226,6 +237,7 @@ CN-25073,2060-09-13,24·042 BTR,birth,1,Born (CN)
 CN-25073,2085-08-31,0·316 ATR,arrival,2,Entered service
 CN-25073,2085-08-31,0·316 ATR,home,1,Quarters assigned: Kaguya D3-002
 CN-25073,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Kaguya)
+CN-25073,2085-09-01,0·317 ATR,decision,2,Decision: Cannot pay a debt instalment → ask for restructuring
 CN-25739,2018-03-12,66·238 BTR,birth,1,Born (CN)
 CN-25739,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-25739,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-001
@@ -234,6 +246,7 @@ CN-26996,2037-03-05,47·240 BTR,birth,1,Born (CN)
 CN-26996,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-26996,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-031
 CN-26996,2085-08-22,0·307 ATR,work,1,Post: Workshop supervisor (Lassell Station)
+CN-26996,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → ask
 CN-27551,2032-06-02,52·152 BTR,birth,1,Born (CN)
 CN-27551,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-006
 CN-27551,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
@@ -269,6 +282,13 @@ CN-35435,2085-08-26,0·311 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-3543
 CN-35435,2085-08-26,0·311 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Hua Zhu (CN-15665): large transaction — (entry 775, 5,148,822 Kr, port supplies: food 2,167 kg for SHIP-ZHINU): card SET-0004, signatures: bank IL-63162, Order CN-35435, witness CN-15665 → complete (Zhinü)"
 CN-35435,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Mateo Martínez (AR-89224): large transaction — (entry 777, 176,212 Kr, port supplies: fresh food 113 kg for SHIP-NIULANG): card SET-0005, signatures: bank IL-63162, Order CN-35435, witness AR-89224 → complete (Niulang)"
 CN-35435,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Li Tang (CN-68941): large transaction — (entry 778, 176,212 Kr, port supplies: fresh food 113 kg for SHIP-ZHINU): card SET-0006, signatures: bank IL-63162, Order CN-35435, witness CN-68941 → complete (Zhinü)"
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35547,2060-03-03,24·236 BTR,birth,1,Born (CN)
 CN-35547,2081-03-21,3·213 BTR,relations,1,Became friends with Arif Ahmed
 CN-35547,2085-08-22,0·307 ATR,arrival,2,"Wei Liu (CN-35547), Arif Ahmed (BD-24729): new people — CN-35547: assignment C5 Archive / Archive does not exist at STN-60846: to be decided; BD-24729: assignment C5 Archive / Archive does not exist at STN-60846: to be decided"
@@ -286,6 +306,7 @@ CN-36891,2038-05-21,46·163 BTR,birth,1,Born (CN)
 CN-36891,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-36891,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-101
 CN-36891,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
+CN-36891,2085-09-01,0·317 ATR,decision,1,Decision: Take extra shifts → yes until the goal is reached
 CN-38789,2039-07-10,45·113 BTR,birth,1,Born (CN)
 CN-38789,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-38789,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-098
@@ -331,6 +352,7 @@ CN-44779,2055-03-30,29·211 BTR,birth,1,Born (CN)
 CN-44779,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-44779,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-091
 CN-44779,2085-08-22,0·307 ATR,work,1,Post: Mechanic (Lassell Station)
+CN-44779,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-45363,2041-09-14,43·046 BTR,birth,1,Born (CN)
 CN-45363,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-45363,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-041
@@ -340,10 +362,12 @@ CN-45638,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-002
 CN-45638,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN in statki.csv (masses and exhaust velocity from the Passenger Packet template); jednostki.csv: SHIP-MERIDIAN = SHIP-0016;… (Chowdhury)"
 CN-45638,2085-08-22,0·307 ATR,work,1,Post: Navigator (Meridian)
 CN-45638,2085-08-22,0·307 ATR,relations,1,Rivalry with Ivan Vuković
+CN-45638,2085-09-01,0·317 ATR,family,1,Birthday
 CN-46067,2052-05-04,32·176 BTR,birth,1,Born (CN)
 CN-46067,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-46067,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-042
 CN-46067,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
+CN-46067,2085-09-01,0·317 ATR,decision,1,Decision: Take extra shifts → yes until the goal is reached
 CN-49247,2025-11-07,58·361 BTR,birth,1,Born (CN)
 CN-49247,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-001
 CN-49247,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN in statki.csv (masses and exhaust velocity from the Light Freighter template); jednostki.csv: SHIP-HONGYUN = SHIP-0015;… (Hongyun)"
@@ -365,6 +389,7 @@ CN-53178,2050-10-29,33·364 BTR,birth,1,Born (CN)
 CN-53178,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 CN-53178,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D6-001
 CN-53178,2085-08-22,0·307 ATR,work,1,Post: Cook (Suiren)
+CN-53178,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → ask
 CN-53695,2041-09-18,43·042 BTR,birth,1,Born (CN)
 CN-53695,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-53695,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-005
@@ -373,6 +398,8 @@ CN-54235,2047-09-03,37·056 BTR,birth,1,Born (CN)
 CN-54235,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-54235,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-093
 CN-54235,2085-08-22,0·307 ATR,work,1,Post: Landing field controller (Lassell Station)
+CN-54235,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-54235,2085-09-01,0·317 ATR,decision,2,Decision: Invest savings in a company → invest most
 CN-55029,2059-08-03,25·084 BTR,birth,1,Born (CN)
 CN-55029,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-55029,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-102
@@ -404,6 +431,7 @@ CN-59729,2046-11-23,37·340 BTR,birth,1,Born (CN)
 CN-59729,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-59729,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-096
 CN-59729,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
+CN-59729,2085-09-01,0·317 ATR,decision,1,Decision: Take extra shifts → yes until the goal is reached
 CN-60257,2071-07-01,13·114 BTR,birth,1,Born (CN)
 CN-60257,2085-08-22,0·307 ATR,arrival,2,"Kenta Kobayashi (JP-75976), Orla Kelly (IE-99993), Eoin O’Brien (IE-82934) and 17 others: new people —"
 CN-60257,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-099
@@ -424,6 +452,7 @@ CN-62927,2059-12-21,24·309 BTR,birth,1,Born (CN)
 CN-62927,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 CN-62927,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-004
 CN-62927,2085-08-22,0·307 ATR,work,1,"Post: Cargo handler, EVA (Zhinü)"
+CN-62927,2085-09-01,0·317 ATR,record,2,Story hook
 CN-63274,2038-10-17,46·014 BTR,birth,1,Born (CN)
 CN-63274,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-63274,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-086
@@ -437,6 +466,7 @@ CN-67133,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-001
 CN-67133,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN in statki.csv (masses and exhaust velocity from the Passenger Packet template); jednostki.csv: SHIP-MERIDIAN = SHIP-0016;… (Chowdhury)"
 CN-67133,2085-08-22,0·307 ATR,record,2,"Ling Chen (CN-67133): Living world: newcomer at PLAN-0001: Ling Chen — Ling Chen (CN-67133), carrier, 46, company SOLE-0002; aim: carries people and mail; ship: SHIP-MERIDIAN (Passenger Packet, crew of 8 with the newcomer); stays for good (story hook) (Chowdhury)"
 CN-67133,2085-08-22,0·307 ATR,work,1,Post: Captain of the Meridian (Meridian)
+CN-67133,2085-09-01,0·317 ATR,record,2,Story hook
 CN-67949,2058-11-29,25·331 BTR,birth,1,Born (CN)
 CN-67949,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-67949,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-047
@@ -501,6 +531,7 @@ CN-78036,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim
 CN-78036,2085-08-22,0·307 ATR,work,1,Post: Navigator (Vigil)
 CN-78036,2085-08-22,0·307 ATR,relations,1,Rivalry with Lan Zhang
 CN-78036,2085-08-22,0·307 ATR,relations,1,Rivalry with Mei Wang
+CN-78036,2085-09-01,0·317 ATR,decision,2,"Decision: Unexpected money (inheritance, prize, find) → give it away"
 CN-78243,2048-03-21,36·221 BTR,birth,1,Born (CN)
 CN-78243,2079-05-27,5·147 BTR,relations,1,Mentor and student: Veronika Dvořáková
 CN-78243,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
@@ -510,6 +541,7 @@ CN-78668,2036-05-01,48·183 BTR,birth,1,Born (CN)
 CN-78668,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 CN-78668,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-001
 CN-78668,2085-08-22,0·307 ATR,work,1,Post: Captain of the Suiren (Suiren)
+CN-78668,2085-09-01,0·317 ATR,record,2,Story hook
 CN-78736,2039-11-11,44·354 BTR,birth,1,Born (CN)
 CN-78736,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-78736,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-074
@@ -522,6 +554,7 @@ CN-79381,2054-09-02,30·055 BTR,birth,1,Born (CN)
 CN-79381,2085-08-31,0·316 ATR,arrival,2,Entered service
 CN-79381,2085-08-31,0·316 ATR,home,1,Quarters assigned: Ryugu D3-002
 CN-79381,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Ryugu)
+CN-79381,2085-09-01,0·317 ATR,decision,1,Decision: Rival: make peace or fight on → make peace
 CN-81308,2042-04-13,42·200 BTR,birth,1,Born (CN)
 CN-81308,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-81308,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-099
@@ -614,6 +647,7 @@ CN-99634,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Statio
 CO-0001,2047-08-09,37·081 BTR,birth,1,Born (CO)
 CO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-002
 CO-0001,2085-08-15,0·300 ATR,work,1,Post: Helm pilot (Halley)
+CO-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 CO-18687,2052-06-30,32·119 BTR,birth,1,Born (CO)
 CO-18687,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CO-18687,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-064
@@ -622,6 +656,7 @@ CO-26207,2036-07-11,48·112 BTR,birth,1,Born (CO)
 CO-26207,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-009
 CO-26207,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
 CO-26207,2085-08-22,0·307 ATR,work,1,"Post: Engineer, drive (Vigil)"
+CO-26207,2085-09-01,0·317 ATR,record,2,Story hook
 CO-49488,2040-04-13,44·200 BTR,birth,1,Born (CO)
 CO-49488,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CO-49488,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-065
@@ -631,6 +666,7 @@ CO-86875,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-001
 CO-86875,2085-08-22,0·307 ATR,arrival,2,"Paula Gómez (CO-86875), Hui Min Goh (SG-59067), Iker Fernández (ES-19335) and 1 other: new unit — variant: New build (2 years old, built 2083), builder: Meridian Yards; new ship SHIP-MERLIN in statki.csv (masses and exhaust velocity from the Fast Courier template); jednostki.csv: SHIP-MERLIN = SHIP-0018; hull number:… (Zhao)"
 CO-86875,2085-08-22,0·307 ATR,record,2,"Paula Gómez (CO-86875): Living world: newcomer at STN-60846: Paula Gómez — Paula Gómez (CO-86875), corporation, 56; aim: representative of a large company, oversight of shares, an office; ship: SHIP-MERLIN (Fast Courier, crew of 4 with the newcomer); stays until 2085-12-20 (1·062 ATR) (story hook) (Zhao)"
 CO-86875,2085-08-22,0·307 ATR,work,1,Post: Captain of the Merlin (Merlin)
+CO-86875,2085-09-01,0·317 ATR,record,2,Story hook
 CORP-0001,2085-08-15,0·300 ATR,arrival,1,Registered: corporation
 CORP-0002,2085-08-15,0·300 ATR,arrival,1,Registered: corporation
 CORP-0003,2068-01-01,16·296 BTR,arrival,1,Registered: corporation
@@ -646,6 +682,7 @@ CORP-0012,2071-01-01,13·295 BTR,arrival,1,Registered: corporation (Harlow Addit
 CORP-0013,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
 CORP-0014,2085-08-31,0·316 ATR,arrival,1,Registered: corporation (Brandt-Mercier Orbital)
 CORP-0015,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
+CORP-0016,2085-09-01,0·317 ATR,arrival,1,Registered: corporation
 CZ-0001,2047-07-06,37·115 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
@@ -654,6 +691,7 @@ CZ-15711,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-010
 CZ-15711,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
 CZ-15711,2085-08-22,0·307 ATR,work,1,Post: Security guard (Vigil)
 CZ-15711,2085-08-22,0·307 ATR,relations,1,Rivalry with Ye-jin Kim
+CZ-15711,2085-09-01,0·317 ATR,record,2,Story hook
 CZ-16261,2061-05-27,23·151 BTR,birth,1,Born (CZ)
 CZ-16261,2079-05-27,5·147 BTR,relations,1,Mentor and student: Wei Yang
 CZ-16261,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
@@ -670,6 +708,7 @@ CZ-37840,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
 DE-0001,2040-11-02,43·362 BTR,birth,1,Born (DE)
 DE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-015
 DE-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, spectra (Halley)"
+DE-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 DE-0002,2031-11-04,52·363 BTR,birth,1,Born (DE)
 DE-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Inés Valdivia
 DE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-003
@@ -688,6 +727,8 @@ DE-0006,2084-10-19,0·000 ATR,relations,1,Became friends with Yannis Oikonomou
 DE-0006,2085-08-15,0·300 ATR,arrival,2,"Felix Schneider (DE-0006), Su-bin Jang (KR-0004), Yannis Oikonomou (GR-0002) and 2 others: new people — crew: 5 people (Halley)"
 DE-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-017
 DE-0006,2085-08-15,0·300 ATR,work,1,"Post: Botanist, long-flight food research (Halley)"
+DE-0006,2085-09-01,0·317 ATR,decision,1,Decision: Take on an apprentice → mentor them
+DE-0006,2085-09-01,0·317 ATR,relations,1,Mentor and student: Thomas Walker
 DE-66892,2038-05-23,46·161 BTR,birth,1,Born (DE)
 DE-66892,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DE-66892,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-067
@@ -700,6 +741,7 @@ DE-85475,2030-10-23,54·010 BTR,birth,1,Born (DE)
 DE-85475,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 DE-85475,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-001
 DE-85475,2085-08-22,0·307 ATR,work,1,Post: Tug master of the Zhinü (Zhinü)
+DE-85475,2085-09-01,0·317 ATR,record,2,Story hook
 DE-91590,2034-08-18,50·075 BTR,birth,1,Born (DE)
 DE-91590,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DE-91590,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-103
@@ -715,6 +757,7 @@ DK-18059,2052-04-24,32·186 BTR,birth,1,Born (DK)
 DK-18059,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DK-18059,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-068
 DK-18059,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
+DK-18059,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → ask
 DK-35349,2030-04-06,54·210 BTR,birth,1,Born (DK)
 DK-35349,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DK-35349,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-074
@@ -734,11 +777,11 @@ DK-89755,2085-08-22,0·307 ATR,work,1,Post: Helmsman (Merlin)
 DK-91071,2045-04-05,39·207 BTR,birth,1,Born (DK)
 DK-91071,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DK-91071,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-070
-DK-91071,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Station)
+DK-91071,2085-09-01,0·317 ATR,work,1,Post: Suit designer and owner (Lassell Station)
 DK-96752,2055-04-22,29·188 BTR,birth,1,Born (DK)
 DK-96752,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DK-96752,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-071
-DK-96752,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Station)
+DK-96752,2085-09-01,0·317 ATR,work,1,Post: Suit assembler (Lassell Station)
 DK-97277,2036-06-27,48·126 BTR,birth,1,Born (DK)
 DK-97277,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DK-97277,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-077
@@ -783,9 +826,13 @@ EG-63312,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
 ES-0001,2038-03-09,46·236 BTR,birth,1,Born (ES)
 ES-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-018
 ES-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, calibration (Halley)"
+ES-0001,2085-09-01,0·317 ATR,decision,1,Decision: Take on an apprentice → mentor them
+ES-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Daniel Mercer
 ES-0002,2038-11-15,45·350 BTR,birth,1,Born (ES)
 ES-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-019
 ES-0002,2085-08-15,0·300 ATR,work,1,Post: Experimental physicist (Halley)
+ES-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+ES-0002,2085-09-01,0·317 ATR,decision,2,Decision: Invest savings in a company → invest most
 ES-0003,2032-12-30,51·306 BTR,birth,1,Born (ES)
 ES-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-019
 ES-0003,2085-08-15,0·300 ATR,work,1,Post: Cook (Halley)
@@ -809,6 +856,7 @@ FR-92943,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Yeboah)
 GB-0001,2052-08-13,32·075 BTR,birth,1,Born (GB)
 GB-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-020
 GB-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, clock measurement (Halley)"
+GB-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Inés Calderón
 GB-0002,2048-11-10,35·352 BTR,birth,1,Born (GB)
 GB-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-021
 GB-0002,2085-08-15,0·300 ATR,work,1,Post: Cold Machines programmer (Halley)
@@ -828,6 +876,23 @@ GB-0005,2085-08-15,0·300 ATR,work,1,Post: Chronicler of the Order (Halley)
 GB-0006,2035-04-29,49·186 BTR,birth,1,Born (GB)
 GB-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 GB-0006,2085-08-15,0·300 ATR,work,1,Post: Sealkeeper of the Order (Halley)
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
+GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
 GB-0007,2039-11-21,44·344 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
@@ -836,6 +901,7 @@ GB-0010,2054-07-22,30·097 BTR,birth,1,Born (GB)
 GB-0010,2085-08-15,0·300 ATR,arrival,2,"Felix Schneider (DE-0006), Su-bin Jang (KR-0004), Yannis Oikonomou (GR-0002) and 2 others: new people — crew: 5 people (Halley)"
 GB-0010,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-020
 GB-0010,2085-08-15,0·300 ATR,work,1,Post: Gardener (Halley)
+GB-0010,2085-09-01,0·317 ATR,relations,1,Mentor and student: Felix Schneider
 GB-0011,2052-06-17,32·132 BTR,birth,1,Born (GB)
 GB-0011,2085-08-15,0·300 ATR,arrival,2,"Felix Schneider (DE-0006), Su-bin Jang (KR-0004), Yannis Oikonomou (GR-0002) and 2 others: new people — crew: 5 people (Halley)"
 GB-0011,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-021
@@ -867,6 +933,7 @@ GB-72208,2085-08-22,0·307 ATR,work,1,Post: Station security officer (Lassell St
 GH-0001,2052-08-10,32·078 BTR,birth,1,Born (GH)
 GH-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-022
 GH-0001,2085-08-15,0·300 ATR,work,1,Post: Cooling technician (Halley)
+GH-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 GH-0002,2042-05-24,42·159 BTR,birth,1,Born (GH)
 GH-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Tobias Wren
 GH-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-008
@@ -875,6 +942,7 @@ GH-25400,2036-08-31,48·061 BTR,birth,1,Born (GH)
 GH-25400,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 GH-25400,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-079
 GH-25400,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
+GH-25400,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → ask
 GH-80912,2044-12-16,39·317 BTR,birth,1,Born (GH)
 GH-80912,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 GH-80912,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D6-004
@@ -1048,6 +1116,7 @@ HR-86417,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
 HU-0001,2037-08-09,47·083 BTR,birth,1,Born (HU)
 HU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-024
 HU-0001,2085-08-15,0·300 ATR,work,1,Post: Chief scientist of the Halley (Halley)
+HU-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 HU-0003,2051-12-01,32·331 BTR,birth,1,Born (HU)
 HU-0003,2085-08-15,0·300 ATR,arrival,2,Arrived
 HU-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042b
@@ -1058,6 +1127,7 @@ HU-60163,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim
 HU-60163,2085-08-22,0·307 ATR,record,2,"Zoltán Kovács (HU-60163): Living world: newcomer at PLAN-0001: Zoltán Kovács — Zoltán Kovács (HU-60163), mercenary, 37, company SOLE-0004; aim: security hired by a company, contract; ship: SHIP-VIGIL (Patrol Cutter, crew of 11 with the newcomer); stays for good (story hook) (Chen)"
 HU-60163,2085-08-22,0·307 ATR,record,2,"Zoltán Kovács (HU-60163): Vigil leaves Earth for Lassell Station (Kovács Security protection contract) — manewry.csv: 2085-08-23 (0·308 ATR) → 2085-09-26 (0·342 ATR), 0.2 g, Δv 5,400 km/s (within the 10 % fuel reserve), 30 AU, 35 days (physics: earlier estimates about 0·400 ATR); after arrival status “in service” at…"
 HU-60163,2085-08-22,0·307 ATR,work,1,Post: Commander of the Vigil (Vigil)
+HU-60163,2085-09-01,0·317 ATR,money,2,Large transaction
 HU-60502,2037-06-07,47·146 BTR,birth,1,Born (HU)
 HU-60502,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 HU-60502,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-002
@@ -1067,12 +1137,30 @@ ID-68499,2085-08-31,0·316 ATR,arrival,2,Entered service
 ID-68499,2085-08-31,0·316 ATR,record,2,Story hook
 ID-68499,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-001
 ID-68499,2085-08-31,0·316 ATR,work,1,Post: Master of the Itokawa (Itokawa)
+ID-68499,2085-09-01,0·317 ATR,decision,1,Decision: Send money to family on Earth → one-off transfer
 IE-0001,2043-05-25,41·158 BTR,birth,1,Born (IE)
 IE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-024
 IE-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, coolant lines (Halley)"
 IE-0002,2034-10-15,50·017 BTR,birth,1,Born (IE)
 IE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-009
 IE-0002,2085-08-15,0·300 ATR,work,1,Post: Quartermaster (Halley)
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
 IE-0003,2059-06-29,25·119 BTR,birth,1,Born (IE)
 IE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-038
 IE-0003,2085-08-15,0·300 ATR,work,1,Post: Guard (Halley)
@@ -1113,6 +1201,7 @@ IE-99993,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-106
 IL-0001,2045-01-19,39·283 BTR,birth,1,Born (IL)
 IL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-025
 IL-0001,2085-08-15,0·300 ATR,work,1,Post: Microbiologist (Halley)
+IL-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-19694,2062-02-06,22·261 BTR,birth,1,Born (IL)
 IL-19694,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 IL-19694,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-004
@@ -1129,6 +1218,13 @@ IL-63162,2085-08-26,0·311 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-3543
 IL-63162,2085-08-26,0·311 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Hua Zhu (CN-15665): large transaction — (entry 775, 5,148,822 Kr, port supplies: food 2,167 kg for SHIP-ZHINU): card SET-0004, signatures: bank IL-63162, Order CN-35435, witness CN-15665 → complete (Zhinü)"
 IL-63162,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Mateo Martínez (AR-89224): large transaction — (entry 777, 176,212 Kr, port supplies: fresh food 113 kg for SHIP-NIULANG): card SET-0005, signatures: bank IL-63162, Order CN-35435, witness AR-89224 → complete (Niulang)"
 IL-63162,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Li Tang (CN-68941): large transaction — (entry 778, 176,212 Kr, port supplies: fresh food 113 kg for SHIP-ZHINU): card SET-0006, signatures: bank IL-63162, Order CN-35435, witness CN-68941 → complete (Zhinü)"
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IN-17406,2027-07-03,57·123 BTR,birth,1,Born (IN)
 IN-17406,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-17406,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-002
@@ -1147,10 +1243,12 @@ IN-74615,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-74615,2085-08-31,0·316 ATR,record,2,Story hook
 IN-74615,2085-08-31,0·316 ATR,home,1,Quarters assigned: Ryugu D3-001
 IN-74615,2085-08-31,0·316 ATR,work,1,Post: Master of the Ryugu (Ryugu)
+IN-74615,2085-09-01,0·317 ATR,record,2,Story hook
 IN-86180,2053-05-24,31·156 BTR,birth,1,Born (IN)
 IN-86180,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-86180,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-003
 IN-86180,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Itokawa)
+IN-86180,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → threaten to leave
 IN-97323,2030-05-03,54·183 BTR,birth,1,Born (IN)
 IN-97323,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-97323,2085-08-31,0·316 ATR,home,1,Quarters assigned: Yeboah D3-004
@@ -1162,6 +1260,7 @@ IT-15213,2056-03-24,28·216 BTR,birth,1,Born (IT)
 IT-15213,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 IT-15213,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-007
 IT-15213,2085-08-22,0·307 ATR,work,1,Post: Senior ice miner (Lassell Station)
+IT-15213,2085-09-01,0·317 ATR,money,2,Large transaction
 IT-39434,2072-06-30,12·114 BTR,birth,1,Born (IT)
 IT-39434,2085-08-22,0·307 ATR,arrival,2,"Kenta Kobayashi (JP-75976), Orla Kelly (IE-99993), Eoin O’Brien (IE-82934) and 17 others: new people —"
 IT-39434,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-107
@@ -1183,6 +1282,7 @@ IT-81664,2085-08-31,0·316 ATR,work,1,"Post: Mining foreman, driller (Itokawa)"
 JO-0001,2053-12-18,30·313 BTR,birth,1,Born (JO)
 JO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-025
 JO-0001,2085-08-15,0·300 ATR,work,1,"Post: Communications, ciphers (Halley)"
+JO-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 JO-33641,2037-04-18,47·196 BTR,birth,1,Born (JO)
 JO-33641,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 JO-33641,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-008
@@ -1202,6 +1302,7 @@ JO-95787,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Statio
 JP-0001,2026-10-17,58·017 BTR,birth,1,Born (JP)
 JP-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-027
 JP-0001,2085-08-15,0·300 ATR,work,1,"Post: Cosmologist, Seam model (Halley)"
+JP-0001,2085-09-01,0·317 ATR,decision,2,Decision: Invest savings in a company → invest part
 JP-0002,2049-07-16,35·104 BTR,birth,1,Born (JP)
 JP-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-028
 JP-0002,2085-08-15,0·300 ATR,work,1,Post: Atmospheric spectroscopy (Halley)
@@ -1257,6 +1358,7 @@ KR-46950,2052-10-25,32·002 BTR,birth,1,Born (KR)
 KR-46950,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 KR-46950,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-013
 KR-46950,2085-08-22,0·307 ATR,work,1,"Post: Bank teller, Charter Bank (Lassell Station)"
+KR-46950,2085-09-01,0·317 ATR,decision,1,Decision: Ask for a raise → ask
 KR-49877,2040-05-12,44·171 BTR,birth,1,Born (KR)
 KR-49877,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 KR-49877,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-014
@@ -1370,6 +1472,8 @@ NO-0001,2085-08-15,0·300 ATR,work,1,Post: Probe communications (Halley)
 NO-0002,2031-06-04,53·151 BTR,birth,1,Born (NO)
 NO-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-001
 NO-0002,2085-08-15,0·300 ATR,work,1,Post: Captain of the Halley (Halley)
+NO-0002,2085-09-01,0·317 ATR,money,2,Large transaction
+NO-0002,2085-09-01,0·317 ATR,money,2,Large transaction
 NO-0003,2040-07-19,44·103 BTR,birth,1,Born (NO)
 NO-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Birgit Roos
 NO-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-013
@@ -1377,6 +1481,8 @@ NO-0003,2085-08-15,0·300 ATR,work,1,"Post: Engineer, reactor (Halley)"
 PE-0001,2042-05-30,42·153 BTR,birth,1,Born (PE)
 PE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-034
 PE-0001,2085-08-15,0·300 ATR,work,1,Post: Time metrology (Halley)
+PE-0001,2085-09-01,0·317 ATR,money,2,Large transaction
+PE-0001,2085-09-01,0·317 ATR,decision,2,Decision: Invest savings in a company → invest most
 PE-18112,2038-12-17,45·318 BTR,birth,1,Born (PE)
 PE-18112,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PE-18112,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-107
@@ -1415,6 +1521,7 @@ PK-70646,2040-06-29,44·123 BTR,birth,1,Born (PK)
 PK-70646,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PK-70646,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-078
 PK-70646,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Station)
+PK-70646,2085-09-01,0·317 ATR,decision,1,Decision: Take extra shifts → yes for a month
 PK-72231,2040-09-11,44·049 BTR,birth,1,Born (PK)
 PK-72231,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PK-72231,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-023
@@ -1432,7 +1539,7 @@ PK-90821,2036-07-01,48·122 BTR,birth,1,Born (PK)
 PK-90821,2077-06-05,7·138 BTR,relations,1,Became friends with Hao Wang
 PK-90821,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PK-90821,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-024
-PK-90821,2085-08-22,0·307 ATR,work,1,Post: Store clerk (Lassell Station)
+PK-90821,2085-09-01,0·317 ATR,work,1,Post: Suit workshop stores and sales (Lassell Station)
 PL-0001,2044-03-20,40·223 BTR,birth,1,Born (PL)
 PL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-036
 PL-0001,2085-08-15,0·300 ATR,work,1,"Post: Astronomer, Seam observations (Halley)"
@@ -1456,9 +1563,11 @@ PL-0006,2085-08-15,0·300 ATR,work,1,"Post: Steward, living decks (Halley)"
 PL-0007,2057-03-11,27·229 BTR,birth,1,Born (PL)
 PL-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-031
 PL-0007,2085-08-15,0·300 ATR,work,1,Post: Assistant engineer (Halley)
+PL-0007,2085-09-01,0·317 ATR,money,2,Large transaction
 PL-0008,2042-04-23,42·190 BTR,birth,1,Born (PL)
 PL-0008,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-001
 PL-0008,2085-08-15,0·300 ATR,work,1,"Post: Captain, commander of the Defense detachment (Halley)"
+PL-0008,2085-09-01,0·317 ATR,money,2,Large transaction
 PL-10808,2035-05-14,49·171 BTR,birth,1,Born (PL)
 PL-10808,2085-08-22,0·307 ATR,arrival,2,Arrived
 PL-10808,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D6-009
@@ -1481,10 +1590,12 @@ PL-44189,2035-03-10,49·236 BTR,birth,1,Born (PL)
 PL-44189,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PL-44189,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-006
 PL-44189,2085-08-22,0·307 ATR,work,1,Post: Head of mining operations (Lassell Station)
+PL-44189,2085-09-01,0·317 ATR,decision,1,Decision: Take extra shifts → yes for a month
 PL-81752,2035-01-03,49·302 BTR,birth,1,Born (PL)
 PL-81752,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-007
 PL-81752,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN in statki.csv (masses and exhaust velocity from the Passenger Packet template); jednostki.csv: SHIP-MERIDIAN = SHIP-0016;… (Chowdhury)"
 PL-81752,2085-08-22,0·307 ATR,work,1,Post: Cook (Meridian)
+PL-81752,2085-09-01,0·317 ATR,record,2,Story hook
 PLAN-0001,2085-08-15,0·300 ATR,arrival,1,Registered: planet
 PLAN-14498,2085-08-16,0·301 ATR,arrival,1,Registered: moon
 PLAN-41418,2085-08-30,0·315 ATR,arrival,1,Registered: planet
@@ -1508,6 +1619,7 @@ PY-71262,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
 RU-0001,2033-10-24,51·008 BTR,birth,1,Born (RU)
 RU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-038
 RU-0001,2085-08-15,0·300 ATR,work,1,Post: Reactor physics (Halley)
+RU-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 RU-0002,2041-07-07,43·115 BTR,birth,1,Born (RU)
 RU-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-016
 RU-0002,2085-08-15,0·300 ATR,work,1,Post: Communications (Halley)
@@ -1525,15 +1637,19 @@ RU-27487,2044-04-02,40·210 BTR,birth,1,Born (RU)
 RU-27487,2085-08-31,0·316 ATR,arrival,2,Entered service
 RU-27487,2085-08-31,0·316 ATR,home,1,Quarters assigned: Sokolov D3-004
 RU-27487,2085-08-31,0·316 ATR,work,1,"Post: Engineer, reactor and thrusters (Sokolov)"
+RU-27487,2085-09-01,0·317 ATR,record,2,Story hook
 RU-32155,2048-04-13,36·198 BTR,birth,1,Born (RU)
 RU-32155,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 RU-32155,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-093
 RU-32155,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Station)
+RU-32155,2085-09-01,0·317 ATR,relations,1,Mentor and student: Lan Yang
 RU-45414,2038-04-01,46·213 BTR,birth,1,Born (RU)
 RU-45414,2085-08-31,0·316 ATR,arrival,2,Entered service
 RU-45414,2085-08-31,0·316 ATR,record,2,Story hook
 RU-45414,2085-08-31,0·316 ATR,home,1,Quarters assigned: Yeboah D3-001
 RU-45414,2085-08-31,0·316 ATR,work,1,Post: Master of the Yeboah (Yeboah)
+RU-45414,2085-09-01,0·317 ATR,record,2,Story hook
+RU-45414,2085-09-01,0·317 ATR,decision,1,Decision: Join a group or club → join
 RU-51047,2055-07-14,29·105 BTR,birth,1,Born (RU)
 RU-51047,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 RU-51047,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-028
@@ -1548,6 +1664,7 @@ RU-90408,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-104
 SE-0001,2037-03-27,47·218 BTR,birth,1,Born (SE)
 SE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-039
 SE-0001,2085-08-15,0·300 ATR,work,1,Post: Planetology (Halley)
+SE-0001,2085-09-01,0·317 ATR,decision,2,"Decision: Unexpected money (inheritance, prize, find) → invest it"
 SE-0002,2052-12-01,31·330 BTR,birth,1,Born (SE)
 SE-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Aisha Rahman
 SE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-033
@@ -1560,6 +1677,7 @@ SE-59650,2033-10-07,51·025 BTR,birth,1,Born (SE)
 SE-59650,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SE-59650,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-087
 SE-59650,2085-08-22,0·307 ATR,work,1,Post: Scoop remote operator (Lassell Station)
+SE-59650,2085-09-01,0·317 ATR,money,2,Large transaction
 SE-67356,2040-06-16,44·136 BTR,birth,1,Born (SE)
 SE-67356,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SE-67356,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-029
@@ -1571,6 +1689,7 @@ SE-83034,2085-08-22,0·307 ATR,work,1,Post: Cryogenics engineer (Suiren)
 SG-0001,2045-12-17,38·316 BTR,birth,1,Born (SG)
 SG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-040
 SG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, telescopes (Halley)"
+SG-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 SG-11603,2034-10-12,50·020 BTR,birth,1,Born (SG)
 SG-11603,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SG-11603,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-030
@@ -1601,6 +1720,7 @@ SG-59067,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-004
 SG-59067,2085-08-22,0·307 ATR,arrival,2,"Paula Gómez (CO-86875), Hui Min Goh (SG-59067), Iker Fernández (ES-19335) and 1 other: new unit — variant: New build (2 years old, built 2083), builder: Meridian Yards; new ship SHIP-MERLIN in statki.csv (masses and exhaust velocity from the Fast Courier template); jednostki.csv: SHIP-MERLIN = SHIP-0018; hull number:… (Zhao)"
 SG-59067,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Merlin)"
 SG-59067,2085-08-22,0·307 ATR,relations,1,Became friends with Iker Fernández
+SG-59067,2085-09-01,0·317 ATR,record,2,Story hook
 SG-63453,2037-02-06,47·267 BTR,birth,1,Born (SG)
 SG-63453,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SG-63453,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-073
@@ -1627,20 +1747,42 @@ SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"Arrived: Fernanda Ferreira, Shota T
 SHIP-HALLEY,2085-08-15,0·300 ATR,flight,2,Flight to the Seam
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,1,Registered: ship
 SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Halley: evacuation drill — Evacuation drill: 90 present, 4 lifeboats"
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HONGYUN,2079-01-01,5·293 BTR,arrival,1,Registered: ship (Hongyun Trading)
 SHIP-HONGYUN,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN in statki.csv (masses and exhaust velocity from the Light Freighter template); jednostki.csv: SHIP-HONGYUN = SHIP-0015;… (Hongyun)"
 SHIP-HONGYUN,2085-08-22,0·307 ATR,record,2,"Wei Wang (CN-49247): Living world: newcomer at STN-60846: Wei Wang — Wei Wang (CN-49247), trader, 59, company SOLE-0001; aim: sells luxuries and parts from Earth, buys helium-3 and services (Earth ↔ Lassell); ship: SHIP-HONGYUN (Light Freighter, crew of 3 with the newcomer); stays… (Hongyun)"
 SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Hongyun: evacuation drill — Evacuation drill: present 3, lifeboats 1"
+SHIP-HONGYUN,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-HONGYUN,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-HOUTU,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,record,2,Story hook
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
+SHIP-ITOKAWA,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-ITOKAWA,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-ITOKAWA,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-JINGWEI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-KAGUYA,2085-08-31,0·316 ATR,record,2,Story hook
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
+SHIP-KAGUYA,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,"Emily Wright (US-29674), Emily Young (US-72505), David Garcia (US-32972) and 11 others: new unit — sections: 11 with a d100 hit table; supplies: 10 items from the template; crew: 14 people; US-29674 Emily Wright (Captain, Captain of the Kittiwake); US-72505 Emily Young (First officer, First officer); US-32972 David…"
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Arrived: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,2,Mostafa Saleh (EG-0002): NO QUARTERS on SHIP-KITTIWAKE for EG-0002 (needed: officer) (Kittiwake)
@@ -1650,10 +1792,15 @@ SHIP-MERIDIAN,2079-08-22,5·060 BTR,arrival,1,Registered: ship (Meridian Passeng
 SHIP-MERIDIAN,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN in statki.csv (masses and exhaust velocity from the Passenger Packet template); jednostki.csv: SHIP-MERIDIAN = SHIP-0016;… (Chowdhury)"
 SHIP-MERIDIAN,2085-08-22,0·307 ATR,record,2,"Ling Chen (CN-67133): Living world: newcomer at PLAN-0001: Ling Chen — Ling Chen (CN-67133), carrier, 46, company SOLE-0002; aim: carries people and mail; ship: SHIP-MERIDIAN (Passenger Packet, crew of 8 with the newcomer); stays for good (story hook) (Chowdhury)"
 SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Meridian: evacuation drill — Evacuation drill: present 8, lifeboats 6"
+SHIP-MERIDIAN,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-MERIDIAN,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,"Paula Gómez (CO-86875), Hui Min Goh (SG-59067), Iker Fernández (ES-19335) and 1 other: new unit — variant: New build (2 years old, built 2083), builder: Meridian Yards; new ship SHIP-MERLIN in statki.csv (masses and exhaust velocity from the Fast Courier template); jednostki.csv: SHIP-MERLIN = SHIP-0018; hull number:… (Zhao)"
 SHIP-MERLIN,2085-08-22,0·307 ATR,record,2,"Paula Gómez (CO-86875): Living world: newcomer at STN-60846: Paula Gómez — Paula Gómez (CO-86875), corporation, 56; aim: representative of a large company, oversight of shares, an office; ship: SHIP-MERLIN (Fast Courier, crew of 4 with the newcomer); stays until 2085-12-20 (1·062 ATR) (story hook) (Zhao)"
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
 SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Merlin: evacuation drill — Evacuation drill: present 4, lifeboats 2"
+SHIP-MERLIN,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-MERLIN,2085-09-01,0·317 ATR,record,2,Story hook
 SHIP-NIULANG,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"Sabbir Ahmed (BD-42720), Wei Li (CN-17083), Dana Zoubi (JO-80662) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, BD 1, JO 1"
 SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Niulang: evacuation drill — Evacuation drill: present 4, lifeboats 2"
@@ -1662,18 +1809,29 @@ SHIP-NIULANG,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-
 SHIP-RYUGU,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-RYUGU,2085-08-31,0·316 ATR,record,2,Story hook
 SHIP-RYUGU,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
+SHIP-RYUGU,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-RYUGU,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-SOKOLOV,2071-05-14,13·162 BTR,arrival,1,Registered: ship (Niazi Family Mining)
 SHIP-SOKOLOV,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-SOKOLOV,2085-08-31,0·316 ATR,record,2,Story hook
+SHIP-SOKOLOV,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-SOKOLOV,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-SOKOLOV,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-SOKOLOV,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-STONECHAT,2050-01-01,34·300 BTR,arrival,1,Registered: ship (Stonechat Prospecting)
 SHIP-STONECHAT,2085-08-22,0·307 ATR,arrival,2,"Mei Liu (CN-14524), Usman Butt (PK-80144), Ling Zhang (CN-16857): new unit — variant: Old hull, refitted (35 years old, built 2050), builder: Sagan Dock Cooperative, refit: Ceres Salvage & Refit; new ship SHIP-STONECHAT in statki.csv (masses and exhaust velocity from the Prospector template);… (Tsai)"
 SHIP-STONECHAT,2085-08-22,0·307 ATR,record,2,"Ling Zhang (CN-16857): Living world: newcomer at PLAN-78365: Ling Zhang — Ling Zhang (CN-16857), prospector, 45, company SOLE-0003; aim: a claim on a nearby body (e.g. Nereid), a competitor of Zhao Helium; ship: SHIP-STONECHAT (Prospector, crew of 3 with the newcomer); stays for good (story… (Tsai)"
 SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Stonechat: evacuation drill — Evacuation drill: present 3, lifeboats 1"
+SHIP-STONECHAT,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-SUIREN,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,Arrived: Marcin Woźniak
 SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth port
 SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Suiren: evacuation drill — Evacuation drill: present 13, lifeboats 4"
+SHIP-SUIREN,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-SUIREN,2085-09-01,0·317 ATR,record,2,Story hook
 SHIP-TERN,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-TUDI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SHIP-VIGIL,2083-08-22,1·059 BTR,arrival,1,Registered: ship (Kovács Security)
@@ -1683,24 +1841,36 @@ SHIP-VIGIL,2085-08-22,0·307 ATR,record,2,"Zoltán Kovács (HU-60163): Living wo
 SHIP-VIGIL,2085-08-22,0·307 ATR,record,2,"Zoltán Kovács (HU-60163): Vigil leaves Earth for Lassell Station (Kovács Security protection contract) — manewry.csv: 2085-08-23 (0·308 ATR) → 2085-09-26 (0·342 ATR), 0.2 g, Δv 5,400 km/s (within the 10 % fuel reserve), 30 AU, 35 days (physics: earlier estimates about 0·400 ATR); after arrival status “in service” at…"
 SHIP-VIGIL,2085-08-23,0·308 ATR,flight,2,Flight to Lassell Station
 SHIP-VIGIL,2085-08-23,0·308 ATR,work,1,"Vigil: evacuation drill — Evacuation drill: present 11, lifeboats 3"
+SHIP-VIGIL,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-VIGIL,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,2,"Andree Nomada (PL-42057): new unit — variant: New build (age 0 years, built 2085), builder: Sagan Dock Cooperative; new ship SHIP-VOYAGER in statki.csv (masses and exhaust velocity from the Orbital Taxi template); jednostki.csv: SHIP-VOYAGER = SHIP-0020;… (Voyager)"
 SHIP-VOYAGER,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 SHIP-VOYAGER,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,1,"Registered: ship (Andree Nomada, sole trader)"
 SHIP-VOYAGER,2085-08-24,0·309 ATR,work,1,"Voyager: evacuation drill — Evacuation drill: present 1, lifeboats 1"
 SHIP-VOYAGER,2085-08-25,0·310 ATR,failure,1,Shield hit
+SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-YEBOAH,2076-09-02,8·049 BTR,arrival,1,Registered: ship (Belyaeva Belt Mining)
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-YEBOAH,2085-08-31,0·316 ATR,record,2,Story hook
+SHIP-YEBOAH,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-ZHINU,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Zhinü: evacuation drill — Evacuation drill: present 4, lifeboats 2"
 SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Hua Zhu (CN-15665): large transaction — (entry 775, 5,148,822 Kr, port supplies: food 2,167 kg for SHIP-ZHINU): card SET-0004, signatures: bank IL-63162, Order CN-35435, witness CN-15665 → complete (Zhinü)"
 SHIP-ZHINU,2085-08-30,0·315 ATR,money,2,"Noa Avraham (IL-63162), Bo Yang (CN-35435), Li Tang (CN-68941): large transaction — (entry 778, 176,212 Kr, port supplies: fresh food 113 kg for SHIP-ZHINU): card SET-0006, signatures: bank IL-63162, Order CN-35435, witness CN-68941 → complete (Zhinü)"
+SHIP-ZHINU,2085-09-01,0·317 ATR,record,2,Story hook
+SHIP-ZHINU,2085-09-01,0·317 ATR,record,2,Story hook
 SHIP-ZHUQUE,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SN-0001,2048-10-05,36·023 BTR,birth,1,Born (SN)
 SN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-034
 SN-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, seals (Halley)"
+SN-0001,2085-09-01,0·317 ATR,money,2,Large transaction
 SN-21980,2061-03-16,23·223 BTR,birth,1,Born (SN)
 SN-21980,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SN-21980,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-034
@@ -1717,6 +1887,7 @@ SN-93111,2053-01-09,31·291 BTR,birth,1,Born (SN)
 SN-93111,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SN-93111,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-037
 SN-93111,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
+SN-93111,2085-09-01,0·317 ATR,decision,2,Decision: Invest savings in a company → invest part
 SOLE-0001,2079-01-01,5·293 BTR,arrival,1,Registered: sole trader
 SOLE-0002,2079-08-22,5·060 BTR,arrival,1,Registered: sole trader
 SOLE-0003,2050-01-01,34·300 BTR,arrival,1,Registered: sole trader
@@ -1728,12 +1899,18 @@ STN-14191,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-21713,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 STN-21713,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 STN-21713,2085-08-23,0·308 ATR,arrival,1,Registered: base (Varnholt Consortium)
+STN-21713,2085-09-01,0·317 ATR,money,2,Large transaction
+STN-21713,2085-09-01,0·317 ATR,money,2,Large transaction
 STN-34912,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-34912,2085-08-31,0·316 ATR,record,2,Story hook
 STN-34912,2085-08-31,0·316 ATR,record,2,Story hook
 STN-34912,2085-08-31,0·316 ATR,record,2,Story hook
 STN-34912,2085-08-31,0·316 ATR,record,2,Story hook
 STN-34912,2085-08-31,0·316 ATR,record,2,Story hook
+STN-34912,2085-09-01,0·317 ATR,record,2,Story hook
+STN-34912,2085-09-01,0·317 ATR,money,2,Large transaction
+STN-34912,2085-09-01,0·317 ATR,money,2,Large transaction
+STN-34912,2085-09-01,0·317 ATR,money,2,Large transaction
 STN-41015,2085-08-16,0·301 ATR,arrival,1,Registered: base
 STN-59798,2085-08-30,0·315 ATR,arrival,1,Registered: base (Lagrange Yards Operations)
 STN-60846,2074-01-01,10·294 BTR,arrival,1,Registered: base
@@ -1746,6 +1923,8 @@ STN-60846,2085-08-22,0·307 ATR,record,2,"Paula Gómez (CO-86875): Living world:
 STN-60846,2085-08-22,0·307 ATR,arrival,2,Arrived: Rachel Lee
 STN-60846,2085-08-22,0·307 ATR,record,2,"Rachel Lee (SG-18342): Living world: newcomer at STN-60846: Rachel Lee — Rachel Lee (SG-18342), journalist, 38; aim: a story about the base, the Halley and the Rift; ship: none (passenger, or a class without approved staffing); stays for good (story hook)"
 STN-60846,2085-08-23,0·308 ATR,work,1,"Lassell Station: evacuation drill — Evacuation drill: present 226, lifeboats 6"
+STN-60846,2085-09-01,0·317 ATR,money,2,Large transaction
+STN-60846,2085-09-01,0·317 ATR,money,2,Large transaction
 STN-78398,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-86065,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-95903,2085-08-30,0·315 ATR,arrival,1,Registered: base
@@ -1762,6 +1941,7 @@ TW-25079,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-003
 TW-25079,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN in statki.csv (masses and exhaust velocity from the Light Freighter template); jednostki.csv: SHIP-HONGYUN = SHIP-0015;… (Hongyun)"
 TW-25079,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Hongyun)"
 TW-25079,2085-08-22,0·307 ATR,relations,1,Became friends with Hao Shen
+TW-25079,2085-09-01,0·317 ATR,record,2,Story hook
 TW-32760,2033-05-19,51·166 BTR,birth,1,Born (TW)
 TW-32760,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-32760,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-101
@@ -1774,6 +1954,7 @@ TW-34689,2033-09-01,51·061 BTR,birth,1,Born (TW)
 TW-34689,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-34689,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-040
 TW-34689,2085-08-22,0·307 ATR,work,1,Post: Cargo handler (Lassell Station)
+TW-34689,2085-09-01,0·317 ATR,family,1,Birthday
 TW-48426,2048-01-01,36·301 BTR,birth,1,Born (TW)
 TW-48426,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-48426,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-106
@@ -1825,6 +2006,7 @@ US-48270,2032-10-16,52·016 BTR,birth,1,Born (US)
 US-48270,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 US-48270,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-072
 US-48270,2085-08-22,0·307 ATR,work,1,Post: Scoop remote operator (Lassell Station)
+US-48270,2085-09-01,0·317 ATR,money,2,Large transaction
 US-49392,2032-09-23,52·039 BTR,birth,1,Born (US)
 US-49392,2085-08-15,0·300 ATR,arrival,2,"Emily Wright (US-29674), Emily Young (US-72505), David Garcia (US-32972) and 11 others: new unit — sections: 11 with a d100 hit table; supplies: 10 items from the template; crew: 14 people; US-29674 Emily Wright (Captain, Captain of the Kittiwake); US-72505 Emily Young (First officer, First officer); US-32972 David…"
 US-49392,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-003
@@ -1854,10 +2036,12 @@ US-93540,2058-06-04,26·144 BTR,birth,1,Born (US)
 US-93540,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 US-93540,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-044
 US-93540,2085-08-22,0·307 ATR,work,1,Post: Mechanic (Lassell Station)
+US-93540,2085-09-01,0·317 ATR,decision,2,Decision: Invest savings in a company → invest most
 US-93747,2050-11-20,33·342 BTR,birth,1,Born (US)
 US-93747,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 US-93747,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-096
 US-93747,2085-08-22,0·307 ATR,work,1,Post: Logistics supervisor (Lassell Station)
+US-93747,2085-09-01,0·317 ATR,money,2,Large transaction
 US-94216,2039-04-30,45·184 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,"Emily Wright (US-29674), Emily Young (US-72505), David Garcia (US-32972) and 11 others: new unit — sections: 11 with a d100 hit table; supplies: 10 items from the template; crew: 14 people; US-29674 Emily Wright (Captain, Captain of the Kittiwake); US-72505 Emily Young (First officer, First officer); US-32972 David…"
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
@@ -1895,14 +2079,17 @@ ZA-32736,2046-03-20,38·223 BTR,birth,1,Born (ZA)
 ZA-32736,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 ZA-32736,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-004
 ZA-32736,2085-08-22,0·307 ATR,work,1,Post: Loadmaster (Suiren)
+ZA-32736,2085-09-01,0·317 ATR,record,2,Story hook
 ZA-37344,2054-07-03,30·116 BTR,birth,1,Born (ZA)
 ZA-37344,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 ZA-37344,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-046
 ZA-37344,2085-08-22,0·307 ATR,work,1,Post: Cargo handler (Lassell Station)
+ZA-37344,2085-09-01,0·317 ATR,money,2,Large transaction
 ZA-47021,2035-09-21,49·041 BTR,birth,1,Born (ZA)
 ZA-47021,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 ZA-47021,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-047
 ZA-47021,2085-08-22,0·307 ATR,work,1,Post: Administrative clerk (Lassell Station)
+ZA-47021,2085-09-01,0·317 ATR,money,2,Large transaction
 ZA-63879,2056-05-23,28·156 BTR,birth,1,Born (ZA)
 ZA-63879,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 ZA-63879,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-082
