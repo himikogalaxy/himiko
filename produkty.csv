@@ -63,7 +63,7 @@ explosive_compounds,Explosive compounds,processed,8,t,,640,unit to be confirmed
 air_mix,Air mix,goods,0,t,,50,unit to be confirmed
 fresh_food,Fresh food,goods,0,t,,1390,unit to be confirmed; little (hydroponics)
 alcohol,Alcohol,goods,0,l,,3.49,unit to be confirmed
-rations,Rations,goods,4,t,,5230,unit to be confirmed
+rations,Standard food,goods,4,t,,5230,"żywność zwykła (racje): jak dziś w sklepach, długie daty, więcej chemii (Andrzej 14.12.2026); jednostka do potwierdzenia"
 animal_feed,Animal feed,goods,4,t,,350,unit to be confirmed
 hygiene_products,Hygiene products,goods,4,t,,1740,unit to be confirmed
 medical_kits,Medical kits,goods,4,szt.,,,unit to be confirmed
@@ -107,3 +107,8 @@ charter_ht,Time charter: Helium Tanker (per day),service,0,dzien,,,time charter 
 general_cargo,General cargo,goods,0,t,,,"cargo of a charter voyage (ladunki.csv, direction charter): what it carries is told by the route description in czarter_trasy.csv; no price, because the goods belong to the charterer in the mist; PROPOSAL Himiko Architekt 6, 07.12.2026"
 passengers,Passengers,service,0,kg,,,"mass of passengers with baggage and provisions for the voyage in the ship's cargo (ladunki.csv, direction charter): czarter_pasazer_kg per person; people in the mist, not in ludzie.csv; PROPOSAL Himiko Architekt 6, 07.12.2026"
 charter_mb,Time charter: Mining Barge (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
+survival_rations,Survival rations,goods,0,t,,3138,"racje przetrwania: żelazne racje, pasta, sprasowane batony; byle przeżyć; cena = żywność zwykła (rations) × 0.6; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
+natural_food,Natural food,goods,0,t,,13075,"żywność naturalna (bio): z prawdziwej gleby, mało chemii, krótkie daty; cena = żywność zwykła (rations) × 2.5; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
+luxury_food,Luxury food,goods,0,t,,41840,"żywność luksusowa: droga nawet na Ziemi (np. szkockie jajka, drogie owoce, delikatesy); cena = żywność zwykła (rations) × 8; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
+military_rations,Military rations,goods,0,t,,9414,"racje wojskowe (polowe): osobny rodzaj żywności, długie daty, porcje kaloryczne; cena = żywność zwykła (rations) × 1.8; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
+military_rations_premium,"Military rations, premium",goods,0,t,,15690,"racje wojskowe lepszej jakości (mesa oficerska, oddziały specjalne); cena = żywność zwykła (rations) × 3; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"

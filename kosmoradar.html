@@ -447,10 +447,17 @@ function rys2(){
   pas(2.1,3.3,'rgba(190,170,140,.08)');pas(30,50,'rgba(140,170,220,.06)');
   g.lineWidth=dpr;g.font=`${11*dpr}px "IBM Plex Sans",sans-serif`;
   for(const [p,r] of D.pierscienie){const rr=Math.abs(scr(r,0)[0]-o[0]),A=luk(rr);if(!A)continue;g.setLineDash([4*dpr,5*dpr]);g.strokeStyle='rgba(224,100,47,.35)';g.beginPath();g.arc(o[0],o[1],rr,A[0],A[1]);g.stroke();g.setLineDash([]);
-    g.fillStyle='rgba(224,100,47,.75)';g.fillText(p,o[0]+rr*0.7071+3*dpr,o[1]-rr*0.7071-3*dpr)}
+    // litera pierścienia w widocznym miejscu (14.12.2026): punkt łuku w oknie najbliższy kierunkowi 45° w prawo w górę; poza oknem: brak napisu
+    let an=null,bd=9;const mm=18*dpr;for(let i=0;i<=96;i++){const q=A[0]+(Math.min(A[1],A[0]+6.2832)-A[0])*i/96,px=o[0]+rr*Math.cos(q),py=o[1]+rr*Math.sin(q);
+      if(px<mm||px>W-mm||py<mm||py>H-mm)continue;const dd=Math.abs(Math.atan2(Math.sin(q+Math.PI/4),Math.cos(q+Math.PI/4)));if(dd<bd){bd=dd;an=q}}
+    if(an!==null){g.fillStyle='rgba(224,100,47,.85)';g.fillText(p,o[0]+rr*Math.cos(an)+3*dpr,o[1]+rr*Math.sin(an)-3*dpr)}}
   const rmax=Math.abs(scr(90,0)[0]-o[0]);g.strokeStyle='rgba(120,150,180,.16)';
   for(let s=0;s<12;s++){const a=s*Math.PI/6;g.beginPath();g.moveTo(o[0],o[1]);g.lineTo(o[0]+Math.cos(a)*rmax,o[1]-Math.sin(a)*rmax);g.stroke();
-    const am=a+Math.PI/12;g.fillStyle='rgba(154,164,178,.7)';g.fillText(String(s+1),o[0]+Math.cos(am)*rmax*0.97-4*dpr,o[1]-Math.sin(am)*rmax*0.97+4*dpr)}
+    // NUMER WYCINKA PRZY KRAWĘDZI EKRANU (zgłoszenie Andrzeja 14.12.2026: numerów sektorów nie było widać, bo stały na 90 AU, poza oknem): promień środka wycinka
+    // przecięty z oknem (margines 16 px), napis w ostatnim widocznym punkcie, ale nie dalej niż 90 AU
+    const am=a+Math.PI/12,dx=Math.cos(am),dy=-Math.sin(am),m=16*dpr;let t0=0,t1=rmax*0.97;
+    for(const [d,p0,lo,hi] of [[dx,o[0],m,W-m],[dy,o[1],m,H-m]]){if(Math.abs(d)<1e-9){if(p0<lo||p0>hi)t1=-1;continue}let ta=(lo-p0)/d,tb=(hi-p0)/d;if(ta>tb)[ta,tb]=[tb,ta];t0=Math.max(t0,ta);t1=Math.min(t1,tb)}
+    if(t1>t0&&t1>20*dpr){g.fillStyle='rgba(154,164,178,.85)';g.font=`600 ${12*dpr}px "IBM Plex Sans",sans-serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(String(s+1),o[0]+dx*t1,o[1]+dy*t1);g.textAlign='start';g.textBaseline='alphabetic';g.font=`${11*dpr}px "IBM Plex Sans",sans-serif`}}
   for(const r of [1,5,10,20,30,50,75]){const rr=Math.abs(scr(r,0)[0]-o[0]),A=luk(rr);if(rr<12*dpr||!A)continue;g.strokeStyle='rgba(120,150,180,.22)';g.beginPath();g.arc(o[0],o[1],rr,A[0],A[1]);g.stroke();g.fillStyle='rgba(154,164,178,.8)';g.fillText(r+' AU',o[0]+3*dpr,o[1]-rr-3*dpr)}
   const gs=g.createRadialGradient(o[0],o[1],0,o[0],o[1],14*dpr);gs.addColorStop(0,'#fff6d0');gs.addColorStop(0.3,'#ffd36b');gs.addColorStop(1,'rgba(255,180,60,0)');g.fillStyle=gs;g.beginPath();g.arc(o[0],o[1],14*dpr,0,7);g.fill();
   const OB=[{x:o[0],y:o[1],w:waz('sun'),p:9,t:'',c:'',r:12*dpr,keep:true}];   // PORZĄDEK WEDŁUG WAŻNOŚCI (Andrzej 07.12.2026): obiekty z ikoną i napisem idą do porzadek(), nic nie nachodzi
@@ -541,6 +548,15 @@ function rys3(){
   R3.render(S3,C3);
   g.clearRect(0,0,cv.width,cv.height);const LB=[];HIT.length=0;HIT3.pl=[];   // nakładka 2D: znaczniki statków i napisy
   const OB=[];
+  {// SIATKA 3D: numery wycinków i litery pierścieni (zgłoszenie Andrzeja 14.12.2026: w legendzie były, na mapie ich nie było). Numer wycinka: najdalszy
+   // widoczny punkt środka wycinka (do 90 AU); litera pierścienia: widoczny punkt pierścienia najniżej na ekranie (przód tarczy). Poza oknem: bez napisu.
+   const cr=cv.getBoundingClientRect(),ZAS=['.gora','#zoomUI','.dol'].map(q=>document.querySelector(q)).filter(Boolean).map(e=>{const r=e.getBoundingClientRect();return[(r.left-cr.left)*dpr,(r.top-cr.top)*dpr,(r.right-cr.left)*dpr,(r.bottom-cr.top)*dpr]});   // bez napisów pod przyciskami
+   const mm=16*dpr,wOk=s=>s&&s[0]>mm&&s[0]<cv.width-mm&&s[1]>mm&&s[1]<cv.height-mm&&!ZAS.some(z=>s[0]>z[0]-8*dpr&&s[0]<z[2]+8*dpr&&s[1]>z[1]-8*dpr&&s[1]<z[3]+8*dpr);g.textAlign='center';g.textBaseline='middle';
+   g.font=`600 ${12*dpr}px "IBM Plex Sans",sans-serif`;g.fillStyle='rgba(154,164,178,.9)';
+   for(let s=0;s<12;s++){const am=s*Math.PI/6+Math.PI/12;for(let r=90;r>0.2;r*=0.88){const q=pr3(v3(r*Math.cos(am),r*Math.sin(am),0));if(wOk(q)){g.fillText(String(s+1),q[0],q[1]);break}}}
+   g.fillStyle='rgba(224,100,47,.9)';
+   for(const [lit,r] of D.pierscienie){let bq=null;for(let i=0;i<72;i++){const a=i/72*6.2832,q=pr3(v3(r*Math.cos(a),r*Math.sin(a),0));if(wOk(q)&&(!bq||q[1]>bq[1]))bq=q}if(bq)g.fillText(lit,bq[0],bq[1]-8*dpr)}
+   g.textAlign='start';g.textBaseline='alphabetic'}
   for(const n in D.planety){const s=pr3(O3.pl[n].position),q=D.planety[n].xy[di];if(s){const o={x:s[0],y:s[1],w:waz('planet'),p:2,t:L==='pl'?D.planety[n].pl:n,c:LAB_PLAN,r:PR[n]*1.1*dpr,keep:goCel==='P:'+n,xyz:q,id:'P:'+n};OB.push(o);HIT3.pl.push(o)}}
   HIT3.slonce=pr3(new THREE.Vector3());if(HIT3.slonce)OB.push({x:HIT3.slonce[0],y:HIT3.slonce[1],w:waz('sun'),p:9,t:'',c:'',r:10*dpr,keep:true});
   {const [x,y,z]=D.szew.xyz,s=pr3(v3(x,y,z));if(s)OB.push({x:s[0],y:s[1],w:waz('seam'),p:3,t:T('Szczelina','the Rift')+' · '+D.szew.sektor+' · '+fmt(Math.hypot(x,y,z),0)+T(' AU od Słońca',' AU from the Sun')+' · +'+fmt(z,0)+T(' AU nad ekliptyką',' AU above the ecliptic'),c:'#dfeaff',r:0,keep:goCel==='Z',xyz:[x,y,z]})}

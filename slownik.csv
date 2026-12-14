@@ -1089,7 +1089,6 @@ Radiators,Radiators,Radiatory,,
 Rare earth metals,Rare earth metals,Metale ziem rzadkich,,
 Rare earth ore,Rare earth ore,Ruda ziem rzadkich,,
 Rare stamp album,Rare stamp album,album rzadkich znaczków,,
-Rations,Rations,Racje,,
 Reactor control room,Reactor control room,sterownia reaktora,,
 Reactor engineer,Reactor engineer,inżynier reaktora,inżynierka reaktora,
 Reactor parts,Reactor parts,Części reaktora,,
@@ -1375,3 +1374,9 @@ Direct air capture,Direct air capture,wychwyt CO₂ z powietrza,,technologie.csv
 Suborbital point-to-point rockets,Suborbital point-to-point rockets,rakiety Ziemia–Ziemia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Antimatter-catalysed fusion,Antimatter-catalysed fusion,fuzja zapalana antymaterią,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Metallic hydrogen fuel,Metallic hydrogen fuel,metaliczny wodór jako paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Survival rations,Survival rations,Racje przetrwania,,produkt jedzenia (jakosc_jedzenia.csv)
+Standard food,Standard food,Żywność zwykła,,produkt jedzenia (jakosc_jedzenia.csv)
+Natural food,Natural food,Żywność naturalna (bio),,produkt jedzenia (jakosc_jedzenia.csv)
+Luxury food,Luxury food,Żywność luksusowa,,produkt jedzenia (jakosc_jedzenia.csv)
+Military rations,Military rations,Racje wojskowe,,produkt jedzenia (jakosc_jedzenia.csv)
+"Military rations, premium","Military rations, premium",Racje wojskowe lepsze,,produkt jedzenia (jakosc_jedzenia.csv)
