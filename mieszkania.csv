@@ -47,11 +47,11 @@ Halley R1-L2-038,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
 Halley R1-L2-039,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
 Halley R1-L2-040,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
 Halley R1-L2-041,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
-Halley R1-L2-042a,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,"Order: Warden (from flat Halley R1-L2-042, Andrzej 23.11.2026)"
-Halley R1-L2-042b,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,"Order: Warden (from flat Halley R1-L2-042, Andrzej 23.11.2026)"
-Halley R1-L2-042c,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,"Order: Warden (from flat Halley R1-L2-042, Andrzej 23.11.2026)"
-Halley R1-L2-043a,SHIP-HALLEY,R1,R1-L2,Officer's cabins,16,1,"Order: Archivist (from flat Halley R1-L2-043; next to it an Order store of 8 m², Andrzej 23.11.2026)"
-Halley R1-L2-043b,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,"Order: fourth Warden (from flat Halley R1-L2-043, Andrzej 23.11.2026)"
+Halley R1-L2-042a,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
+Halley R1-L2-042b,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
+Halley R1-L2-042c,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
+Halley R1-L2-043a,SHIP-HALLEY,R1,R1-L2,Officer's cabins,16,1,
+Halley R1-L2-043b,SHIP-HALLEY,R1,R1-L2,Single cabins,12,1,
 Halley R1-L2-044,SHIP-HALLEY,R1,R1-L2,"Family flats, reserve",36,4,
 Halley R1-L2-045,SHIP-HALLEY,R1,R1-L2,"Family flats, reserve",36,4,
 Halley R1-L2-046,SHIP-HALLEY,R1,R1-L2,"Family flats, reserve",36,4,
@@ -132,7 +132,7 @@ Kittiwake D7-003,SHIP-KITTIWAKE,C4,7,Single cabins,12,1,
 Kittiwake D7-004,SHIP-KITTIWAKE,C4,7,Single cabins,12,1,
 Kittiwake D7-005,SHIP-KITTIWAKE,C4,7,Single cabins,12,1,
 Kittiwake D7-006,SHIP-KITTIWAKE,C4,7,Single cabins,12,1,
-Kittiwake D3-004,SHIP-KITTIWAKE,C2,3,Officer's cabins,16,1,built with Andrzej's consent 23.11.2026 (Kittiwake extension: cabin for EG-0002)
+Kittiwake D3-004,SHIP-KITTIWAKE,C2,3,Officer's cabins,16,1,
 Lassell B1-L1-001,STN-60846,B1,B1-L1,Chairman's quarters,24,1,
 Lassell B1-L1-002,STN-60846,B1,B1-L1,Officer's cabins,16,1,
 Lassell B1-L1-003,STN-60846,B1,B1-L1,Officer's cabins,16,1,
@@ -356,7 +356,7 @@ Suiren D6-005,SHIP-SUIREN,C2,6,Single cabins,12,1,
 Suiren D6-006,SHIP-SUIREN,C2,6,Single cabins,12,1,
 Suiren D6-007,SHIP-SUIREN,C2,6,Single cabins,12,1,
 Suiren D6-008,SHIP-SUIREN,C2,6,Single cabins,12,1,
-Suiren D6-009,SHIP-SUIREN,C2,6,Sealkeeper's berth,6,1,"the Sealkeeper's berth from room C2, deck 6, no. 4 (Shipyard 05.12.2026, from the passenger pool); Engine Rules 05.12.2026"
+Suiren D6-009,SHIP-SUIREN,C2,6,Sealkeeper's berth,6,1,
 Hongyun D3-001,SHIP-HONGYUN,C2,3,Captain's quarters,24,1,
 Hongyun D3-002,SHIP-HONGYUN,C2,3,Single cabins,12,1,
 Hongyun D3-003,SHIP-HONGYUN,C2,3,Single cabins,12,1,

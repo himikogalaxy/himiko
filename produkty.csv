@@ -1,114 +1,114 @@
 id,nazwa,pietro,od_roku,jednostka,zrodlo,cena_ziemia_kr,uwaga
-water_ice,Water ice,raw,3,t,,,unit to be confirmed
-ammonia_ice,Ammonia ice,raw,3,t,,,unit to be confirmed
-co2_ice,CO₂ ice,raw,3,t,,,unit to be confirmed
-methane_ice,Methane ice,raw,3,t,,,unit to be confirmed
-carbonaceous_regolith,Carbonaceous regolith,raw,3,t,,,unit to be confirmed
-organic_tar,Organic tar,raw,4,t,,,unit to be confirmed
-silicate_regolith,Silicate regolith,raw,4,t,,,unit to be confirmed
-olivine,Olivine,raw,4,t,,,unit to be confirmed
-sulfide_ore,Sulfide ore,raw,4,t,,,unit to be confirmed
-iron_nickel,Iron-nickel,raw,4,t,,,unit to be confirmed
-anorthite,Anorthite,raw,8,t,,,unit to be confirmed
-phosphate_ore,Phosphate ore,raw,8,t,,,unit to be confirmed
-pgm_ore,PGM ore,raw,8,t,,,unit to be confirmed
-rare_earth_ore,Rare earth ore,raw,8,t,,,unit to be confirmed
-uranium_ore,Uranium ore,raw,Z,t,,110820,unit to be confirmed
-helium_3_gas,Helium-3 gas,raw,Z,kg,,22000,unit to be confirmed
-biomass,Biomass,raw,0,t,,260,unit to be confirmed
-scrap,Scrap,raw,0,t,,340,unit to be confirmed
-energy,Energy,raw,0,MWh,,70,unit to be confirmed
-water,Water,processed,0,t,,0,unit to be confirmed
-hydrogen,Hydrogen,processed,0,t,,1280,unit to be confirmed
-oxygen,Oxygen,processed,0,t,,100,unit to be confirmed
-heavy_water,Heavy water,processed,3,t,,683200,unit to be confirmed
-deuterium,Deuterium,processed,3,kg,,3400,unit to be confirmed
-helium_3,Helium-3,processed,Z,kg,,22000,unit to be confirmed
-fusion_pellets,Fusion pellets,processed,3,kg,,14560,unit to be confirmed
-enriched_uranium,Enriched uranium,processed,Z,kg,,1597.75,unit to be confirmed
-fuel_rods,Fuel rods,processed,Z,szt.,,,unit to be confirmed
-nitrogen,Nitrogen,processed,3,t,,100,unit to be confirmed
-ammonia,Ammonia,processed,3,t,,320,unit to be confirmed
-methane,Methane,processed,4,t,,110,unit to be confirmed
-carbon,Carbon,processed,4,t,,320,unit to be confirmed
-sulfur,Sulfur,processed,4,t,,130,unit to be confirmed
-sulfuric_acid,Sulfuric acid,processed,4,t,,100,unit to be confirmed
-fertilizer,Fertilizer,processed,4,t,,260,unit to be confirmed
-nitric_acid,Nitric acid,processed,8,t,,320,unit to be confirmed
-phosphorus,Phosphorus,processed,8,t,,1920,unit to be confirmed
-iron,Iron,processed,4,t,,320,unit to be confirmed
-nickel,Nickel,processed,4,t,,9690,unit to be confirmed
-cobalt,Cobalt,processed,4,t,,21210,unit to be confirmed
-steel,Steel,processed,4,t,,540,unit to be confirmed
-aluminium,Aluminium,processed,8,t,,1680,unit to be confirmed
-magnesium,Magnesium,processed,8,t,,1920,unit to be confirmed
-titanium,Titanium,processed,8,t,,3760,unit to be confirmed
-platinum,Platinum,processed,8,kg,,26300.24,unit to be confirmed
-rare_earth_metals,Rare earth metals,processed,8,kg,,38.35,unit to be confirmed
-copper,Copper,processed,Z,t,,7290,unit to be confirmed
-lithium,Lithium,processed,Z,t,,10860,unit to be confirmed
-print_feedstock,Print feedstock,processed,0,t,,12780,unit to be confirmed
-algae_paste,Algae paste,processed,0,t,,1920,unit to be confirmed
-sintered_regolith,Sintered regolith,processed,4,t,,,unit to be confirmed
-glass,Glass,processed,4,t,,640,unit to be confirmed
-silicon,Silicon,processed,8,t,,4150,unit to be confirmed
-plastics,Plastics,processed,8,t,,960,unit to be confirmed
-carbon_fiber,Carbon fiber,processed,8,t,,12780,unit to be confirmed
-textiles,Textiles,processed,8,t,,5110,unit to be confirmed
-ceramics,Ceramics,processed,8,t,,6390,unit to be confirmed
-aerogel,Aerogel,processed,8,t,,639100,unit to be confirmed
-superconductors,Superconductors,processed,Z,kg,,319.55,unit to be confirmed
-semiconductors,Semiconductors,processed,8,kg,,639.1,unit to be confirmed
-explosive_compounds,Explosive compounds,processed,8,t,,640,unit to be confirmed
-air_mix,Air mix,goods,0,t,,50,unit to be confirmed
-fresh_food,Fresh food,goods,0,t,,1390,unit to be confirmed; little (hydroponics)
-alcohol,Alcohol,goods,0,l,,3.49,unit to be confirmed
-rations,Standard food,goods,4,t,,5230,"żywność zwykła (racje): jak dziś w sklepach, długie daty, więcej chemii (Andrzej 14.12.2026); jednostka do potwierdzenia"
-animal_feed,Animal feed,goods,4,t,,350,unit to be confirmed
-hygiene_products,Hygiene products,goods,4,t,,1740,unit to be confirmed
-medical_kits,Medical kits,goods,4,szt.,,,unit to be confirmed
-medicine,Medicine,goods,8,kg,,174.3,unit to be confirmed; previously import only (Earth)
-clothing,Clothing,goods,8,szt.,,,unit to be confirmed
-spare_parts,Spare parts,goods,0,t,,,unit to be confirmed; the rest imported (Earth)
-hull_plates,Hull plates,goods,4,t,,10460,unit to be confirmed
-radiation_shielding,Radiation shielding,goods,4,t,,1740,unit to be confirmed
-habitat_modules,Habitat modules,goods,4,szt.,,,unit to be confirmed
-radiators,Radiators,goods,8,szt.,,,unit to be confirmed
-solar_panels,Solar panels,goods,8,szt.,,,unit to be confirmed
-batteries,Batteries,goods,8,szt.,,,unit to be confirmed
-cables,Cables,goods,8,t,,5230,unit to be confirmed
-spacesuits,Spacesuits,goods,8,szt.,,,unit to be confirmed
-reactor_parts,Reactor parts,goods,Z,szt.,,,unit to be confirmed
-mining_equipment,Mining equipment,goods,4,szt.,,,unit to be confirmed
-mining_drones,Mining drones,goods,4,szt.,,,unit to be confirmed
-electronics,Electronics,goods,8,kg,,1394.4,unit to be confirmed; previously import only (Earth)
-sensors,Sensors,goods,8,szt.,,,unit to be confirmed
-machinery,Machinery,goods,8,szt.,,,unit to be confirmed
-implants,Implants,goods,Z,szt.,,,unit to be confirmed
-explosives,Explosives,goods,8,t,,350,unit to be confirmed; also mining; previously import only (Earth)
-ammunition,Ammunition,goods,8,szt.,,,unit to be confirmed; previously import only (Earth)
-small_arms,Small arms,goods,8,szt.,,,unit to be confirmed
-missiles,Missiles,goods,Z,szt.,,,unit to be confirmed
-luxury_goods,Luxury goods,goods,Z,szt.,,,unit to be confirmed
-street_chips,Street chips,goods,Z,szt.,,,unit to be confirmed; contraband
-argon,Argon,processed,0,kg,,0.38,paliwo barki elektrycznej (VASIMR)
-radiation_suit,Radiation-absorbing suit,goods,Z,szt.,,39000,"radiation-absorbing suit (technology radiation_suit): −30 % dose; price PROPOSAL: about 15 kg × 1,725 Kr/kg × 1.5 (like space equipment and ships) = 38,800 Kr; made only on Earth (companies in the fog, supply chain: Architekt line); Andrzej 06.12.2026 (Himiko Silnik 1)"
-charter_ln,Time charter: Liner (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_fk,Time charter: Colony Freighter (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_cy,Time charter: Fast Courier (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_pk,Time charter: Passenger Packet (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_fc,Time charter: Charter Freighter (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_fs,Time charter: Slow Freighter (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_lf,Time charter: Light Freighter (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_pr,Time charter: Prospector (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_nh,Time charter: Nuclear Hauler (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_eb,Time charter: Electric Barge (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-charter_ht,Time charter: Helium Tanker (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-general_cargo,General cargo,goods,0,t,,,"cargo of a charter voyage (ladunki.csv, direction charter): what it carries is told by the route description in czarter_trasy.csv; no price, because the goods belong to the charterer in the mist; PROPOSAL Himiko Architekt 6, 07.12.2026"
-passengers,Passengers,service,0,kg,,,"mass of passengers with baggage and provisions for the voyage in the ship's cargo (ladunki.csv, direction charter): czarter_pasazer_kg per person; people in the mist, not in ludzie.csv; PROPOSAL Himiko Architekt 6, 07.12.2026"
-charter_mb,Time charter: Mining Barge (per day),service,0,dzien,,,time charter of a ship with crew; the charterer pays for fuel; base rate: ekonomia.czarter_wzorzec
-survival_rations,Survival rations,goods,0,t,,3138,"racje przetrwania: żelazne racje, pasta, sprasowane batony; byle przeżyć; cena = żywność zwykła (rations) × 0.6; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
-natural_food,Natural food,goods,0,t,,13075,"żywność naturalna (bio): z prawdziwej gleby, mało chemii, krótkie daty; cena = żywność zwykła (rations) × 2.5; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
-luxury_food,Luxury food,goods,0,t,,41840,"żywność luksusowa: droga nawet na Ziemi (np. szkockie jajka, drogie owoce, delikatesy); cena = żywność zwykła (rations) × 8; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
-military_rations,Military rations,goods,0,t,,9414,"racje wojskowe (polowe): osobny rodzaj żywności, długie daty, porcje kaloryczne; cena = żywność zwykła (rations) × 1.8; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
-military_rations_premium,"Military rations, premium",goods,0,t,,15690,"racje wojskowe lepszej jakości (mesa oficerska, oddziały specjalne); cena = żywność zwykła (rations) × 3; PROPOZYCJA Himiko Mistrz Gry 3 (decyzja Andrzeja 14.12.2026: 4 poziomy jedzenia, racje wojskowe osobnym rodzajem)"
+water_ice,Water ice,raw,3,t,,,
+ammonia_ice,Ammonia ice,raw,3,t,,,
+co2_ice,CO₂ ice,raw,3,t,,,
+methane_ice,Methane ice,raw,3,t,,,
+carbonaceous_regolith,Carbonaceous regolith,raw,3,t,,,
+organic_tar,Organic tar,raw,4,t,,,
+silicate_regolith,Silicate regolith,raw,4,t,,,
+olivine,Olivine,raw,4,t,,,
+sulfide_ore,Sulfide ore,raw,4,t,,,
+iron_nickel,Iron-nickel,raw,4,t,,,
+anorthite,Anorthite,raw,8,t,,,
+phosphate_ore,Phosphate ore,raw,8,t,,,
+pgm_ore,PGM ore,raw,8,t,,,
+rare_earth_ore,Rare earth ore,raw,8,t,,,
+uranium_ore,Uranium ore,raw,Z,t,,110820,
+helium_3_gas,Helium-3 gas,raw,Z,kg,,22000,
+biomass,Biomass,raw,0,t,,260,
+scrap,Scrap,raw,0,t,,340,
+energy,Energy,raw,0,MWh,,70,
+water,Water,processed,0,t,,0,
+hydrogen,Hydrogen,processed,0,t,,1280,
+oxygen,Oxygen,processed,0,t,,100,
+heavy_water,Heavy water,processed,3,t,,683200,
+deuterium,Deuterium,processed,3,kg,,3400,
+helium_3,Helium-3,processed,Z,kg,,22000,
+fusion_pellets,Fusion pellets,processed,3,kg,,14560,
+enriched_uranium,Enriched uranium,processed,Z,kg,,1597.75,
+fuel_rods,Fuel rods,processed,Z,szt.,,,
+nitrogen,Nitrogen,processed,3,t,,100,
+ammonia,Ammonia,processed,3,t,,320,
+methane,Methane,processed,4,t,,110,
+carbon,Carbon,processed,4,t,,320,
+sulfur,Sulfur,processed,4,t,,130,
+sulfuric_acid,Sulfuric acid,processed,4,t,,100,
+fertilizer,Fertilizer,processed,4,t,,260,
+nitric_acid,Nitric acid,processed,8,t,,320,
+phosphorus,Phosphorus,processed,8,t,,1920,
+iron,Iron,processed,4,t,,320,
+nickel,Nickel,processed,4,t,,9690,
+cobalt,Cobalt,processed,4,t,,21210,
+steel,Steel,processed,4,t,,540,
+aluminium,Aluminium,processed,8,t,,1680,
+magnesium,Magnesium,processed,8,t,,1920,
+titanium,Titanium,processed,8,t,,3760,
+platinum,Platinum,processed,8,kg,,26300.24,
+rare_earth_metals,Rare earth metals,processed,8,kg,,38.35,
+copper,Copper,processed,Z,t,,7290,
+lithium,Lithium,processed,Z,t,,10860,
+print_feedstock,Print feedstock,processed,0,t,,12780,
+algae_paste,Algae paste,processed,0,t,,1920,
+sintered_regolith,Sintered regolith,processed,4,t,,,
+glass,Glass,processed,4,t,,640,
+silicon,Silicon,processed,8,t,,4150,
+plastics,Plastics,processed,8,t,,960,
+carbon_fiber,Carbon fiber,processed,8,t,,12780,
+textiles,Textiles,processed,8,t,,5110,
+ceramics,Ceramics,processed,8,t,,6390,
+aerogel,Aerogel,processed,8,t,,639100,
+superconductors,Superconductors,processed,Z,kg,,319.55,
+semiconductors,Semiconductors,processed,8,kg,,639.1,
+explosive_compounds,Explosive compounds,processed,8,t,,640,
+air_mix,Air mix,goods,0,t,,50,
+fresh_food,Fresh food,goods,0,t,,1390,
+alcohol,Alcohol,goods,0,l,,3.49,
+rations,Standard food,goods,4,t,,5230,
+animal_feed,Animal feed,goods,4,t,,350,
+hygiene_products,Hygiene products,goods,4,t,,1740,
+medical_kits,Medical kits,goods,4,szt.,,,
+medicine,Medicine,goods,8,kg,,174.3,
+clothing,Clothing,goods,8,szt.,,,
+spare_parts,Spare parts,goods,0,t,,,
+hull_plates,Hull plates,goods,4,t,,10460,
+radiation_shielding,Radiation shielding,goods,4,t,,1740,
+habitat_modules,Habitat modules,goods,4,szt.,,,
+radiators,Radiators,goods,8,szt.,,,
+solar_panels,Solar panels,goods,8,szt.,,,
+batteries,Batteries,goods,8,szt.,,,
+cables,Cables,goods,8,t,,5230,
+spacesuits,Spacesuits,goods,8,szt.,,,
+reactor_parts,Reactor parts,goods,Z,szt.,,,
+mining_equipment,Mining equipment,goods,4,szt.,,,
+mining_drones,Mining drones,goods,4,szt.,,,
+electronics,Electronics,goods,8,kg,,1394.4,
+sensors,Sensors,goods,8,szt.,,,
+machinery,Machinery,goods,8,szt.,,,
+implants,Implants,goods,Z,szt.,,,
+explosives,Explosives,goods,8,t,,350,
+ammunition,Ammunition,goods,8,szt.,,,
+small_arms,Small arms,goods,8,szt.,,,
+missiles,Missiles,goods,Z,szt.,,,
+luxury_goods,Luxury goods,goods,Z,szt.,,,
+street_chips,Street chips,goods,Z,szt.,,,
+argon,Argon,processed,0,kg,,0.38,
+radiation_suit,Radiation-absorbing suit,goods,Z,szt.,,39000,
+charter_ln,Time charter: Liner (per day),service,0,dzien,,,
+charter_fk,Time charter: Colony Freighter (per day),service,0,dzien,,,
+charter_cy,Time charter: Fast Courier (per day),service,0,dzien,,,
+charter_pk,Time charter: Passenger Packet (per day),service,0,dzien,,,
+charter_fc,Time charter: Charter Freighter (per day),service,0,dzien,,,
+charter_fs,Time charter: Slow Freighter (per day),service,0,dzien,,,
+charter_lf,Time charter: Light Freighter (per day),service,0,dzien,,,
+charter_pr,Time charter: Prospector (per day),service,0,dzien,,,
+charter_nh,Time charter: Nuclear Hauler (per day),service,0,dzien,,,
+charter_eb,Time charter: Electric Barge (per day),service,0,dzien,,,
+charter_ht,Time charter: Helium Tanker (per day),service,0,dzien,,,
+general_cargo,General cargo,goods,0,t,,,
+passengers,Passengers,service,0,kg,,,
+charter_mb,Time charter: Mining Barge (per day),service,0,dzien,,,
+survival_rations,Survival rations,goods,0,t,,3138,
+natural_food,Natural food,goods,0,t,,13075,
+luxury_food,Luxury food,goods,0,t,,41840,
+military_rations,Military rations,goods,0,t,,9414,
+military_rations_premium,"Military rations, premium",goods,0,t,,15690,

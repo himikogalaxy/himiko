@@ -1,187 +1,187 @@
 szablon,zasob,ilosc,jednostka,uwaga
-Supply Tender,food,200,days,"template Supply Tender: courier, approx. 200 days for a full crew"
-Supply Tender,fresh food,20,days,szablon; bez hydroponiki
-Supply Tender,water (recycled),300,days,szablon
-Supply Tender,air reserve,30,days,szablon
-Supply Tender,fuel,100,%,"calculated from physics (manewry.csv, statki.csv)"
-Supply Tender,spare parts,80,%,szablon
-Supply Tender,medical supplies,90,%,szablon
-Supply Tender,food quality,7,1–10,affects morale
-Supply Tender,equipment condition,95,%,falls without parts
-Supply Tender,medbay beds,2,beds,capacity
-Supply Tender,crew cohesion,0,days together,new crew from the creator
-Lassell Station,food,400,days,"base: courier (the tanker Suiren) about 1.8 runs a year, supplies for more than half a year with a reserve"
-Lassell Station,fresh food,30,days,hydroponika 400 m² (sektor B3)
-Lassell Station,water (recycled),600,days,"water from Triton's ice (ISRU, B7)"
-Lassell Station,air reserve,60,days,oxygen from electrolysis (B7)
-Lassell Station,spare parts,80,%,szablon bazy
-Lassell Station,medical supplies,90,%,szablon bazy
-Lassell Station,food quality,6,1–10,a mining town; affects morale
-Lassell Station,equipment condition,90,%,falls without parts
-Lassell Station,medbay beds,4,beds,"clinic with 4 beds (Shipyard, B3)"
-Lassell Station,crew cohesion,3000,days together,baza od 2074
-Helium Tanker,food,200,days,"like the Supply Tender (courier); Supply Tender template: courier, about 200 days for a full crew (Engine Rules 05.12.2026)"
-Helium Tanker,fresh food,20,days,jak Supply Tender (kurier); szablon; bez hydroponiki (Zasady silnika 05.12.2026)
-Helium Tanker,water (recycled),300,days,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
-Helium Tanker,air reserve,30,days,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
-Helium Tanker,fuel,100,%,"calculated from physics (manewry.csv, statki.csv) (Engine Rules 05.12.2026)"
-Helium Tanker,spare parts,80,%,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
-Helium Tanker,medical supplies,90,%,jak Supply Tender (kurier); szablon (Zasady silnika 05.12.2026)
-Helium Tanker,food quality,7,1–10,like the Supply Tender (courier); affects morale (Engine Rules 05.12.2026)
-Helium Tanker,equipment condition,95,%,like the Supply Tender (courier); drops without spare parts (Engine Rules 05.12.2026)
-Helium Tanker,medbay beds,2,beds,like the Supply Tender (courier); capacity (Engine Rules 05.12.2026)
-Helium Tanker,crew cohesion,0,days together,like the Supply Tender (courier); new crew from the creator (Engine Rules 05.12.2026)
-Light Freighter,food,120,days,Light Freighter template: for a full crew and passengers
-Light Freighter,fresh food,20,days,szablon; bez hydroponiki
-Light Freighter,water (recycled),300,days,szablon
-Light Freighter,air reserve,30,days,szablon
-Light Freighter,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Light Freighter,spare parts,60,%,"template; a cheap class, a modest spare-parts store (PROPOSAL)"
-Light Freighter,medical supplies,90,%,szablon
-Light Freighter,food quality,5,1–10,affects morale
-Light Freighter,equipment condition,80,%,falls without parts
-Light Freighter,medbay beds,2,beds,capacity
-Light Freighter,crew cohesion,0,days together,new crew from the creator
-Passenger Packet,food,150,days,Passenger Packet template: for a full crew and passengers
-Passenger Packet,fresh food,20,days,szablon; bez hydroponiki
-Passenger Packet,water (recycled),300,days,szablon
-Passenger Packet,air reserve,30,days,szablon
-Passenger Packet,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Passenger Packet,spare parts,80,%,szablon
-Passenger Packet,medical supplies,90,%,szablon
-Passenger Packet,food quality,7,1–10,affects morale
-Passenger Packet,equipment condition,95,%,falls without parts
-Passenger Packet,medbay beds,6,beds,capacity
-Passenger Packet,crew cohesion,0,days together,new crew from the creator
-Prospector,food,180,days,Prospector template: for a full crew and passengers
-Prospector,fresh food,20,days,szablon; bez hydroponiki
-Prospector,water (recycled),300,days,szablon
-Prospector,air reserve,30,days,szablon
-Prospector,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Prospector,spare parts,80,%,szablon
-Prospector,medical supplies,90,%,szablon
-Prospector,food quality,5,1–10,affects morale
-Prospector,equipment condition,95,%,falls without parts
-Prospector,medbay beds,2,beds,capacity
-Prospector,crew cohesion,0,days together,new crew from the creator
-Fast Courier,food,90,days,Fast Courier template: for a full crew and passengers
-Fast Courier,fresh food,20,days,szablon; bez hydroponiki
-Fast Courier,water (recycled),300,days,szablon
-Fast Courier,air reserve,30,days,szablon
-Fast Courier,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Fast Courier,spare parts,80,%,szablon
-Fast Courier,medical supplies,90,%,szablon
-Fast Courier,food quality,9,1–10,affects morale
-Fast Courier,equipment condition,95,%,falls without parts
-Fast Courier,medbay beds,2,beds,capacity
-Fast Courier,crew cohesion,0,days together,new crew from the creator
-Patrol Cutter,food,120,days,Patrol Cutter template: for a full crew and passengers
-Patrol Cutter,fresh food,20,days,szablon; bez hydroponiki
-Patrol Cutter,water (recycled),300,days,szablon
-Patrol Cutter,air reserve,30,days,szablon
-Patrol Cutter,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Patrol Cutter,spare parts,80,%,szablon
-Patrol Cutter,medical supplies,90,%,szablon
-Patrol Cutter,food quality,7,1–10,affects morale
-Patrol Cutter,equipment condition,95,%,falls without parts
-Patrol Cutter,medbay beds,2,beds,capacity
-Patrol Cutter,crew cohesion,0,days together,new crew from the creator
-Nuclear Hauler,food,300,days,Nuclear Hauler template: for a full crew and passengers
-Nuclear Hauler,fresh food,20,days,szablon; bez hydroponiki
-Nuclear Hauler,water (recycled),300,days,szablon
-Nuclear Hauler,air reserve,30,days,szablon
-Nuclear Hauler,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Nuclear Hauler,spare parts,80,%,szablon
-Nuclear Hauler,medical supplies,90,%,szablon
-Nuclear Hauler,food quality,5,1–10,affects morale
-Nuclear Hauler,equipment condition,95,%,falls without parts
-Nuclear Hauler,medbay beds,2,beds,capacity
-Nuclear Hauler,crew cohesion,0,days together,new crew from the creator
-Electric Barge,food,400,days,Electric Barge template: for a full crew and passengers
-Electric Barge,fresh food,20,days,szablon; bez hydroponiki
-Electric Barge,water (recycled),300,days,szablon
-Electric Barge,air reserve,30,days,szablon
-Electric Barge,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Electric Barge,spare parts,60,%,"template; a cheap class, a modest spare-parts store (PROPOSAL)"
-Electric Barge,medical supplies,90,%,szablon
-Electric Barge,food quality,5,1–10,affects morale
-Electric Barge,equipment condition,80,%,falls without parts
-Electric Barge,medbay beds,2,beds,capacity
-Electric Barge,crew cohesion,0,days together,new crew from the creator
-Slow Freighter,food,250,days,Slow Freighter template: for a full crew and passengers
-Slow Freighter,fresh food,20,days,szablon; bez hydroponiki
-Slow Freighter,water (recycled),300,days,szablon
-Slow Freighter,air reserve,30,days,szablon
-Slow Freighter,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Slow Freighter,spare parts,60,%,"template; a cheap class, a modest spare-parts store (PROPOSAL)"
-Slow Freighter,medical supplies,90,%,szablon
-Slow Freighter,food quality,4,1–10,affects morale
-Slow Freighter,equipment condition,80,%,falls without parts
-Slow Freighter,medbay beds,6,beds,capacity
-Slow Freighter,crew cohesion,0,days together,new crew from the creator
-Charter Freighter,food,250,days,Charter Freighter template: for a full crew and passengers
-Charter Freighter,fresh food,20,days,szablon; bez hydroponiki
-Charter Freighter,water (recycled),300,days,szablon
-Charter Freighter,air reserve,30,days,szablon
-Charter Freighter,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Charter Freighter,spare parts,80,%,szablon
-Charter Freighter,medical supplies,90,%,szablon
-Charter Freighter,food quality,7,1–10,affects morale
-Charter Freighter,equipment condition,95,%,falls without parts
-Charter Freighter,medbay beds,6,beds,capacity
-Charter Freighter,crew cohesion,0,days together,new crew from the creator
-Colony Freighter,food,400,days,Colony Freighter template: for a full crew and passengers
-Colony Freighter,fresh food,30,days,szablon; bez hydroponiki
-Colony Freighter,water (recycled),300,days,szablon
-Colony Freighter,air reserve,30,days,szablon
-Colony Freighter,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Colony Freighter,spare parts,80,%,szablon
-Colony Freighter,medical supplies,90,%,szablon
-Colony Freighter,food quality,7,1–10,affects morale
-Colony Freighter,equipment condition,95,%,falls without parts
-Colony Freighter,medbay beds,6,beds,capacity
-Colony Freighter,crew cohesion,0,days together,new crew from the creator
-Liner,food,120,days,Liner template: for a full crew and passengers
-Liner,fresh food,30,days,szablon; bez hydroponiki
-Liner,water (recycled),300,days,szablon
-Liner,air reserve,30,days,szablon
-Liner,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Liner,spare parts,80,%,szablon
-Liner,medical supplies,90,%,szablon
-Liner,food quality,9,1–10,affects morale
-Liner,equipment condition,95,%,falls without parts
-Liner,medbay beds,6,beds,capacity
-Liner,crew cohesion,0,days together,new crew from the creator
-Orbital Taxi,food,60,days,"Orbital Taxi template: for the pilot and passengers; runs last days, refuelling and shopping in port"
-Orbital Taxi,fresh food,10,days,szablon; bez hydroponiki
-Orbital Taxi,water (recycled),120,days,szablon
-Orbital Taxi,air reserve,10,days,template; short runs
-Orbital Taxi,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Orbital Taxi,spare parts,80,%,szablon
-Orbital Taxi,medical supplies,90,%,szablon: apteczka
-Orbital Taxi,food quality,5,1–10,affects morale
-Orbital Taxi,equipment condition,95,%,falls without parts
-Orbital Taxi,medbay beds,1,beds,capacity: passenger berth used as a couch next to the first-aid kit
-Orbital Taxi,crew cohesion,0,days together,new crew from the creator
-Orbital Tug,food,60,days,"orbital tug: runs last days, supplies come from the base; like the Orbital Taxi (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,fresh food,10,days,"template; no hydroponics (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,water (recycled),120,days,"template (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,air reserve,10,days,"template; short runs (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,fuel,100,%,"computed from physics (szablony.csv, oslony.py) (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,spare parts,80,%,"template (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,medical supplies,90,%,"template: first-aid kit (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,food quality,7,1–10,"affects morale (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,equipment condition,95,%,"drops without spare parts (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,medbay beds,1,beds,"capacity (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Orbital Tug,crew cohesion,0,days together,"new crew from the creator (PROPOSAL by Himiko Architekt 3, 07.12.2026: tugs fully counted)"
-Mining Barge,food,500,days,szablon Mining Barge: rok lotu + praca na planetoidzie
-Mining Barge,fresh food,20,days,szablon; bez hydroponiki
-Mining Barge,water (recycled),400,days,szablon
-Mining Barge,air reserve,30,days,szablon
-Mining Barge,fuel,100,%,"calculated from physics (szablony.csv, oslony.py)"
-Mining Barge,spare parts,70,%,szablon (PROPOZYCJA)
-Mining Barge,medical supplies,90,%,szablon
-Mining Barge,food quality,5,1–10,affects morale
-Mining Barge,equipment condition,85,%,falls without parts
-Mining Barge,medbay beds,2,beds,capacity
-Mining Barge,crew cohesion,0,days together,new crew from the creator
+Supply Tender,food,200,days,
+Supply Tender,fresh food,20,days,
+Supply Tender,water (recycled),300,days,
+Supply Tender,air reserve,30,days,
+Supply Tender,fuel,100,%,
+Supply Tender,spare parts,80,%,
+Supply Tender,medical supplies,90,%,
+Supply Tender,food quality,7,1–10,
+Supply Tender,equipment condition,95,%,
+Supply Tender,medbay beds,2,beds,
+Supply Tender,crew cohesion,0,days together,
+Lassell Station,food,400,days,
+Lassell Station,fresh food,30,days,
+Lassell Station,water (recycled),600,days,
+Lassell Station,air reserve,60,days,
+Lassell Station,spare parts,80,%,
+Lassell Station,medical supplies,90,%,
+Lassell Station,food quality,6,1–10,
+Lassell Station,equipment condition,90,%,
+Lassell Station,medbay beds,4,beds,
+Lassell Station,crew cohesion,3000,days together,
+Helium Tanker,food,200,days,
+Helium Tanker,fresh food,20,days,
+Helium Tanker,water (recycled),300,days,
+Helium Tanker,air reserve,30,days,
+Helium Tanker,fuel,100,%,
+Helium Tanker,spare parts,80,%,
+Helium Tanker,medical supplies,90,%,
+Helium Tanker,food quality,7,1–10,
+Helium Tanker,equipment condition,95,%,
+Helium Tanker,medbay beds,2,beds,
+Helium Tanker,crew cohesion,0,days together,
+Light Freighter,food,120,days,
+Light Freighter,fresh food,20,days,
+Light Freighter,water (recycled),300,days,
+Light Freighter,air reserve,30,days,
+Light Freighter,fuel,100,%,
+Light Freighter,spare parts,60,%,
+Light Freighter,medical supplies,90,%,
+Light Freighter,food quality,5,1–10,
+Light Freighter,equipment condition,80,%,
+Light Freighter,medbay beds,2,beds,
+Light Freighter,crew cohesion,0,days together,
+Passenger Packet,food,150,days,
+Passenger Packet,fresh food,20,days,
+Passenger Packet,water (recycled),300,days,
+Passenger Packet,air reserve,30,days,
+Passenger Packet,fuel,100,%,
+Passenger Packet,spare parts,80,%,
+Passenger Packet,medical supplies,90,%,
+Passenger Packet,food quality,7,1–10,
+Passenger Packet,equipment condition,95,%,
+Passenger Packet,medbay beds,6,beds,
+Passenger Packet,crew cohesion,0,days together,
+Prospector,food,180,days,
+Prospector,fresh food,20,days,
+Prospector,water (recycled),300,days,
+Prospector,air reserve,30,days,
+Prospector,fuel,100,%,
+Prospector,spare parts,80,%,
+Prospector,medical supplies,90,%,
+Prospector,food quality,5,1–10,
+Prospector,equipment condition,95,%,
+Prospector,medbay beds,2,beds,
+Prospector,crew cohesion,0,days together,
+Fast Courier,food,90,days,
+Fast Courier,fresh food,20,days,
+Fast Courier,water (recycled),300,days,
+Fast Courier,air reserve,30,days,
+Fast Courier,fuel,100,%,
+Fast Courier,spare parts,80,%,
+Fast Courier,medical supplies,90,%,
+Fast Courier,food quality,9,1–10,
+Fast Courier,equipment condition,95,%,
+Fast Courier,medbay beds,2,beds,
+Fast Courier,crew cohesion,0,days together,
+Patrol Cutter,food,120,days,
+Patrol Cutter,fresh food,20,days,
+Patrol Cutter,water (recycled),300,days,
+Patrol Cutter,air reserve,30,days,
+Patrol Cutter,fuel,100,%,
+Patrol Cutter,spare parts,80,%,
+Patrol Cutter,medical supplies,90,%,
+Patrol Cutter,food quality,7,1–10,
+Patrol Cutter,equipment condition,95,%,
+Patrol Cutter,medbay beds,2,beds,
+Patrol Cutter,crew cohesion,0,days together,
+Nuclear Hauler,food,300,days,
+Nuclear Hauler,fresh food,20,days,
+Nuclear Hauler,water (recycled),300,days,
+Nuclear Hauler,air reserve,30,days,
+Nuclear Hauler,fuel,100,%,
+Nuclear Hauler,spare parts,80,%,
+Nuclear Hauler,medical supplies,90,%,
+Nuclear Hauler,food quality,5,1–10,
+Nuclear Hauler,equipment condition,95,%,
+Nuclear Hauler,medbay beds,2,beds,
+Nuclear Hauler,crew cohesion,0,days together,
+Electric Barge,food,400,days,
+Electric Barge,fresh food,20,days,
+Electric Barge,water (recycled),300,days,
+Electric Barge,air reserve,30,days,
+Electric Barge,fuel,100,%,
+Electric Barge,spare parts,60,%,
+Electric Barge,medical supplies,90,%,
+Electric Barge,food quality,5,1–10,
+Electric Barge,equipment condition,80,%,
+Electric Barge,medbay beds,2,beds,
+Electric Barge,crew cohesion,0,days together,
+Slow Freighter,food,250,days,
+Slow Freighter,fresh food,20,days,
+Slow Freighter,water (recycled),300,days,
+Slow Freighter,air reserve,30,days,
+Slow Freighter,fuel,100,%,
+Slow Freighter,spare parts,60,%,
+Slow Freighter,medical supplies,90,%,
+Slow Freighter,food quality,4,1–10,
+Slow Freighter,equipment condition,80,%,
+Slow Freighter,medbay beds,6,beds,
+Slow Freighter,crew cohesion,0,days together,
+Charter Freighter,food,250,days,
+Charter Freighter,fresh food,20,days,
+Charter Freighter,water (recycled),300,days,
+Charter Freighter,air reserve,30,days,
+Charter Freighter,fuel,100,%,
+Charter Freighter,spare parts,80,%,
+Charter Freighter,medical supplies,90,%,
+Charter Freighter,food quality,7,1–10,
+Charter Freighter,equipment condition,95,%,
+Charter Freighter,medbay beds,6,beds,
+Charter Freighter,crew cohesion,0,days together,
+Colony Freighter,food,400,days,
+Colony Freighter,fresh food,30,days,
+Colony Freighter,water (recycled),300,days,
+Colony Freighter,air reserve,30,days,
+Colony Freighter,fuel,100,%,
+Colony Freighter,spare parts,80,%,
+Colony Freighter,medical supplies,90,%,
+Colony Freighter,food quality,7,1–10,
+Colony Freighter,equipment condition,95,%,
+Colony Freighter,medbay beds,6,beds,
+Colony Freighter,crew cohesion,0,days together,
+Liner,food,120,days,
+Liner,fresh food,30,days,
+Liner,water (recycled),300,days,
+Liner,air reserve,30,days,
+Liner,fuel,100,%,
+Liner,spare parts,80,%,
+Liner,medical supplies,90,%,
+Liner,food quality,9,1–10,
+Liner,equipment condition,95,%,
+Liner,medbay beds,6,beds,
+Liner,crew cohesion,0,days together,
+Orbital Taxi,food,60,days,
+Orbital Taxi,fresh food,10,days,
+Orbital Taxi,water (recycled),120,days,
+Orbital Taxi,air reserve,10,days,
+Orbital Taxi,fuel,100,%,
+Orbital Taxi,spare parts,80,%,
+Orbital Taxi,medical supplies,90,%,
+Orbital Taxi,food quality,5,1–10,
+Orbital Taxi,equipment condition,95,%,
+Orbital Taxi,medbay beds,1,beds,
+Orbital Taxi,crew cohesion,0,days together,
+Orbital Tug,food,60,days,
+Orbital Tug,fresh food,10,days,
+Orbital Tug,water (recycled),120,days,
+Orbital Tug,air reserve,10,days,
+Orbital Tug,fuel,100,%,
+Orbital Tug,spare parts,80,%,
+Orbital Tug,medical supplies,90,%,
+Orbital Tug,food quality,7,1–10,
+Orbital Tug,equipment condition,95,%,
+Orbital Tug,medbay beds,1,beds,
+Orbital Tug,crew cohesion,0,days together,
+Mining Barge,food,500,days,
+Mining Barge,fresh food,20,days,
+Mining Barge,water (recycled),400,days,
+Mining Barge,air reserve,30,days,
+Mining Barge,fuel,100,%,
+Mining Barge,spare parts,70,%,
+Mining Barge,medical supplies,90,%,
+Mining Barge,food quality,5,1–10,
+Mining Barge,equipment condition,85,%,
+Mining Barge,medbay beds,2,beds,
+Mining Barge,crew cohesion,0,days together,

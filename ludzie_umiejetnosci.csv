@@ -218,14 +218,14 @@ NG-0008,EVA,2,+20%,
 IE-0003,SEC,3,+30%,
 IE-0003,EVA,2,+20%,
 IE-0003,CBT,1,+10%,
-PL-0005,FIR,6,+60%,extra duty: ship firefighter
-SN-0001,FIR,2,+20%,extra duty: ship firefighter
-IE-0001,FIR,4,+40%,extra duty: ship firefighter
-KR-0002,FIR,4,+40%,extra duty: ship firefighter
-GH-0001,FIR,4,+40%,extra duty: ship firefighter
-PY-0001,FIR,4,+40%,extra duty: ship firefighter
-PL-0007,FIR,3,+30%,extra duty: ship firefighter
-SE-0002,FIR,2,+20%,extra duty: ship firefighter
+PL-0005,FIR,6,+60%,
+SN-0001,FIR,2,+20%,
+IE-0001,FIR,4,+40%,
+KR-0002,FIR,4,+40%,
+GH-0001,FIR,4,+40%,
+PY-0001,FIR,4,+40%,
+PL-0007,FIR,3,+30%,
+SE-0002,FIR,2,+20%,
 US-29674,CMD,6,+60%,
 US-29674,NAV,6,+60%,
 US-29674,SOC,4,+40%,
@@ -241,7 +241,7 @@ US-32972,EVA,1,+10%,
 US-83486,ENG,4,+40%,
 US-83486,ELE,1,+10%,
 US-83486,EVA,2,+20%,
-US-83486,FIR,4,+40%,extra duty: ship firefighter
+US-83486,FIR,4,+40%,
 US-12889,ENG,2,+20%,
 US-12889,ELE,1,+10%,
 US-12889,EVA,1,+10%,
@@ -288,7 +288,7 @@ GB-0010,EVA,1,+10%,
 GB-0011,LSU,5,+50%,
 GB-0011,ELE,3,+30%,
 GB-0011,EVA,2,+20%,
-GB-0011,FIR,3,+30%,extra duty: ship firefighter
+GB-0011,FIR,3,+30%,
 GB-0012,REC,7,+70%,
 GB-0012,WRI,5,+50%,
 GB-0012,RES,5,+50%,
@@ -1068,80 +1068,80 @@ CN-10245,FIR,3,+30%,
 MX-50854,SEC,5,+50%,
 MX-50854,CBT,4,+40%,
 MX-50854,REC,6,+60%,
-AR-89224,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Station security officer), seed 7ff1479bad5f7483"
-BD-26817,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Fuel handler), seed 7ff1479bad5f7483"
-BD-29025,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Head of logistics), seed 7ff1479bad5f7483"
-BD-94942,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Canteen worker), seed 7ff1479bad5f7483"
-CN-10923,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-CN-14646,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Life support technician), seed 7ff1479bad5f7483"
-CN-15665,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Mining foreman), seed 7ff1479bad5f7483"
-CN-16456,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Electrician), seed 7ff1479bad5f7483"
-CN-19468,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Senior ice miner), seed 7ff1479bad5f7483"
-CN-26996,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Workshop supervisor), seed 7ff1479bad5f7483"
-CN-32560,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-CN-33056,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Welder), seed 7ff1479bad5f7483"
-CN-33586,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-CN-36440,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-CN-38789,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-CN-39576,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Cook), seed 7ff1479bad5f7483"
-CN-41489,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-CN-42896,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-CN-44779,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-CN-54235,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Landing field controller), seed 7ff1479bad5f7483"
-CN-55029,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-CN-57389,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-CN-62110,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-CN-71223,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-CN-74765,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Scoop technician), seed 7ff1479bad5f7483"
-CN-81308,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Communications technician), seed 7ff1479bad5f7483"
-CN-82345,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-CN-84733,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Storekeeper), seed 7ff1479bad5f7483"
-CN-87181,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Reactor technician), seed 7ff1479bad5f7483"
-CN-91846,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Gas plant technician), seed 7ff1479bad5f7483"
-CN-91975,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-CZ-36602,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-CZ-37840,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-DK-18059,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-DK-45329,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Head of station security), seed 7ff1479bad5f7483"
-DK-53909,DRV,6,+60%,"Ground vehicles 06.12.2026: assignment by post (Senior ice miner), seed 7ff1479bad5f7483"
-EE-46849,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Station security officer), seed 7ff1479bad5f7483"
-EG-59945,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-ES-72653,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Fuel handler), seed 7ff1479bad5f7483"
-ES-81127,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-GB-72208,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Station security officer), seed 7ff1479bad5f7483"
-GR-64800,DRV,6,+60%,"Ground vehicles 06.12.2026: assignment by post (Logistics supervisor), seed 7ff1479bad5f7483"
-HR-13740,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Station security officer), seed 7ff1479bad5f7483"
-HR-86417,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-HU-60502,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-IL-19694,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-IL-58436,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Station security officer), seed 7ff1479bad5f7483"
-IT-15213,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Senior ice miner), seed 7ff1479bad5f7483"
-JO-33641,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-JO-63878,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Welder), seed 7ff1479bad5f7483"
-JP-33304,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-KR-27783,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Reactor technician), seed 7ff1479bad5f7483"
-KR-49877,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Storekeeper), seed 7ff1479bad5f7483"
-KR-53687,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-MX-46084,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Fuel handler), seed 7ff1479bad5f7483"
-PK-42728,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Reactor engineer), seed 7ff1479bad5f7483"
-PK-65326,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-PK-90821,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Store clerk), seed 7ff1479bad5f7483"
-PL-18090,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Fuel handler), seed 7ff1479bad5f7483"
-PL-44189,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Head of mining operations), seed 7ff1479bad5f7483"
-PY-71262,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-RU-67965,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Head of fleet operations), seed 7ff1479bad5f7483"
-SG-11603,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Gas plant technician), seed 7ff1479bad5f7483"
-SG-24282,DRV,5,+50%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-SG-63453,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-SN-21980,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Reactor technician), seed 7ff1479bad5f7483"
-SN-39685,DRV,1,+10%,"Ground vehicles 06.12.2026: assignment by post (Communications technician), seed 7ff1479bad5f7483"
-TW-34689,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
-TW-48426,DRV,3,+30%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-TW-64225,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Storekeeper), seed 7ff1479bad5f7483"
-TW-85187,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Ice miner), seed 7ff1479bad5f7483"
-US-93540,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Mechanic), seed 7ff1479bad5f7483"
-US-93747,DRV,4,+40%,"Ground vehicles 06.12.2026: assignment by post (Logistics supervisor), seed 7ff1479bad5f7483"
-ZA-37344,DRV,2,+20%,"Ground vehicles 06.12.2026: assignment by post (Cargo handler), seed 7ff1479bad5f7483"
+AR-89224,DRV,2,+20%,
+BD-26817,DRV,5,+50%,
+BD-29025,DRV,4,+40%,
+BD-94942,DRV,1,+10%,
+CN-10923,DRV,5,+50%,
+CN-14646,DRV,2,+20%,
+CN-15665,DRV,5,+50%,
+CN-16456,DRV,1,+10%,
+CN-19468,DRV,4,+40%,
+CN-26996,DRV,5,+50%,
+CN-32560,DRV,2,+20%,
+CN-33056,DRV,1,+10%,
+CN-33586,DRV,5,+50%,
+CN-36440,DRV,4,+40%,
+CN-38789,DRV,5,+50%,
+CN-39576,DRV,1,+10%,
+CN-41489,DRV,3,+30%,
+CN-42896,DRV,4,+40%,
+CN-44779,DRV,4,+40%,
+CN-54235,DRV,3,+30%,
+CN-55029,DRV,3,+30%,
+CN-57389,DRV,2,+20%,
+CN-62110,DRV,4,+40%,
+CN-71223,DRV,4,+40%,
+CN-74765,DRV,1,+10%,
+CN-81308,DRV,2,+20%,
+CN-82345,DRV,5,+50%,
+CN-84733,DRV,2,+20%,
+CN-87181,DRV,2,+20%,
+CN-91846,DRV,1,+10%,
+CN-91975,DRV,5,+50%,
+CZ-36602,DRV,4,+40%,
+CZ-37840,DRV,4,+40%,
+DK-18059,DRV,2,+20%,
+DK-45329,DRV,3,+30%,
+DK-53909,DRV,6,+60%,
+EE-46849,DRV,4,+40%,
+EG-59945,DRV,2,+20%,
+ES-72653,DRV,2,+20%,
+ES-81127,DRV,2,+20%,
+GB-72208,DRV,3,+30%,
+GR-64800,DRV,6,+60%,
+HR-13740,DRV,4,+40%,
+HR-86417,DRV,5,+50%,
+HU-60502,DRV,2,+20%,
+IL-19694,DRV,2,+20%,
+IL-58436,DRV,4,+40%,
+IT-15213,DRV,4,+40%,
+JO-33641,DRV,3,+30%,
+JO-63878,DRV,1,+10%,
+JP-33304,DRV,5,+50%,
+KR-27783,DRV,1,+10%,
+KR-49877,DRV,1,+10%,
+KR-53687,DRV,4,+40%,
+MX-46084,DRV,4,+40%,
+PK-42728,DRV,1,+10%,
+PK-65326,DRV,4,+40%,
+PK-90821,DRV,2,+20%,
+PL-18090,DRV,4,+40%,
+PL-44189,DRV,3,+30%,
+PY-71262,DRV,2,+20%,
+RU-67965,DRV,2,+20%,
+SG-11603,DRV,2,+20%,
+SG-24282,DRV,5,+50%,
+SG-63453,DRV,3,+30%,
+SN-21980,DRV,2,+20%,
+SN-39685,DRV,1,+10%,
+TW-34689,DRV,2,+20%,
+TW-48426,DRV,3,+30%,
+TW-64225,DRV,2,+20%,
+TW-85187,DRV,2,+20%,
+US-93540,DRV,4,+40%,
+US-93747,DRV,4,+40%,
+ZA-37344,DRV,2,+20%,
 PL-42057,HLM,7,+70%,
 PL-42057,NAV,4,+40%,
 PL-42057,ENG,3,+30%,

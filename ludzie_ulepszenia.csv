@@ -1,7 +1,7 @@
 numer,ulepszenie,uwaga
 LB-0001,IMM,
 SG-0001,OCL,
-SG-0001,ARM,lost arm in an accident
+SG-0001,ARM,
 NG-0001,OAD,
 NG-0001,OCL,
 NG-0001,SLP,
@@ -34,10 +34,10 @@ PE-0001,IMM,
 PE-0001,SLP,
 PK-0001,IMM,
 HR-0001,IMM,
-SE-0001,OAD,body therapy (allowed for the Bare)
+SE-0001,OAD,
 DE-0003,OCL,
 DE-0003,SLP,
-RU-0001,OAD,body therapy (allowed for the Bare)
+RU-0001,OAD,
 BD-0001,SLP,
 BD-0001,OCL,
 DK-0002,IMM,
@@ -85,8 +85,8 @@ KR-0002,RAD,
 GB-0006,EXO,
 PY-0001,OCL,
 PY-0001,EXO,
-PY-0001,LEG,lost leg in an accident
-PK-0002,OAD,body therapy (allowed for the Bare)
+PY-0001,LEG,
+PK-0002,OAD,
 SE-0002,OCL,
 GB-0007,OAD,
 MX-0002,IMM,

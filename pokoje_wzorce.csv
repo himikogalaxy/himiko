@@ -1,36 +1,36 @@
 wzor,kolejnosc,pomieszczenie,m2,urzadzenia,poziom,od_zalogi,do_zalogi,uwaga
 airlock,1,Airlock,40,airlock;docking,,,,
-airlock,2,Suit room,50,,,30,,skafandry EVA
-airlock,2,Suit room,20,,,,29,small crew
+airlock,2,Suit room,50,,,30,,
+airlock,2,Suit room,20,,,,29,
 animal house,1,Animal house,100,animal,L2,,,
 archive,1,Archive vault,deck,vault,,,,
-archive,2,Cold copies room,80,cold copies,,,,papierowe kopie (zimne archiwum)
+archive,2,Cold copies room,80,cold copies,,,,
 archive,3,Reading room,40,,,,,
 archive,4,Records office,30,,,,,
-archive,5,Guard post,15,,,50,,"Order, vault tier (from 50 people): door to the vault, shift schedule, locked box with 2 stunners (Andrzej 23.11.2026)"
+archive,5,Guard post,15,,,50,,
 archive,9,Archive stacks,fill,,,,,
 armory,1,Armory,80,armory,,30,,
-armory,1,Armory,30,armory,,,29,small crew
+armory,1,Armory,30,armory,,,29,
 armory,2,Defence ready room,50,,,30,,
 armory,3,Brig,25,,,30,,
 armory,4,Training room,deck,,,30,,
 armory,9,Gear stores,fill,,,,,
 bridge,1,Bridge,deck,helm;captain;navigation,,30,,
-bridge,1,Bridge,60,helm;captain;navigation,,,29,small crew
+bridge,1,Bridge,60,helm;captain;navigation,,,29,
 bridge,2,Captain's day room,25,,,10,,
 bridge,3,Briefing room,45,,,30,,
-bridge,4,Watch rest room,30,,,30,,koje dla wachty mostka
+bridge,4,Watch rest room,30,,,30,,
 bridge,5,Heads,8,,,,,
 bridge,6,Bridge electronics,deck,,,30,,
-bridge,6,Bridge electronics,20,,,,29,small crew
-bridge,8,Record cabinet,4,,,10,49,"Order, records locker tier (10–49 people); from 50 a vault in the Archive compartment; from 500 the House of the Order = a separate facility (Andrzej 23.11.2026)"
+bridge,6,Bridge electronics,20,,,,29,
+bridge,8,Record cabinet,4,,,10,49,
 bridge,9,Bridge stores,fill,,,,,
 cargo,1,Crane control,15,crane,,,,
 cargo,9,Cargo hold,fill,*,,,,
-crew quarters,1,Crew housing,mieszkania:Crew,crew quarters,,,,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
-crew quarters,2,Heads and showers,osoby:Crew:0.5,,,,,shared bathrooms for the single cabins
-crew quarters,3,Passenger berths ×5,30,,,,,courier passenger pool (zasady_zycia: kurier_pasazerowie 6 = 5 bunks + the Sealkeeper's bunk)
-crew quarters,4,Sealkeeper's berth,6,,,10,,"from the passenger pool, for a Sealkeeper in transit (Andrzej 23.11.2026); only from 10 people (the Order's records cabinet), Shipyard 05.12.2026"
+crew quarters,1,Crew housing,mieszkania:Crew,crew quarters,,,,
+crew quarters,2,Heads and showers,osoby:Crew:0.5,,,,,
+crew quarters,3,Passenger berths ×5,30,,,,,
+crew quarters,4,Sealkeeper's berth,6,,,10,,
 damage control,1,Damage control station,40,,,,,
 damage control,2,Repair locker,80,repair,,,,
 damage control,3,Hull patch store,80,patch,,,,
@@ -38,51 +38,51 @@ damage control,4,Machine shop,deck,,,,,
 damage control,5,Fabrication,90,,,,,
 damage control,6,Electrical shop,60,,,,,
 damage control,9,Spare parts,fill,,,,,
-defence quarters,1,Defence housing,mieszkania:Defense,defence quarters,,,,"kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
-defence quarters,2,Heads and showers,osoby:Defense:0.5,,,,,shared bathrooms for the single cabins
+defence quarters,1,Defence housing,mieszkania:Defense,defence quarters,,,,
+defence quarters,2,Heads and showers,osoby:Defense:0.5,,,,,
 galley,1,Galley,40,galley,L1,30,,
-galley,1,Galley,15,galley,L1,,29,small crew
-galley,2,Mess,osoby:*:1.0,,L1,,,half the crew at a time
-galley,3,Gym,60,,L1,30,,exercise under gravity
-galley,3,Gym,15,,L1,,29,small crew
+galley,1,Galley,15,galley,L1,,29,
+galley,2,Mess,osoby:*:1.0,,L1,,,
+galley,3,Gym,60,,L1,30,,
+galley,3,Gym,15,,L1,,29,
 galley,4,Laundry,15,,L1,,,
 galley,5,Lounge,150,,L1,30,,
-galley,6,Café,40,,L1,30,,Kantyna Halleya (CORP-0001)
+galley,6,Café,40,,L1,30,,
 galley,7,Sports hall,200,,L1,30,,
-galley,8,Viewing lounge,60,,L1,30,,windows onto space
-galley,9,Garden lounge,100,,L1,30,,"plants for relaxation, not for food"
+galley,8,Viewing lounge,60,,L1,30,,
+galley,9,Garden lounge,100,,L1,30,,
 Hangar bay,1,Hangar control,40,,,,,
 Hangar bay,2,Probe rack,30,probe,,,,
 Hangar bay,3,Craft workshop,200,,,,,
 Hangar bay,4,Craft fuel store,150,,,,,
-Hangar bay,9,Hangar bay,fill,tern;shuttle,,,,hangar space spanning several decks
+Hangar bay,9,Hangar bay,fill,tern;shuttle,,,,
 hydroponics,1,Nutrient and water room,60,,,,,
 hydroponics,2,Harvest and processing,60,,,,,
 hydroponics,3,Seed bank,20,,,,,
-hydroponics,9,Grow deck,fill,*,,,,shelves and lamps
+hydroponics,9,Grow deck,fill,*,,,,
 labs,1,Lab 1,100,labs,L1,,,
 labs,2,Lab 2,100,,L1,,,
 labs,3,Lab 3,100,,L1,,,
 labs,5,Library,80,,L1,30,,
-labs,6,Chapel,60,,L1,30,,shared by all faiths (religie.csv)
-labs,7,School and nursery,80,,L1,30,,for future children
+labs,6,Chapel,60,,L1,30,,
+labs,7,School and nursery,80,,L1,30,,
 labs,8,Hobby workshop,50,,L1,30,,
 labs,9,Music room,30,,L1,30,,
 life support,1,Air plant,deck,air,,30,,
-life support,1,Air plant,60,air,,,29,small crew
+life support,1,Air plant,60,air,,,29,
 life support,2,Water recycler,deck,water,,30,,
-life support,2,Water recycler,60,water,,,29,small crew
+life support,2,Water recycler,60,water,,,29,
 life support,3,Waste processing,90,,,30,,
-life support,3,Waste processing,30,,,,29,small crew
+life support,3,Waste processing,30,,,,29,
 life support,4,CO2 scrubbers,60,,,30,,
-life support,4,CO2 scrubbers,20,,,,29,small crew
+life support,4,CO2 scrubbers,20,,,,29,
 life support,5,Life support control,25,,,30,,
 life support,9,Life support stores,fill,,,,,
 medbay,1,Medbay ward,100,medbay,L1,30,,
-medbay,1,Medbay,30,medbay,L1,,29,small crew
+medbay,1,Medbay,30,medbay,L1,,29,
 medbay,2,Surgery,30,,L1,30,,
 medbay,3,Pharmacy,15,,L1,,,
-ops room,1,Combat information centre,deck,plot;sensors console,,,,CIC
+ops room,1,Combat information centre,deck,plot;sensors console,,,,
 ops room,2,Comms room,60,comms,,,,
 ops room,3,Window computer room,90,window,,,,
 ops room,4,Server cooling,60,,,,,
@@ -90,98 +90,98 @@ ops room,5,Navigation office,40,,,,,
 ops room,6,Analysis office,40,,,,,
 ops room,7,Heads,8,,,,,
 ops room,9,Ops stores,fill,,,,,
-quarters a,1,Housing A,mieszkania:Crew,quarters a,L2,,,"flota; kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
-quarters a,2,Heads and showers A,osoby:Crew:0.5,,L2,,,shared bathrooms for the single cabins
-quarters a,3,Officer's cabins ×1,16,,L2,50,,Order: Archivist (an Order office = an officer's cabin; Andrzej 23.11.2026)
-quarters a,4,Single cabins ×4,48,,L2,50,,Order: 4 Wardens (Andrzej 23.11.2026)
-quarters a,5,Order store,8,,L2,50,,Zakon (Andrzej 23.11.2026)
-quarters b,1,Housing B,mieszkania:Science,quarters b,L2,,,"nauka; kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
-quarters b,2,Heads and showers B,osoby:Science:0.5,,L2,,,shared bathrooms for the single cabins
-quarters c,1,Housing C,mieszkania:Defense,quarters c,L2,,,"Obrona; kapitan 24 m², para 24 m², oficer 16 m², pojedyncza 12 m² (Andrzej 22.11.2026)"
-quarters c,2,Heads and showers C,osoby:Defense:0.5,,L2,,,shared bathrooms for the single cabins
+quarters a,1,Housing A,mieszkania:Crew,quarters a,L2,,,
+quarters a,2,Heads and showers A,osoby:Crew:0.5,,L2,,,
+quarters a,3,Officer's cabins ×1,16,,L2,50,,
+quarters a,4,Single cabins ×4,48,,L2,50,,
+quarters a,5,Order store,8,,L2,50,,
+quarters b,1,Housing B,mieszkania:Science,quarters b,L2,,,
+quarters b,2,Heads and showers B,osoby:Science:0.5,,L2,,,
+quarters c,1,Housing C,mieszkania:Defense,quarters c,L2,,,
+quarters c,2,Heads and showers C,osoby:Defense:0.5,,L2,,,
 reactor,1,Reactor control room,60,,,30,,
-reactor,1,Reactor control room,20,,,,29,small crew
+reactor,1,Reactor control room,20,,,,29,
 reactor,2,Reactor vessel,deck,reactor,,,,
 reactor,3,Shielding,deck,,,30,,
-reactor,4,Radiator pumps,deck,radiator,,30,,only if the ship has radiators in this compartment
-reactor,4,Radiator pumps,40,radiator,,,29,small crew
+reactor,4,Radiator pumps,deck,radiator,,30,,
+reactor,4,Radiator pumps,40,radiator,,,29,
 reactor,5,Power distribution,200,,,30,,
-reactor,5,Power distribution,40,,,,29,small crew
+reactor,5,Power distribution,40,,,,29,
 reactor,9,Coolant and power,fill,,,,,
-sensors,1,Sensor bay,deck,antenna,,30,,bow antennas and sensors
-sensors,1,Sensor room,40,antenna;laser,,,29,small crew
+sensors,1,Sensor bay,deck,antenna,,30,,
+sensors,1,Sensor room,40,antenna;laser,,,29,
 sensors,2,Laser link room,60,laser,,30,,
 sensors,3,Forward thruster room,80,thruster,,,,
 sensors,4,Sensor electronics,90,,,30,,
-sensors,9,Shield water tank,fill,,,,,water shields the bow from radiation
+sensors,9,Shield water tank,fill,,,,,
 stores,1,Food store,deck,food,,,,
 stores,2,Cold store,90,,,,,
 stores,3,Water store,deck,water,,,,
 stores,4,Parts store,deck,parts,,,,
 stores,5,Quartermaster office,20,,,,,
 stores,9,General stores,fill,,,,,
-storm shelter,1,Water tanks,deck,water,,,,water shields the shelter
+storm shelter,1,Water tanks,deck,water,,,,
 storm shelter,2,Water tanks,deck,water,,,,
 storm shelter,3,Water tanks,deck,water,,,,
-storm shelter,4,Storm shelter,deck,,,,,"whole crew × approx. 1,5 m² + reserve"
-storm shelter,5,Ring bearing and spoke access,deck,bearing,,,,lifts to the ring
+storm shelter,4,Storm shelter,deck,,,,,
+storm shelter,5,Ring bearing and spoke access,deck,bearing,,,,
 storm shelter,6,Shelter supplies,40,,,,,
 storm shelter,9,Water tanks,fill,water,,,,
-lifeboat,1,Lifeboat bay,szalupy,lifeboat,L1,,,"airlock vestibule: hatch, suits, muster point; lifeboat docked at the side of the ring in the shadow of the shield (Shipyard, Andrzej 30.11.2026)"
-escape pod,1,Escape pod bay,szalupy,escape pod,,,,"pods in the hull on rails, each with its own hatch in the side (Shipyard, Andrzej 30.11.2026)"
-passenger quarters,1,Passenger berths ×7,42,passenger berths,,,,"tanker passenger quarters: together with 5 berths by the crew quarters = 12 passengers (Shipyard, Andrzej 05.12.2026)"
-packet cabins,1,Passenger berths ×11,66,packet cabins,,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-packet cabins,2,Passenger berths ×11,66,,,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-packet cabins,3,Passenger berths ×11,66,,,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-packet cabins,4,Passenger berths ×2,12,,,,,"Passenger Packet (new class): 35 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+lifeboat,1,Lifeboat bay,szalupy,lifeboat,L1,,,
+escape pod,1,Escape pod bay,szalupy,escape pod,,,,
+passenger quarters,1,Passenger berths ×7,42,passenger berths,,,,
+packet cabins,1,Passenger berths ×11,66,packet cabins,,,,
+packet cabins,2,Passenger berths ×11,66,,,,,
+packet cabins,3,Passenger berths ×11,66,,,,,
+packet cabins,4,Passenger berths ×2,12,,,,,
 packet cabins,7,Heads and showers,17,,,,,
-slow berths,1,Slow berths ×23,69,slow berths,,,,"Slow Freighter (Long Patience): 28 places in total, 3 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-slow berths,2,Slow berths ×5,15,,,,,"Slow Freighter (Long Patience): 28 places in total, 3 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+slow berths,1,Slow berths ×23,69,slow berths,,,,
+slow berths,2,Slow berths ×5,15,,,,,
 slow berths,7,Heads and showers,14,,,,,
-slow berths,8,Slow-berth monitoring station,15,,,,,kanon: ryzyko 1:400
-charter cabins,1,Passenger berths ×11,66,charter cabins,,,,"Charter Freighter (Pelagia): 12 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-charter cabins,2,Passenger berths ×1,6,,,,,"Charter Freighter (Pelagia): 12 places in total, 6 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+slow berths,8,Slow-berth monitoring station,15,,,,,
+charter cabins,1,Passenger berths ×11,66,charter cabins,,,,
+charter cabins,2,Passenger berths ×1,6,,,,,
 charter cabins,7,Heads and showers,8,,,,,
-colonist berths,1,Colonist berths ×14,70,colonist berths,,,,"Colony Freighter (Calder/Hesper/Dovetail): 80 places in total, 5 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-colonist berths,2,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): 80 places in total, 5 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-colonist berths,3,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): 80 places in total, 5 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-colonist berths,4,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): 80 places in total, 5 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-colonist berths,5,Colonist berths ×14,70,,,,,"Colony Freighter (Calder/Hesper/Dovetail): 80 places in total, 5 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-colonist berths,6,Colonist berths ×10,50,,,,,"Colony Freighter (Calder/Hesper/Dovetail): 80 places in total, 5 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+colonist berths,1,Colonist berths ×14,70,colonist berths,,,,
+colonist berths,2,Colonist berths ×14,70,,,,,
+colonist berths,3,Colonist berths ×14,70,,,,,
+colonist berths,4,Colonist berths ×14,70,,,,,
+colonist berths,5,Colonist berths ×14,70,,,,,
+colonist berths,6,Colonist berths ×10,50,,,,,
 colonist berths,7,Heads and showers,40,,,,,
-liner staterooms,1,"Passenger staterooms, berths ×5",60,liner staterooms,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,2,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,3,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,4,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,5,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,6,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,7,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,8,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,9,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,10,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
-liner staterooms,11,"Passenger staterooms, berths ×5",60,,,,,"Liner (Aquitania): 55 places in total, 12 m² per place; Shipyard, Andrzej's decision 05.12.2026 (catalog of civilian ships)"
+liner staterooms,1,"Passenger staterooms, berths ×5",60,liner staterooms,,,,
+liner staterooms,2,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,3,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,4,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,5,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,6,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,7,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,8,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,9,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,10,"Passenger staterooms, berths ×5",60,,,,,
+liner staterooms,11,"Passenger staterooms, berths ×5",60,,,,,
 liner staterooms,7,Heads and showers,27,,,,,
-liner lounge,1,Passenger lounge,100,,,,,liniowiec dla bogaczy
+liner lounge,1,Passenger lounge,100,,,,,
 liner lounge,2,Dining room,80,,,,,
-squadron hangar,1,Fighter bays ×5,300,squadron hangar,,,,"5 fighter bays 10 × 3 m with a service walkway, about 12 × 5 m each; height of 2 decks (6.4 m); squadron hangar (5 fighters + 4 drones), Shipyard, Andrzej 06.12.2026 (“That fits”); commissioned by Ship Combat"
-squadron hangar,2,Drone racks ×4,20,,,,,"racks for 4 drones; squadron hangar (5 fighters + 4 drones), Shipyard, Andrzej 06.12.2026 (“That fits”); commissioned by Ship Combat"
-squadron hangar,3,Hangar workshop and H2/O2 refuelling,60,,,,,"workshop and refuelling; squadron hangar (5 fighters + 4 drones), Shipyard, Andrzej 06.12.2026 (“That fits”); commissioned by Ship Combat"
-squadron hangar,4,Weapons magazine,40,,,,,"weapons stock for 2 squadron reloads; squadron hangar (5 fighters + 4 drones), Shipyard, Andrzej 06.12.2026 (“That fits”); commissioned by Ship Combat"
-squadron hangar,5,Launch airlock,60,,,,,"launch airlock, 1 craft at a time; squadron hangar (5 fighters + 4 drones), Shipyard, Andrzej 06.12.2026 (“That fits”); commissioned by Ship Combat"
-drone control,1,Drone control station,15,drone control,,,,"next to the bridge or in the operations centre; consoles: frigate 2, cruiser 2, carrier 4; Shipyard, Andrzej 06.12.2026 (“Fits”); commissioned by Ship Combat (fighters and drones)"
-cockpit,1,Cockpit,9,helm;chair;navigation,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-cockpit,2,Avionics rack,3,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-cockpit,9,Cockpit stores,fill,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-passenger cabin,1,Passenger berths ×4,10,berths,,,,"4 berth-seats that fold flat (runs of up to a few days); Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-passenger cabin,2,Washroom,3,washroom,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-passenger cabin,3,Food and water station,2,food,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-passenger cabin,9,Cabin lockers,fill,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-pilot quarters,1,Pilot housing,mieszkania:Crew:8,cabin,,,,"pilot's cabin 8 m² with a berth (small ship; Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas)"
-pilot quarters,2,Washroom,2,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-pilot quarters,9,Lockers and repair kit,fill,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-eva lock,1,EVA lock,6,eva lock;docking,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-eva lock,2,Suit locker,4,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-eva lock,9,Lock stores,fill,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-environmental systems,1,Environmental systems,10,air;water,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-environmental systems,2,Power converter,4,battery;brayton,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
-environmental systems,9,Systems stores,fill,,,,,"Engine line, Orbital Taxi (Andrzej 06.12.2026, Andree Nomada); PROPOSAL for small-ship floor areas"
+squadron hangar,1,Fighter bays ×5,300,squadron hangar,,,,
+squadron hangar,2,Drone racks ×4,20,,,,,
+squadron hangar,3,Hangar workshop and H2/O2 refuelling,60,,,,,
+squadron hangar,4,Weapons magazine,40,,,,,
+squadron hangar,5,Launch airlock,60,,,,,
+drone control,1,Drone control station,15,drone control,,,,
+cockpit,1,Cockpit,9,helm;chair;navigation,,,,
+cockpit,2,Avionics rack,3,,,,,
+cockpit,9,Cockpit stores,fill,,,,,
+passenger cabin,1,Passenger berths ×4,10,berths,,,,
+passenger cabin,2,Washroom,3,washroom,,,,
+passenger cabin,3,Food and water station,2,food,,,,
+passenger cabin,9,Cabin lockers,fill,,,,,
+pilot quarters,1,Pilot housing,mieszkania:Crew:8,cabin,,,,
+pilot quarters,2,Washroom,2,,,,,
+pilot quarters,9,Lockers and repair kit,fill,,,,,
+eva lock,1,EVA lock,6,eva lock;docking,,,,
+eva lock,2,Suit locker,4,,,,,
+eva lock,9,Lock stores,fill,,,,,
+environmental systems,1,Environmental systems,10,air;water,,,,
+environmental systems,2,Power converter,4,battery;brayton,,,,
+environmental systems,9,Systems stores,fill,,,,,
