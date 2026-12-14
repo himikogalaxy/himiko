@@ -1,13 +1,13 @@
 numer,nr_ewid,numer_burtowy,nazwa,rodzaj,szablon,wlasciciel,nadrzedna,status,data_zmiany,uwaga,data_nabycia
-SYS-0001,SYS-0001,,Solar System,system,,,,istnieje,2085-08-15,,before mission
-PLAN-0001,PLAN-0001,,Earth,planet,,,SYS-0001,istnieje,2085-08-15,,before mission
-PLAN-14498,PLAN-14498,,Moon,moon,,,PLAN-0001,istnieje,2085-08-16,,before mission
-STN-41015,STN-41015,,Lunar Recruitment Center,base,,,CITY-73264,istnieje,2085-08-16,,before mission
-SHIP-HALLEY,SHIP-0001,UNS-SV-9153,Halley,ship,Survey Vessel,UN + Compact of Charters,SYS-0001,w służbie,2085-08-15,,before mission
-SHIP-KITTIWAKE,SHIP-0002,USS-ST-2686,Kittiwake,ship,Supply Tender,US Navy,SYS-0001,w służbie,2085-08-15,,before mission
-SHIP-TERN,SHIP-0003,UNS-TN-8846,Tern,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,,before mission
-SHIP-HALLEY-S1,SHIP-0004,UNS-SV-9153/1,Shuttle 1,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,,before mission
-SHIP-HALLEY-S2,SHIP-0005,UNS-SV-9153/2,Shuttle 2,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,,before mission
+SYS-0001,SYS-0001,,Solar System,system,,,,istnieje,2085-08-15,"Home: one star, eight planets, and since the opening of the Rift a doorway out. Everything in these registers is counted from here.",before mission
+PLAN-0001,PLAN-0001,,Earth,planet,,,SYS-0001,istnieje,2085-08-15,"The old world, crowded and tired. Every ship, recruit and contract still starts here, even when it ends somewhere else.",before mission
+PLAN-14498,PLAN-14498,,Moon,moon,,,PLAN-0001,istnieje,2085-08-16,"Earth's Moon, the first step outward. Its polar ice started the Lunar Water Rush of 2076, and the city of Shackleton grew on it.",before mission
+STN-41015,STN-41015,,Lunar Recruitment Center,base,,,CITY-73264,istnieje,2085-08-16,"A recruitment centre in the city of Shackleton, built for people bound beyond the inner system: barracks, medical boards and a queue of those waiting for their posting.",before mission
+SHIP-HALLEY,SHIP-0001,UNS-SV-9153,Halley,ship,Survey Vessel,UN + Compact of Charters,SYS-0001,w służbie,2085-08-15,"The long-range survey vessel of the Solar Research Bureau, flown under the UN and the Compact of Charters. Ninety people aboard, outbound for the Rift, seventy-five astronomical units from the Sun.",before mission
+SHIP-KITTIWAKE,SHIP-0002,USS-ST-2686,Kittiwake,ship,Supply Tender,US Navy,SYS-0001,w służbie,2085-08-15,"A supply tender of the US Navy and the Halley's lifeline: months out to the Rift with a full hold, a week of unloading, months back empty, and again.",before mission
+SHIP-TERN,SHIP-0003,UNS-TN-8846,Tern,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,"A fourteen-metre survey craft that has ridden in the Halley's hold since she left Earth, waiting for the one flight it was built for.",before mission
+SHIP-HALLEY-S1,SHIP-0004,UNS-SV-9153/1,Shuttle 1,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,"One of the Halley's two shuttles, docked in her hangar for the short hops between ship, station and surface.",before mission
+SHIP-HALLEY-S2,SHIP-0005,UNS-SV-9153/2,Shuttle 2,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,"One of the Halley's two shuttles, docked in her hangar for the short hops between ship, station and surface.",before mission
 BANK-0001,BANK-0001,,Charter Bank,bank,,UN + Compact of Charters,PLAN-0001,istnieje,2085-08-15,,before mission
 CORP-0001,CORP-0001,,Halley Canteen,corporation,,UN + Compact of Charters,SHIP-HALLEY,istnieje,2085-08-15,,before mission
 HOME-0001,HOME-0001,,Household Dahl / Dąbrowska,household,,DK-0002 50%; PL-0008 50% (udzialy.csv),SHIP-HALLEY,istnieje,2085-08-15,,2085-08-15
@@ -43,18 +43,18 @@ HOME-0030,HOME-0030,,Household Schmidt / Schneider,household,,DE-0006 50%; Z-033
 CLR-0001,CLR-0001,,Clearing Union,clearing union,,Clearing Union (members: states and charters),PLAN-0001,istnieje,2085-08-15,,2058
 CORP-0002,CORP-0002,,Third Signature Assurance,corporation,,UN + Compact of Charters,PLAN-0001,istnieje,2085-08-15,,before mission
 HOME-0031,HOME-0031,,Household Kozlov / Kozlova,household,,RU-0006 50%; Z-0357 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,,2085-08-15
-PLAN-78405,PLAN-78405,,Neptune,planet,,,SYS-0001,istnieje,2085-08-16,,before mission
-PLAN-41760,PLAN-41760,,Triton,moon,,,PLAN-78405,istnieje,2085-08-16,,before mission
-STN-60846,STN-60846,,Lassell Station,base,,Zhao Helium Corporation,PLAN-41760,w służbie,2085-08-16,,2074-01-01
-SHIP-BIFANG,SHIP-0006,PSV-SC-1557,Bifang,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,,before mission
-SHIP-ZHUQUE,SHIP-0007,PSV-SC-8665,Zhuque,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,,before mission
-SHIP-JINGWEI,SHIP-0008,PSV-SC-8295,Jingwei,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,,before mission
-SHIP-FENGHUANG,SHIP-0009,PSV-SC-819,Fenghuang,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,,before mission
-SHIP-NIULANG,SHIP-0010,PSV-OT-6330,Niulang,ship,Orbital Tug,Zhao Helium Corporation,PLAN-78405,w służbie,2085-08-16,,before mission
-SHIP-ZHINU,SHIP-0011,PSV-OT-6251,Zhinü,ship,Orbital Tug,Zhao Helium Corporation,PLAN-78405,w służbie,2085-08-16,,before mission
-SHIP-HOUTU,SHIP-0012,PSV-LD-4344,Houtu,craft,Lander,Zhao Helium Corporation,STN-60846,zadokowany,2085-08-16,,before mission
-SHIP-TUDI,SHIP-0013,PSV-LD-424,Tudi,craft,Lander,Zhao Helium Corporation,STN-60846,zadokowany,2085-08-16,,before mission
-SHIP-SUIREN,SHIP-0014,PSV-HT-9407,Suiren,ship,Helium Tanker,Zhao Helium Corporation,PLAN-78405,w porcie,2085-08-16,,before mission
+PLAN-78405,PLAN-78405,,Neptune,planet,,,SYS-0001,istnieje,2085-08-16,"The blue giant at the edge of the old system, thirty astronomical units out. Its moon Triton feeds the fusion age with helium-3.",before mission
+PLAN-41760,PLAN-41760,,Triton,moon,,,PLAN-78405,istnieje,2085-08-16,"Neptune's great moon, so cold that nitrogen lies on it as frost. It orbits backwards, and under its crust the Zhao Helium Corporation digs for helium-3.",before mission
+STN-60846,STN-60846,,Lassell Station,base,,Zhao Helium Corporation,PLAN-41760,w służbie,2085-08-16,"The mining town of the Zhao Helium Corporation on Triton, crewed all year round since 2074. A few hundred berths, storm shelters, a canteen and a company store at the end of the longest supply line in the system.",2074-01-01
+SHIP-BIFANG,SHIP-0006,PSV-SC-1557,Bifang,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,"An uncrewed gas scoop of the Zhao Helium fleet, diving through Neptune's upper air for helium-3.",before mission
+SHIP-ZHUQUE,SHIP-0007,PSV-SC-8665,Zhuque,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,"An uncrewed gas scoop of the Zhao Helium fleet, diving through Neptune's upper air for helium-3.",before mission
+SHIP-JINGWEI,SHIP-0008,PSV-SC-8295,Jingwei,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,"An uncrewed gas scoop of the Zhao Helium fleet, diving through Neptune's upper air for helium-3.",before mission
+SHIP-FENGHUANG,SHIP-0009,PSV-SC-819,Fenghuang,craft,Gas Scoop,Zhao Helium Corporation,STN-60846,w służbie,2085-08-16,"An uncrewed gas scoop of the Zhao Helium fleet, diving through Neptune's upper air for helium-3.",before mission
+SHIP-NIULANG,SHIP-0010,PSV-OT-6330,Niulang,ship,Orbital Tug,Zhao Helium Corporation,PLAN-78405,w służbie,2085-08-16,"An orbital tug of the Zhao Helium fleet, hauling scoops and cargo around Neptune and Triton.",before mission
+SHIP-ZHINU,SHIP-0011,PSV-OT-6251,Zhinü,ship,Orbital Tug,Zhao Helium Corporation,PLAN-78405,w służbie,2085-08-16,"An orbital tug of the Zhao Helium fleet, hauling scoops and cargo around Neptune and Triton.",before mission
+SHIP-HOUTU,SHIP-0012,PSV-LD-4344,Houtu,craft,Lander,Zhao Helium Corporation,STN-60846,zadokowany,2085-08-16,"A lander of the Zhao Helium fleet, the ferry between Triton's surface and the ships in orbit.",before mission
+SHIP-TUDI,SHIP-0013,PSV-LD-424,Tudi,craft,Lander,Zhao Helium Corporation,STN-60846,zadokowany,2085-08-16,"A lander of the Zhao Helium fleet, the ferry between Triton's surface and the ships in orbit.",before mission
+SHIP-SUIREN,SHIP-0014,PSV-HT-9407,Suiren,ship,Helium Tanker,Zhao Helium Corporation,PLAN-78405,w porcie,2085-08-16,"The helium tanker of the Zhao Helium Corporation: helium-3 to Earth, supplies back to Lassell Station, on the longest regular run in the system.",before mission
 CORP-0003,CORP-0003,,Zhao Helium Corporation,corporation,,udzialy.csv,STN-60846,istnieje,2085-08-16,,2068-01-01
 CORP-0004,CORP-0004,,Lassell Canteen,corporation,,Zhao Helium Corporation,STN-60846,istnieje,2085-08-16,,2074-01-01
 CORP-0005,CORP-0005,,Lassell Company Store,corporation,,Zhao Helium Corporation,STN-60846,istnieje,2085-08-16,,2074-01-01
@@ -128,16 +128,16 @@ HOME-0098,HOME-0098,,Household Jang / Kang,household,,KR-30029 50%; Z-1214 50% (
 HOME-0099,HOME-0099,,Household Agyeman,household,,GH-80912 50%; Z-1227 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,,2085-08-22
 BANK-0002,BANK-0002,,"Charter Bank, Lassell branch",bank,,Charter Bank (headquarters on Earth),STN-60846,istnieje,2085-08-22,,before mission
 CORP-0006,CORP-0006,,Varnholt Consortium,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-22,,before mission
-PLAN-78365,PLAN-78365,,Nereid,moon,,,PLAN-78405,istnieje,2085-08-22,,before mission
+PLAN-78365,PLAN-78365,,Nereid,moon,,,PLAN-78405,istnieje,2085-08-22,"A small, far-flung moon of Neptune on a long, lopsided orbit, its surface water ice. A prospector has staked a claim here.",before mission
 CORP-0007,CORP-0007,,Kestrel Deep Capital,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-22,,before mission
-SHIP-HONGYUN,SHIP-0015,PSV-LF-485,Hongyun,ship,Light Freighter,SOLE-0001,STN-60846,w służbie,2085-08-22,,2079-01-01
+SHIP-HONGYUN,SHIP-0015,PSV-LF-485,Hongyun,ship,Light Freighter,SOLE-0001,STN-60846,w służbie,2085-08-22,"A light freighter of Hongyun Trading, working the cargo routes out of Lassell Station since 2079.",2079-01-01
 SOLE-0001,SOLE-0001,,Hongyun Trading,sole trader,,udzialy.csv,STN-60846,istnieje,2085-08-22,,2079-01-01
-SHIP-MERIDIAN,SHIP-0016,PSV-PK-8876,Meridian,ship,Passenger Packet,SOLE-0002,PLAN-0001,w służbie,2085-08-22,,2079-08-22
+SHIP-MERIDIAN,SHIP-0016,PSV-PK-8876,Meridian,ship,Passenger Packet,SOLE-0002,PLAN-0001,w służbie,2085-08-22,"A passenger packet of the Meridian Passenger Line, an old hull that still carries people and mail between the worlds.",2079-08-22
 SOLE-0002,SOLE-0002,,Meridian Passenger Line,sole trader,,udzialy.csv,PLAN-0001,istnieje,2085-08-22,,2079-08-22
-SHIP-STONECHAT,SHIP-0017,PSV-PR-6395,Stonechat,ship,Prospector,SOLE-0003,PLAN-78365,w służbie,2085-08-22,,2050-01-01
+SHIP-STONECHAT,SHIP-0017,PSV-PR-6395,Stonechat,ship,Prospector,SOLE-0003,PLAN-78365,w służbie,2085-08-22,"The prospector of Stonechat Prospecting, flying since 2050 and now working a claim on Nereid.",2050-01-01
 SOLE-0003,SOLE-0003,,Stonechat Prospecting,sole trader,,udzialy.csv,PLAN-78365,istnieje,2085-08-22,,2050-01-01
-SHIP-MERLIN,SHIP-0018,PSV-CY-9602,Merlin,ship,Fast Courier,CORP-0007,STN-60846,w służbie,2085-08-22,,2085-08-22
-SHIP-VIGIL,SHIP-0019,PSV-PC-1958,Vigil,ship,Patrol Cutter,SOLE-0004,PLAN-0001,w służbie,2085-08-22,,2083-08-22
+SHIP-MERLIN,SHIP-0018,PSV-CY-9602,Merlin,ship,Fast Courier,CORP-0007,STN-60846,w służbie,2085-08-22,"A fast courier owned by Kestrel Deep Capital: few berths, little cargo, a great deal of speed.",2085-08-22
+SHIP-VIGIL,SHIP-0019,PSV-PC-1958,Vigil,ship,Patrol Cutter,SOLE-0004,PLAN-0001,w służbie,2085-08-22,"A patrol cutter of Kovács Security, a private guard hired out to those who can pay for one.",2083-08-22
 SOLE-0004,SOLE-0004,,Kovács Security,sole trader,,udzialy.csv,PLAN-0001,istnieje,2085-08-22,,2083-08-22
 HOME-0100,HOME-0100,,Household Li,household,,TW-25079 50%; Z-1256 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,,2085-08-22
 HOME-0101,HOME-0101,,Household Das / Haque,household,,BD-73837 50%; Z-1284 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,,2085-08-22
@@ -155,22 +155,22 @@ VEH-0006,VEH-0006,LS-LD-1,LS-LD-1,ground vehicle,Loader,Zhao Helium Corporation,
 VEH-0007,VEH-0007,LS-LD-2,LS-LD-2,ground vehicle,Loader,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,,before mission
 VEH-0008,VEH-0008,LS-TG-1,LS-TG-1,ground vehicle,Lander tug,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,,before mission
 CORP-0008,CORP-0008,,Orrin-Hale Fund,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-23,,2068-01-01
-STN-21713,STN-21713,,Varnholt L1 Exchange,base,,CORP-0006,PLAN-0001,istnieje,2085-08-23,,before mission
+STN-21713,STN-21713,,Varnholt L1 Exchange,base,,CORP-0006,PLAN-0001,istnieje,2085-08-23,"The Varnholt Consortium's exchange at the Earth–Moon L1 point, halfway between the two worlds: transfers, a trading floor, and the home port of the taxis and couriers on the Earth–Moon run.",before mission
 CORP-0009,CORP-0009,,Varnholt L1 Canteen,corporation,,CORP-0006,STN-21713,istnieje,2085-08-23,,before mission
-SHIP-VOYAGER,SHIP-0020,PSV-TX-293,Voyager,ship,Orbital Taxi,SOLE-0005,STN-21713,w służbie,2085-08-23,,2085-08-23
+SHIP-VOYAGER,SHIP-0020,PSV-TX-293,Voyager,ship,Orbital Taxi,SOLE-0005,STN-21713,w służbie,2085-08-23,"An orbital taxi on the Earth–Moon run, home-ported at the Varnholt L1 Exchange.",2085-08-23
 SOLE-0005,SOLE-0005,,"Andree Nomada, sole trader",sole trader,,udzialy.csv,STN-21713,istnieje,2085-08-23,,2085-08-23
 CORP-0010,CORP-0010,,Varnholt L1 Trading House,corporation,,CORP-0006,STN-21713,istnieje,2085-08-23,,before mission
 CORP-0011,CORP-0011,,Harlow Additive Works,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-24,,2064-01-01
 CORP-0012,CORP-0012,,Harlow Print Works L1,corporation,,CORP-0011,STN-21713,istnieje,2085-08-24,,2071-01-01
-PLAN-41418,PLAN-41418,,Mars,planet,,,SYS-0001,istnieje,2085-08-30,,before mission
-PLAN-68226,PLAN-68226,,Jupiter,planet,,,SYS-0001,istnieje,2085-08-30,,before mission
-PLAN-52836,PLAN-52836,,Europa,moon,,,PLAN-68226,istnieje,2085-08-30,,before mission
-CITY-73264,CITY-73264,,Shackleton,city,,,PLAN-14498,istnieje,2085-08-30,,before mission
-STN-14191,STN-14191,,Lunar Traffic Control,base,,,CITY-73264,istnieje,2085-08-30,,before mission
-STN-78398,STN-78398,,Shackleton Exchange,base,,,CITY-73264,istnieje,2085-08-30,,before mission
-CITY-22272,CITY-22272,,Patience,city,,,PLAN-41418,istnieje,2085-08-30,,before mission
-STN-86065,STN-86065,,Conamara Station,base,,,PLAN-52836,istnieje,2085-08-30,,before mission
-STN-95903,STN-95903,,Outpost Nine,base,,,PLAN-41418,istnieje,2085-08-30,,before mission
-PLAN-50776,PLAN-50776,,Ceres,planet,,,SYS-0001,istnieje,2085-08-30,,before mission
-STN-34912,STN-34912,,Ceres Port,base,,India,PLAN-50776,istnieje,2085-08-30,,before mission
-STN-59798,STN-59798,,Lagrange Yards,base,,,PLAN-0001,istnieje,2085-08-30,,before mission
+PLAN-41418,PLAN-41418,,Mars,planet,,,SYS-0001,istnieje,2085-08-30,"The red planet. Charter holders kept small outposts here from the seventies, and since 2080 the Arks have brought settlers.",before mission
+PLAN-68226,PLAN-68226,,Jupiter,planet,,,SYS-0001,istnieje,2085-08-30,"The giant of the system, five astronomical units out, ringed by radiation belts that kill the careless. Its moon Europa hides an ocean under the ice.",before mission
+PLAN-52836,PLAN-52836,,Europa,moon,,,PLAN-68226,istnieje,2085-08-30,"Jupiter's icy moon: a frozen shell over a hidden ocean, bathed in the giant's radiation. A small research station works the thin ice of Conamara Chaos.",before mission
+CITY-73264,CITY-73264,,Shackleton,city,,,PLAN-14498,istnieje,2085-08-30,"A city on the rim of Shackleton crater at the Moon's south pole, lived in for decades and grown fat on the ice that started the Lunar Water Rush of 2076. Lunar Traffic Control watches the sky from its edge, the Shackleton Exchange trades below, and the Lunar Recruitment Center fills its barracks with people bound for the outer system.",before mission
+STN-14191,STN-14191,,Lunar Traffic Control,base,,,CITY-73264,istnieje,2085-08-30,"The control tower of Earth–Moon space on the rim of Shackleton crater: every landing, every L1 transfer and every lunar orbit passes across its screens.",before mission
+STN-78398,STN-78398,,Shackleton Exchange,base,,,CITY-73264,istnieje,2085-08-30,"The trading terminal of Shackleton: lunar ice, hydrogen and oxygen out, supplies and freight in through the L1 transfer.",before mission
+CITY-22272,CITY-22272,,Patience,city,,,PLAN-41418,istnieje,2085-08-30,"A small town on Mars named after the first Ark, Patience, which reached the red planet in 2080. Domes under the red dust, and a population that keeps growing with every Ark.",before mission
+STN-86065,STN-86065,,Conamara Station,base,,,PLAN-52836,istnieje,2085-08-30,"A small research station on Europa in Conamara Chaos, where the ice runs thin over the ocean. Its people drill, sample and mine a little, under Jupiter's radiation.",before mission
+STN-95903,STN-95903,,Outpost Nine,base,,,PLAN-41418,istnieje,2085-08-30,"An outpost on Mars with a crew of nine. In the summer of 2080, with the Ark Patience a month out, it went silent and came back thirty-one days later with no explanation. Its crew noticed nothing, and its logs show no gap.",before mission
+PLAN-50776,PLAN-50776,,Ceres,planet,,,SYS-0001,istnieje,2085-08-30,"The dwarf planet of the asteroid belt, nearly three astronomical units out: water ice under the dust, salt in Occator crater, and the barges' only port for months in any direction.",before mission
+STN-34912,STN-34912,,Ceres Port,base,,India,PLAN-50776,istnieje,2085-08-30,"A small Indian port on Ceres, by the salt-bright Occator crater. It melts the dwarf planet's ice into water and hydrogen, sells both to passing barges, and keeps a modest supply market stocked by the slow freighters from Earth. Ceres Salvage & Refit works old hulls in the hangar next door.",before mission
+STN-59798,STN-59798,,Lagrange Yards,base,,,PLAN-0001,istnieje,2085-08-30,"A shipyard station at the Earth–Moon L1 point, a few hundred kilometres from the Varnholt Exchange: assembly docks, a vacuum foundry, and a growing appetite for metal from the asteroid belt.",before mission
