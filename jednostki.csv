@@ -173,4 +173,19 @@ STN-86065,STN-86065,,Conamara Station,base,,,PLAN-52836,istnieje,2085-08-30,"A s
 STN-95903,STN-95903,,Outpost Nine,base,,,PLAN-41418,istnieje,2085-08-30,"An outpost on Mars with a crew of nine. In the summer of 2080, with the Ark Patience a month out, it went silent and came back thirty-one days later with no explanation. Its crew noticed nothing, and its logs show no gap.",before mission
 PLAN-50776,PLAN-50776,,Ceres,planet,,,SYS-0001,istnieje,2085-08-30,"The dwarf planet of the asteroid belt, nearly three astronomical units out: water ice under the dust, salt in Occator crater, and the barges' only port for months in any direction.",before mission
 STN-34912,STN-34912,,Ceres Port,base,,India,PLAN-50776,istnieje,2085-08-30,"A small Indian port on Ceres, by the salt-bright Occator crater. It melts the dwarf planet's ice into water and hydrogen, sells both to passing barges, and keeps a modest supply market stocked by the slow freighters from Earth. Ceres Salvage & Refit works old hulls in the hangar next door.",before mission
-STN-59798,STN-59798,,Lagrange Yards,base,,,PLAN-0001,istnieje,2085-08-30,"A shipyard station at the Earth–Moon L1 point, a few hundred kilometres from the Varnholt Exchange: assembly docks, a vacuum foundry, and a growing appetite for metal from the asteroid belt.",before mission
+STN-59798,STN-59798,,Lagrange Yards,base,,CORP-0014,PLAN-0001,istnieje,2085-08-30,"A shipyard station at the Earth–Moon L1 point, a few hundred kilometres from the Varnholt Exchange: assembly docks, a vacuum foundry, and a growing appetite for metal from the asteroid belt.",before mission
+CORP-0013,CORP-0013,,Brandt-Mercier Orbital,corporation,,udzialy.csv,PLAN-0001,istnieje,2085-08-31,,before mission
+CORP-0014,CORP-0014,,Lagrange Yards Operations,corporation,,CORP-0013,STN-59798,istnieje,2085-08-31,,2085-08-31
+CORP-0015,CORP-0015,,Hayabusa Belt Mining,corporation,,udzialy.csv,STN-34912,istnieje,2085-08-31,,2085-08-31
+SHIP-RYUGU,SHIP-0021,PSV-MB-5274,Ryugu,ship,Mining Barge,CORP-0015,STN-34912,w służbie,2085-08-31,"The mining combine of Hayabusa Belt Mining: anchored to a rock in the belt, it drills and crushes without a pause and hands its ore to the barges that come for it.",2085-08-31
+HOME-0107,HOME-0107,,Household Bhatt / Pandey,household,,IN-74615 50%; Z-1353 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,,2085-08-31
+SHIP-ITOKAWA,SHIP-0022,PSV-MB-2334,Itokawa,ship,Mining Barge,CORP-0015,STN-34912,w służbie,2085-08-31,"A haul barge of Hayabusa Belt Mining: it fills its hold from the combine Ryugu and spirals the ore in to the shipyards at L1, a year each way.",2085-08-31
+SHIP-KAGUYA,SHIP-0023,PSV-MB-8444,Kaguya,ship,Mining Barge,CORP-0015,STN-34912,w służbie,2085-08-31,"A haul barge of Hayabusa Belt Mining: it fills its hold from the combine Ryugu and spirals the ore in to the shipyards at L1, a year each way.",2085-08-31
+HOME-0108,HOME-0108,,Household Kumar,household,,IN-37252 50%; Z-1381 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,,2085-08-31
+HOME-0109,HOME-0109,,Household Cheng / Peng,household,,CN-44521 50%; Z-1389 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,,2085-08-31
+SHIP-SOKOLOV,SHIP-0024,PSV-MB-4849,Sokolov,ship,Mining Barge,SOLE-0006,STN-34912,w służbie,2085-08-31,"An old refitted hull, the barge of the Niazi family: it digs its own ore in the belt and hauls it to L1 itself, slow and stubborn.",2071-05-14
+SOLE-0006,SOLE-0006,,Niazi Family Mining,sole trader,,udzialy.csv,STN-34912,istnieje,2085-08-31,,2085-08-31
+HOME-0110,HOME-0110,,Household Hu / Luo,household,,CN-74494 50%; Z-1404 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,,2085-08-31
+SHIP-YEBOAH,SHIP-0025,PSV-MB-7552,Yeboah,ship,Mining Barge,SOLE-0007,STN-34912,w służbie,2085-08-31,"An old refitted hull of Belyaeva Belt Mining: one barge, one crew, and a hold that has to be full before it is worth the year-long run to L1.",2076-09-02
+SOLE-0007,SOLE-0007,,Belyaeva Belt Mining,sole trader,,udzialy.csv,STN-34912,istnieje,2085-08-31,,2085-08-31
+HOME-0111,HOME-0111,,Household Srinivasan,household,,IN-97323 50%; Z-1413 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,,2085-08-31

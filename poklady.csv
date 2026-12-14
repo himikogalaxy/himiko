@@ -354,3 +354,257 @@ SHIP-VOYAGER,C7,11,Deck 11,32,,0.15 (thrust; 0 coasting),0,"Fuel tank level, acc
 SHIP-VOYAGER,C7,12,Deck 12,35.2,,0.15 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
 SHIP-VOYAGER,C8,13,Deck 13,38.4,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck","20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield"
 SHIP-VOYAGER,C8,14,Deck 14,41.6,,0.15 (thrust; 0 coasting),0,"Main drive, nuclear thermal — machinery, no crew deck",22:Radiators; 23:Thrusters
+SHIP-RYUGU,C1,1,Deck 1,0,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,1:Antenna; 2:Laser link
+SHIP-RYUGU,C1,2,Deck 2,3.2,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,3:Helm and navigation console; 4:Captain's chair
+SHIP-RYUGU,C2,3,Deck 3,6.4,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,5:Crew quarters; 6:Galley and mess
+SHIP-RYUGU,C2,4,Deck 4,9.6,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,24:Escape pods 1–2
+SHIP-RYUGU,C3,5,Deck 5,12.8,,505 (thrust; 0 coasting),193,Medbay — core deck,"7:Medbay, 2 beds"
+SHIP-RYUGU,C3,6,Deck 6,16,,505 (thrust; 0 coasting),193,Medbay — core deck,
+SHIP-RYUGU,C4,7,Deck 7,19.2,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,8:Airlock
+SHIP-RYUGU,C4,8,Deck 8,22.4,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,9:Docking collar
+SHIP-RYUGU,C5,9,Deck 9,25.6,,505 (thrust; 0 coasting),193,Mining bay — core deck,10:Drill rig; 11:Grapple arms; 12:Ore crusher
+SHIP-RYUGU,C5,10,Deck 10,28.8,,505 (thrust; 0 coasting),193,Mining bay — core deck,13:Anchor harpoons; 14:Assay bench
+SHIP-RYUGU,C6,11,Deck 11,32,,505 (thrust; 0 coasting),193,Ore hold — core deck,15:Cargo
+SHIP-RYUGU,C6,12,Deck 12,35.2,,505 (thrust; 0 coasting),193,Ore hold — core deck,16:Cargo crane
+SHIP-RYUGU,C7,13,Deck 13,38.4,,505 (thrust; 0 coasting),193,Life support — core deck,17:Air plant
+SHIP-RYUGU,C7,14,Deck 14,41.6,,505 (thrust; 0 coasting),193,Life support — core deck,18:Water recycler
+SHIP-RYUGU,C8,15,Deck 15,44.8,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width","19:Fission reactor, power plant"
+SHIP-RYUGU,C8,16,Deck 16,48,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",20:Radiators
+SHIP-RYUGU,C8,17,Deck 17,51.2,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",
+SHIP-RYUGU,C9,18,Deck 18,54.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",21:Fuel tanks
+SHIP-RYUGU,C9,19,Deck 19,57.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,20,Deck 20,60.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,21,Deck 21,64,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,22,Deck 22,67.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,23,Deck 23,70.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,24,Deck 24,73.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,25,Deck 25,76.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,26,Deck 26,80,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,27,Deck 27,83.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,28,Deck 28,86.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,29,Deck 29,89.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,30,Deck 30,92.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,31,Deck 31,96,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,32,Deck 32,99.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,33,Deck 33,102.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,34,Deck 34,105.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,35,Deck 35,108.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,36,Deck 36,112,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,37,Deck 37,115.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,38,Deck 38,118.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,39,Deck 39,121.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,40,Deck 40,124.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,41,Deck 41,128,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,42,Deck 42,131.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,43,Deck 43,134.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,44,Deck 44,137.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,45,Deck 45,140.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,46,Deck 46,144,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C9,47,Deck 47,147.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-RYUGU,C10,48,Deck 48,150.4,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
+SHIP-RYUGU,C10,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
+SHIP-RYUGU,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-ITOKAWA,C1,1,Deck 1,0,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,1:Antenna; 2:Laser link
+SHIP-ITOKAWA,C1,2,Deck 2,3.2,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,3:Helm and navigation console; 4:Captain's chair
+SHIP-ITOKAWA,C2,3,Deck 3,6.4,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,5:Crew quarters; 6:Galley and mess
+SHIP-ITOKAWA,C2,4,Deck 4,9.6,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,24:Escape pods 1–2
+SHIP-ITOKAWA,C3,5,Deck 5,12.8,,505 (thrust; 0 coasting),193,Medbay — core deck,"7:Medbay, 2 beds"
+SHIP-ITOKAWA,C3,6,Deck 6,16,,505 (thrust; 0 coasting),193,Medbay — core deck,
+SHIP-ITOKAWA,C4,7,Deck 7,19.2,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,8:Airlock
+SHIP-ITOKAWA,C4,8,Deck 8,22.4,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,9:Docking collar
+SHIP-ITOKAWA,C5,9,Deck 9,25.6,,505 (thrust; 0 coasting),193,Mining bay — core deck,10:Drill rig; 11:Grapple arms; 12:Ore crusher
+SHIP-ITOKAWA,C5,10,Deck 10,28.8,,505 (thrust; 0 coasting),193,Mining bay — core deck,13:Anchor harpoons; 14:Assay bench
+SHIP-ITOKAWA,C6,11,Deck 11,32,,505 (thrust; 0 coasting),193,Ore hold — core deck,15:Cargo
+SHIP-ITOKAWA,C6,12,Deck 12,35.2,,505 (thrust; 0 coasting),193,Ore hold — core deck,16:Cargo crane
+SHIP-ITOKAWA,C7,13,Deck 13,38.4,,505 (thrust; 0 coasting),193,Life support — core deck,17:Air plant
+SHIP-ITOKAWA,C7,14,Deck 14,41.6,,505 (thrust; 0 coasting),193,Life support — core deck,18:Water recycler
+SHIP-ITOKAWA,C8,15,Deck 15,44.8,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width","19:Fission reactor, power plant"
+SHIP-ITOKAWA,C8,16,Deck 16,48,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",20:Radiators
+SHIP-ITOKAWA,C8,17,Deck 17,51.2,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",
+SHIP-ITOKAWA,C9,18,Deck 18,54.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",21:Fuel tanks
+SHIP-ITOKAWA,C9,19,Deck 19,57.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,20,Deck 20,60.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,21,Deck 21,64,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,22,Deck 22,67.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,23,Deck 23,70.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,24,Deck 24,73.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,25,Deck 25,76.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,26,Deck 26,80,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,27,Deck 27,83.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,28,Deck 28,86.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,29,Deck 29,89.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,30,Deck 30,92.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,31,Deck 31,96,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,32,Deck 32,99.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,33,Deck 33,102.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,34,Deck 34,105.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,35,Deck 35,108.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,36,Deck 36,112,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,37,Deck 37,115.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,38,Deck 38,118.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,39,Deck 39,121.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,40,Deck 40,124.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,41,Deck 41,128,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,42,Deck 42,131.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,43,Deck 43,134.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,44,Deck 44,137.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,45,Deck 45,140.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,46,Deck 46,144,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C9,47,Deck 47,147.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-ITOKAWA,C10,48,Deck 48,150.4,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
+SHIP-ITOKAWA,C10,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
+SHIP-ITOKAWA,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-KAGUYA,C1,1,Deck 1,0,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,1:Antenna; 2:Laser link
+SHIP-KAGUYA,C1,2,Deck 2,3.2,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,3:Helm and navigation console; 4:Captain's chair
+SHIP-KAGUYA,C2,3,Deck 3,6.4,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,5:Crew quarters; 6:Galley and mess
+SHIP-KAGUYA,C2,4,Deck 4,9.6,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,24:Escape pods 1–2
+SHIP-KAGUYA,C3,5,Deck 5,12.8,,505 (thrust; 0 coasting),193,Medbay — core deck,"7:Medbay, 2 beds"
+SHIP-KAGUYA,C3,6,Deck 6,16,,505 (thrust; 0 coasting),193,Medbay — core deck,
+SHIP-KAGUYA,C4,7,Deck 7,19.2,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,8:Airlock
+SHIP-KAGUYA,C4,8,Deck 8,22.4,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,9:Docking collar
+SHIP-KAGUYA,C5,9,Deck 9,25.6,,505 (thrust; 0 coasting),193,Mining bay — core deck,10:Drill rig; 11:Grapple arms; 12:Ore crusher
+SHIP-KAGUYA,C5,10,Deck 10,28.8,,505 (thrust; 0 coasting),193,Mining bay — core deck,13:Anchor harpoons; 14:Assay bench
+SHIP-KAGUYA,C6,11,Deck 11,32,,505 (thrust; 0 coasting),193,Ore hold — core deck,15:Cargo
+SHIP-KAGUYA,C6,12,Deck 12,35.2,,505 (thrust; 0 coasting),193,Ore hold — core deck,16:Cargo crane
+SHIP-KAGUYA,C7,13,Deck 13,38.4,,505 (thrust; 0 coasting),193,Life support — core deck,17:Air plant
+SHIP-KAGUYA,C7,14,Deck 14,41.6,,505 (thrust; 0 coasting),193,Life support — core deck,18:Water recycler
+SHIP-KAGUYA,C8,15,Deck 15,44.8,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width","19:Fission reactor, power plant"
+SHIP-KAGUYA,C8,16,Deck 16,48,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",20:Radiators
+SHIP-KAGUYA,C8,17,Deck 17,51.2,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",
+SHIP-KAGUYA,C9,18,Deck 18,54.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",21:Fuel tanks
+SHIP-KAGUYA,C9,19,Deck 19,57.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,20,Deck 20,60.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,21,Deck 21,64,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,22,Deck 22,67.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,23,Deck 23,70.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,24,Deck 24,73.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,25,Deck 25,76.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,26,Deck 26,80,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,27,Deck 27,83.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,28,Deck 28,86.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,29,Deck 29,89.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,30,Deck 30,92.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,31,Deck 31,96,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,32,Deck 32,99.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,33,Deck 33,102.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,34,Deck 34,105.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,35,Deck 35,108.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,36,Deck 36,112,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,37,Deck 37,115.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,38,Deck 38,118.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,39,Deck 39,121.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,40,Deck 40,124.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,41,Deck 41,128,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,42,Deck 42,131.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,43,Deck 43,134.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,44,Deck 44,137.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,45,Deck 45,140.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,46,Deck 46,144,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C9,47,Deck 47,147.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-KAGUYA,C10,48,Deck 48,150.4,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
+SHIP-KAGUYA,C10,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
+SHIP-KAGUYA,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-SOKOLOV,C1,1,Deck 1,0,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,1:Antenna; 2:Laser link
+SHIP-SOKOLOV,C1,2,Deck 2,3.2,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,3:Helm and navigation console; 4:Captain's chair
+SHIP-SOKOLOV,C2,3,Deck 3,6.4,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,5:Crew quarters; 6:Galley and mess
+SHIP-SOKOLOV,C2,4,Deck 4,9.6,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,24:Escape pods 1–2
+SHIP-SOKOLOV,C3,5,Deck 5,12.8,,505 (thrust; 0 coasting),193,Medbay — core deck,"7:Medbay, 2 beds"
+SHIP-SOKOLOV,C3,6,Deck 6,16,,505 (thrust; 0 coasting),193,Medbay — core deck,
+SHIP-SOKOLOV,C4,7,Deck 7,19.2,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,8:Airlock
+SHIP-SOKOLOV,C4,8,Deck 8,22.4,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,9:Docking collar
+SHIP-SOKOLOV,C5,9,Deck 9,25.6,,505 (thrust; 0 coasting),193,Mining bay — core deck,10:Drill rig; 11:Grapple arms; 12:Ore crusher
+SHIP-SOKOLOV,C5,10,Deck 10,28.8,,505 (thrust; 0 coasting),193,Mining bay — core deck,13:Anchor harpoons; 14:Assay bench
+SHIP-SOKOLOV,C6,11,Deck 11,32,,505 (thrust; 0 coasting),193,Ore hold — core deck,15:Cargo
+SHIP-SOKOLOV,C6,12,Deck 12,35.2,,505 (thrust; 0 coasting),193,Ore hold — core deck,16:Cargo crane
+SHIP-SOKOLOV,C7,13,Deck 13,38.4,,505 (thrust; 0 coasting),193,Life support — core deck,17:Air plant
+SHIP-SOKOLOV,C7,14,Deck 14,41.6,,505 (thrust; 0 coasting),193,Life support — core deck,18:Water recycler
+SHIP-SOKOLOV,C8,15,Deck 15,44.8,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width","19:Fission reactor, power plant"
+SHIP-SOKOLOV,C8,16,Deck 16,48,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",20:Radiators
+SHIP-SOKOLOV,C8,17,Deck 17,51.2,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",
+SHIP-SOKOLOV,C9,18,Deck 18,54.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",21:Fuel tanks
+SHIP-SOKOLOV,C9,19,Deck 19,57.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,20,Deck 20,60.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,21,Deck 21,64,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,22,Deck 22,67.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,23,Deck 23,70.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,24,Deck 24,73.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,25,Deck 25,76.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,26,Deck 26,80,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,27,Deck 27,83.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,28,Deck 28,86.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,29,Deck 29,89.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,30,Deck 30,92.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,31,Deck 31,96,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,32,Deck 32,99.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,33,Deck 33,102.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,34,Deck 34,105.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,35,Deck 35,108.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,36,Deck 36,112,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,37,Deck 37,115.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,38,Deck 38,118.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,39,Deck 39,121.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,40,Deck 40,124.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,41,Deck 41,128,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,42,Deck 42,131.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,43,Deck 43,134.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,44,Deck 44,137.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,45,Deck 45,140.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,46,Deck 46,144,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,47,Deck 47,147.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,48,Deck 48,150.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C9,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SOKOLOV,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
+SHIP-SOKOLOV,C10,51,Deck 51,160,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
+SHIP-SOKOLOV,C10,52,Deck 52,163.2,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-YEBOAH,C1,1,Deck 1,0,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,1:Antenna; 2:Laser link
+SHIP-YEBOAH,C1,2,Deck 2,3.2,,505 (thrust; 0 coasting),193,Bridge and sensors — core deck,3:Helm and navigation console; 4:Captain's chair
+SHIP-YEBOAH,C2,3,Deck 3,6.4,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,5:Crew quarters; 6:Galley and mess
+SHIP-YEBOAH,C2,4,Deck 4,9.6,,505 (thrust; 0 coasting),193,Crew quarters and galley — core deck,24:Escape pods 1–2
+SHIP-YEBOAH,C3,5,Deck 5,12.8,,505 (thrust; 0 coasting),193,Medbay — core deck,"7:Medbay, 2 beds"
+SHIP-YEBOAH,C3,6,Deck 6,16,,505 (thrust; 0 coasting),193,Medbay — core deck,
+SHIP-YEBOAH,C4,7,Deck 7,19.2,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,8:Airlock
+SHIP-YEBOAH,C4,8,Deck 8,22.4,,505 (thrust; 0 coasting),193,Airlock and docking collar — core deck,9:Docking collar
+SHIP-YEBOAH,C5,9,Deck 9,25.6,,505 (thrust; 0 coasting),193,Mining bay — core deck,10:Drill rig; 11:Grapple arms; 12:Ore crusher
+SHIP-YEBOAH,C5,10,Deck 10,28.8,,505 (thrust; 0 coasting),193,Mining bay — core deck,13:Anchor harpoons; 14:Assay bench
+SHIP-YEBOAH,C6,11,Deck 11,32,,505 (thrust; 0 coasting),193,Ore hold — core deck,15:Cargo
+SHIP-YEBOAH,C6,12,Deck 12,35.2,,505 (thrust; 0 coasting),193,Ore hold — core deck,16:Cargo crane
+SHIP-YEBOAH,C7,13,Deck 13,38.4,,505 (thrust; 0 coasting),193,Life support — core deck,17:Air plant
+SHIP-YEBOAH,C7,14,Deck 14,41.6,,505 (thrust; 0 coasting),193,Life support — core deck,18:Water recycler
+SHIP-YEBOAH,C8,15,Deck 15,44.8,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width","19:Fission reactor, power plant"
+SHIP-YEBOAH,C8,16,Deck 16,48,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",20:Radiators
+SHIP-YEBOAH,C8,17,Deck 17,51.2,,505 (thrust; 0 coasting),444,"Reactor — machinery deck, full hull width",
+SHIP-YEBOAH,C9,18,Deck 18,54.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",21:Fuel tanks
+SHIP-YEBOAH,C9,19,Deck 19,57.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,20,Deck 20,60.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,21,Deck 21,64,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,22,Deck 22,67.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,23,Deck 23,70.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,24,Deck 24,73.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,25,Deck 25,76.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,26,Deck 26,80,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,27,Deck 27,83.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,28,Deck 28,86.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,29,Deck 29,89.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,30,Deck 30,92.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,31,Deck 31,96,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,32,Deck 32,99.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,33,Deck 33,102.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,34,Deck 34,105.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,35,Deck 35,108.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,36,Deck 36,112,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,37,Deck 37,115.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,38,Deck 38,118.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,39,Deck 39,121.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,40,Deck 40,124.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,41,Deck 41,128,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,42,Deck 42,131.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,43,Deck 43,134.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,44,Deck 44,137.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,45,Deck 45,140.8,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,46,Deck 46,144,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,47,Deck 47,147.2,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,48,Deck 48,150.4,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C9,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-YEBOAH,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
+SHIP-YEBOAH,C10,51,Deck 51,160,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
+SHIP-YEBOAH,C10,52,Deck 52,163.2,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",

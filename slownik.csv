@@ -88,6 +88,7 @@ animal feed,animal feed,karma zwierząt,,
 Animal house,Animal house,zwierzętarnia,,
 Anorthite,Anorthite,Anortyt,,
 anti_deepened,anti_deepened,pogłębienie przeciwtalentu,,
+Antimatter-catalysed fusion,Antimatter-catalysed fusion,fuzja zapalana antymaterią,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 "Antique paper book, first edition","Antique paper book, first edition","antyczna książka, pierwsze wydanie",,
 AR glasses and display lenses,AR glasses and display lenses,okulary AR i soczewki z ekranem,,
 Archive,Archive,archiwum,,
@@ -113,6 +114,7 @@ Army (ZA),Army (ZA),"wojska lądowe, Republika Południowej Afryki",,
 Artificial device organs,Artificial device organs,sztuczne narządy z urządzeń,,
 asks “how many?”,asks “how many?”,pyta „ile?”,,
 Assistant engineer,Assistant engineer,mechanik pomocniczy,,
+Asteroid ice harvesting,Asteroid ice harvesting,lód z planetoid na paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Asteroid mining,Asteroid mining,górnictwo planetoid,,
 "Astrometry, deputy to Varga","Astrometry, deputy to Varga","astrometria, zastępczyni Vargi",,
 "Astronomer, Seam observations","Astronomer, Seam observations","astronomka, obserwacje Szwu",,
@@ -136,6 +138,7 @@ before mission,before mission,przed misją,,
 Biomass,Biomass,Biomasa,,
 Biometric payments and social credit,Biometric payments and social credit,płatności biometryczne,,
 Biometrics,Biometrics,biometria,,
+Bioregenerative life support,Bioregenerative life support,rośliny i mikroby zamiast filtrów,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 birthday,birthday,urodziny,,
 blunt,blunt,bezpośredni,bezpośrednia,
 Boarding defence,Boarding defence,obrona przed abordażem,,
@@ -207,11 +210,17 @@ Cabin on Halley; rented house on Earth (PY),Cabin on Halley; rented house on Ear
 Cabin on Halley; rented house on Earth (SN),Cabin on Halley; rented house on Earth (SN),wynajmowany dom na Ziemi,,
 Cabin on Hongyun; rented house on Earth (TW),Cabin on Hongyun; rented house on Earth (TW),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Cabin on Houtu; rented house on Earth (CN),Cabin on Houtu; rented house on Earth (CN),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
+Cabin on Itokawa; rented flat on Earth (IN),Cabin on Itokawa; rented flat on Earth (IN),wynajmowane mieszkanie na Ziemi,,
+Cabin on Kaguya; rented flat on Earth (CN),Cabin on Kaguya; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
+Cabin on Kaguya; rented house on Earth (IN),Cabin on Kaguya; rented house on Earth (IN),wynajmowany dom na Ziemi,,
+Cabin on Kaguya; rented house on Earth (NG),Cabin on Kaguya; rented house on Earth (NG),wynajmowany dom na Ziemi,,
 Cabin on Kittiwake; rented flat on Earth (EG),Cabin on Kittiwake; rented flat on Earth (EG),wynajmowane mieszkanie na Ziemi,,
 Cabin on Meridian; rented house on Earth (AR),Cabin on Meridian; rented house on Earth (AR),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Cabin on Meridian; rented house on Earth (BD),Cabin on Meridian; rented house on Earth (BD),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Cabin on Merlin; rented house on Earth (DK),Cabin on Merlin; rented house on Earth (DK),wynajmowany dom na Ziemi,,
 Cabin on Niulang; rented flat on Earth (CN),Cabin on Niulang; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
+Cabin on Sokolov; rented flat on Earth (CN),Cabin on Sokolov; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
+Cabin on Sokolov; rented house on Earth (PK),Cabin on Sokolov; rented house on Earth (PK),wynajmowany dom na Ziemi,,
 Cabin on Stonechat; rented flat on Earth (CN),Cabin on Stonechat; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
 Cabin on Stonechat; rented house on Earth (CN),Cabin on Stonechat; rented house on Earth (CN),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Cabin on Suiren; rented flat on Earth (CN),Cabin on Suiren; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
@@ -223,6 +232,8 @@ Cabin on Vigil; rented house on Earth (CN),Cabin on Vigil; rented house on Earth
 Cabin on Vigil; rented house on Earth (CZ),Cabin on Vigil; rented house on Earth (CZ),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Cabin on Vigil; rented house on Earth (HU),Cabin on Vigil; rented house on Earth (HU),wynajmowany dom na Ziemi,,
 Cabin on Voyager; no home on Earth,Cabin on Voyager; no home on Earth,bez domu na Ziemi,,
+Cabin on Yeboah; rented flat on Earth (IN),Cabin on Yeboah; rented flat on Earth (IN),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
+Cabin on Yeboah; rented house on Earth (FR),Cabin on Yeboah; rented house on Earth (FR),wynajmowany dom na Ziemi,,
 Cabin on Zhinü; rented flat on Earth (CN),Cabin on Zhinü; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,,
 Cabin on Zhinü; rented house on Earth (BD),Cabin on Zhinü; rented house on Earth (BD),wynajmowany dom na Ziemi,,
 Cabin on Zhinü; rented house on Earth (CN),Cabin on Zhinü; rented house on Earth (CN),wynajmowany dom na Ziemi,,
@@ -284,6 +295,7 @@ Chief scientist of the Halley,Chief scientist of the Halley,dowódczyni naukowa 
 Chief sergeant,Chief sergeant,sierżant sztabowy,,
 Child,Child,dziecko,,
 Child’s drawing,Child’s drawing,rysunek dziecka,,
+Chinese bloc,Chinese bloc,Blok chiński,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
 Chronicler,Chronicler,Kronikarz,,
 Chronicler of the Order,Chronicler of the Order,Kronikarz Zakonu,,
 Civil brain–computer interfaces,Civil brain–computer interfaces,interfejsy mózg–komputer,,
@@ -466,11 +478,13 @@ Defence ready room,Defence ready room,pokój dyżurny Obrony,,
 Defense Bureau,Defense Bureau,Biuro Obrony,,
 Defense rank,Defense rank,stopień Obrony,,insygnia_v2 grupa
 Defense Service Medal,Defense Service Medal,Medal Służby Obrony,,
+Delay-tolerant networking,Delay-tolerant networking,sieć odporna na opóźnienia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 demanding,demanding,wymagająca,,
 Deuterium,Deuterium,Deuter,,
 developing,developing,rozwija się,,
 Diamond ring,Diamond ring,pierścionek z brylantem,,
 Digital companions,Digital companions,cyfrowi towarzysze,,
+Direct air capture,Direct air capture,wychwyt CO₂ z powietrza,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Disaster,Disaster,katastrofa,,
 Distributed ledgers,Distributed ledgers,rejestry rozproszone,,
 Divorced,Divorced,rozwiedzeni,,
@@ -506,6 +520,7 @@ Engine room watch,Engine room watch,wachta maszynowni,,
 "Engineer, drive","Engineer, drive","mechanik, napęd","mechaniczka, napęd",
 "Engineer, reactor","Engineer, reactor","mechanik, reaktor","mechaniczka, reaktor",
 "Engineer, reactor and drive","Engineer, reactor and drive","mechanik, reaktor i napęd","mechaniczka, reaktor i napęd",
+"Engineer, reactor and thrusters","Engineer, reactor and thrusters","mechanik, reaktor i silniki plazmowe","mechaniczka, reaktor i silniki plazmowe",
 Engineered working animals,Engineered working animals,zwierzęta wspierające z laboratorium,,
 Engineering,Engineering,maszynownia,,
 Enriched uranium,Enriched uranium,Uran wzbogacony,,
@@ -515,6 +530,7 @@ Equipment failure,Equipment failure,awaria,,
 Equipment failure|wydarzenia_losowe.csv:wydarzenie,Equipment failure,awaria urządzenia,,wydarzenia_losowe.csv:wydarzenie
 Escape pod 1,Escape pod 1,kapsuła ratunkowa 1,,szalupy (Silnik życia 25.11.2026)
 Escape pod 2,Escape pod 2,kapsuła ratunkowa 2,,szalupy (Silnik życia 25.11.2026)
+European Union,European Union,Unia Europejska,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
 EVA lock and docking collar,EVA lock and docking collar,śluza EVA i kołnierz dokujący,,
 everyday,everyday,codzienność,,
 exact,exact,dokładny,,
@@ -656,6 +672,7 @@ Household Appiah,Household Appiah,gospodarstwo domowe,,
 Household Ayala,Household Ayala,gospodarstwo domowe,,
 Household Ba / Diop,Household Ba / Diop,gospodarstwo domowe,,
 Household Becker / Kobayashi,Household Becker / Kobayashi,gospodarstwo domowe,,
+Household Bhatt / Pandey,Household Bhatt / Pandey,gospodarstwo domowe,,
 Household Brenner / Müller,Household Brenner / Müller,gospodarstwo domowe,,
 Household Brown / Turner,Household Brown / Turner,gospodarstwo domowe,,
 Household Byrne,Household Byrne,gospodarstwo domowe,,
@@ -664,6 +681,7 @@ Household Cao / Wang,Household Cao / Wang,gospodarstwo domowe,,
 Household Castro / Martínez,Household Castro / Martínez,gospodarstwo domowe,,
 Household Chen,Household Chen,gospodarstwo domowe,,
 Household Chen / Li,Household Chen / Li,gospodarstwo domowe,,
+Household Cheng / Peng,Household Cheng / Peng,gospodarstwo domowe,,
 Household Colombo,Household Colombo,gospodarstwo domowe,,
 Household Dahl / Dąbrowska,Household Dahl / Dąbrowska,gospodarstwo domowe,,
 Household Das / Haque,Household Das / Haque,gospodarstwo domowe,,
@@ -687,6 +705,7 @@ Household Goh,Household Goh,gospodarstwo domowe,,
 Household Gueye / Sow,Household Gueye / Sow,gospodarstwo domowe,,
 Household Hargrove,Household Hargrove,gospodarstwo domowe,,
 Household Hasegawa,Household Hasegawa,gospodarstwo domowe,,
+Household Hu / Luo,Household Hu / Luo,gospodarstwo domowe,,
 Household Huang / Kelly,Household Huang / Kelly,gospodarstwo domowe,,
 Household Huang / Ng,Household Huang / Ng,gospodarstwo domowe,,
 Household Huang / Nikolaidis,Household Huang / Nikolaidis,gospodarstwo domowe,,
@@ -700,6 +719,7 @@ Household Jones / Wu,Household Jones / Wu,gospodarstwo domowe,,
 Household Jung,Household Jung,gospodarstwo domowe,,
 Household Knežević / Lee,Household Knežević / Lee,gospodarstwo domowe,,
 Household Kozlov / Kozlova,Household Kozlov / Kozlova,gospodarstwo domowe,,
+Household Kumar,Household Kumar,gospodarstwo domowe,,
 Household Lee,Household Lee,gospodarstwo domowe,,
 Household Lewis / Zheng,Household Lewis / Zheng,gospodarstwo domowe,,
 Household Li,Household Li,gospodarstwo domowe,,
@@ -725,6 +745,7 @@ Household Rizk / Yang,Household Rizk / Yang,gospodarstwo domowe,,
 Household Schmidt / Schneider,Household Schmidt / Schneider,gospodarstwo domowe,,
 Household Siddiqui,Household Siddiqui,gospodarstwo domowe,,
 Household Sokolova / Wang,Household Sokolova / Wang,gospodarstwo domowe,,
+Household Srinivasan,Household Srinivasan,gospodarstwo domowe,,
 Household Szymańska / Szymański,Household Szymańska / Szymański,gospodarstwo domowe,,
 Household Sørensen,Household Sørensen,gospodarstwo domowe,,
 Household Varga,Household Varga,gospodarstwo domowe,,
@@ -767,10 +788,12 @@ Ice miner,Ice miner,górnik lodu,górniczka lodu,
 Ice Whipple shields,Ice Whipple shields,tarcze Whipple'a z lodu,,
 illness,illness,choroba,,
 Implants,Implants,Implanty,,
+In-situ oxygen from regolith,In-situ oxygen from regolith,tlen z regolitu,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
 Independent ship master,Independent ship master,kapitan niezależnego statku,kapitan niezależnego statku,role.csv
 Independent trader,Independent trader,wolny handlarz,wolna handlarka,role.csv
 Independent trader,Independent trader,wolny handlarz,wolna handlarka,role.csv
+Indian bloc,Indian bloc,Blok indyjski,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
 information,information,informatyka i informacja,,
 "Insomnia, controlled by implant","Insomnia, controlled by implant","bezsenność, kontrolowana implantem",,
 Instrument power supply,Instrument power supply,zasilanie instrumentów,,
@@ -849,10 +872,12 @@ loyal,loyal,lojalny,lojalna,
 lucky,lucky,szczęściarz,,
 Lunar polar bases,Lunar polar bases,bazy na biegunie Księżyca,,
 Lunar-born,Lunar-born,urodzona na Księżycu,urodzona na Księżycu,
+Luxury food,Luxury food,Żywność luksusowa,,produkt jedzenia (jakosc_jedzenia.csv)
 Luxury goods,Luxury goods,Towary luksusowe,,
 Machine shop,Machine shop,warsztat mechaniczny,,
 Machinery,Machinery,Maszyny,,
 Magnesium,Magnesium,Magnez,,
+Magnetic sail braking,Magnetic sail braking,hamowanie żaglem magnetycznym,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 "Main drive — machinery, no crew deck","Main drive — machinery, no crew deck","maszyneria, bez pokładu załogi",,
 "Main drive, nuclear thermal — machinery, no crew deck","Main drive, nuclear thermal — machinery, no crew deck","maszyneria, bez pokładu załogi",,
 Major general,Major general,generał dywizji,,
@@ -860,10 +885,16 @@ Major general,Major general,generał dywizji,,
 man of few words,man of few words,małomówny,,
 marker,marker,znacznik,,
 Master and owner of the Hongyun,Master and owner of the Hongyun,kapitan i właściciel Hongyun,,
+Master of the Itokawa,Master of the Itokawa,kapitan Itokawa,,
+Master of the Kaguya,Master of the Kaguya,kapitan Kaguya,,
+Master of the Ryugu,Master of the Ryugu,kapitanka Ryugu,kapitanka Ryugu,
+Master of the Sokolov,Master of the Sokolov,kapitan Sokolov,,
 Master of the Stonechat,Master of the Stonechat,kapitanka Stonechat,kapitanka Stonechat,
 Master of the Watch,Master of the Watch,Mistrz Straży,,
+Master of the Yeboah,Master of the Yeboah,kapitanka Yeboah,kapitanka Yeboah,
 Materials engineering,Materials engineering,inżynieria materiałowa,,
 Mechanic,Mechanic,mechanik,mechaniczka,
+Mechanical counter-pressure suits,Mechanical counter-pressure suits,obcisłe skafandry,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 "Mechanical watch, Swiss","Mechanical watch, Swiss",szwajcarski zegarek mechaniczny,,
 Medbay,Medbay,izba chorych,,
 medbay beds,medbay beds,łóżka w izbie chorych,,
@@ -880,19 +911,26 @@ medicine,medicine,biologia i medycyna,,
 Memory Market,Memory Market,Rynek Pamięci,,
 Mesh networks without operators,Mesh networks without operators,sieci kratowe bez operatora,,
 Mess,Mess,mesa,,
+Metallic hydrogen fuel,Metallic hydrogen fuel,metaliczny wodór jako paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 "Metamaterials (cloaking, damping)","Metamaterials (cloaking, damping)",metamateriały,,
 Methane,Methane,Metan,,
 Methane ice,Methane ice,Lód metanowy,,
 meticulous,meticulous,skrupulatna,,
 Mezuzah,Mezuzah,mezuza,,
 Microbiologist,Microbiologist,mikrobiolożka,,
+Microgravity bone-loss therapy,Microgravity bone-loss therapy,ochrona kości w nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Microwave and laser power beaming,Microwave and laser power beaming,przesył energii wiązką,,
 Middle Eastern,Middle Eastern,bliskowschodnia,,
 military,military,wojsko,,
 Military and industrial lasers,Military and industrial lasers,lasery wojskowe i przemysłowe,,
+Military rations,Military rations,Racje wojskowe,,produkt jedzenia (jakosc_jedzenia.csv)
+"Military rations, premium","Military rations, premium",Racje wojskowe lepsze,,produkt jedzenia (jakosc_jedzenia.csv)
+Miner and loadmaster,Miner and loadmaster,górnik i kierownik ładunku,górniczka i kierowniczka ładunku,
+Mini-magnetosphere,Mini-magnetosphere,plazmowa tarcza wokół statku,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Mining drones,Mining drones,Drony górnicze,,
 Mining equipment,Mining equipment,Sprzęt górniczy,,
 Mining foreman,Mining foreman,sztygar,,
+"Mining foreman, driller","Mining foreman, driller","sztygar, wiertacz","sztygarka, wiertaczka",
 Mirror Net,Mirror Net,Lustrzana Sieć,,
 Missiles,Missiles,Pociski,,
 modification debt,modification debt,dług za modyfikację,,
@@ -903,6 +941,7 @@ Music room,Music room,sala muzyczna,,
 "Myopia, corrected by implant","Myopia, corrected by implant","krótkowzroczność, skorygowana implantem",,
 Named Net (identity login),Named Net (identity login),Sieć Imienna,,
 natural,natural,naturalne,,
+Natural food,Natural food,Żywność naturalna (bio),,produkt jedzenia (jakosc_jedzenia.csv)
 Navigation,Navigation,nawigacja i orbity,,
 Navigation and sensors,Navigation and sensors,nawigacja i sensory,,
 Navigation office,Navigation office,biuro nawigacji,,
@@ -954,6 +993,7 @@ Orbital elevator and launch loop,Orbital elevator and launch loop,winda orbitaln
 Orbital mechanics,Orbital mechanics,mechanika orbitalna,,
 Orbital printing and printed ships,Orbital printing and printed ships,druk na orbicie i drukowane statki,,
 Orbital servicing and refuelling,Orbital servicing and refuelling,serwis i tankowanie na orbicie,,
+Orbital smelting,Orbital smelting,wytop metali na orbicie,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Order,Order,Zakon,,
 Order store,Order store,schowek Zakonu,,
 Organ cloning and tissue printing,Organ cloning and tissue printing,klony narządów i druk tkanek,,
@@ -1081,6 +1121,7 @@ Quiet Cure (AI-found drugs),Quiet Cure (AI-found drugs),Cicha Kuracja,,
 R1 Galley and mess,R1 Galley and mess,kambuz i mesa,,
 R2 Labs,R2 Labs,laboratoria,,
 R2 Medbay,R2 Medbay,izba chorych,,
+Radiation DNA-repair drugs,Radiation DNA-repair drugs,leki naprawiające DNA po promieniowaniu,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Radiation shielding,Radiation shielding,Osłony radiacyjne,,
 "Radiation shielding (water, magnetic)","Radiation shielding (water, magnetic)",osłony przeciwradiacyjne,,
 Radiation-absorbing suit,Radiation-absorbing suit,kombinezon pochłaniający promieniowanie,,
@@ -1124,6 +1165,7 @@ Room-temperature superconductors,Room-temperature superconductors,nadprzewodniki
 Rosary,Rosary,różaniec,,
 Rotor-sail and hydrogen ships,Rotor-sail and hydrogen ships,statki z żaglami rotorowymi i wodorem,,
 route to the Seam,route to the Seam,trasa do Szwu,,
+Russian bloc,Russian bloc,Blok rosyjski,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
 safety pedant,safety pedant,pedant bezpieczeństwa,,
 Satellite internet constellations,Satellite internet constellations,konstelacje internetu satelitarnego,,
 Satellite reconnaissance and OSINT,Satellite reconnaissance and OSINT,rozpoznanie satelitarne,,
@@ -1236,6 +1278,7 @@ Spin gravity rings,Spin gravity rings,sztuczne ciążenie (wirujący pierścień
 Sports hall,Sports hall,sala sportowa,,
 spouse,spouse,małżonek,,
 Staff sergeant,Staff sergeant,starszy sierżant,,
+Standard food,Standard food,Żywność zwykła,,produkt jedzenia (jakosc_jedzenia.csv)
 Station doctor,Station doctor,lekarz bazy,,
 Station security officer,Station security officer,strażnik bazy,strażniczka bazy,
 Station services worker,Station services worker,pracownik obsługi bazy,pracownica obsługi bazy,
@@ -1259,6 +1302,7 @@ stubborn,stubborn,uparty,uparta,
 student loan,student loan,kredyt studencki,,
 "Student, physics","Student, physics","student, fizyka","studentka, fizyka",
 Stun gun,Stun gun,ogłuszacz,,
+Suborbital point-to-point rockets,Suborbital point-to-point rockets,rakiety Ziemia–Ziemia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Suit room,Suit room,szatnia skafandrów,,
 Sulfide ore,Sulfide ore,Ruda siarczkowa,,
 Sulfur,Sulfur,Siarka,,
@@ -1274,6 +1318,7 @@ Surgery,Surgery,sala zabiegowa,,
 Survey and scout craft,Survey and scout craft,okręt pomiarowy i zwiadowczy,,
 Survey bay,Survey bay,pokład poszukiwawczy,,
 Survey craft,Survey craft,okręt pomiarowy,,
+Survival rations,Survival rations,Racje przetrwania,,produkt jedzenia (jakosc_jedzenia.csv)
 suspicious of anything too good,suspicious of anything too good,podejrzliwy wobec „zbyt dobrego”,,
 system,system,układ,,
 talkative,talkative,rozmowny,rozmowna,
@@ -1355,28 +1400,4 @@ Workshop supervisor,Workshop supervisor,kierowniczka warsztatów,kierowniczka wa
 Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
-European Union,European Union,Unia Europejska,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
-Chinese bloc,Chinese bloc,Blok chiński,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
-Russian bloc,Russian bloc,Blok rosyjski,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
-Indian bloc,Indian bloc,Blok indyjski,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
-In-situ oxygen from regolith,In-situ oxygen from regolith,tlen z regolitu,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Asteroid ice harvesting,Asteroid ice harvesting,lód z planetoid na paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Orbital smelting,Orbital smelting,wytop metali na orbicie,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Bioregenerative life support,Bioregenerative life support,rośliny i mikroby zamiast filtrów,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Mechanical counter-pressure suits,Mechanical counter-pressure suits,obcisłe skafandry,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Microgravity bone-loss therapy,Microgravity bone-loss therapy,ochrona kości w nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Radiation DNA-repair drugs,Radiation DNA-repair drugs,leki naprawiające DNA po promieniowaniu,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Mini-magnetosphere,Mini-magnetosphere,plazmowa tarcza wokół statku,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Magnetic sail braking,Magnetic sail braking,hamowanie żaglem magnetycznym,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Delay-tolerant networking,Delay-tolerant networking,sieć odporna na opóźnienia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
 Zero-g fibre and crystal factories,Zero-g fibre and crystal factories,włókna i kryształy z nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Direct air capture,Direct air capture,wychwyt CO₂ z powietrza,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Suborbital point-to-point rockets,Suborbital point-to-point rockets,rakiety Ziemia–Ziemia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Antimatter-catalysed fusion,Antimatter-catalysed fusion,fuzja zapalana antymaterią,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Metallic hydrogen fuel,Metallic hydrogen fuel,metaliczny wodór jako paliwo,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Survival rations,Survival rations,Racje przetrwania,,produkt jedzenia (jakosc_jedzenia.csv)
-Standard food,Standard food,Żywność zwykła,,produkt jedzenia (jakosc_jedzenia.csv)
-Natural food,Natural food,Żywność naturalna (bio),,produkt jedzenia (jakosc_jedzenia.csv)
-Luxury food,Luxury food,Żywność luksusowa,,produkt jedzenia (jakosc_jedzenia.csv)
-Military rations,Military rations,Racje wojskowe,,produkt jedzenia (jakosc_jedzenia.csv)
-"Military rations, premium","Military rations, premium",Racje wojskowe lepsze,,produkt jedzenia (jakosc_jedzenia.csv)

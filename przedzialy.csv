@@ -117,3 +117,53 @@ SHIP-VOYAGER,C5,Cargo hold,,16,19.2,spine,Cargo hold,43-52,14:Cargo; 15:Parcel r
 SHIP-VOYAGER,C6,Environmental systems and power,,19.2,22.4,spine,Life support,53-62,16:Air plant; 17:Water recycler; 18:Battery and Brayton power converter,16:53-55; 17:56-58; 18:59-62
 SHIP-VOYAGER,C7,Fuel tanks,,22.4,38.4,spine,Engine room,63-84,"19:Fuel tanks, liquid hydrogen",19:63-84
 SHIP-VOYAGER,C8,"Main drive, nuclear thermal",,38.4,44.8,spine,Engine room,85-100,"20:Main drive, nuclear thermal rocket (bimodal); 21:Shadow shield; 22:Radiators; 23:Thrusters",20:85-91; 21:92-94; 22:95-97; 23:98-100
+SHIP-RYUGU,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-10,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-10
+SHIP-RYUGU,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,11-20,5:Crew quarters; 6:Galley and mess; 24:Escape pods 1–2,5:11-14; 24:15-16; 6:17-20
+SHIP-RYUGU,C3,Medbay,,12.8,19.2,spine,Medbay,21-23,"7:Medbay, 2 beds",7:21-23
+SHIP-RYUGU,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,24-28,8:Airlock; 9:Docking collar,8:24-26; 9:27-28
+SHIP-RYUGU,C5,Mining bay,,25.6,32,spine,Cargo hold,29-42,10:Drill rig; 11:Grapple arms; 12:Ore crusher; 13:Anchor harpoons; 14:Assay bench,10:29-31; 11:32-34; 12:35-37; 13:38-40; 14:41-42
+SHIP-RYUGU,C6,Ore hold,,32,38.4,spine,Cargo hold,43-56,15:Cargo; 16:Cargo crane,15:43-51; 16:52-56
+SHIP-RYUGU,C7,Life support,,38.4,44.8,spine,Life support,57-63,17:Air plant; 18:Water recycler,17:57-60; 18:61-63
+SHIP-RYUGU,C8,Reactor,,44.8,54.4,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
+SHIP-RYUGU,C9,Fuel tanks,,54.4,150.4,spine,Engine room,78-92,21:Fuel tanks,21:78-92
+SHIP-RYUGU,C10,Main drive,,150.4,160,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
+SHIP-ITOKAWA,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-10,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-10
+SHIP-ITOKAWA,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,11-20,5:Crew quarters; 6:Galley and mess; 24:Escape pods 1–2,5:11-14; 24:15-16; 6:17-20
+SHIP-ITOKAWA,C3,Medbay,,12.8,19.2,spine,Medbay,21-23,"7:Medbay, 2 beds",7:21-23
+SHIP-ITOKAWA,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,24-28,8:Airlock; 9:Docking collar,8:24-26; 9:27-28
+SHIP-ITOKAWA,C5,Mining bay,,25.6,32,spine,Cargo hold,29-42,10:Drill rig; 11:Grapple arms; 12:Ore crusher; 13:Anchor harpoons; 14:Assay bench,10:29-31; 11:32-34; 12:35-37; 13:38-40; 14:41-42
+SHIP-ITOKAWA,C6,Ore hold,,32,38.4,spine,Cargo hold,43-56,15:Cargo; 16:Cargo crane,15:43-51; 16:52-56
+SHIP-ITOKAWA,C7,Life support,,38.4,44.8,spine,Life support,57-63,17:Air plant; 18:Water recycler,17:57-60; 18:61-63
+SHIP-ITOKAWA,C8,Reactor,,44.8,54.4,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
+SHIP-ITOKAWA,C9,Fuel tanks,,54.4,150.4,spine,Engine room,78-92,21:Fuel tanks,21:78-92
+SHIP-ITOKAWA,C10,Main drive,,150.4,160,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
+SHIP-KAGUYA,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-10,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-10
+SHIP-KAGUYA,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,11-20,5:Crew quarters; 6:Galley and mess; 24:Escape pods 1–2,5:11-14; 24:15-16; 6:17-20
+SHIP-KAGUYA,C3,Medbay,,12.8,19.2,spine,Medbay,21-23,"7:Medbay, 2 beds",7:21-23
+SHIP-KAGUYA,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,24-28,8:Airlock; 9:Docking collar,8:24-26; 9:27-28
+SHIP-KAGUYA,C5,Mining bay,,25.6,32,spine,Cargo hold,29-42,10:Drill rig; 11:Grapple arms; 12:Ore crusher; 13:Anchor harpoons; 14:Assay bench,10:29-31; 11:32-34; 12:35-37; 13:38-40; 14:41-42
+SHIP-KAGUYA,C6,Ore hold,,32,38.4,spine,Cargo hold,43-56,15:Cargo; 16:Cargo crane,15:43-51; 16:52-56
+SHIP-KAGUYA,C7,Life support,,38.4,44.8,spine,Life support,57-63,17:Air plant; 18:Water recycler,17:57-60; 18:61-63
+SHIP-KAGUYA,C8,Reactor,,44.8,54.4,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
+SHIP-KAGUYA,C9,Fuel tanks,,54.4,150.4,spine,Engine room,78-92,21:Fuel tanks,21:78-92
+SHIP-KAGUYA,C10,Main drive,,150.4,160,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
+SHIP-SOKOLOV,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-10,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-10
+SHIP-SOKOLOV,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,11-20,5:Crew quarters; 6:Galley and mess; 24:Escape pods 1–2,5:11-14; 24:15-16; 6:17-20
+SHIP-SOKOLOV,C3,Medbay,,12.8,19.2,spine,Medbay,21-23,"7:Medbay, 2 beds",7:21-23
+SHIP-SOKOLOV,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,24-28,8:Airlock; 9:Docking collar,8:24-26; 9:27-28
+SHIP-SOKOLOV,C5,Mining bay,,25.6,32,spine,Cargo hold,29-42,10:Drill rig; 11:Grapple arms; 12:Ore crusher; 13:Anchor harpoons; 14:Assay bench,10:29-31; 11:32-34; 12:35-37; 13:38-40; 14:41-42
+SHIP-SOKOLOV,C6,Ore hold,,32,38.4,spine,Cargo hold,43-56,15:Cargo; 16:Cargo crane,15:43-51; 16:52-56
+SHIP-SOKOLOV,C7,Life support,,38.4,44.8,spine,Life support,57-63,17:Air plant; 18:Water recycler,17:57-60; 18:61-63
+SHIP-SOKOLOV,C8,Reactor,,44.8,54.4,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
+SHIP-SOKOLOV,C9,Fuel tanks,,54.4,156.8,spine,Engine room,78-92,21:Fuel tanks,21:78-92
+SHIP-SOKOLOV,C10,Main drive,,156.8,166.4,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
+SHIP-YEBOAH,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-10,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-10
+SHIP-YEBOAH,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,11-20,5:Crew quarters; 6:Galley and mess; 24:Escape pods 1–2,5:11-14; 24:15-16; 6:17-20
+SHIP-YEBOAH,C3,Medbay,,12.8,19.2,spine,Medbay,21-23,"7:Medbay, 2 beds",7:21-23
+SHIP-YEBOAH,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,24-28,8:Airlock; 9:Docking collar,8:24-26; 9:27-28
+SHIP-YEBOAH,C5,Mining bay,,25.6,32,spine,Cargo hold,29-42,10:Drill rig; 11:Grapple arms; 12:Ore crusher; 13:Anchor harpoons; 14:Assay bench,10:29-31; 11:32-34; 12:35-37; 13:38-40; 14:41-42
+SHIP-YEBOAH,C6,Ore hold,,32,38.4,spine,Cargo hold,43-56,15:Cargo; 16:Cargo crane,15:43-51; 16:52-56
+SHIP-YEBOAH,C7,Life support,,38.4,44.8,spine,Life support,57-63,17:Air plant; 18:Water recycler,17:57-60; 18:61-63
+SHIP-YEBOAH,C8,Reactor,,44.8,54.4,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
+SHIP-YEBOAH,C9,Fuel tanks,,54.4,156.8,spine,Engine room,78-92,21:Fuel tanks,21:78-92
+SHIP-YEBOAH,C10,Main drive,,156.8,166.4,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
