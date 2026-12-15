@@ -317,3 +317,7 @@ kestrel_koszty_proc_oplaty,60,% opłaty Kestrela na ludzi i biuro centrali na Zi
 fundacja_wydatki_proc_rok,4,% kapitału fundacji wydawane rocznie na cel (Muse M12/M31: reguła 4 %)
 fundacja_prog_kr,50000000,"Kr majątku osoby (× 20 dla firmy): kandydat na założyciela fundacji (silnik wskazuje, decyduje Andrzej)"
 biuro_CORP-0017,1000000;CORP-0014,"Compact Charter Lines: biuro, doki i opłaty stałe w Lagrange Yards (Muse M30: 1,0 mln Kr/mies.) płaci właścicielowi stacji Lagrange Yards Operations"
+rozbudowa_Gas_Scoop,neptune_helium3;30000;94;STN-60846,"rozbudowa z zysków (Andrzej 15.12.2026: Zhao Helium rośnie tylko z własnych pieniędzy, „coś pochodzi z czegoś”): Zhao zamawia czerpak w Lagrange Yards z popytu świata, po odbiorze czerpak leci na Trytona (94 dni jak Suiren), potem neptune_helium3 +30 t/mies. (4 czerpaki = 120 t/mies.)"
+cieplo_napedu_proc_SHIP-HALLEY,0.001,"ciepło napędu, które trafia do statku: 0,001 % mocy strumienia (Halley: 49 419 t × 0,5 g × 20 000 km/s ÷ 2 ≈ 2 423 TW → ok. 24 GW); reszta ucieka ze strumieniem; radiatory muszą to oddać (σT⁴A, dwie strony); Andrzej 15.12.2026: radiatory realistyczne, bez absurdalnych km²"
+cieplo_napedu_g_SHIP-HALLEY,0.5,"przyspieszenie napędu Halleya do rachunku ciepła (kanon: 0,5 g, manewry.csv)"
+laser_przez_szczeline,no,"ŻADNA łączność nie przechodzi przez Szczelinę: ani radio, ani laser (Andrzej 15.12.2026: „nikt nie ma na razie żadnej technologii”); kontrola pilnuje radio_przez_szczeline i laser_przez_szczeline"
