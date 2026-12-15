@@ -546,7 +546,7 @@ Engineered working animals,Engineered working animals,zwierzęta wspierające z 
 Engineering,Engineering,maszynownia,,
 Enriched uranium,Enriched uranium,Uran wzbogacony,,
 Environmental systems and power,Environmental systems and power,systemy środowiskowe i zasilanie,,
-equipment condition,equipment condition,stan sprzętu,,
+equipment condition,equipment condition,stan techniczny,,"SŁOWNIK NAZW (Andrzej 15.12.2026): ogólny stan statku w %, technical condition [stan techniczny]; nowy statek 100 %"
 Equipment failure,Equipment failure,awaria,,
 Equipment failure|wydarzenia_losowe.csv:wydarzenie,Equipment failure,awaria urządzenia,,wydarzenia_losowe.csv:wydarzenie
 Escape pod 1,Escape pod 1,kapsuła ratunkowa 1,,szalupy (Silnik życia 25.11.2026)
@@ -1650,6 +1650,7 @@ Storm coil (superconducting magnet),Storm coil (superconducting magnet),cewka pr
 "Storm coil M1, superconducting","Storm coil M1, superconducting",cewka przeciwburzowa M1,,
 Storm shelter,Storm shelter,schron przeciwburzowy,,
 "Storm shelter, water jacket","Storm shelter, water jacket",schron burzowy z płaszczem wodnym,,
+story_event,story_event,zdarzenie fabularne,,
 Street chips,Street chips,Chipy uliczne,,
 street chips,street chips,chipy uliczne,,
 strict about hygiene,strict about hygiene,pilnuje higieny,,

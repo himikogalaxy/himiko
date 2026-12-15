@@ -219,3 +219,4 @@ energia_paliwo_kwh_kg,160000000,"kWh ciepła z 1 kg paliwa D-He3 (rząd 5,8 × 1
 energia_sprawnosc,0.35,sprawność zamiany ciepła reaktora na prąd
 energia_woda_bez_odzysku_mnoznik,20,"ile razy szybciej ubywa wody, gdy podtrzymanie życia nie ma prądu (odzysk ok. 98 % → bez odzysku ok. 20–50 ×; Muse M8)"
 hydroponika_pokrycie_STN-59798,0.2,pokrycie świeżej żywności z hydroponiki 1 000 m² stoczni (Y4)
+stan_tech_waga_uszkodzenia,0.5;1;1.5,waga stopnia uszkodzenia (lekkie;ciężkie;zniszczone) przy liczeniu spadku stanu technicznego statku w zdarzeniu skupionym: spadek % = 100 / liczba urządzeń statku × waga
