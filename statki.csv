@@ -24,3 +24,7 @@ SHIP-ITOKAWA,Itokawa,Mining barge,CORP-0015,4,Ceres Port,"przybysz miner: wydoby
 SHIP-KAGUYA,Kaguya,Mining barge,CORP-0015,4,Ceres Port,"przybysz miner: wydobycie rudy w pasie planetoid, sprzedaż stoczni przy L1",2085-08-31,,,w porcie,2085-08-31,2.77,1229,3946,50
 SHIP-SOKOLOV,Sokolov,Mining barge,SOLE-0006,4,Ceres Port,"przybysz miner: wydobycie rudy w pasie planetoid, sprzedaż stoczni przy L1",2085-08-31,,,w porcie,2085-08-31,2.77,1329,4267,50
 SHIP-YEBOAH,Yeboah,Mining barge,SOLE-0007,4,Ceres Port,"przybysz miner: wydobycie rudy w pasie planetoid, sprzedaż stoczni przy L1",2085-08-31,,,w porcie,2085-08-31,2.77,1329,4267,50
+SHIP-HALYARD,Halyard,Light freighter,SOLE-0008,3,Earth,newcomer carrier: carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
+SHIP-BOWLINE,Bowline,Light freighter,SOLE-0009,3,Earth,newcomer carrier: carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
+SHIP-MAINSTAY,Mainstay,Slow Freighter,SOLE-0010,6,Earth,newcomer carrier: carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,1345,2221,10000
+SHIP-LANTERN,Lantern,Passenger packet,SOLE-0011,8,Earth,newcomer carrier: carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,1050,1458,10000

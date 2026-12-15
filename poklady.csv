@@ -608,3 +608,114 @@ SHIP-YEBOAH,C9,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Fuel tank level, ac
 SHIP-YEBOAH,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
 SHIP-YEBOAH,C10,51,Deck 51,160,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
 SHIP-YEBOAH,C10,52,Deck 52,163.2,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+STN-59798,Y1,Y1-L1,Habitat A level 1,,,0.3,,Habitat A,1:Quarters A; 2:Refuges 1–4; 3:Air and water loop A
+STN-59798,Y2,Y2-L1,Habitat B level 1,,,0.3,,Habitat B,4:Quarters B; 5:Refuges 5–8; 6:Air and water loop B
+STN-59798,Y3,Y3-L1,Habitat C level 1,,,0.3,,Habitat C,7:Quarters C; 8:Refuges 9–12; 9:Air and water loop C
+STN-59798,Y4,Y4-L1,Commons level 1,,,0.3,,Commons,10:Canteen and galley; 11:Clinic; 12:School; 13:Store; 14:Refuges 13–14; 15:Hydroponics
+STN-59798,Y5,Y5-L1,Operations level 1,,,0,,Operations,16:Yard control and dock traffic; 17:Offices; 18:Refuge 15
+STN-59798,Y6,Y6-L1,Grand dock level 1,,,0,,Grand dock,19:Grand dock (Halley class); 20:Gantry cranes
+STN-59798,Y7,Y7-L1,Medium docks level 1,,,0,,Medium docks,21:Medium dock 1; 22:Medium dock 2; 23:Repair dock
+STN-59798,Y8,Y8-L1,Workshops and smelter level 1,,,0,,Workshops and smelter,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuge 16
+STN-59798,Y9,Y9-L1,Power level 1,,,0,,Power,28:Solar arrays; 29:Fission reactor; 30:Radiators
+STN-59798,Y10,Y10-L1,Life support and stores level 1,,,0,,Life support and stores,31:Water treatment; 32:Air plant; 33:Stores and cold store
+SHIP-HALYARD,C1,1,Deck 1,0,,0.05 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-HALYARD,C1,2,Deck 2,3.2,,0.05 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-HALYARD,C2,3,Deck 3,6.4,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,5:Crew quarters; 6:Galley and mess
+SHIP-HALYARD,C2,4,Deck 4,9.6,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,19:Escape pod 1
+SHIP-HALYARD,C3,5,Deck 5,12.8,,0.05 (thrust; 0 coasting),193,Medbay,"7:Medbay, 2 beds"
+SHIP-HALYARD,C3,6,Deck 6,16,,0.05 (thrust; 0 coasting),193,Medbay,
+SHIP-HALYARD,C4,7,Deck 7,19.2,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,8:Airlock
+SHIP-HALYARD,C4,8,Deck 8,22.4,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,9:Docking collar
+SHIP-HALYARD,C5,9,Deck 9,25.6,,0.05 (thrust; 0 coasting),193,Cargo hold,10:Cargo
+SHIP-HALYARD,C5,10,Deck 10,28.8,,0.05 (thrust; 0 coasting),193,Cargo hold,11:Cargo crane
+SHIP-HALYARD,C6,11,Deck 11,32,,0.05 (thrust; 0 coasting),193,Life support,12:Air plant
+SHIP-HALYARD,C6,12,Deck 12,35.2,,0.05 (thrust; 0 coasting),193,Life support,13:Water recycler
+SHIP-HALYARD,C7,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-D, heavy neutron shield"
+SHIP-HALYARD,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-HALYARD,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
+SHIP-HALYARD,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
+SHIP-HALYARD,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-HALYARD,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-HALYARD,C9,19,Deck 19,57.6,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
+SHIP-HALYARD,C9,20,Deck 20,60.8,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
+SHIP-HALYARD,C9,21,Deck 21,64,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-BOWLINE,C1,1,Deck 1,0,,0.05 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-BOWLINE,C1,2,Deck 2,3.2,,0.05 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-BOWLINE,C2,3,Deck 3,6.4,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,5:Crew quarters; 6:Galley and mess
+SHIP-BOWLINE,C2,4,Deck 4,9.6,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,19:Escape pod 1
+SHIP-BOWLINE,C3,5,Deck 5,12.8,,0.05 (thrust; 0 coasting),193,Medbay,"7:Medbay, 2 beds"
+SHIP-BOWLINE,C3,6,Deck 6,16,,0.05 (thrust; 0 coasting),193,Medbay,
+SHIP-BOWLINE,C4,7,Deck 7,19.2,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,8:Airlock
+SHIP-BOWLINE,C4,8,Deck 8,22.4,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,9:Docking collar
+SHIP-BOWLINE,C5,9,Deck 9,25.6,,0.05 (thrust; 0 coasting),193,Cargo hold,10:Cargo
+SHIP-BOWLINE,C5,10,Deck 10,28.8,,0.05 (thrust; 0 coasting),193,Cargo hold,11:Cargo crane
+SHIP-BOWLINE,C6,11,Deck 11,32,,0.05 (thrust; 0 coasting),193,Life support,12:Air plant
+SHIP-BOWLINE,C6,12,Deck 12,35.2,,0.05 (thrust; 0 coasting),193,Life support,13:Water recycler
+SHIP-BOWLINE,C7,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-D, heavy neutron shield"
+SHIP-BOWLINE,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-BOWLINE,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
+SHIP-BOWLINE,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
+SHIP-BOWLINE,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-BOWLINE,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-BOWLINE,C9,19,Deck 19,57.6,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
+SHIP-BOWLINE,C9,20,Deck 20,60.8,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
+SHIP-BOWLINE,C9,21,Deck 21,64,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-MAINSTAY,C1,1,Deck 1,0,,0.02 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-MAINSTAY,C1,2,Deck 2,3.2,,0.02 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-MAINSTAY,C2,3,Deck 3,6.4,,0.02 (thrust; 0 coasting),193,Crew quarters and galley,5:Crew quarters
+SHIP-MAINSTAY,C2,4,Deck 4,9.6,,0.02 (thrust; 0 coasting),193,Crew quarters and galley,6:Galley and mess
+SHIP-MAINSTAY,C2,5,Deck 5,12.8,,0.02 (thrust; 0 coasting),193,Crew quarters and galley,21:Escape pods 1–5
+SHIP-MAINSTAY,C3,6,Deck 6,16,,0.02 (thrust; 0 coasting),193,Medbay,"7:Medbay, 6 beds"
+SHIP-MAINSTAY,C3,7,Deck 7,19.2,,0.02 (thrust; 0 coasting),193,Medbay,
+SHIP-MAINSTAY,C4,8,Deck 8,22.4,,0.02 (thrust; 0 coasting),193,Slow berths deck,8:Slow berths
+SHIP-MAINSTAY,C4,9,Deck 9,25.6,,0.02 (thrust; 0 coasting),193,Slow berths deck,
+SHIP-MAINSTAY,C5,10,Deck 10,28.8,,0.02 (thrust; 0 coasting),193,Airlock and docking collar,9:Airlock
+SHIP-MAINSTAY,C5,11,Deck 11,32,,0.02 (thrust; 0 coasting),193,Airlock and docking collar,10:Docking collar
+SHIP-MAINSTAY,C6,12,Deck 12,35.2,,0.02 (thrust; 0 coasting),193,Cargo hold 1,11:Cargo
+SHIP-MAINSTAY,C6,13,Deck 13,38.4,,0.02 (thrust; 0 coasting),193,Cargo hold 1,12:Cargo crane
+SHIP-MAINSTAY,C7,14,Deck 14,41.6,,0.02 (thrust; 0 coasting),193,Cargo hold 2,13:Cargo
+SHIP-MAINSTAY,C7,15,Deck 15,44.8,,0.02 (thrust; 0 coasting),193,Cargo hold 2,
+SHIP-MAINSTAY,C8,16,Deck 16,48,,0.02 (thrust; 0 coasting),193,Life support,14:Air plant
+SHIP-MAINSTAY,C8,17,Deck 17,51.2,,0.02 (thrust; 0 coasting),193,Life support,15:Water recycler
+SHIP-MAINSTAY,C9,18,Deck 18,54.4,,0.02 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","16:Fusion reactor, D-D, heavy neutron shield"
+SHIP-MAINSTAY,C9,19,Deck 19,57.6,,0.02 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",17:Radiators
+SHIP-MAINSTAY,C9,20,Deck 20,60.8,,0.02 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
+SHIP-MAINSTAY,C10,21,Deck 21,64,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",18:Fuel tanks
+SHIP-MAINSTAY,C10,22,Deck 22,67.2,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,23,Deck 23,70.4,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,24,Deck 24,73.6,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,25,Deck 25,76.8,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,26,Deck 26,80,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,27,Deck 27,83.2,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,28,Deck 28,86.4,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,29,Deck 29,89.6,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C10,30,Deck 30,92.8,,0.02 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-MAINSTAY,C11,31,Deck 31,96,,0.02 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","19:Main drive, fusion"
+SHIP-MAINSTAY,C11,32,Deck 32,99.2,,0.02 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",20:Thrusters
+SHIP-MAINSTAY,C11,33,Deck 33,102.4,,0.02 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-LANTERN,C1,1,Deck 1,0,,0.1 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-LANTERN,C1,2,Deck 2,3.2,,0.1 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-LANTERN,C2,3,Deck 3,6.4,,0.1 (thrust; 0 coasting),193,Crew quarters and galley,5:Crew quarters
+SHIP-LANTERN,C2,4,Deck 4,9.6,,0.1 (thrust; 0 coasting),193,Crew quarters and galley,6:Galley and mess
+SHIP-LANTERN,C2,5,Deck 5,12.8,,0.1 (thrust; 0 coasting),193,Crew quarters and galley,20:Escape pods 1–6
+SHIP-LANTERN,C3,6,Deck 6,16,,0.1 (thrust; 0 coasting),193,Medbay,"7:Medbay, 6 beds"
+SHIP-LANTERN,C3,7,Deck 7,19.2,,0.1 (thrust; 0 coasting),193,Medbay,
+SHIP-LANTERN,C4,8,Deck 8,22.4,,0.1 (thrust; 0 coasting),193,Passenger berths deck,8:Packet cabins
+SHIP-LANTERN,C4,9,Deck 9,25.6,,0.1 (thrust; 0 coasting),193,Passenger berths deck,
+SHIP-LANTERN,C5,10,Deck 10,28.8,,0.1 (thrust; 0 coasting),193,Airlock and docking collar,9:Airlock
+SHIP-LANTERN,C5,11,Deck 11,32,,0.1 (thrust; 0 coasting),193,Airlock and docking collar,10:Docking collar
+SHIP-LANTERN,C6,12,Deck 12,35.2,,0.1 (thrust; 0 coasting),193,Cargo hold,11:Cargo
+SHIP-LANTERN,C6,13,Deck 13,38.4,,0.1 (thrust; 0 coasting),193,Cargo hold,12:Cargo crane
+SHIP-LANTERN,C7,14,Deck 14,41.6,,0.1 (thrust; 0 coasting),193,Life support,13:Air plant
+SHIP-LANTERN,C7,15,Deck 15,44.8,,0.1 (thrust; 0 coasting),193,Life support,14:Water recycler
+SHIP-LANTERN,C8,16,Deck 16,48,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","15:Fusion reactor, D-D, heavy neutron shield"
+SHIP-LANTERN,C8,17,Deck 17,51.2,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",16:Radiators
+SHIP-LANTERN,C8,18,Deck 18,54.4,,0.1 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
+SHIP-LANTERN,C9,19,Deck 19,57.6,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",17:Fuel tanks
+SHIP-LANTERN,C9,20,Deck 20,60.8,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-LANTERN,C9,21,Deck 21,64,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-LANTERN,C9,22,Deck 22,67.2,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-LANTERN,C9,23,Deck 23,70.4,,0.1 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-LANTERN,C10,24,Deck 24,73.6,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","18:Main drive, fusion"
+SHIP-LANTERN,C10,25,Deck 25,76.8,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",19:Thrusters
+SHIP-LANTERN,C10,26,Deck 26,80,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",

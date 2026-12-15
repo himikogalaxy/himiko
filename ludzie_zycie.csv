@@ -408,3 +408,691 @@ FR-92943,Divorced,0,Both alive,English,None,Good,8,Ship and crew,own career,Cabi
 DE-62260,Widowed,0,One alive,"German, English","Private, not stated",Good,7,Company and the base,family,Quarters at Lassell Station; rented flat on Earth (DE),,7,lavish,,German,Central European,,0,,0,0
 IN-35098,Divorced,0,Both alive,"English, Chinese",Faith of Proof,Good,6,Company and the base,ship and crew,Quarters at Lassell Station; flat on Earth (IN),PRF,6,frugal,,Indian,South Asian,,0,,0,0
 TR-60497,Single,0,One alive,"English, Polish",Christianity,Good,7,Company and the base,home country,Quarters at Lassell Station; house on Earth (TR),CHR,7,lavish,alcohol,Turkish,Middle Eastern,,0,,0,0
+GR-17694,Single,0,One alive,"Greek, English, Zulu",None,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GR),,8,frugal,,Greek,Southern European,,0,,0,0
+CO-28220,Single,1,One alive,"Spanish, English",Faith of Proof,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (CO),PRF,7,frugal,,Colombian,Latin American,,0,,0,0
+NL-61001,Single,0,Both alive,"Dutch, English",Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (NL),ISL,7,normal,,Dutch,Western European,,0,,0,0
+HU-97411,Married,2,Both dead,"Hungarian, English, Norwegian",Christianity,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (HU),CHR,7,frugal,,Hungarian,Central European,,0,,0,0
+PL-97469,Single,1,Both alive,"Polish, English",Islam,Good,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (PL),ISL,6,lavish,,Polish,Central European,,0,,0,0
+HU-66394,Married,0,One alive,"Hungarian, English",None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (HU),,7,normal,,Hungarian,Central European,,0,,0,0
+EE-77921,Married,0,Both dead,"Estonian, English, Twi",None,Good,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (EE),,6,lavish,,Estonian,Baltic,,0,,0,0
+SE-76978,Married,2,One alive,"Swedish, English",Faith of Proof,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (SE),PRF,6,normal,,Swedish,Nordic,,0,,0,0
+SN-23478,Married,3,Both alive,"French, English, Portuguese",None,Migraines,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (SN),,7,frugal,,Senegalese,West African,,0,,0,0
+NG-83737,Married,4,One alive,English,Buddhism,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (NG),BUD,8,frugal,,Nigerian,West African,,0,,0,0
+MX-35804,Married,4,One alive,"Spanish, English",The Unwritten,Migraines,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (MX),UNW,7,frugal,,Mexican,Latin American,,0,,0,0
+GR-31356,Married,3,One alive,"Greek, English",Islam,Good,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GR),ISL,6,frugal,,Greek,Southern European,,0,,0,0
+GB-54134,Married,3,One alive,English,The Counted,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (GB),CNT,6,lavish,alcohol,British,Western European,,0,,0,0
+GB-91944,Married,1,Both alive,English,None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (GB),,8,normal,,British,Western European,,0,,0,0
+IN-31098,Single,1,Both alive,English,"Private, not stated","Smoker, trying to quit",9,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (IN),,9,frugal,,Indian,South Asian,,0,,0,0
+AU-53836,Married,2,One alive,English,None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (AU),,8,frugal,,Australian,Oceanian,,0,,0,0
+EE-31705,Single,1,One alive,"Estonian, English",None,Good,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (EE),,6,frugal,,Estonian,Baltic,,0,,0,0
+DK-75865,Married,3,One alive,"Danish, English",Faith of Proof,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (DK),PRF,7,normal,,Danish,Nordic,,0,,0,0
+CZ-62083,Married,3,Both alive,"Czech, English",Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (CZ),PRF,8,normal,,Czech,Central European,,0,,0,0
+TW-11923,Married,5,One alive,"Mandarin, English",Buddhism,Old knee injury,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (TW),BUD,7,normal,,Taiwanese,East Asian,,0,,0,0
+TR-55927,Single,1,Both dead,English,Islam,"Myopia, wears glasses",9,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (TR),ISL,9,normal,,Turkish,Middle Eastern,,0,,0,0
+IE-68979,Married,0,Both alive,English,The Unwritten,"Myopia, wears glasses",7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (IE),UNW,7,frugal,,Irish,Western European,,0,,0,0
+KE-34915,Married,3,Both alive,English,None,Bad back,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (KE),,7,frugal,,Kenyan,East African,,0,,0,0
+SG-97279,Married,3,Both alive,English,None,Good,9,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (SG),,9,frugal,,Singaporean,Southeast Asian,,0,,0,0
+SG-58398,Married,4,Both alive,English,Houses of Silence (the Encompassing),Recovering from surgery,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (SG),SIL,7,normal,,Singaporean,Southeast Asian,,0,,0,0
+SA-73847,Married,2,Both alive,"English, French","Private, not stated",Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (SA),,6,frugal,,Saudi,Middle Eastern,,0,,0,0
+KR-10226,Single,1,Both alive,"Korean, English",Humanocentrism,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (KR),HUM,8,frugal,,Korean,East Asian,,0,,0,0
+EE-74397,Married,3,Both alive,"Estonian, English",None,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (EE),,9,normal,,Estonian,Baltic,,0,,0,0
+FR-21219,Married,1,Both dead,English,Faith of Proof,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (FR),PRF,8,frugal,,French,Western European,,0,,0,0
+GR-68379,Married,0,One alive,"Greek, English, Irish",Islam,"Hearing loss, left ear",7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (GR),ISL,7,frugal,,Greek,Southern European,,0,,0,0
+DK-28119,Married,1,One alive,"Danish, English, Arabic",The Unwritten,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (DK),UNW,8,normal,,Danish,Nordic,,0,,0,0
+JP-59675,Married,1,Both alive,"Japanese, English",Houses of Silence (the Encompassing),Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (JP),SIL,8,frugal,,Japanese,East Asian,,0,,0,0
+IE-75302,Married,4,One alive,English,None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (IE),,7,lavish,,Irish,Western European,,0,,0,0
+HU-91702,Single,1,Both alive,"Hungarian, English",The Counted,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (HU),CNT,6,lavish,,Hungarian,Central European,,0,,0,0
+FR-68153,Married,2,Both alive,English,Faith of Proof,Insomnia,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (FR),PRF,6,frugal,,French,Western European,,0,,0,0
+FR-18861,Married,2,Both alive,English,Faith of Proof,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (FR),PRF,8,lavish,,French,Western European,,0,,0,0
+NO-93905,Single,1,Both alive,"Norwegian, English","Private, not stated",Recovering from surgery,6,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (NO),,6,frugal,,Norwegian,Nordic,,0,,0,0
+CD-78797,Married,2,One alive,English,Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (CD),ISL,7,lavish,,Congolese,Central African,,0,,0,0
+KR-56517,Married,0,Both dead,"Korean, English, Portuguese",None,Recovering from surgery,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (KR),,6,normal,,Korean,East Asian,,0,,0,0
+MY-28505,Single,2,One alive,English,Faith of Proof,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (MY),PRF,8,normal,,Malaysian,Southeast Asian,,0,,0,0
+KE-50847,Married,4,Both alive,English,None,Insomnia,9,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (KE),,9,normal,,Kenyan,East African,,0,,0,0
+FR-81367,Single,1,Both alive,English,None,Migraines,8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (FR),,8,normal,,French,Western European,,0,,0,0
+EE-46159,Married,1,One alive,"Estonian, English",Houses of Silence (the Encompassing),Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (EE),SIL,8,normal,gambling,Estonian,Baltic,,0,,0,0
+NL-31072,Married,1,Both alive,"Dutch, English",Faith of Proof,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (NL),PRF,8,normal,,Dutch,Western European,,0,,0,0
+HU-35255,Married,0,Both alive,"Hungarian, English",Christianity,Migraines,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (HU),CHR,8,frugal,,Hungarian,Central European,,0,,0,0
+PL-98773,Married,2,Both alive,"Polish, English",Faith of Proof,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (PL),PRF,7,lavish,,Polish,Central European,,0,,0,0
+SE-91462,Married,4,Both alive,"Swedish, English",Faith of Proof,Old knee injury,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (SE),PRF,8,frugal,,Swedish,Nordic,,0,,0,0
+US-12886,Single,1,Both alive,English,Faith of Proof,Good,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (US),PRF,6,frugal,,American,North American,,0,,0,0
+HR-98605,Single,1,One alive,"Croatian, English, Swedish",Buddhism,"Myopia, wears glasses",7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (HR),BUD,7,frugal,,Croatian,Southern European,,0,,0,0
+ZA-86591,Married,1,Both alive,English,Houses of Silence (the Encompassing),Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (ZA),SIL,7,frugal,alcohol,South African,Southern African,,0,,0,0
+HU-10592,Married,3,Both dead,"Hungarian, English, Danish",Houses of Silence (the Encompassing),Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (HU),SIL,9,normal,,Hungarian,Central European,,0,,0,0
+DK-54241,Married,4,One alive,"Danish, English",None,Good,6,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (DK),,6,frugal,,Danish,Nordic,,0,,0,0
+DE-87656,Married,3,One alive,"German, English, Zulu",Houses of Silence (the Encompassing),Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (DE),SIL,9,normal,,German,Central European,,0,,0,0
+AU-68891,Married,3,Both alive,English,The Unwritten,Good,6,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (AU),UNW,6,lavish,,Australian,Oceanian,,0,,0,0
+IN-85228,Married,2,Both alive,English,Faith of Proof,Bad back,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (IN),PRF,9,frugal,gambling,Indian,South Asian,,0,,0,0
+CA-38690,Married,1,Both alive,English,"Private, not stated",Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (CA),,7,normal,,Canadian,North American,,0,,0,0
+CA-89464,Married,1,One alive,English,Faith of Proof,Migraines,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (CA),PRF,7,normal,,Canadian,North American,,0,,0,0
+KR-32881,Single,1,Both alive,"Korean, English",None,Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (KR),,6,normal,,Korean,East Asian,,0,,0,0
+HR-56164,Married,1,Both alive,"Croatian, English, Swedish",None,"Smoker, trying to quit",7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (HR),,7,frugal,,Croatian,Southern European,,0,,0,0
+DK-69174,Single,0,Both alive,"Danish, English",None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (DK),,7,lavish,,Danish,Nordic,,0,,0,0
+TW-22478,Single,0,Both alive,"Mandarin, English",Faith of Proof,Migraines,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (TW),PRF,6,normal,,Taiwanese,East Asian,,0,,0,0
+EE-92634,Married,3,One alive,"Estonian, English",Faith of Proof,"Myopia, wears glasses",8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (EE),PRF,8,normal,,Estonian,Baltic,,0,,0,0
+EE-67650,Single,0,Both alive,"Estonian, English",Buddhism,Good,7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (EE),BUD,7,frugal,,Estonian,Baltic,,0,,0,0
+EG-54535,Married,4,One alive,"Arabic, English",Islam,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (EG),ISL,8,frugal,,Egyptian,Middle Eastern,,0,,0,0
+NG-68568,Married,0,One alive,English,None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (NG),,7,normal,,Nigerian,West African,,0,,0,0
+ET-51218,Married,2,One alive,English,Christianity,Bad back,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (ET),CHR,9,frugal,,Ethiopian,East African,,0,,0,0
+ES-76592,Married,2,Both alive,"Spanish, English",Islam,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (ES),ISL,7,lavish,,Spanish,Southern European,,0,,0,0
+MY-46257,Married,3,Both alive,"English, Greek","Private, not stated",Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (MY),,9,normal,,Malaysian,Southeast Asian,,0,,0,0
+KE-20296,Married,0,Both alive,English,None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (KE),,8,lavish,,Kenyan,East African,,0,,0,0
+DE-54788,Married,0,Both alive,"German, English",None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (DE),,6,normal,,German,Central European,,0,,0,0
+HU-18160,Single,1,Both alive,"Hungarian, English",None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (HU),,7,normal,,Hungarian,Central European,,0,,0,0
+PH-71049,Married,4,Both alive,"English, Hungarian","Private, not stated","Smoker, trying to quit",6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (PH),,6,lavish,,Filipino,Southeast Asian,,0,,0,0
+EE-75096,Married,0,One alive,"Estonian, English",None,Bad back,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (EE),,7,normal,,Estonian,Baltic,,0,,0,0
+DE-66693,Married,4,Both alive,"German, English, Italian",Christianity,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (DE),CHR,9,lavish,,German,Central European,,0,,0,0
+BR-94229,Married,2,Both alive,"Portuguese, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (BR),,7,lavish,,Brazilian,Latin American,,0,,0,0
+IT-64340,Married,2,Both alive,"Italian, English, Czech",Faith of Proof,Good,8,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (IT),PRF,8,lavish,,Italian,Southern European,,0,,0,0
+SE-91569,Married,0,Both dead,"Swedish, English",Houses of Silence (the Encompassing),Bad back,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (SE),SIL,7,lavish,,Swedish,Nordic,,0,,0,0
+GB-17964,Married,2,Both alive,English,Islam,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GB),ISL,8,frugal,,British,Western European,,0,,0,0
+ES-74151,Married,3,Both alive,"Spanish, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (ES),,7,normal,,Spanish,Southern European,,0,,0,0
+GB-39608,Married,3,Both alive,English,Houses of Silence (the Encompassing),Recovering from surgery,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (GB),SIL,8,normal,,British,Western European,,0,,0,0
+GR-82150,Single,0,One alive,"Greek, English, Irish","Private, not stated",Migraines,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (GR),,7,lavish,,Greek,Southern European,,0,,0,0
+TW-43354,Married,0,Both alive,"Mandarin, English",Christianity,Migraines,7,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (TW),CHR,7,normal,,Taiwanese,East Asian,,0,,0,0
+ES-26669,Married,1,Both alive,"Spanish, English, Czech",Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (ES),ISL,7,lavish,,Spanish,Southern European,,0,,0,0
+IN-25286,Married,0,Both alive,English,None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (IN),,7,normal,,Indian,South Asian,,0,,0,0
+CZ-81500,Single,0,Both alive,"Czech, English",The Unwritten,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (CZ),UNW,7,lavish,,Czech,Central European,,0,,0,0
+EE-77284,Single,3,Both alive,"Estonian, English, Irish","Private, not stated",Migraines,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (EE),,8,lavish,,Estonian,Baltic,,0,,0,0
+CO-61343,Single,3,Both dead,"Spanish, English",Faith of Proof,Good,9,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (CO),PRF,9,normal,,Colombian,Latin American,,0,,0,0
+US-40342,Single,0,Both alive,"English, Wolof",Houses of Silence (the Encompassing),Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (US),SIL,7,normal,,American,North American,,0,,0,0
+NO-54144,Single,0,Both alive,"Norwegian, English, Yoruba",Faith of Proof,Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (NO),PRF,6,normal,,Norwegian,Nordic,,0,,0,0
+KR-43227,Married,3,Both alive,"Korean, English, Urdu",none,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (KR),,7,normal,,Korean,East Asian,,0,,0,0
+CO-41522,Single,0,Both dead,"Spanish, English",Christianity,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (CO),CHR,7,normal,,Colombian,Latin American,,0,,0,0
+ID-24579,Single,2,Both alive,"English, Polish",Buddhism,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (ID),BUD,9,normal,,Indonesian,Southeast Asian,,0,,0,0
+EE-45481,Married,1,Both alive,"Estonian, English",Islam,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (EE),ISL,8,frugal,,Estonian,Baltic,,0,,0,0
+FR-11509,Married,3,Both alive,"English, Greek",None,Migraines,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (FR),,7,lavish,,French,Western European,,0,,0,0
+IT-91974,Single,1,One alive,"Italian, English, Croatian",Faith of Proof,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (IT),PRF,7,normal,,Italian,Southern European,,0,,0,0
+FR-64597,Married,2,Both alive,English,None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (FR),,7,normal,,French,Western European,,0,,0,0
+ZA-32029,Married,1,Both alive,"English, Japanese",None,Migraines,9,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (ZA),,9,frugal,,South African,Southern African,,0,,0,0
+MX-61409,Married,2,One alive,"Spanish, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (MX),,8,normal,,Mexican,Latin American,,0,,0,0
+MY-75562,Married,2,Both alive,English,None,"Smoker, trying to quit",9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (MY),,9,normal,,Malaysian,Southeast Asian,,0,,0,0
+GB-91203,Married,3,One alive,"English, Polish",Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (GB),ISL,7,normal,,British,Western European,,0,,0,0
+GB-18112,Married,4,Both alive,English,None,Good,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (GB),,6,normal,,British,Western European,,0,,0,0
+CD-89301,Married,2,Both alive,English,None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (CD),,7,normal,,Congolese,Central African,,0,,0,0
+VN-15220,Married,2,Both dead,English,The Unwritten,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (VN),UNW,8,frugal,,Vietnamese,Southeast Asian,,0,,0,0
+US-81447,Single,1,Both alive,English,None,Old knee injury,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (US),,8,normal,,American,North American,,0,,0,0
+HU-98544,Married,2,Both dead,"Hungarian, English",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (HU),,7,frugal,,Hungarian,Central European,,0,,0,0
+IL-94875,Married,2,Both alive,"Hebrew, English, Zulu",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (IL),,8,normal,,Israeli,Middle Eastern,,0,,0,0
+PL-79474,Married,4,Both alive,"Polish, English",None,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (PL),,7,frugal,street chips,Polish,Central European,,0,,0,0
+CD-28476,Single,0,One alive,English,Christianity,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (CD),CHR,8,normal,,Congolese,Central African,,0,,0,0
+NL-10109,Married,4,Both dead,"Dutch, English, Wolof",Houses of Silence (the Encompassing),Good,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (NL),SIL,9,frugal,,Dutch,Western European,,0,,0,0
+GR-46783,Married,2,Both alive,"Greek, English, Czech",None,Old knee injury,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (GR),,7,normal,,Greek,Southern European,,0,,0,0
+SA-35824,Married,1,One alive,"English, Swedish",Houses of Silence (the Encompassing),Good,8,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (SA),SIL,8,lavish,,Saudi,Middle Eastern,,0,,0,0
+KE-43648,Married,2,One alive,"English, Dutch",Houses of Silence (the Encompassing),Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (KE),SIL,7,frugal,,Kenyan,East African,,0,,0,0
+DK-37425,Married,1,Both alive,"Danish, English",The Counted,Bad back,7,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (DK),CNT,7,lavish,,Danish,Nordic,,0,,0,0
+ES-93327,Married,3,Both dead,"Spanish, English","Private, not stated",Good,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (ES),,8,frugal,,Spanish,Southern European,,0,,0,0
+CZ-16777,Married,2,Both alive,"Czech, English",Faith of Proof,Migraines,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (CZ),PRF,8,lavish,,Czech,Central European,,0,,0,0
+HR-50897,Married,0,One alive,"Croatian, English",Islam,Good,9,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (HR),ISL,9,normal,,Croatian,Southern European,,0,,0,0
+CO-57146,Single,2,One alive,"Spanish, English",None,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (CO),,9,lavish,,Colombian,Latin American,,0,,0,0
+FR-83645,Married,2,Both dead,"English, Guaraní",None,Migraines,9,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (FR),,9,frugal,street chips,French,Western European,,0,,0,0
+DK-75601,Single,2,Both alive,"Danish, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (DK),,8,lavish,,Danish,Nordic,,0,,0,0
+GH-62203,Married,3,One alive,English,None,Good,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GH),,6,normal,,Ghanaian,West African,,0,,0,0
+HR-21491,Married,2,Both alive,"Croatian, English, Arabic",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (HR),,8,frugal,,Croatian,Southern European,,0,,0,0
+NG-92727,Single,1,Both alive,"English, Korean",Faith of Proof,"Smoker, trying to quit",7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (NG),PRF,7,normal,,Nigerian,West African,,0,,0,0
+JP-66415,Married,1,Both alive,"Japanese, English, Spanish",Judaism,"Myopia, wears glasses",7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (JP),JUD,7,frugal,,Japanese,East Asian,,0,,0,0
+RU-63349,Married,2,Both alive,"Russian, English",Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (RU),ISL,7,lavish,,Russian,Eastern European,,0,,0,0
+GR-64158,Married,1,Both alive,"Greek, English",Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (GR),PRF,8,lavish,,Greek,Southern European,,0,,0,0
+CZ-90258,Single,1,Both alive,"Czech, English",Houses of Silence (the Encompassing),Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (CZ),SIL,8,frugal,alcohol,Czech,Central European,,0,,0,0
+KE-65883,Married,0,Both alive,English,Islam,Old knee injury,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (KE),ISL,7,frugal,,Kenyan,East African,,0,,0,0
+HR-96266,Married,3,One alive,"Croatian, English, Chinese",None,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (HR),,9,frugal,,Croatian,Southern European,,0,,0,0
+SE-92685,Married,3,One alive,"Swedish, English","Private, not stated",Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (SE),,9,frugal,,Swedish,Nordic,,0,,0,0
+GR-28130,Married,4,Both alive,"Greek, English","Private, not stated",Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (GR),,8,frugal,,Greek,Southern European,,0,,0,0
+SE-56234,Single,1,One alive,"Swedish, English",Faith of Proof,"Smoker, trying to quit",7,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (SE),PRF,7,normal,,Swedish,Nordic,,0,,0,0
+HR-40494,Single,2,Both alive,"Croatian, English, Wolof",Judaism,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (HR),JUD,8,frugal,,Croatian,Southern European,,0,,0,0
+TW-97548,Married,2,One alive,"Mandarin, English, Japanese",Islam,Bad back,6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (TW),ISL,6,frugal,gambling,Taiwanese,East Asian,,0,,0,0
+SE-45151,Married,1,One alive,"Swedish, English, Korean",Faith of Proof,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (SE),PRF,7,frugal,,Swedish,Nordic,,0,,0,0
+PH-61762,Married,6,Both alive,English,None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (PH),,8,normal,,Filipino,Southeast Asian,,0,,0,0
+ID-66910,Married,4,Both alive,English,Christianity,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (ID),CHR,8,frugal,,Indonesian,Southeast Asian,,0,,0,0
+ES-25151,Married,3,Both alive,"Spanish, English",Buddhism,Bad back,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (ES),BUD,7,lavish,,Spanish,Southern European,,0,,0,0
+TW-58284,Married,3,Both alive,"Mandarin, English",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (TW),,7,frugal,,Taiwanese,East Asian,,0,,0,0
+SN-48592,Married,2,Both alive,"French, English",Islam,Migraines,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (SN),ISL,9,normal,,Senegalese,West African,,0,,0,0
+FR-53057,Married,2,Both alive,"English, Polish",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (FR),,7,normal,,French,Western European,,0,,0,0
+DK-50908,Married,2,Both alive,"Danish, English",Judaism,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (DK),JUD,7,lavish,,Danish,Nordic,,0,,0,0
+GR-12976,Single,3,Both dead,"Greek, English",None,Bad back,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GR),,6,normal,,Greek,Southern European,,0,,0,0
+HR-75391,Married,1,Both alive,"Croatian, English, Hungarian",Humanocentrism,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (HR),HUM,8,frugal,alcohol,Croatian,Southern European,,0,,0,0
+ET-52024,Single,3,Both alive,"English, Russian",Faith of Proof,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (ET),PRF,9,frugal,,Ethiopian,East African,,0,,0,0
+VN-63556,Married,1,Both alive,"English, Spanish",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (VN),,8,lavish,,Vietnamese,Southeast Asian,,0,,0,0
+HR-24247,Single,1,Both alive,"Croatian, English, Hebrew",Buddhism,Recovering from surgery,8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (HR),BUD,8,lavish,,Croatian,Southern European,,0,,0,0
+AU-18469,Single,1,One alive,"English, Russian",Christianity,Good,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (AU),CHR,6,lavish,,Australian,Oceanian,,0,,0,0
+GR-53822,Married,1,Both alive,"Greek, English",The Counted,Good,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GR),CNT,7,normal,,Greek,Southern European,,0,,0,0
+FR-61849,Married,2,Both alive,English,None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (FR),,6,frugal,,French,Western European,,0,,0,0
+CZ-38485,Single,2,One alive,"Czech, English",None,"Myopia, wears glasses",7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (CZ),,7,normal,alcohol,Czech,Central European,,0,,0,0
+GR-58015,Single,1,One alive,"Greek, English",Houses of Silence (the Encompassing),Old knee injury,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (GR),SIL,8,lavish,,Greek,Southern European,,0,,0,0
+PL-17459,Married,2,Both alive,"Polish, English",Humanocentrism,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (PL),HUM,9,normal,,Polish,Central European,,0,,0,0
+BR-56859,Married,5,Both alive,"Portuguese, English",Humanocentrism,Insomnia,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (BR),HUM,7,normal,,Brazilian,Latin American,,0,,0,0
+NL-63656,Married,2,Both alive,"Dutch, English, Spanish",Christianity,Old knee injury,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (NL),CHR,8,normal,,Dutch,Western European,,0,,0,0
+TW-39387,Married,2,Both alive,"Mandarin, English",Islam,"Hearing loss, left ear",9,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (TW),ISL,9,frugal,,Taiwanese,East Asian,,0,,0,0
+PH-61674,Married,1,Both alive,English,Houses of Silence (the Encompassing),Good,9,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (PH),SIL,9,frugal,,Filipino,Southeast Asian,,0,,0,0
+BR-59802,Single,1,Both alive,"Portuguese, English",Islam,Migraines,6,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (BR),ISL,6,normal,gambling,Brazilian,Latin American,,0,,0,0
+SE-97507,Married,0,Both alive,"Swedish, English",None,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (SE),,8,frugal,,Swedish,Nordic,,0,,0,0
+IE-47473,Married,0,Both alive,English,Islam,Good,7,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (IE),ISL,7,frugal,,Irish,Western European,,0,,0,0
+CD-95275,Single,1,One alive,"English, Irish",Christianity,"Myopia, wears glasses",8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (CD),CHR,8,frugal,,Congolese,Central African,,0,,0,0
+HU-49055,Married,4,Both alive,"Hungarian, English",None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (HU),,7,normal,street chips,Hungarian,Central European,,0,,0,0
+CA-85121,Married,1,Both alive,English,Faith of Proof,Recovering from surgery,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (CA),PRF,6,lavish,,Canadian,North American,,0,,0,0
+AR-81705,Married,4,Both alive,"Spanish, English",Islam,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (AR),ISL,7,normal,alcohol,Argentine,Latin American,,0,,0,0
+GB-67541,Married,2,One alive,"English, Croatian",Faith of the Between,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (GB),BTW,6,frugal,,British,Western European,,0,,0,0
+ZA-20179,Married,1,Both alive,"English, Korean","Private, not stated","Myopia, wears glasses",8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (ZA),,8,lavish,street chips,South African,Southern African,,0,,0,0
+MX-32107,Married,3,One alive,"Spanish, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (MX),,7,lavish,,Mexican,Latin American,,0,,0,0
+DE-53309,Married,1,One alive,"German, English",None,"Hearing loss, left ear",7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (DE),,7,frugal,,German,Central European,,0,,0,0
+GR-69852,Single,3,One alive,"Greek, English",Islam,Good,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GR),ISL,7,lavish,,Greek,Southern European,,0,,0,0
+KR-68931,Single,3,Both alive,"Korean, English, Guaraní",Humanocentrism,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (KR),HUM,6,lavish,,Korean,East Asian,,0,,0,0
+GR-74339,Married,2,One alive,"Greek, English",Faith of Proof,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (GR),PRF,8,normal,,Greek,Southern European,,0,,0,0
+BR-90433,Married,3,One alive,"Portuguese, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (BR),,7,normal,,Brazilian,Latin American,,0,,0,0
+GR-17998,Single,3,Both alive,"Greek, English, Irish",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (GR),,7,normal,,Greek,Southern European,,0,,0,0
+HR-64029,Single,0,Both alive,"Croatian, English",Houses of Silence (the Encompassing),"Myopia, wears glasses",8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (HR),SIL,8,lavish,,Croatian,Southern European,,0,,0,0
+NL-65739,Married,3,Both alive,"Dutch, English",None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (NL),,8,normal,,Dutch,Western European,,0,,0,0
+GB-20397,Married,0,One alive,"English, Yoruba",None,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (GB),,7,lavish,,British,Western European,,0,,0,0
+HU-74669,Married,3,One alive,"Hungarian, English",Houses of Silence (the Encompassing),Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (HU),SIL,9,lavish,,Hungarian,Central European,,0,,0,0
+IL-98146,Married,3,Both alive,"Hebrew, English, Greek",Islam,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (IL),ISL,7,frugal,,Israeli,Middle Eastern,,0,,0,0
+PE-92715,Married,5,One alive,"Spanish, English",Houses of Silence (the Encompassing),Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (PE),SIL,9,lavish,,Peruvian,Latin American,,0,,0,0
+CZ-46661,Single,0,Both alive,"Czech, English",None,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (CZ),,8,lavish,,Czech,Central European,,0,,0,0
+CA-68204,Married,2,Both alive,English,The Unwritten,Good,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (CA),UNW,7,lavish,,Canadian,North American,,0,,0,0
+GB-27706,Single,0,Both alive,"English, Croatian","Private, not stated",Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (GB),,8,frugal,,British,Western European,,0,,0,0
+GB-93896,Married,3,Both alive,"English, Swedish",None,Good,9,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (GB),,9,normal,,British,Western European,,0,,0,0
+HR-73906,Single,2,Both alive,"Croatian, English, Yoruba",Houses of Silence (the Encompassing),"Hearing loss, left ear",8,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (HR),SIL,8,frugal,,Croatian,Southern European,,0,,0,0
+PL-27191,Married,2,Both alive,"Polish, English",None,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (PL),,9,lavish,,Polish,Central European,,0,,0,0
+IL-50852,Single,1,Both alive,"Hebrew, English",The Counted,Old knee injury,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (IL),CNT,8,lavish,,Israeli,Middle Eastern,,0,,0,0
+IL-62128,Single,1,Both dead,"Hebrew, English",Islam,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (IL),ISL,7,lavish,,Israeli,Middle Eastern,,0,,0,0
+ES-61217,Married,4,One alive,"Spanish, English","Private, not stated",Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (ES),,9,normal,,Spanish,Southern European,,0,,0,0
+CA-41473,Married,2,Both dead,"English, Norwegian",Judaism,Bad back,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (CA),JUD,8,normal,,Canadian,North American,,0,,0,0
+US-12644,Married,2,Both alive,English,None,Good,9,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (US),,9,lavish,,American,North American,,0,,0,0
+IN-51713,Single,0,Both alive,English,Buddhism,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (IN),BUD,9,frugal,,Indian,South Asian,,0,,0,0
+KE-63533,Married,2,One alive,"English, Hebrew",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (KE),,8,normal,,Kenyan,East African,,0,,0,0
+DK-24891,Married,3,One alive,"Danish, English",Christianity,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (DK),CHR,8,normal,,Danish,Nordic,,0,,0,0
+PE-44233,Single,0,Both alive,"Spanish, English",None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (PE),,7,normal,,Peruvian,Latin American,,0,,0,0
+PL-58534,Married,3,Both alive,"Polish, English",Islam,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (PL),ISL,7,normal,,Polish,Central European,,0,,0,0
+DK-96738,Married,4,Both alive,"Danish, English",Houses of Silence (the Encompassing),Good,7,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (DK),SIL,7,normal,,Danish,Nordic,,0,,0,0
+IT-73640,Single,0,Both dead,"Italian, English",Islam,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (IT),ISL,8,frugal,,Italian,Southern European,,0,,0,0
+NO-15911,Married,0,Both alive,"Norwegian, English, Greek","Private, not stated",Good,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (NO),,9,lavish,,Norwegian,Nordic,,0,,0,0
+PL-97911,Married,0,Both dead,"Polish, English",Christianity,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (PL),CHR,6,frugal,,Polish,Central European,,0,,0,0
+GB-70649,Single,2,One alive,English,None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (GB),,8,normal,,British,Western European,,0,,0,0
+NL-36581,Married,3,Both alive,"Dutch, English",Islam,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (NL),ISL,8,frugal,,Dutch,Western European,,0,,0,0
+SN-60193,Married,3,Both alive,"French, English",None,Migraines,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (SN),,7,frugal,,Senegalese,West African,,0,,0,0
+ES-44515,Single,1,One alive,"Spanish, English",Houses of Silence (the Encompassing),Old knee injury,6,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (ES),SIL,6,frugal,,Spanish,Southern European,,0,,0,0
+IE-50406,Married,1,Both dead,"English, Danish",None,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (IE),,7,frugal,,Irish,Western European,,0,,0,0
+TW-31738,Married,2,Both alive,"Mandarin, English",Faith of Proof,Bad back,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (TW),PRF,7,frugal,,Taiwanese,East Asian,,0,,0,0
+NL-31280,Single,0,One alive,"Dutch, English",None,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (NL),,9,frugal,,Dutch,Western European,,0,,0,0
+JP-94000,Single,1,Both alive,"Japanese, English",None,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (JP),,6,normal,,Japanese,East Asian,,0,,0,0
+AU-22223,Single,0,One alive,English,Judaism,Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (AU),JUD,6,frugal,,Australian,Oceanian,,0,,0,0
+FR-17109,Married,4,One alive,English,Houses of Silence (the Encompassing),Migraines,9,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (FR),SIL,9,normal,,French,Western European,,0,,0,0
+DE-27887,Single,2,Both dead,"German, English",Christianity,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (DE),CHR,8,normal,,German,Central European,,0,,0,0
+FR-52672,Married,0,One alive,English,Christianity,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (FR),CHR,8,frugal,,French,Western European,,0,,0,0
+DE-13198,Single,0,One alive,"German, English",Way of Hands,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (DE),HND,7,frugal,,German,Central European,,0,,0,0
+CO-55851,Single,1,One alive,"Spanish, English, Zulu",Faith of Proof,"Hearing loss, left ear",7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (CO),PRF,7,normal,,Colombian,Latin American,,0,,0,0
+PE-48516,Single,0,One alive,"Spanish, English",Christianity,Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (PE),CHR,7,frugal,alcohol,Peruvian,Latin American,,0,,0,0
+SN-70720,Married,1,Both dead,"French, English",Judaism,Good,8,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (SN),JUD,8,lavish,,Senegalese,West African,,0,,0,0
+ES-89431,Married,4,Both alive,"Spanish, English",None,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (ES),,8,lavish,,Spanish,Southern European,,0,,0,0
+SE-19530,Married,2,Both alive,"Swedish, English, Portuguese",Christianity,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (SE),CHR,7,frugal,,Swedish,Nordic,,0,,0,0
+CD-69347,Married,2,Both dead,English,Houses of Silence (the Encompassing),Good,8,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (CD),SIL,8,frugal,,Congolese,Central African,,0,,0,0
+IT-87044,Married,2,Both dead,"Italian, English",Faith of Proof,Migraines,6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (IT),PRF,6,normal,,Italian,Southern European,,0,,0,0
+GR-54457,Single,0,Both alive,"Greek, English",Faith of Proof,Good,9,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (GR),PRF,9,normal,,Greek,Southern European,,0,,0,0
+IE-82005,Married,0,Both alive,English,Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (IE),ISL,7,frugal,,Irish,Western European,,0,,0,0
+SA-93881,Single,0,One alive,English,Christianity,Good,9,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (SA),CHR,9,lavish,,Saudi,Middle Eastern,,0,,0,0
+PH-81447,Single,2,One alive,English,None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (PH),,7,normal,,Filipino,Southeast Asian,,0,,0,0
+MY-39195,Married,4,One alive,"English, Guaraní",Faith of Proof,Good,9,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (MY),PRF,9,frugal,,Malaysian,Southeast Asian,,0,,0,0
+IT-99700,Married,1,One alive,"Italian, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (IT),,8,normal,,Italian,Southern European,,0,,0,0
+SE-54823,Married,2,One alive,"Swedish, English",Houses of Silence (the Encompassing),Migraines,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (SE),SIL,7,frugal,,Swedish,Nordic,,0,,0,0
+ID-33105,Married,2,Both dead,"English, Chinese",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (ID),,8,frugal,,Indonesian,Southeast Asian,,0,,0,0
+IE-75267,Married,2,One alive,English,Houses of Silence (the Encompassing),Good,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (IE),SIL,6,lavish,gambling,Irish,Western European,,0,,0,0
+NL-89857,Single,0,One alive,"Dutch, English",Christianity,Old knee injury,9,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (NL),CHR,9,frugal,,Dutch,Western European,,0,,0,0
+HU-83599,Married,3,One alive,"Hungarian, English","Private, not stated",Bad back,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (HU),,8,frugal,,Hungarian,Central European,,0,,0,0
+EE-89096,Single,1,Both dead,"Estonian, English, Zulu",None,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (EE),,8,frugal,,Estonian,Baltic,,0,,0,0
+IL-20007,Married,2,One alive,"Hebrew, English, Spanish",None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (IL),,8,lavish,,Israeli,Middle Eastern,,0,,0,0
+BR-35779,Married,5,Both dead,"Portuguese, English",None,Bad back,9,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (BR),,9,frugal,,Brazilian,Latin American,,0,,0,0
+SN-59873,Married,1,One alive,"French, English","Private, not stated",Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (SN),,7,lavish,,Senegalese,West African,,0,,0,0
+EE-42584,Married,2,Both dead,"Estonian, English",Faith of Proof,"Hearing loss, left ear",7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (EE),PRF,7,normal,,Estonian,Baltic,,0,,0,0
+PE-67003,Single,1,One alive,"Spanish, English, Russian",Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (PE),ISL,7,frugal,,Peruvian,Latin American,,0,,0,0
+IT-81691,Married,4,Both alive,"Italian, English",Christianity,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (IT),CHR,6,lavish,,Italian,Southern European,,0,,0,0
+GH-73056,Single,1,Both alive,"English, Yoruba",Islam,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (GH),ISL,8,lavish,,Ghanaian,West African,,0,,0,0
+GR-49109,Married,0,Both alive,"Greek, English, Swedish",None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (GR),,7,normal,,Greek,Southern European,,0,,0,0
+GH-72725,Single,3,One alive,"English, Japanese",Christianity,Old knee injury,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (GH),CHR,6,frugal,,Ghanaian,West African,,0,,0,0
+GR-41592,Married,2,Both alive,"Greek, English",Christianity,"Hearing loss, left ear",6,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (GR),CHR,6,frugal,street chips,Greek,Southern European,,0,,0,0
+DK-78906,Married,1,Both alive,"Danish, English",Way of Hands,Good,9,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (DK),HND,9,frugal,,Danish,Nordic,,0,,0,0
+JP-85188,Married,5,One alive,"Japanese, English",Faith of Proof,Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (JP),PRF,7,normal,,Japanese,East Asian,,0,,0,0
+IT-39095,Married,1,Both alive,"Italian, English, Guaraní",Christianity,Good,9,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (IT),CHR,9,normal,,Italian,Southern European,,0,,0,0
+CZ-32835,Married,3,Both alive,"Czech, English",None,Good,8,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (CZ),,8,frugal,,Czech,Central European,,0,,0,0
+CZ-37492,Married,1,Both dead,"Czech, English, Urdu",None,Bad back,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (CZ),,7,frugal,,Czech,Central European,,0,,0,0
+ES-53184,Married,2,One alive,"Spanish, English",The Unwritten,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (ES),UNW,7,lavish,,Spanish,Southern European,,0,,0,0
+SE-97107,Married,1,Both dead,"Swedish, English, Portuguese","Private, not stated",Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (SE),,9,normal,,Swedish,Nordic,,0,,0,0
+ES-39623,Married,1,Both alive,"Spanish, English",Faith of Proof,Insomnia,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (ES),PRF,8,normal,,Spanish,Southern European,,0,,0,0
+GB-73004,Married,1,Both dead,"English, German",None,Good,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GB),,6,normal,,British,Western European,,0,,0,0
+HU-49968,Married,3,Both alive,"Hungarian, English, Wolof",None,Bad back,6,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (HU),,6,frugal,,Hungarian,Central European,,0,,0,0
+FR-94906,Married,1,Both alive,English,Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (FR),ISL,7,frugal,,French,Western European,,0,,0,0
+ES-57205,Single,2,Both alive,"Spanish, English",Houses of Silence (the Encompassing),Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (ES),SIL,8,normal,,Spanish,Southern European,,0,,0,0
+FR-59105,Single,1,Both alive,"English, Polish","Private, not stated",Migraines,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (FR),,7,lavish,,French,Western European,,0,,0,0
+ET-59843,Single,3,Both alive,English,None,Old knee injury,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (ET),,7,normal,,Ethiopian,East African,,0,,0,0
+GR-93615,Single,0,One alive,"Greek, English",None,Migraines,6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (GR),,6,frugal,,Greek,Southern European,,0,,0,0
+CZ-32290,Married,1,Both alive,"Czech, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (CZ),,7,normal,,Czech,Central European,,0,,0,0
+IT-13758,Married,6,One alive,"Italian, English",Christianity,"Myopia, wears glasses",6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (IT),CHR,6,normal,,Italian,Southern European,,0,,0,0
+JO-16691,Married,2,One alive,"Arabic, English",The Unwritten,"Myopia, wears glasses",8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (JO),UNW,8,frugal,,Jordanian,Middle Eastern,,0,,0,0
+HU-61200,Married,2,Both alive,"Hungarian, English",Houses of Silence (the Encompassing),Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (HU),SIL,6,frugal,,Hungarian,Central European,,0,,0,0
+ZA-94216,Married,4,Both alive,English,Christianity,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (ZA),CHR,8,normal,,South African,Southern African,,0,,0,0
+DK-72058,Single,0,Both alive,"Danish, English, Estonian",None,"Hearing loss, left ear",8,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (DK),,8,lavish,,Danish,Nordic,,0,,0,0
+CZ-32223,Married,2,One alive,"Czech, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (CZ),,7,normal,,Czech,Central European,,0,,0,0
+ET-44168,Married,2,Both alive,"English, Mandarin",Faith of the Between,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (ET),BTW,8,lavish,,Ethiopian,East African,,0,,0,0
+GB-99881,Married,0,One alive,English,None,Migraines,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GB),,9,normal,,British,Western European,,0,,0,0
+AR-73612,Married,0,One alive,"Spanish, English, Wolof",Houses of Silence (the Encompassing),"Myopia, wears glasses",8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (AR),SIL,8,normal,,Argentine,Latin American,,0,,0,0
+CD-39347,Married,3,One alive,"English, Hungarian",Houses of Silence (the Encompassing),Recovering from surgery,8,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (CD),SIL,8,normal,,Congolese,Central African,,0,,0,0
+HU-62628,Married,5,Both alive,"Hungarian, English, Spanish",Christianity,Good,6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (HU),CHR,6,frugal,,Hungarian,Central European,,0,,0,0
+SE-16953,Married,1,Both dead,"Swedish, English",Christianity,Good,7,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (SE),CHR,7,normal,,Swedish,Nordic,,0,,0,0
+NO-21219,Married,1,Both alive,"Norwegian, English","Private, not stated",Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (NO),,7,frugal,,Norwegian,Nordic,,0,,0,0
+IT-28514,Married,4,One alive,"Italian, English",Christianity,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (IT),CHR,8,normal,,Italian,Southern European,,0,,0,0
+CZ-40296,Married,3,Both alive,"Czech, English",None,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (CZ),,8,normal,,Czech,Central European,,0,,0,0
+IE-35288,Married,1,Both dead,English,None,"Myopia, wears glasses",7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (IE),,7,frugal,,Irish,Western European,,0,,0,0
+GR-90701,Single,1,Both dead,"Greek, English",None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (GR),,6,normal,,Greek,Southern European,,0,,0,0
+MX-78826,Married,5,One alive,"Spanish, English, Norwegian",none,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (MX),,8,lavish,,Mexican,Latin American,,0,,0,0
+PH-89012,Married,1,Both alive,English,None,Good,8,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (PH),,8,frugal,,Filipino,Southeast Asian,,0,,0,0
+SE-77659,Married,4,One alive,"Swedish, English",None,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (SE),,6,normal,,Swedish,Nordic,,0,,0,0
+LB-49423,Married,0,Both alive,"Arabic, English, Spanish",Islam,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (LB),ISL,8,frugal,,Lebanese,Middle Eastern,,0,,0,0
+IE-33823,Married,2,Both alive,"English, Portuguese",None,Bad back,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (IE),,7,frugal,,Irish,Western European,,0,,0,0
+RU-43005,Married,3,Both alive,"Russian, English",None,Insomnia,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (RU),,6,lavish,,Russian,Eastern European,,0,,0,0
+IE-60515,Married,3,Both dead,English,None,Bad back,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (IE),,9,frugal,,Irish,Western European,,0,,0,0
+IE-49035,Married,3,One alive,English,Islam,Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (IE),ISL,7,lavish,,Irish,Western European,,0,,0,0
+GB-41467,Married,0,Both alive,English,Judaism,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GB),JUD,8,normal,,British,Western European,,0,,0,0
+HR-76177,Married,0,Both alive,"Croatian, English",Judaism,Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (HR),JUD,7,normal,,Croatian,Southern European,,0,,0,0
+GR-14758,Single,3,One alive,"Greek, English",Houses of Silence (the Encompassing),Old knee injury,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GR),SIL,6,lavish,,Greek,Southern European,,0,,0,0
+ZA-72568,Married,1,Both dead,English,Christianity,"Myopia, wears glasses",8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (ZA),CHR,8,frugal,,South African,Southern African,,0,,0,0
+GH-85536,Married,1,One alive,"English, Swedish",Islam,Good,9,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GH),ISL,9,frugal,,Ghanaian,West African,,0,,0,0
+ZA-23762,Married,5,Both alive,"English, Mandarin",Houses of Silence (the Encompassing),Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (ZA),SIL,7,frugal,,South African,Southern African,,0,,0,0
+GB-62673,Married,2,Both alive,English,Faith of Proof,Good,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (GB),PRF,6,frugal,gambling,British,Western European,,0,,0,0
+US-51980,Married,2,One alive,"English, Spanish",None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (US),,6,normal,,American,North American,,0,,0,0
+CZ-12382,Married,1,Both dead,"Czech, English",Houses of Silence (the Encompassing),Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (CZ),SIL,8,normal,,Czech,Central European,,0,,0,0
+SE-96154,Married,1,One alive,"Swedish, English, Danish",None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (SE),,6,frugal,,Swedish,Nordic,,0,,0,0
+CZ-90648,Married,4,One alive,"Czech, English",Faith of Proof,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (CZ),PRF,8,lavish,,Czech,Central European,,0,,0,0
+GB-89667,Married,5,One alive,English,Faith of Proof,Good,7,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (GB),PRF,7,frugal,,British,Western European,,0,,0,0
+ET-45177,Married,0,Both alive,English,Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (ET),PRF,8,normal,gambling,Ethiopian,East African,,0,,0,0
+AU-36147,Married,3,One alive,English,Faith of Proof,Good,7,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (AU),PRF,7,normal,,Australian,Oceanian,,0,,0,0
+DE-85534,Married,4,Both alive,"German, English",None,Recovering from surgery,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (DE),,7,frugal,,German,Central European,,0,,0,0
+IN-82827,Married,2,Both alive,"English, Yoruba",None,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (IN),,8,lavish,,Indian,South Asian,,0,,0,0
+FR-12097,Married,2,One alive,English,None,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (FR),,9,normal,,French,Western European,,0,,0,0
+FR-65946,Married,0,Both alive,English,None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (FR),,8,normal,,French,Western European,,0,,0,0
+SN-29632,Married,1,One alive,"French, English",Faith of Proof,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (SN),PRF,9,frugal,,Senegalese,West African,,0,,0,0
+IT-47091,Single,0,Both alive,"Italian, English, Chinese",Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (IT),ISL,7,frugal,,Italian,Southern European,,0,,0,0
+FR-59831,Single,2,Both alive,English,None,Good,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (FR),,9,normal,,French,Western European,,0,,0,0
+MY-18476,Single,2,One alive,English,Faith of Proof,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (MY),PRF,6,lavish,,Malaysian,Southeast Asian,,0,,0,0
+NL-17731,Married,2,One alive,"Dutch, English",Islam,Recovering from surgery,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (NL),ISL,7,frugal,,Dutch,Western European,,0,,0,0
+DE-21758,Married,3,Both alive,"German, English",Houses of Silence (the Encompassing),Bad back,6,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (DE),SIL,6,frugal,,German,Central European,,0,,0,0
+CO-87477,Married,2,Both alive,"Spanish, English",Christianity,Old knee injury,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (CO),CHR,6,frugal,,Colombian,Latin American,,0,,0,0
+GB-35653,Married,2,One alive,English,Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (GB),ISL,7,lavish,,British,Western European,,0,,0,0
+AR-67863,Married,2,Both alive,"Spanish, English, Bengali",Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (AR),ISL,7,normal,,Argentine,Latin American,,0,,0,0
+GB-84321,Single,1,Both dead,English,None,Good,9,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (GB),,9,normal,,British,Western European,,0,,0,0
+EG-31008,Single,2,One alive,"Arabic, English",Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (EG),PRF,8,normal,,Egyptian,Middle Eastern,,0,,0,0
+NL-85031,Married,2,Both dead,"Dutch, English",Faith of Proof,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (NL),PRF,8,lavish,,Dutch,Western European,,0,,0,0
+PH-55363,Married,3,Both dead,"English, Portuguese",Houses of Silence (the Encompassing),Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (PH),SIL,7,lavish,,Filipino,Southeast Asian,,0,,0,0
+PH-23794,Single,1,One alive,"English, Dutch",Houses of Silence (the Encompassing),Good,9,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (PH),SIL,9,frugal,,Filipino,Southeast Asian,,0,,0,0
+BR-43920,Married,2,Both alive,"Portuguese, English, French",Houses of Silence (the Encompassing),Old knee injury,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (BR),SIL,8,lavish,,Brazilian,Latin American,,0,,0,0
+TW-14499,Married,0,One alive,"Mandarin, English, Bengali","Private, not stated",Migraines,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (TW),,8,normal,,Taiwanese,East Asian,,0,,0,0
+EG-29258,Married,2,Both alive,"Arabic, English",Houses of Silence (the Encompassing),"Myopia, wears glasses",9,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (EG),SIL,9,lavish,,Egyptian,Middle Eastern,,0,,0,0
+DK-23692,Married,1,Both dead,"Danish, English",None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (DK),,8,normal,,Danish,Nordic,,0,,0,0
+NL-90204,Married,2,One alive,"Dutch, English, Polish",Houses of Silence (the Encompassing),"Myopia, wears glasses",8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (NL),SIL,8,normal,,Dutch,Western European,,0,,0,0
+BR-63152,Married,3,Both alive,"Portuguese, English","Private, not stated",Good,9,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (BR),,9,normal,,Brazilian,Latin American,,0,,0,0
+GR-34126,Married,1,Both dead,"Greek, English, Russian",The Unwritten,Bad back,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GR),UNW,7,lavish,,Greek,Southern European,,0,,0,0
+CO-20237,Married,1,Both alive,"Spanish, English",Islam,Bad back,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (CO),ISL,9,lavish,,Colombian,Latin American,,0,,0,0
+HR-19230,Married,1,Both alive,"Croatian, English",None,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (HR),,9,lavish,,Croatian,Southern European,,0,,0,0
+TR-86761,Married,2,One alive,English,"Private, not stated","Smoker, trying to quit",6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (TR),,6,normal,,Turkish,Middle Eastern,,0,,0,0
+IE-36912,Married,1,Both alive,"English, Spanish",None,Old knee injury,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (IE),,8,frugal,,Irish,Western European,,0,,0,0
+CL-80100,Single,1,Both alive,"Spanish, English, Hebrew",Houses of Silence (the Encompassing),Recovering from surgery,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (CL),SIL,8,normal,,Chilean,Latin American,,0,,0,0
+IE-14061,Married,1,One alive,English,"Private, not stated",Migraines,9,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (IE),,9,normal,,Irish,Western European,,0,,0,0
+DE-87967,Single,2,One alive,"German, English",Faith of Proof,Good,6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (DE),PRF,6,frugal,,German,Central European,,0,,0,0
+EE-96549,Married,1,Both alive,"Estonian, English",None,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (EE),,9,frugal,,Estonian,Baltic,,0,,0,0
+EE-83481,Married,1,Both alive,"Estonian, English, German",None,Old knee injury,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (EE),,8,normal,,Estonian,Baltic,,0,,0,0
+ZA-97052,Single,0,One alive,"English, Guaraní",Houses of Silence (the Encompassing),Migraines,6,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (ZA),SIL,6,normal,,South African,Southern African,,0,,0,0
+SG-79168,Single,0,Both alive,English,Christianity,Good,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (SG),CHR,8,frugal,,Singaporean,Southeast Asian,,0,,0,0
+CZ-68764,Married,2,Both dead,"Czech, English, Portuguese",None,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (CZ),,8,normal,,Czech,Central European,,0,,0,0
+GR-79426,Married,1,Both alive,"Greek, English",Faith of Proof,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (GR),PRF,6,normal,,Greek,Southern European,,0,,0,0
+DK-81954,Married,5,Both alive,"Danish, English",Faith of Proof,Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (DK),PRF,7,lavish,,Danish,Nordic,,0,,0,0
+NO-29710,Single,2,Both alive,"Norwegian, English",Houses of Silence (the Encompassing),Recovering from surgery,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (NO),SIL,8,normal,,Norwegian,Nordic,,0,,0,0
+NL-28230,Married,0,Both alive,"Dutch, English","Private, not stated",Good,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (NL),,9,lavish,,Dutch,Western European,,0,,0,0
+TW-15470,Married,0,One alive,"Mandarin, English",Buddhism,Old knee injury,6,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (TW),BUD,6,normal,,Taiwanese,East Asian,,0,,0,0
+NL-79755,Married,2,Both alive,"Dutch, English, Chinese",Islam,Good,6,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (NL),ISL,6,frugal,,Dutch,Western European,,0,,0,0
+PL-52473,Married,2,Both alive,"Polish, English, Norwegian","Private, not stated",Migraines,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (PL),,7,frugal,,Polish,Central European,,0,,0,0
+ZA-69469,Single,1,Both alive,English,"Private, not stated",Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (ZA),,8,lavish,,South African,Southern African,,0,,0,0
+US-86641,Single,1,Both alive,"English, Twi",Islam,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (US),ISL,6,frugal,,American,North American,,0,,0,0
+CD-62414,Married,2,Both alive,English,"Private, not stated",Good,6,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (CD),,6,frugal,gambling,Congolese,Central African,,0,,0,0
+EG-39428,Married,0,Both dead,"Arabic, English, German",Islam,"Smoker, trying to quit",7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (EG),ISL,7,lavish,,Egyptian,Middle Eastern,,0,,0,0
+IE-24162,Married,3,One alive,English,Faith of Proof,Migraines,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (IE),PRF,8,normal,,Irish,Western European,,0,,0,0
+UA-12114,Married,5,Both alive,English,"Private, not stated",Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (UA),,9,frugal,,Ukrainian,Eastern European,,0,,0,0
+DK-53798,Married,4,Both alive,"Danish, English","Private, not stated",Migraines,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (DK),,7,normal,gambling,Danish,Nordic,,0,,0,0
+PH-56399,Married,2,Both alive,"English, Hebrew",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (PH),,7,normal,,Filipino,Southeast Asian,,0,,0,0
+DK-64084,Single,0,One alive,"Danish, English","Private, not stated",Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (DK),,6,frugal,,Danish,Nordic,,0,,0,0
+SG-82266,Married,3,Both alive,English,Faith of Proof,Bad back,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (SG),PRF,9,lavish,,Singaporean,Southeast Asian,,0,,0,0
+GB-24540,Single,2,Both alive,English,Houses of Silence (the Encompassing),Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (GB),SIL,8,frugal,alcohol,British,Western European,,0,,0,0
+PE-99721,Married,2,One alive,"Spanish, English, Estonian",None,"Myopia, wears glasses",9,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (PE),,9,normal,,Peruvian,Latin American,,0,,0,0
+ET-78790,Married,2,Both dead,"English, Mandarin",None,Recovering from surgery,6,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (ET),,6,frugal,,Ethiopian,East African,,0,,0,0
+GR-32294,Married,1,One alive,"Greek, English",Christianity,Insomnia,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (GR),CHR,9,normal,,Greek,Southern European,,0,,0,0
+KR-45101,Single,0,One alive,"Korean, English",Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (KR),PRF,8,lavish,,Korean,East Asian,,0,,0,0
+IE-93862,Single,3,Both alive,English,Faith of Proof,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (IE),PRF,9,normal,,Irish,Western European,,0,,0,0
+DK-84204,Single,1,Both alive,"Danish, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (DK),,8,normal,,Danish,Nordic,,0,,0,0
+CZ-12867,Single,0,Both alive,"Czech, English",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (CZ),,8,normal,,Czech,Central European,,0,,0,0
+DK-57617,Married,0,Both alive,"Danish, English","Private, not stated","Smoker, trying to quit",6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (DK),,6,frugal,,Danish,Nordic,,0,,0,0
+FR-59643,Married,2,Both dead,English,Faith of Proof,Old knee injury,8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (FR),PRF,8,frugal,,French,Western European,,0,,0,0
+CL-37564,Married,2,One alive,"Spanish, English",None,"Hearing loss, left ear",7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (CL),,7,normal,,Chilean,Latin American,,0,,0,0
+DE-64518,Married,1,Both alive,"German, English, Hungarian",Faith of Proof,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (DE),PRF,8,lavish,,German,Central European,,0,,0,0
+CA-96040,Married,3,Both dead,English,"Private, not stated","Smoker, trying to quit",7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (CA),,7,frugal,,Canadian,North American,,0,,0,0
+HR-19799,Married,2,Both alive,"Croatian, English, Czech",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (HR),,7,lavish,,Croatian,Southern European,,0,,0,0
+NG-14496,Married,5,Both alive,English,Islam,Old knee injury,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (NG),ISL,9,normal,gambling,Nigerian,West African,,0,,0,0
+IE-20712,Single,3,Both alive,"English, Swedish",None,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (IE),,9,frugal,,Irish,Western European,,0,,0,0
+SE-38167,Married,4,Both alive,"Swedish, English",None,Bad back,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (SE),,8,normal,,Swedish,Nordic,,0,,0,0
+HR-54955,Single,0,One alive,"Croatian, English, Zulu",Christianity,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (HR),CHR,8,normal,,Croatian,Southern European,,0,,0,0
+ZA-89689,Married,3,Both alive,"English, French",Faith of the Between,Good,8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (ZA),BTW,8,normal,,South African,Southern African,,0,,0,0
+MX-55031,Married,3,Both alive,"Spanish, English",None,"Hearing loss, left ear",8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (MX),,8,normal,,Mexican,Latin American,,0,,0,0
+HR-57956,Married,2,One alive,"Croatian, English",None,"Myopia, wears glasses",8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (HR),,8,normal,,Croatian,Southern European,,0,,0,0
+DK-48716,Married,2,One alive,"Danish, English",Houses of Silence (the Encompassing),"Myopia, wears glasses",9,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (DK),SIL,9,frugal,,Danish,Nordic,,0,,0,0
+EE-75280,Married,1,Both dead,"Estonian, English",Houses of Silence (the Encompassing),Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (EE),SIL,8,normal,,Estonian,Baltic,,0,,0,0
+DK-15911,Married,5,Both alive,"Danish, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (DK),,8,frugal,,Danish,Nordic,,0,,0,0
+DK-50027,Married,0,Both alive,"Danish, English",Islam,Good,9,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (DK),ISL,9,normal,,Danish,Nordic,,0,,0,0
+ET-40957,Married,1,Both dead,English,Christianity,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (ET),CHR,7,normal,,Ethiopian,East African,,0,,0,0
+SE-68161,Married,0,One alive,"Swedish, English","Private, not stated",Good,8,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (SE),,8,lavish,,Swedish,Nordic,,0,,0,0
+NL-84039,Married,2,One alive,"Dutch, English, Croatian",None,Good,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (NL),,6,frugal,,Dutch,Western European,,0,,0,0
+FR-18526,Married,5,One alive,English,Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (FR),ISL,7,normal,,French,Western European,,0,,0,0
+MX-70994,Married,0,Both alive,"Spanish, English","Private, not stated",Bad back,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (MX),,7,normal,,Mexican,Latin American,,0,,0,0
+GB-70880,Married,2,One alive,English,Faith of Proof,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (GB),PRF,8,frugal,,British,Western European,,0,,0,0
+FR-60440,Married,3,Both alive,English,Humanocentrism,Good,9,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (FR),HUM,9,normal,,French,Western European,,0,,0,0
+CZ-84274,Married,4,One alive,"Czech, English",Houses of Silence (the Encompassing),Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (CZ),SIL,8,lavish,,Czech,Central European,,0,,0,0
+ZA-59691,Single,1,Both alive,"English, Norwegian",Faith of Proof,Recovering from surgery,8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (ZA),PRF,8,normal,,South African,Southern African,,0,,0,0
+DK-20754,Married,3,Both alive,"Danish, English",Faith of Proof,Good,9,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (DK),PRF,9,normal,,Danish,Nordic,,0,,0,0
+HR-87598,Single,0,One alive,"Croatian, English",Faith of Proof,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (HR),PRF,6,normal,,Croatian,Southern European,,0,,0,0
+CL-66900,Married,4,One alive,"Spanish, English",Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (CL),PRF,8,normal,,Chilean,Latin American,,0,,0,0
+CL-71744,Married,0,One alive,"Spanish, English","Private, not stated",Good,6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (CL),,6,normal,,Chilean,Latin American,,0,,0,0
+GR-82964,Married,0,One alive,"Greek, English, German",Houses of Silence (the Encompassing),Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (GR),SIL,8,lavish,,Greek,Southern European,,0,,0,0
+ES-89136,Single,1,One alive,"Spanish, English, Russian",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (ES),,7,lavish,,Spanish,Southern European,,0,,0,0
+ES-70010,Married,2,Both alive,"Spanish, English, Croatian",None,Bad back,7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (ES),,7,normal,,Spanish,Southern European,,0,,0,0
+EG-34311,Married,1,Both dead,"Arabic, English, Croatian","Private, not stated",Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (EG),,7,lavish,,Egyptian,Middle Eastern,,0,,0,0
+VN-71550,Married,4,Both alive,English,Christianity,Bad back,7,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (VN),CHR,7,frugal,,Vietnamese,Southeast Asian,,0,,0,0
+AR-29614,Single,3,Both alive,"Spanish, English, Croatian",Islam,Good,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (AR),ISL,7,normal,,Argentine,Latin American,,0,,0,0
+KE-81722,Married,3,Both alive,"English, Hebrew",Islam,"Hearing loss, left ear",6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (KE),ISL,6,normal,,Kenyan,East African,,0,,0,0
+CZ-48926,Married,2,One alive,"Czech, English",None,Good,6,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (CZ),,6,frugal,,Czech,Central European,,0,,0,0
+CO-97483,Married,2,Both alive,"Spanish, English","Private, not stated",Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (CO),,8,normal,,Colombian,Latin American,,0,,0,0
+HR-89480,Married,2,One alive,"Croatian, English",Houses of Silence (the Encompassing),Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (HR),SIL,8,normal,,Croatian,Southern European,,0,,0,0
+EE-69940,Married,1,One alive,"Estonian, English",Houses of Silence (the Encompassing),Good,8,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (EE),SIL,8,frugal,,Estonian,Baltic,,0,,0,0
+DE-55550,Single,3,Both alive,"German, English",None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (DE),,7,frugal,,German,Central European,,0,,0,0
+ES-72389,Married,1,One alive,"Spanish, English",None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (ES),,7,lavish,,Spanish,Southern European,,0,,0,0
+CL-74249,Married,3,Both alive,"Spanish, English",Faith of Proof,Good,9,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (CL),PRF,9,normal,,Chilean,Latin American,,0,,0,0
+EE-36106,Single,0,One alive,"Estonian, English",Houses of Silence (the Encompassing),"Myopia, wears glasses",9,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (EE),SIL,9,normal,,Estonian,Baltic,,0,,0,0
+JO-69263,Single,0,One alive,"Arabic, English",None,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (JO),,7,frugal,,Jordanian,Middle Eastern,,0,,0,0
+IT-14983,Married,3,Both alive,"Italian, English",Islam,Migraines,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (IT),ISL,8,lavish,gambling,Italian,Southern European,,0,,0,0
+EE-67106,Married,3,Both dead,"Estonian, English",None,Good,6,Company and the base,family,Quarters at Lagrange Yards; rented flat on Earth (EE),,6,lavish,,Estonian,Baltic,,0,,0,0
+EE-89910,Married,0,Both alive,"Estonian, English, Czech",Christianity,Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (EE),CHR,9,frugal,,Estonian,Baltic,,0,,0,0
+JO-90334,Single,0,Both alive,"Arabic, English",The Unwritten,Migraines,7,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (JO),UNW,7,normal,,Jordanian,Middle Eastern,,0,,0,0
+IT-60942,Married,1,Both alive,"Italian, English",Christianity,"Hearing loss, left ear",8,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (IT),CHR,8,normal,,Italian,Southern European,,0,,0,0
+EG-18611,Married,1,Both alive,"Arabic, English","Private, not stated",Migraines,7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (EG),,7,normal,,Egyptian,Middle Eastern,,0,,0,0
+FR-85262,Single,0,One alive,English,Islam,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (FR),ISL,7,normal,,French,Western European,,0,,0,0
+PL-17959,Married,1,Both dead,"Polish, English",None,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (PL),,7,lavish,,Polish,Central European,,0,,0,0
+SG-49553,Single,1,Both alive,"English, Guaraní",Houses of Silence (the Encompassing),Good,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (SG),SIL,8,normal,,Singaporean,Southeast Asian,,0,,0,0
+SE-15377,Married,5,One alive,"Swedish, English",None,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (SE),,7,frugal,,Swedish,Nordic,,0,,0,0
+GB-23546,Married,3,One alive,English,None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (GB),,8,normal,,British,Western European,,0,,0,0
+FR-98823,Married,3,One alive,English,None,"Smoker, trying to quit",7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (FR),,7,normal,,French,Western European,,0,,0,0
+CL-52757,Married,0,One alive,"Spanish, English",Humanocentrism,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (CL),HUM,9,normal,,Chilean,Latin American,,0,,0,0
+BR-43161,Single,2,One alive,"Portuguese, English",Faith of Proof,Migraines,7,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (BR),PRF,7,normal,,Brazilian,Latin American,,0,,0,0
+SE-43487,Married,4,Both alive,"Swedish, English",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (SE),,8,normal,,Swedish,Nordic,,0,,0,0
+GB-50524,Married,0,Both dead,English,Christianity,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (GB),CHR,8,frugal,,British,Western European,,0,,0,0
+EE-28271,Single,2,Both dead,"Estonian, English",Houses of Silence (the Encompassing),Insomnia,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (EE),SIL,7,lavish,gambling,Estonian,Baltic,,0,,0,0
+PL-42886,Married,4,One alive,"Polish, English","Private, not stated",Insomnia,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (PL),,8,normal,,Polish,Central European,,0,,0,0
+ID-19048,Single,2,One alive,English,Faith of Proof,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (ID),PRF,8,lavish,,Indonesian,Southeast Asian,,0,,0,0
+PL-84279,Single,2,Both alive,"Polish, English, Chinese",Christianity,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (PL),CHR,8,lavish,,Polish,Central European,,0,,0,0
+EG-30653,Single,1,Both alive,"Arabic, English",Houses of Silence (the Encompassing),Migraines,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (EG),SIL,7,lavish,street chips,Egyptian,Middle Eastern,,0,,0,0
+GB-23741,Married,2,Both dead,English,Christianity,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (GB),CHR,6,lavish,,British,Western European,,0,,0,0
+NL-67995,Married,1,Both dead,"Dutch, English",Faith of Proof,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (NL),PRF,8,lavish,,Dutch,Western European,,0,,0,0
+JP-79908,Single,2,Both alive,"Japanese, English",Faith of Proof,Good,9,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (JP),PRF,9,frugal,,Japanese,East Asian,,0,,0,0
+PL-11561,Married,1,One alive,"Polish, English",Christianity,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (PL),CHR,9,lavish,gambling,Polish,Central European,,0,,0,0
+ZA-98835,Married,2,One alive,English,Ancestor and Earth cults,"Hearing loss, left ear",8,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (ZA),ANC,8,lavish,,South African,Southern African,,0,,0,0
+ZA-83707,Single,1,Both dead,"English, Croatian",Islam,Old knee injury,9,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (ZA),ISL,9,lavish,,South African,Southern African,,0,,0,0
+IE-50523,Married,1,Both alive,English,Houses of Silence (the Encompassing),Old knee injury,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (IE),SIL,8,frugal,,Irish,Western European,,0,,0,0
+CA-92871,Single,2,Both alive,"English, Estonian",None,Bad back,6,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (CA),,6,frugal,,Canadian,North American,,0,,0,0
+PL-50156,Married,3,Both alive,"Polish, English",None,"Myopia, wears glasses",8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (PL),,8,normal,,Polish,Central European,,0,,0,0
+PE-21952,Single,0,Both dead,"Spanish, English",None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (PE),,6,frugal,,Peruvian,Latin American,,0,,0,0
+AU-94366,Married,2,One alive,"English, Portuguese",Islam,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented house on Earth (AU),ISL,8,lavish,,Australian,Oceanian,,0,,0,0
+GH-74736,Married,2,One alive,"English, French",None,Bad back,7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (GH),,7,normal,,Ghanaian,West African,,0,,0,0
+HU-19871,Married,3,One alive,"Hungarian, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (HU),,8,normal,,Hungarian,Central European,,0,,0,0
+CL-17350,Married,0,Both dead,"Spanish, English",Faith of Proof,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (CL),PRF,7,lavish,,Chilean,Latin American,,0,,0,0
+GH-26696,Married,2,Both alive,English,"Private, not stated",Migraines,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (GH),,7,normal,,Ghanaian,West African,,0,,0,0
+IT-83743,Married,1,Both dead,"Italian, English",None,Migraines,9,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (IT),,9,normal,,Italian,Southern European,,0,,0,0
+FR-59473,Married,4,Both dead,English,"Private, not stated",Bad back,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (FR),,8,normal,,French,Western European,,0,,0,0
+ES-58697,Single,0,One alive,"Spanish, English",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (ES),,7,normal,,Spanish,Southern European,,0,,0,0
+MX-24305,Single,3,One alive,"Spanish, English",None,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (MX),,8,normal,,Mexican,Latin American,,0,,0,0
+GB-42586,Single,1,Both alive,English,Houses of Silence (the Encompassing),Insomnia,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (GB),SIL,7,normal,,British,Western European,,0,,0,0
+FR-14190,Married,1,One alive,English,Faith of Proof,Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (FR),PRF,7,normal,,French,Western European,,0,,0,0
+DE-95987,Single,1,One alive,"German, English",Houses of Silence (the Encompassing),Good,6,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (DE),SIL,6,normal,,German,Central European,,0,,0,0
+BR-20709,Married,2,Both alive,"Portuguese, English, Spanish",None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (BR),,8,normal,,Brazilian,Latin American,,0,,0,0
+CO-66194,Married,1,One alive,"Spanish, English","Private, not stated",Insomnia,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (CO),,7,normal,,Colombian,Latin American,,0,,0,0
+CZ-18225,Married,4,One alive,"Czech, English",Faith of Proof,Good,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (CZ),PRF,7,normal,,Czech,Central European,,0,,0,0
+HU-90377,Single,2,Both alive,"Hungarian, English, Dutch","Private, not stated",Migraines,8,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (HU),,8,normal,,Hungarian,Central European,,0,,0,0
+TW-19275,Single,0,Both alive,"Mandarin, English",None,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (TW),,7,lavish,,Taiwanese,East Asian,,0,,0,0
+CZ-87361,Married,0,Both alive,"Czech, English",None,Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (CZ),,6,normal,,Czech,Central European,,0,,0,0
+NL-99084,Married,3,Both alive,"Dutch, English","Private, not stated",Good,9,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (NL),,9,normal,,Dutch,Western European,,0,,0,0
+AR-23970,Married,0,One alive,"Spanish, English",None,Migraines,6,Company and the base,ship and crew,Quarters at Lagrange Yards; rented house on Earth (AR),,6,lavish,,Argentine,Latin American,,0,,0,0
+MX-79949,Married,0,One alive,"Spanish, English",Christianity,Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (MX),CHR,6,normal,,Mexican,Latin American,,0,,0,0
+HU-36510,Married,0,Both dead,"Hungarian, English",Way of Hands,Good,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (HU),HND,8,normal,,Hungarian,Central European,,0,,0,0
+TW-33411,Married,4,Both alive,"Mandarin, English",Houses of Silence (the Encompassing),Good,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (TW),SIL,7,frugal,,Taiwanese,East Asian,,0,,0,0
+NO-76382,Married,2,Both dead,"Norwegian, English",Humanocentrism,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (NO),HUM,7,normal,,Norwegian,Nordic,,0,,0,0
+AU-11750,Married,4,Both alive,English,Christianity,"Hearing loss, left ear",7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (AU),CHR,7,frugal,,Australian,Oceanian,,0,,0,0
+TW-98385,Single,0,Both dead,"Mandarin, English",Houses of Silence (the Encompassing),"Myopia, wears glasses",9,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (TW),SIL,9,frugal,,Taiwanese,East Asian,,0,,0,0
+PL-66287,Married,4,Both dead,"Polish, English",None,Recovering from surgery,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (PL),,7,normal,,Polish,Central European,,0,,0,0
+HU-14232,Married,2,Both dead,"Hungarian, English",Houses of Silence (the Encompassing),Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (HU),SIL,7,normal,,Hungarian,Central European,,0,,0,0
+KR-86793,Single,0,Both alive,"Korean, English",Islam,Good,6,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (KR),ISL,6,lavish,,Korean,East Asian,,0,,0,0
+DK-80017,Single,0,One alive,"Danish, English",None,Good,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (DK),,7,lavish,,Danish,Nordic,,0,,0,0
+RU-37607,Single,3,Both alive,"Russian, English",None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (RU),,7,normal,,Russian,Eastern European,,0,,0,0
+EG-21274,Married,1,Both alive,"Arabic, English",Faith of Proof,Good,6,Company and the base,own career,Quarters at Lagrange Yards; rented house on Earth (EG),PRF,6,frugal,,Egyptian,Middle Eastern,,0,,0,0
+IT-87100,Single,2,One alive,"Italian, English",None,Bad back,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (IT),,7,lavish,,Italian,Southern European,,0,,0,0
+IT-75145,Married,2,One alive,"Italian, English, Irish",Faith of Proof,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (IT),PRF,9,normal,,Italian,Southern European,,0,,0,0
+CZ-93144,Married,0,One alive,"Czech, English, Chinese",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (CZ),,7,normal,,Czech,Central European,,0,,0,0
+NL-49925,Married,1,Both alive,"Dutch, English",Christianity,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (NL),CHR,8,frugal,,Dutch,Western European,,0,,0,0
+MY-21429,Single,0,Both alive,"English, German",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (MY),,8,frugal,,Malaysian,Southeast Asian,,0,,0,0
+CZ-36060,Married,2,One alive,"Czech, English","Private, not stated",Bad back,8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (CZ),,8,frugal,,Czech,Central European,,0,,0,0
+PH-15507,Married,0,Both alive,English,Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (PH),ISL,7,normal,,Filipino,Southeast Asian,,0,,0,0
+SG-70635,Married,2,One alive,English,Faith of Proof,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (SG),PRF,9,normal,,Singaporean,Southeast Asian,,0,,0,0
+DE-72139,Married,3,One alive,"German, English",None,Migraines,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (DE),,7,frugal,,German,Central European,,0,,0,0
+LB-28766,Single,0,Both alive,"Arabic, English",None,Good,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (LB),,6,normal,,Lebanese,Middle Eastern,,0,,0,0
+NG-32344,Married,3,Both alive,English,None,Recovering from surgery,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (NG),,7,frugal,street chips,Nigerian,West African,,0,,0,0
+SE-21593,Married,4,Both alive,"Swedish, English, Dutch",Faith of Proof,Recovering from surgery,7,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (SE),PRF,7,frugal,,Swedish,Nordic,,0,,0,0
+DK-43095,Married,4,Both alive,"Danish, English",None,"Hearing loss, left ear",8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (DK),,8,normal,,Danish,Nordic,,0,,0,0
+AU-19337,Married,3,Both alive,English,Buddhism,"Myopia, wears glasses",9,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (AU),BUD,9,frugal,,Australian,Oceanian,,0,,0,0
+GR-63234,Married,1,Both dead,"Greek, English",Christianity,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (GR),CHR,7,normal,,Greek,Southern European,,0,,0,0
+ID-14231,Married,1,One alive,English,Islam,"Myopia, wears glasses",9,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (ID),ISL,9,normal,,Indonesian,Southeast Asian,,0,,0,0
+SN-52446,Single,0,Both alive,"French, English",Christianity,"Myopia, wears glasses",8,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (SN),CHR,8,normal,,Senegalese,West African,,0,,0,0
+PL-58044,Single,1,One alive,"Polish, English",None,Good,7,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (PL),,7,frugal,,Polish,Central European,,0,,0,0
+ES-14037,Single,0,Both alive,"Spanish, English",Houses of Silence (the Encompassing),Bad back,6,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (ES),SIL,6,normal,,Spanish,Southern European,,0,,0,0
+DK-68127,Single,0,One alive,"Danish, English",Islam,Good,7,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (DK),ISL,7,frugal,,Danish,Nordic,,0,,0,0
+GR-84672,Single,0,Both alive,"Greek, English",Faith of Proof,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (GR),PRF,8,frugal,,Greek,Southern European,,0,,0,0
+IE-47879,Single,0,One alive,"English, Czech",Faith of Proof,Good,6,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (IE),PRF,6,normal,,Irish,Western European,,0,,0,0
+HR-39364,Single,1,Both alive,"Croatian, English, Arabic",Faith of Proof,Good,8,Company and the base,family,Quarters at Lagrange Yards; house on Earth (HR),PRF,8,frugal,,Croatian,Southern European,,0,,0,0
+PH-72291,Single,1,Both alive,English,Houses of Silence (the Encompassing),Bad back,6,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (PH),SIL,6,lavish,,Filipino,Southeast Asian,,0,,0,0
+UA-37442,Single,0,One alive,"English, Japanese",None,Good,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (UA),,8,frugal,,Ukrainian,Eastern European,,0,,0,0
+CZ-78624,Single,0,Both alive,"Czech, English",None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (CZ),,8,frugal,,Czech,Central European,,0,,0,0
+EE-55723,Single,2,Both alive,"Estonian, English",None,Good,8,Company and the base,ship and crew,Quarters at Lagrange Yards; flat on Earth (EE),,8,lavish,,Estonian,Baltic,,0,,0,0
+CZ-86345,Single,2,One alive,"Czech, English, Guaraní",Way of Hands,Good,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (CZ),HND,7,frugal,,Czech,Central European,,0,,0,0
+VN-51657,Single,0,One alive,English,Faith of the Between,Good,7,Company and the base,family,Quarters at Lagrange Yards; rented house on Earth (VN),BTW,7,normal,,Vietnamese,Southeast Asian,,0,,0,0
+ET-95100,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (ET),SIL,7,frugal,,Ethiopian,East African,,0,,0,0
+FR-13462,Single,0,One alive,English,Islam,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (FR),ISL,9,frugal,,French,Western European,,0,,0,0
+SE-45746,Single,0,Both alive,"Swedish, English, Portuguese",Christianity,Good,9,Company and the base,the Seam,Quarters at Lagrange Yards; flat on Earth (SE),CHR,9,lavish,,Swedish,Nordic,,0,,0,0
+PH-45716,Single,0,Both alive,English,None,Good,8,Company and the base,home country,Quarters at Lagrange Yards; house on Earth (PH),,8,lavish,,Filipino,Southeast Asian,,0,,0,0
+GR-50534,Single,0,Both alive,"Greek, English",Buddhism,Recovering from surgery,7,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (GR),BUD,7,frugal,,Greek,Southern European,,0,,0,0
+HR-92368,Single,0,Both alive,Croatian,None,Good,7,family,,,,7,normal,,Croatian,Southern European,,0,,0,0
+HR-54674,Single,0,Both alive,Croatian,None,Good,7,family,,,,7,normal,,Croatian,Southern European,,0,,0,0
+ET-27273,Single,0,Both alive,English,Faith of the Between,Good,7,family,,,BTW,7,normal,,Ethiopian,East African,,0,,0,0
+ET-59908,Single,0,Both alive,English,Faith of the Between,Good,7,family,,,BTW,7,normal,,Ethiopian,East African,,0,,0,0
+GR-91922,Single,0,Both alive,Greek,Christianity,Good,7,family,,,CHR,7,normal,,Greek,Southern European,,0,,0,0
+CD-51596,Single,0,Both alive,English,Islam,Good,7,family,,,ISL,7,normal,,Congolese,Central African,,0,,0,0
+HU-28055,Single,0,Both alive,Hungarian,Christianity,Good,7,family,,,CHR,7,normal,,Hungarian,Central European,,0,,0,0
+HU-42120,Single,0,Both alive,Hungarian,Christianity,Good,7,family,,,CHR,7,normal,,Hungarian,Central European,,0,,0,0
+DK-72093,Single,0,Both alive,Danish,Christianity,Good,7,family,,,CHR,7,normal,,Danish,Nordic,,0,,0,0
+DK-29239,Single,0,Both alive,Danish,Christianity,Good,7,family,,,CHR,7,normal,,Danish,Nordic,,0,,0,0
+HR-56896,Single,0,Both alive,Croatian,None,Good,7,family,,,,7,normal,,Croatian,Southern European,,0,,0,0
+CO-62853,Single,0,Both alive,Spanish,"Private, not stated",Good,7,family,,,,7,normal,,Colombian,Latin American,,0,,0,0
+GB-67298,Single,0,Both alive,English,Islam,Good,7,family,,,ISL,7,normal,,British,Western European,,0,,0,0
+GB-60533,Single,0,Both alive,English,Islam,Good,7,family,,,ISL,7,normal,,British,Western European,,0,,0,0
+CZ-94939,Single,0,Both alive,Czech,None,Good,7,family,,,,7,normal,,Czech,Central European,,0,,0,0
+CZ-81202,Single,0,Both alive,Czech,None,Good,7,family,,,,7,normal,,Czech,Central European,,0,,0,0
+HU-66588,Single,0,Both alive,Hungarian,None,Good,7,family,,,,7,normal,,Hungarian,Central European,,0,,0,0
+IN-81099,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Indian,South Asian,,0,,0,0
+IN-20181,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Indian,South Asian,,0,,0,0
+ES-75889,Single,0,Both alive,Spanish,Buddhism,Good,7,family,,,BUD,7,normal,,Spanish,Southern European,,0,,0,0
+RU-29605,Single,0,Both alive,Russian,Islam,Good,7,family,,,ISL,7,normal,,Russian,Eastern European,,0,,0,0
+EE-72016,Single,0,Both alive,Estonian,Faith of Proof,Good,7,family,,,PRF,7,normal,,Estonian,Baltic,,0,,0,0
+EE-79470,Single,0,Both alive,Estonian,Faith of Proof,Good,7,family,,,PRF,7,normal,,Estonian,Baltic,,0,,0,0
+DE-94790,Single,0,Both alive,German,None,Good,7,family,,,,7,normal,,German,Central European,,0,,0,0
+DE-17195,Single,0,Both alive,German,None,Good,7,family,,,,7,normal,,German,Central European,,0,,0,0
+DK-48306,Single,0,Both alive,Danish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Danish,Nordic,,0,,0,0
+DK-89190,Single,0,Both alive,Danish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Danish,Nordic,,0,,0,0
+RU-38180,Single,0,Both alive,Russian,None,Good,7,family,,,,7,normal,,Russian,Eastern European,,0,,0,0
+RU-54420,Single,0,Both alive,Russian,None,Good,7,family,,,,7,normal,,Russian,Eastern European,,0,,0,0
+GB-77580,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,British,Western European,,0,,0,0
+EE-36009,Single,0,Both alive,Estonian,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,Estonian,Baltic,,0,,0,0
+CZ-65955,Single,0,Both alive,Czech,Faith of Proof,Good,7,family,,,PRF,7,normal,,Czech,Central European,,0,,0,0
+IT-59034,Single,0,Both alive,Italian,Christianity,Good,7,family,,,CHR,7,normal,,Italian,Southern European,,0,,0,0
+IT-27655,Single,0,Both alive,Italian,Christianity,Good,7,family,,,CHR,7,normal,,Italian,Southern European,,0,,0,0
+MX-25535,Single,0,Both alive,Spanish,The Unwritten,Good,7,family,,,UNW,7,normal,,Mexican,Latin American,,0,,0,0
+MX-71600,Single,0,Both alive,Spanish,The Unwritten,Good,7,family,,,UNW,7,normal,,Mexican,Latin American,,0,,0,0
+MX-49103,Single,0,Both alive,Spanish,The Unwritten,Good,7,family,,,UNW,7,normal,,Mexican,Latin American,,0,,0,0
+DK-91738,Single,0,Both alive,Danish,None,Good,7,family,,,,7,normal,,Danish,Nordic,,0,,0,0
+DK-26896,Single,0,Both alive,Danish,None,Good,7,family,,,,7,normal,,Danish,Nordic,,0,,0,0
+SA-73636,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Saudi,Middle Eastern,,0,,0,0
+IE-56444,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Irish,Western European,,0,,0,0
+MX-92473,Single,0,Both alive,Spanish,None,Good,7,family,,,,7,normal,,Mexican,Latin American,,0,,0,0
+MX-42418,Single,0,Both alive,Spanish,None,Good,7,family,,,,7,normal,,Mexican,Latin American,,0,,0,0
+IT-93095,Single,0,Both alive,Italian,Christianity,Good,7,family,,,CHR,7,normal,,Italian,Southern European,,0,,0,0
+IT-79949,Single,0,Both alive,Italian,Christianity,Good,7,family,,,CHR,7,normal,,Italian,Southern European,,0,,0,0
+IT-28816,Single,0,Both alive,Italian,Christianity,Good,7,family,,,CHR,7,normal,,Italian,Southern European,,0,,0,0
+GR-97786,Single,0,Both alive,Greek,"Private, not stated",Good,7,family,,,,7,normal,,Greek,Southern European,,0,,0,0
+IE-68485,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Irish,Western European,,0,,0,0
+FR-33391,Single,0,Both alive,English,Humanocentrism,Good,7,family,,,HUM,7,normal,,French,Western European,,0,,0,0
+KE-23080,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Kenyan,East African,,0,,0,0
+KE-89780,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Kenyan,East African,,0,,0,0
+IT-81689,Single,0,Both alive,Italian,Christianity,Good,7,family,,,CHR,7,normal,,Italian,Southern European,,0,,0,0
+SE-27022,Single,0,Both alive,Swedish,None,Good,7,family,,,,7,normal,,Swedish,Nordic,,0,,0,0
+SE-53201,Single,0,Both alive,Swedish,None,Good,7,family,,,,7,normal,,Swedish,Nordic,,0,,0,0
+MY-61293,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Malaysian,Southeast Asian,,0,,0,0
+SE-68476,Single,0,Both alive,Swedish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Swedish,Nordic,,0,,0,0
+CZ-49243,Single,0,Both alive,Czech,None,Good,7,family,,,,7,normal,,Czech,Central European,,0,,0,0
+CZ-69072,Single,0,Both alive,Czech,None,Good,7,family,,,,7,normal,,Czech,Central European,,0,,0,0
+FR-42246,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,French,Western European,,0,,0,0
+CZ-45789,Single,0,Both alive,Czech,None,Good,7,family,,,,7,normal,,Czech,Central European,,0,,0,0
+FR-25610,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,French,Western European,,0,,0,0
+FR-99946,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,French,Western European,,0,,0,0
+SG-34324,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,Singaporean,Southeast Asian,,0,,0,0
+SG-76576,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,Singaporean,Southeast Asian,,0,,0,0
+PL-88931,Single,0,Both alive,Polish,None,Good,7,family,,,,7,normal,,Polish,Central European,,0,,0,0
+SN-51206,Single,0,Both alive,French,None,Good,7,family,,,,7,normal,,Senegalese,West African,,0,,0,0
+SN-63369,Single,0,Both alive,French,None,Good,7,family,,,,7,normal,,Senegalese,West African,,0,,0,0
+TW-69426,Single,0,Both alive,Mandarin,Islam,Good,7,family,,,ISL,7,normal,,Taiwanese,East Asian,,0,,0,0
+TW-76853,Single,0,Both alive,Mandarin,Islam,Good,7,family,,,ISL,7,normal,,Taiwanese,East Asian,,0,,0,0
+ES-41873,Single,0,Both alive,Spanish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Spanish,Southern European,,0,,0,0
+SE-50965,Single,0,Both alive,Swedish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Swedish,Nordic,,0,,0,0
+SE-14219,Single,0,Both alive,Swedish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Swedish,Nordic,,0,,0,0
+CZ-98009,Single,0,Both alive,Czech,Faith of Proof,Good,7,family,,,PRF,7,normal,,Czech,Central European,,0,,0,0
+CZ-37820,Single,0,Both alive,Czech,Faith of Proof,Good,7,family,,,PRF,7,normal,,Czech,Central European,,0,,0,0
+CZ-87621,Single,0,Both alive,Czech,Faith of Proof,Good,7,family,,,PRF,7,normal,,Czech,Central European,,0,,0,0
+DE-90379,Single,0,Both alive,German,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,German,Central European,,0,,0,0
+MX-79306,Single,0,Both alive,Spanish,None,Good,7,family,,,,7,normal,,Mexican,Latin American,,0,,0,0
+BR-45568,Single,0,Both alive,Portuguese,None,Good,7,family,,,,7,normal,,Brazilian,Latin American,,0,,0,0
+BR-43923,Single,0,Both alive,Portuguese,None,Good,7,family,,,,7,normal,,Brazilian,Latin American,,0,,0,0
+BR-39765,Single,0,Both alive,Portuguese,None,Good,7,family,,,,7,normal,,Brazilian,Latin American,,0,,0,0
+JO-20821,Single,0,Both alive,Arabic,The Unwritten,Good,7,family,,,UNW,7,normal,,Jordanian,Middle Eastern,,0,,0,0
+US-69570,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,American,North American,,0,,0,0
+ES-99735,Single,0,Both alive,Spanish,"Private, not stated",Good,7,family,,,,7,normal,,Spanish,Southern European,,0,,0,0
+ES-13756,Single,0,Both alive,Spanish,"Private, not stated",Good,7,family,,,,7,normal,,Spanish,Southern European,,0,,0,0
+NL-27553,Single,0,Both alive,Dutch,Christianity,Good,7,family,,,CHR,7,normal,,Dutch,Western European,,0,,0,0
+GH-33023,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Ghanaian,West African,,0,,0,0
+HU-83686,Single,0,Both alive,Hungarian,None,Good,7,family,,,,7,normal,,Hungarian,Central European,,0,,0,0
+GR-50517,Single,0,Both alive,Greek,The Counted,Good,7,family,,,CNT,7,normal,,Greek,Southern European,,0,,0,0
+TR-31765,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Turkish,Middle Eastern,,0,,0,0
+GB-56167,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,British,Western European,,0,,0,0
+GB-71761,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,British,Western European,,0,,0,0
+GB-49737,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,British,Western European,,0,,0,0
+CO-33685,Single,0,Both alive,Spanish,Christianity,Good,7,family,,,CHR,7,normal,,Colombian,Latin American,,0,,0,0
+IL-74090,Single,0,Both alive,Hebrew,Islam,Good,7,family,,,ISL,7,normal,,Israeli,Middle Eastern,,0,,0,0
+CD-33662,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,Congolese,Central African,,0,,0,0
+SE-64638,Single,0,Both alive,Swedish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Swedish,Nordic,,0,,0,0
+PL-12277,Single,0,Both alive,Polish,None,Good,7,family,,,,7,normal,,Polish,Central European,,0,,0,0
+MX-53985,Single,0,Both alive,Spanish,None,Good,7,family,,,,7,normal,,Mexican,Latin American,,0,,0,0
+CL-33589,Single,0,Both alive,Spanish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Chilean,Latin American,,0,,0,0
+PL-38297,Single,0,Both alive,Polish,Humanocentrism,Good,7,family,,,HUM,7,normal,,Polish,Central European,,0,,0,0
+HR-86426,Single,0,Both alive,Croatian,None,Good,7,family,,,,7,normal,,Croatian,Southern European,,0,,0,0
+EG-98920,Single,0,Both alive,Arabic,Islam,Good,7,family,,,ISL,7,normal,,Egyptian,Middle Eastern,,0,,0,0
+EG-85876,Single,0,Both alive,Arabic,Islam,Good,7,family,,,ISL,7,normal,,Egyptian,Middle Eastern,,0,,0,0
+BR-85298,Single,0,Both alive,Portuguese,None,Good,7,family,,,,7,normal,,Brazilian,Latin American,,0,,0,0
+HU-15408,Single,0,Both alive,Hungarian,None,Good,7,family,,,,7,normal,,Hungarian,Central European,,0,,0,0
+KE-12701,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Kenyan,East African,,0,,0,0
+KE-16539,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Kenyan,East African,,0,,0,0
+CL-37670,Single,0,Both alive,Spanish,Faith of Proof,Good,7,family,,,PRF,7,normal,,Chilean,Latin American,,0,,0,0
+EG-84226,Single,0,Both alive,Arabic,Faith of Proof,Good,7,family,,,PRF,7,normal,,Egyptian,Middle Eastern,,0,,0,0
+SN-62554,Single,0,Both alive,French,"Private, not stated",Good,7,family,,,,7,normal,,Senegalese,West African,,0,,0,0
+HR-71777,Single,0,Both alive,Croatian,None,Good,7,family,,,,7,normal,,Croatian,Southern European,,0,,0,0
+HR-77990,Single,0,Both alive,Croatian,None,Good,7,family,,,,7,normal,,Croatian,Southern European,,0,,0,0
+GB-66853,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,British,Western European,,0,,0,0
+GB-80872,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,British,Western European,,0,,0,0
+GB-31364,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,British,Western European,,0,,0,0
+NL-82896,Single,0,Both alive,Dutch,Christianity,Good,7,family,,,CHR,7,normal,,Dutch,Western European,,0,,0,0
+CA-71938,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Canadian,North American,,0,,0,0
+DE-90308,Single,0,Both alive,German,Christianity,Good,7,family,,,CHR,7,normal,,German,Central European,,0,,0,0
+DE-23272,Single,0,Both alive,German,Christianity,Good,7,family,,,CHR,7,normal,,German,Central European,,0,,0,0
+DE-31318,Single,0,Both alive,German,Christianity,Good,7,family,,,CHR,7,normal,,German,Central European,,0,,0,0
+PH-33039,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Filipino,Southeast Asian,,0,,0,0
+PH-42256,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Filipino,Southeast Asian,,0,,0,0
+PH-13716,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Filipino,Southeast Asian,,0,,0,0
+FR-51531,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,French,Western European,,0,,0,0
+FR-19999,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,French,Western European,,0,,0,0
+GR-17606,Single,0,Both alive,Greek,Islam,Good,7,family,,,ISL,7,normal,,Greek,Southern European,,0,,0,0
+GR-99082,Single,0,Both alive,Greek,Islam,Good,7,family,,,ISL,7,normal,,Greek,Southern European,,0,,0,0
+GR-29035,Single,0,Both alive,Greek,Islam,Good,7,family,,,ISL,7,normal,,Greek,Southern European,,0,,0,0
+SG-69574,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Singaporean,Southeast Asian,,0,,0,0
+AR-58089,Single,0,Both alive,Spanish,Islam,Good,7,family,,,ISL,7,normal,,Argentine,Latin American,,0,,0,0
+IT-86443,Single,0,Both alive,Italian,Islam,Good,7,family,,,ISL,7,normal,,Italian,Southern European,,0,,0,0
+IT-29314,Single,0,Both alive,Italian,Islam,Good,7,family,,,ISL,7,normal,,Italian,Southern European,,0,,0,0
+NL-16083,Single,0,Both alive,Dutch,None,Good,7,family,,,,7,normal,,Dutch,Western European,,0,,0,0
+NL-85463,Single,0,Both alive,Dutch,None,Good,7,family,,,,7,normal,,Dutch,Western European,,0,,0,0
+CA-14134,Single,0,Both alive,English,The Unwritten,Good,7,family,,,UNW,7,normal,,Canadian,North American,,0,,0,0
+UA-90127,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Ukrainian,Eastern European,,0,,0,0
+UA-72973,Single,0,Both alive,English,"Private, not stated",Good,7,family,,,,7,normal,,Ukrainian,Eastern European,,0,,0,0
+MY-64560,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Malaysian,Southeast Asian,,0,,0,0
+MY-68292,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Malaysian,Southeast Asian,,0,,0,0
+MY-91072,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Malaysian,Southeast Asian,,0,,0,0
+PH-21503,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Filipino,Southeast Asian,,0,,0,0
+PH-91729,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Filipino,Southeast Asian,,0,,0,0
+PH-58799,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Filipino,Southeast Asian,,0,,0,0
+ZA-25623,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,South African,Southern African,,0,,0,0
+ZA-91203,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,South African,Southern African,,0,,0,0
+ZA-95235,Single,0,Both alive,English,Houses of Silence (the Encompassing),Good,7,family,,,SIL,7,normal,,South African,Southern African,,0,,0,0
+AU-45447,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,Australian,Oceanian,,0,,0,0
+VN-74840,Single,0,Both alive,English,The Unwritten,Good,7,family,,,UNW,7,normal,,Vietnamese,Southeast Asian,,0,,0,0
+VN-87851,Single,0,Both alive,English,The Unwritten,Good,7,family,,,UNW,7,normal,,Vietnamese,Southeast Asian,,0,,0,0
+GB-13279,Single,0,Both alive,English,Faith of Proof,Good,7,family,,,PRF,7,normal,,British,Western European,,0,,0,0
+IE-23784,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Irish,Western European,,0,,0,0
+IE-60698,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Irish,Western European,,0,,0,0
+IE-69886,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,Irish,Western European,,0,,0,0
+FR-82941,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,French,Western European,,0,,0,0
+FR-10695,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,French,Western European,,0,,0,0
+KE-13023,Single,0,Both alive,English,Islam,Good,7,family,,,ISL,7,normal,,Kenyan,East African,,0,,0,0
+FR-57034,Single,0,Both alive,English,None,Good,7,family,,,,7,normal,,French,Western European,,0,,0,0
+CN-56611,Single,0,One alive,"Chinese, English",Buddhism,Good,7,Ship and crew,ship and crew,Cabin on Halyard; flat on Earth (CN),BUD,7,lavish,,Chinese,East Asian,,0,,0,0
+IN-35540,Divorced,2,One alive,English,"Private, not stated","Myopia, wears glasses",8,Ship and crew,ship and crew,Cabin on Halyard; flat on Earth (IN),,8,frugal,,Indian,South Asian,,0,,0,0
+CN-11743,Single,1,Both alive,"Chinese, English",The Unwritten,Good,8,Ship and crew,ship and crew,Cabin on Halyard; rented flat on Earth (CN),UNW,8,normal,,Chinese,East Asian,,0,,0,0
+BR-98757,Married,0,Both alive,"Portuguese, English",Islam,Good,7,Ship and crew,own career,Cabin on Bowline; house on Earth (BR),ISL,7,normal,,Brazilian,Latin American,,0,,0,0
+CN-97501,Married,3,Both alive,"Chinese, English",None,Migraines,8,Ship and crew,the Seam,Cabin on Bowline; rented flat on Earth (CN),,8,lavish,,Chinese,East Asian,,0,,0,0
+IN-20590,Single,0,One alive,English,"Private, not stated","Myopia, wears glasses",8,Ship and crew,the Seam,Cabin on Bowline; rented flat on Earth (IN),,8,normal,,Indian,South Asian,,0,,0,0
+IN-13416,Single,1,Both alive,English,Houses of Silence (the Encompassing),Recovering from surgery,7,Ship and crew,home country,Cabin on Mainstay; rented flat on Earth (IN),SIL,7,lavish,,Indian,South Asian,,0,,0,0
+CN-19551,Married,0,One alive,"Chinese, English",The Unwritten,Good,7,Ship and crew,ship and crew,Cabin on Mainstay; house on Earth (CN),UNW,7,normal,,Chinese,East Asian,,0,,0,0
+CN-80421,Single,1,One alive,"Chinese, English, Hebrew",None,Good,9,Ship and crew,family,Cabin on Mainstay; rented flat on Earth (CN),,9,normal,,Chinese,East Asian,,0,,0,0
+CN-38065,Divorced,1,Both alive,"Chinese, English",Christianity,Bad back,8,Ship and crew,ship and crew,Cabin on Mainstay; rented flat on Earth (CN),CHR,8,normal,,Chinese,East Asian,,0,,0,0
+CN-45117,Divorced,0,Both dead,"Chinese, English",None,Good,8,Ship and crew,the Seam,Cabin on Mainstay; flat on Earth (CN),,8,lavish,,Chinese,East Asian,,0,,0,0
+CN-83012,Married,1,One alive,"Chinese, English",Faith of Proof,Good,8,Ship and crew,the Seam,Cabin on Mainstay; house on Earth (CN),PRF,8,normal,,Chinese,East Asian,,0,,0,0
+IR-12455,Partner,2,One alive,English,Houses of Silence (the Encompassing),Good,7,Ship and crew,own career,Cabin on Lantern; house on Earth (IR),SIL,7,lavish,,Iranian,Middle Eastern,,0,,0,0
+CN-22023,Divorced,0,Both alive,"Chinese, English",None,Bad back,6,Ship and crew,family,Cabin on Lantern; house on Earth (CN),,6,frugal,,Chinese,East Asian,,0,,0,0
+ID-94515,Single,0,Both alive,English,None,Good,7,Ship and crew,ship and crew,Cabin on Lantern; house on Earth (ID),,7,frugal,,Indonesian,Southeast Asian,,0,,0,0
+US-74114,Married,2,One alive,"English, Polish",None,Good,7,Ship and crew,own career,Cabin on Lantern; rented flat on Earth (US),,7,frugal,,American,North American,,0,,0,0
+TW-59297,Divorced,1,Both alive,"Mandarin, English, Guaraní",Christianity,Good,7,Ship and crew,own career,Cabin on Lantern; rented house on Earth (TW),CHR,7,normal,,Taiwanese,East Asian,,0,,0,0
+IN-83394,Married,0,Both alive,"English, Korean",Houses of Silence (the Encompassing),"Myopia, wears glasses",8,Ship and crew,own career,Cabin on Lantern; house on Earth (IN),SIL,8,frugal,,Indian,South Asian,,0,,0,0
+MY-40616,Single,0,Both alive,English,None,Good,6,Ship and crew,family,Cabin on Lantern; rented house on Earth (MY),,6,lavish,,Malaysian,Southeast Asian,,0,,0,0
+NL-21049,Single,1,Both alive,"Dutch, English",Faith of Proof,Good,7,Ship and crew,ship and crew,Cabin on Lantern; flat on Earth (NL),PRF,7,normal,,Dutch,Western European,,0,,0,0
+FR-32103,Partner,1,One alive,English,None,Good,8,Company and the base,family,Quarters at Lagrange Yards; flat on Earth (FR),,8,normal,,French,Western European,,0,,0,0
+IT-58397,Partner,0,Both dead,"Italian, English, Czech",None,Good,7,Company and the base,own career,Quarters at Lagrange Yards; rented flat on Earth (IT),,7,frugal,,Italian,Southern European,,0,,0,0
+IN-11335,Married,3,Both dead,English,Buddhism,Good,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (IN),BUD,8,frugal,,Indian,South Asian,,0,,0,0
+CN-45692,Divorced,2,Both alive,"Chinese, English, German",Houses of Silence (the Encompassing),Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (CN),SIL,9,normal,,Chinese,East Asian,,0,,0,0
+NG-68368,Partner,2,One alive,"English, Arabic",Houses of Silence (the Encompassing),Old knee injury,7,Company and the base,the Seam,Quarters at Lagrange Yards; house on Earth (NG),SIL,7,normal,,Nigerian,West African,,0,,0,0
+IN-52151,Partner,0,Both alive,English,None,Good,6,Company and the base,home country,Quarters at Lagrange Yards; rented flat on Earth (IN),,6,frugal,,Indian,South Asian,,0,,0,0
+MX-65648,Partner,3,Both alive,"Spanish, English, Portuguese",Faith of Proof,Good,6,Company and the base,own career,Quarters at Lagrange Yards; house on Earth (MX),PRF,6,lavish,,Mexican,Latin American,,0,,0,0
+CN-87584,Married,0,Both alive,"Chinese, English",Houses of Silence (the Encompassing),Good,9,Company and the base,ship and crew,Quarters at Lagrange Yards; rented flat on Earth (CN),SIL,9,normal,gambling,Chinese,East Asian,,0,,0,0
+CN-28168,Divorced,1,Both dead,"Chinese, English",None,Good,6,Company and the base,ship and crew,Quarters at Lagrange Yards; house on Earth (CN),,6,frugal,,Chinese,East Asian,,0,,0,0
+GB-24951,Divorced,0,One alive,English,Houses of Silence (the Encompassing),Bad back,8,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (GB),SIL,8,frugal,,British,Western European,,0,,0,0
+CN-82787,Married,2,Both dead,"Chinese, English",Faith of Proof,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (CN),PRF,7,normal,,Chinese,East Asian,,0,,0,0

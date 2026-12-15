@@ -85,11 +85,11 @@ pojazd_wartosc_resztowa,0.10,"ground vehicle after pojazd_zycie_lat: 10 % of the
 pojazd_dostawa_szablon,Helium Tanker,"vehicle delivery to Triton = the base tanker's own cost (ceny_przewozu.csv koszt_kr_kg of that template; Suiren, Zhao Helium tanker), calculated by script; APPROVED by Andrzej 06.12.2026 (Galactic economy, claude/Ekonomia_przybysze_statki.md item 7; implemented by the Ground vehicles chat)"
 zakon_oplata_gospodarza_mies_kr,11750,"host fee to the Order per Order member per month when the salary cannot be read (average salary of Order people 9,793 Kr × 1.2); normally zakon_oplata_mnoznik_pensji applies; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit 2026-12, decision 7)"
 sklep_STN-60846,CORP-0005,"kto sprzedaje zapasy statkom przy bazie Lassell (Lassell Company Store); cena = cennik_ziemi + fracht kuriera bazy (decyzja Andrzeja 4, Wielki audyt 2026-12)"
-korporacje_w_ksiedze,CORP-0003;CORP-0004;CORP-0005;CORP-0014;CORP-0015;CORP-0016,"corporations tracked in the ledger: salaries of their people to CLR-0001, fleet parts, canteen and shop at cost; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C18)"
+korporacje_w_ksiedze,CORP-0003;CORP-0004;CORP-0005;CORP-0014;CORP-0015;CORP-0016;CORP-0017,"corporations tracked in the ledger: salaries of their people to CLR-0001, fleet parts, canteen and shop at cost; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C18)"
 posilki_dziennie,3,"meals in the base canteen per person per day, paid by the base owner (employee benefit); APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C18)"
 dostawa_helu_CORP-0003,SHIP-SUIREN;helium_3=690;deuterium=440,"tanker;product=t per run: revenue on the day of delivery to Earth at the price from cennik_ziemi.csv (payer EXT:BUYER); fuel on departure from Earth from ceny_przewozu.csv; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C18)"
 dywidenda_CORP-0003,50,"% of the year's profit (from the ledger) paid on 31 December according to udzialy.csv; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C18)"
-kredyt_statku_firmy,SOLE-0001;SOLE-0002;SOLE-0004;SOLE-0005,"SOLE companies with a ship on credit (60 %, 7 %, 10 years): the check watches the ship loan row in dlugi.csv; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C13)"
+kredyt_statku_firmy,SOLE-0001;SOLE-0002;SOLE-0004;SOLE-0005;SOLE-0008;SOLE-0009;SOLE-0010;SOLE-0011,"SOLE companies with a ship on credit (60 %, 7 %, 10 years): the check watches the ship loan row in dlugi.csv; APPROVED by Andrzej 06.12.2026 (Galactic economy, Great audit C13)"
 kredyt_statku_proc,60,"loan for a newcomer's ship (--przybysz --kredyt): part of the ship's price on credit, %; Wei Wang's terms (Galactic economy, APPROVED by Andrzej 06.12.2026)"
 kredyt_statku_oproc,7,"loan for a newcomer's ship: annual interest rate, % (as for Wei Wang, APPROVED 06.12.2026)"
 kredyt_statku_lat,10,"loan for a newcomer's ship: years of repayment, monthly annuity instalments (as for Wei Wang, APPROVED 06.12.2026)"
@@ -270,7 +270,7 @@ gornictwo_dv_kms,20,"Δv kursu w jedną stronę (km/s) do paliwa (wzór rakietow
 gornictwo_pas_au,2.77,odległość pasa (Ceres) od Słońca w manewry.csv (AU)
 gornictwo_port,STN-34912,"port barek w pasie: Ceres Port (wodór, zapasy)"
 gornictwo_port_l1,STN-21713,"port barek przy L1: Varnholt L1 Exchange (wodór z Księżyca, zapasy)"
-gornictwo_stocznia_zuzycie_t_mies,400,materiał stoczni Lagrange Yards na budowy i naprawy dla klientów z mgły (t/mies.)
+gornictwo_stocznia_zuzycie_t_mies,0,"WYŁĄCZONE (Andrzej 15.12.2026): stocznia w pełni liczona, materiał zużywają prawdziwe zamówienia (stocznia_budowa.py); było 400 t/mies. dla klientów z mgły"
 gornictwo_stocznia_import_kr_t,97540,stal z Ziemi przy L1 (Kr/t): 540 + wyniesienie 80 000 + fracht 17 000
 gornictwo_stocznia_marza_proc,25,stocznia: przychód z budów = zużyty materiał × cena importu × (1 + marża)
 gornictwo_stocznia_uzysk_proc,90,"z 1 t rudy żelazo-nikiel stocznia ma 0,9 t materiału (przetop, żużel)"
@@ -294,3 +294,26 @@ gosp_jedzenie_proc,12,% dochodu netto domowników: posiłki z zapasów stacji dl
 gosp_statek_proc,5,% dochodu netto domowników: gospodarstwo HOME na statku (kajutę i jedzenie daje pracodawca): drobne zakupy w kantynie statku (Muse M21: załoga ok. 11 % razem z wydatkami osobistymi)
 kantyna_statku_koszt_proc,70,% przychodu miesiąca kantyny statku: jedzenie z zapasów statku i praca kuchni → właściciel statku (EXT); reszta zostaje jako zysk kantyny
 zamowienie_zaliczka_proc,30,"% wartości hurtu płacone przy zamówieniu towaru z daleka (magazyn_zamowienia.csv zaliczka_kr), reszta przy odbiorze (Muse M15: raty przy etapach)"
+stocznia_h_na_t,400,roboczogodziny na tonę suchej masy przy montażu z modułów (Muse M10: 250–600)
+stocznia_pierwszy_egz_mnoznik,2.5,"pierwszy egzemplarz nowej klasy: × roboczogodziny (Muse M10: ×3–×10, M14: ×2,5); cena rośnie o pierwiastek z mnożnika"
+stocznia_udzial_robotow_proc,80,% godzin fizycznych robionych przez roboty (Muse M10: 70–90 %)
+stocznia_h_czlowiek_dzien,6,"godziny produktywnej pracy pracownika produkcji na dobę (zmiany, przerwy, szkolenia, wolne)"
+stocznia_material_t_na_t,1.10,t materiału na tonę statku (Muse M10)
+stocznia_kara_proc_dzien,0.05,% ceny za dzień opóźnienia po terminie (Muse M15)
+stocznia_kara_proc_max,8,% ceny: górna granica kary (Muse M15)
+stocznia_przebudowa_proc,40,% godzin i ceny nowego statku przy przebudowie (Muse M15: 30–45 %)
+stocznia_przebudowa_komponenty_proc,50,% komponentów nowego statku przy przebudowie
+stocznia_naprawa_proc,4,% godzin i ceny nowego statku przy przeglądzie / naprawie (Muse M10: przegląd 3–8 % wartości)
+stocznia_naprawa_prog_proc,60,statek przy L1 ze stanem sprzętu poniżej tego % dostaje zamówienie naprawy (płaci właściciel); Andrzej 15.12.2026
+stocznia_zamowienie_proc_mies,2,"% na miesiąc, że firma z flotą i kontem ≥ 2 × cena statku zamówi nowy statek swojej klasy (popyt świata)"
+stocznia_bog_prog_kr,3000000000,
+stocznia_termin_dni,540,dni od podpisania do terminu przy zamówieniach z popytu świata
+stocznia_robot_naprawa_dni,3,dni naprawy robota po awarii
+stocznia_czesci_kg_na_proc,200,kg części = 1 % zapasu „spare parts” stacji
+kestrel_oplata_proc,1,"% rocznie: opłata za zarządzanie Kestrel Deep Capital (Muse M29: mały fundusz aktywny 1,0 %); klient dostaje stopę funduszu minus opłata (dobry rok: netto = inwestycje_procent_rok)"
+kestrel_zly_rok_proc,25,% szans na zły rok rynku (Muse M3: −10 … −15 %)
+kestrel_krach_proc,4,"% szans na krach (Muse M3: rzadki, −25 … −35 %)"
+kestrel_koszty_proc_oplaty,60,% opłaty Kestrela na ludzi i biuro centrali na Ziemi (mgła); reszta zostaje w funduszu
+fundacja_wydatki_proc_rok,4,% kapitału fundacji wydawane rocznie na cel (Muse M12/M31: reguła 4 %)
+fundacja_prog_kr,50000000,"Kr majątku osoby (× 20 dla firmy): kandydat na założyciela fundacji (silnik wskazuje, decyduje Andrzej)"
+biuro_CORP-0017,1000000;CORP-0014,"Compact Charter Lines: biuro, doki i opłaty stałe w Lagrange Yards (Muse M30: 1,0 mln Kr/mies.) płaci właścicielowi stacji Lagrange Yards Operations"

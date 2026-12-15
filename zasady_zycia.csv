@@ -215,3 +215,7 @@ korupcja_zakon_proc,0.5,"% ludzi Zakonu, którzy biorą (Zakon prawie nieprzekup
 korupcja_lapowka_pensji,0.2,"łapówka od dilera miesięcznie = × pensja brutto funkcjonariusza (Muse M5: 0,05–0,5 pensji); na ukryte saldo w korupcja.csv"
 korupcja_lapowka_mnoznik,0.2,"mnożnik szansy wpadki dilera, gdy płaci łapówkę (Muse M24: wykrycie 8–15 % bez łapówki, 1–3 % z łapówką)"
 korupcja_wspolna_wpadka_proc,50,"% szansy, że przy wpadce dilera wyda się też łapówkarz, który od niego brał"
+energia_paliwo_kwh_kg,160000000,"kWh ciepła z 1 kg paliwa D-He3 (rząd 5,8 × 10¹⁴ J/kg); paliwo reaktora w raporcie miesiąca"
+energia_sprawnosc,0.35,sprawność zamiany ciepła reaktora na prąd
+energia_woda_bez_odzysku_mnoznik,20,"ile razy szybciej ubywa wody, gdy podtrzymanie życia nie ma prądu (odzysk ok. 98 % → bez odzysku ok. 20–50 ×; Muse M8)"
+hydroponika_pokrycie_STN-59798,0.2,pokrycie świeżej żywności z hydroponiki 1 000 m² stoczni (Y4)

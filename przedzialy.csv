@@ -167,3 +167,52 @@ SHIP-YEBOAH,C7,Life support,,38.4,44.8,spine,Life support,57-63,17:Air plant; 18
 SHIP-YEBOAH,C8,Reactor,,44.8,54.4,spine,Engine room,64-77,"19:Fission reactor, power plant; 20:Radiators",19:64-70; 20:71-77
 SHIP-YEBOAH,C9,Fuel tanks,,54.4,156.8,spine,Engine room,78-92,21:Fuel tanks,21:78-92
 SHIP-YEBOAH,C10,Main drive,,156.8,166.4,spine,Engine room,93-100,"22:Main drive, plasma thrusters; 23:Thrusters",22:93-97; 23:98-100
+STN-59798,Y1,Habitat A,,,,orbit,Habitat A,01-10,1:Quarters A; 2:Refuges 1–6; 3:Air and water loop A,
+STN-59798,Y2,Habitat B,,,,orbit,Habitat B,11-20,4:Quarters B; 5:Refuges 7–12; 6:Air and water loop B,
+STN-59798,Y3,Habitat C,,,,orbit,Habitat C,21-30,7:Quarters C; 8:Refuges 13–18; 9:Air and water loop C,
+STN-59798,Y4,Commons,,,,orbit,Commons,31-40,10:Canteen and galley; 11:Clinic; 12:School; 13:Store; 14:Refuges 19–24; 15:Hydroponics,
+STN-59798,Y5,Operations,,,,orbit,Operations,41-50,16:Yard control and dock traffic; 17:Offices; 18:Refuges 25–30,
+STN-59798,Y6,Grand dock,,,,orbit,Grand dock,51-60,19:Grand dock (Halley class); 20:Gantry cranes,
+STN-59798,Y7,Medium docks,,,,orbit,Medium docks,61-70,21:Medium dock 1; 22:Medium dock 2; 23:Repair dock,
+STN-59798,Y8,Workshops and smelter,,,,orbit,Workshops and smelter,71-80,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuges 31–36,
+STN-59798,Y9,Power,,,,orbit,Power,81-90,28:Solar arrays; 29:Fission reactor; 30:Radiators,
+STN-59798,Y10,Life support and stores,,,,orbit,Life support and stores,91-00,31:Water treatment; 32:Air plant; 33:Stores and cold store,
+SHIP-HALYARD,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-HALYARD,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pod 1,5:16-21; 6:22-26; 19:27-28
+SHIP-HALYARD,C3,Medbay,,12.8,19.2,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-HALYARD,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-HALYARD,C5,Cargo hold,,25.6,32,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-HALYARD,C6,Life support,,32,38.4,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-HALYARD,C7,Reactor,,38.4,48,spine,Engine room,65-79,"14:Fusion reactor, D-D, heavy neutron shield; 15:Radiators",14:65-71; 15:72-79
+SHIP-HALYARD,C8,Fuel tanks,,48,57.6,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-HALYARD,C9,Main drive,,57.6,67.2,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-BOWLINE,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-BOWLINE,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pod 1,5:16-21; 6:22-26; 19:27-28
+SHIP-BOWLINE,C3,Medbay,,12.8,19.2,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-BOWLINE,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-BOWLINE,C5,Cargo hold,,25.6,32,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-BOWLINE,C6,Life support,,32,38.4,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-BOWLINE,C7,Reactor,,38.4,48,spine,Engine room,65-79,"14:Fusion reactor, D-D, heavy neutron shield; 15:Radiators",14:65-71; 15:72-79
+SHIP-BOWLINE,C8,Fuel tanks,,48,57.6,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-BOWLINE,C9,Main drive,,57.6,67.2,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-MAINSTAY,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-11,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-02; 2:03-05; 3:06-08; 4:09-11
+SHIP-MAINSTAY,C2,Crew quarters and galley,,6.4,16,spine,Galley and quarters,12-22,5:Crew quarters; 6:Galley and mess; 21:Escape pods 1–5,5:12-16; 6:17-20; 21:21-22
+SHIP-MAINSTAY,C3,Medbay,,16,22.4,spine,Medbay,23-28,"7:Medbay, 6 beds",7:23-28
+SHIP-MAINSTAY,C4,Slow berths deck,,22.4,28.8,spine,Corridors and airlocks,29-37,8:Slow berths,8:29-37
+SHIP-MAINSTAY,C5,Airlock and docking collar,,28.8,35.2,spine,Corridors and airlocks,38-43,9:Airlock; 10:Docking collar,9:38-40; 10:41-43
+SHIP-MAINSTAY,C6,Cargo hold 1,,35.2,41.6,spine,Cargo hold,44-54,11:Cargo; 12:Cargo crane,11:44-48; 12:49-54
+SHIP-MAINSTAY,C7,Cargo hold 2,,41.6,48,spine,Cargo hold,55-66,13:Cargo,13:55-66
+SHIP-MAINSTAY,C8,Life support,,48,54.4,spine,Life support,67-72,14:Air plant; 15:Water recycler,14:67-69; 15:70-72
+SHIP-MAINSTAY,C9,Reactor,,54.4,64,spine,Engine room,73-84,"16:Fusion reactor, D-D, heavy neutron shield; 17:Radiators",16:73-78; 17:79-84
+SHIP-MAINSTAY,C10,Fuel tanks,,64,96,spine,Engine room,85-93,18:Fuel tanks,18:85-93
+SHIP-MAINSTAY,C11,Main drive,,96,105.6,spine,Engine room,94-100,"19:Main drive, fusion; 20:Thrusters",19:94-96; 20:97-100
+SHIP-LANTERN,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-13,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-06; 3:07-09; 4:10-13
+SHIP-LANTERN,C2,Crew quarters and galley,,6.4,16,spine,Galley and quarters,14-25,5:Crew quarters; 6:Galley and mess; 20:Escape pods 1–6,5:14-17; 20:18-19; 6:20-25
+SHIP-LANTERN,C3,Medbay,,16,22.4,spine,Medbay,26-31,"7:Medbay, 6 beds",7:26-31
+SHIP-LANTERN,C4,Passenger berths deck,,22.4,28.8,spine,Corridors and airlocks,32-42,8:Packet cabins,8:32-42
+SHIP-LANTERN,C5,Airlock and docking collar,,28.8,35.2,spine,Corridors and airlocks,43-48,9:Airlock; 10:Docking collar,9:43-45; 10:46-48
+SHIP-LANTERN,C6,Cargo hold,,35.2,41.6,spine,Cargo hold,49-61,11:Cargo; 12:Cargo crane,11:49-54; 12:55-61
+SHIP-LANTERN,C7,Life support,,41.6,48,spine,Life support,62-69,13:Air plant; 14:Water recycler,13:62-65; 14:66-69
+SHIP-LANTERN,C8,Reactor,,48,57.6,spine,Engine room,70-82,"15:Fusion reactor, D-D, heavy neutron shield; 16:Radiators",15:70-75; 16:76-82
+SHIP-LANTERN,C9,Fuel tanks,,57.6,73.6,spine,Engine room,83-92,17:Fuel tanks,17:83-92
+SHIP-LANTERN,C10,Main drive,,73.6,83.2,spine,Engine room,93-100,"18:Main drive, fusion; 19:Thrusters",18:93-96; 19:97-100

@@ -96,6 +96,7 @@ PY,Paraguay,Paragwaj,country code (people numbers),kod kraju (numery ludzi),coun
 RCS,reaction control system,silniczki manewrowe,small thrusters for turning and docking,małe silniczki do obracania i dokowania,technology
 REC,Records,zapis i archiwa,skill (level 1–10),umiejętność (poziom 1–10),skill
 RES,Research,badania naukowe,skill (level 1–10),umiejętność (poziom 1–10),skill
+ROB,Shipyard robot,robot stoczniowy,robot of the Lagrange Yards shipyard (roboty.csv),robot stoczni Lagrange Yards (roboty.csv),equipment
 RU,Russia,Rosja,country code (people numbers),kod kraju (numery ludzi),country
 SA,Saudi Arabia,Arabia Saudyjska,country code (people numbers),kod kraju (numery ludzi),country
 SC,Atmospheric mining aerospacecraft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
