@@ -258,7 +258,7 @@ CN-62110,Lassell Station (Zhao Helium Corporation),7590,20,550,10501,2364,0,Quar
 CN-41489,Lassell Station (Zhao Helium Corporation),9670,20,200,10215,36992,0,Quarters at Lassell Station; flat on Earth (CN),95000,savings,0,0,BANK-0002
 CN-57389,Lassell Station (Zhao Helium Corporation),9670,20,200,22781,79252,0,Quarters at Lassell Station; flat on Earth (CN),167000,savings,0,0,BANK-0002
 CN-55029,Lassell Station (Zhao Helium Corporation),7750,20,300,23510,36280,0,Quarters at Lassell Station; house on Earth (CN),403000,savings,0,0,BANK-0002
-CN-42896,Lassell Station (Zhao Helium Corporation),9670,20,300,18167,278694,0,Quarters at Lassell Station; house on Earth (CN),373000,savings,0,0,BANK-0002
+CN-42896,Lassell Station (Zhao Helium Corporation),9670,20,300,18167,208994,69700,Quarters at Lassell Station; house on Earth (CN),373000,savings,0,0,BANK-0002
 CN-44779,Lassell Station (Zhao Helium Corporation),7900,20,950,18012,11830,0,Quarters at Lassell Station; flat on Earth (CN),107000,savings,0,0,BANK-0002
 US-93540,Lassell Station (Zhao Helium Corporation),7510,20,450,26448,60220,90300,Quarters at Lassell Station; flat on Earth (US),211000,savings,0,0,BANK-0002
 CN-61147,Lassell Station (Zhao Helium Corporation),9620,20,750,18834,222300,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
@@ -404,4 +404,7 @@ CN-74494,Sokolov (SOLE-0006),6730,20,500,9793,17028,0,Cabin on Sokolov; rented f
 RU-45414,Yeboah (SOLE-0007),0,20,550,0,43096,0,Cabin on Yeboah; house on Earth (RU),291000,savings,0,0,BANK-0001
 IN-64771,Yeboah (SOLE-0007),7600,20,500,11126,6571,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0001
 IN-97323,Yeboah (SOLE-0007),9590,20,1000,30572,30361,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0001
-FR-92943,Yeboah (SOLE-0007),7520,20,800,18280,94447,0,Cabin on Yeboah; rented house on Earth (FR),0,savings,0,0,BANK-0001
+FR-92943,Yeboah (SOLE-0007),7520,20,800,18280,70847,23600,Cabin on Yeboah; rented house on Earth (FR),0,savings,0,0,BANK-0001
+DE-62260,Lassell Station (Zhao Helium Corporation),6680,20,500,13710,15890,0,Quarters at Lassell Station; rented flat on Earth (DE),0,savings,0,0,BANK-0002
+IN-35098,Lassell Station (Zhao Helium Corporation),7700,20,200,6410,0,0,Quarters at Lassell Station; flat on Earth (IN),199000,savings,0,0,BANK-0002
+TR-60497,Lassell Station (Zhao Helium Corporation),8060,20,300,23500,40510,0,Quarters at Lassell Station; house on Earth (TR),309000,savings,0,0,BANK-0002

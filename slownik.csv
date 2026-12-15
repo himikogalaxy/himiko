@@ -851,6 +851,7 @@ Life support technician,Life support technician,technik podtrzymania życia,tech
 Life support watch,Life support watch,wachta podtrzymania życia,,
 "Life support, air and water","Life support, air and water","systemy życia, powietrze i woda",,
 life_decision,life_decision,decyzja życiowa,,
+life_turn,life_turn,zwrot życiowy,,
 Lifeboat 1,Lifeboat 1,szalupa 1,,szalupy (Silnik życia 25.11.2026)
 Lifeboat 2,Lifeboat 2,szalupa 2,,szalupy (Silnik życia 25.11.2026)
 Lifeboat 3,Lifeboat 3,szalupa 3,,szalupy (Silnik życia 25.11.2026)
@@ -1043,6 +1044,7 @@ Plastics,Plastics,Tworzywa,,
 Platinum,Platinum,Platyna,,
 Pocket telescope,Pocket telescope,kieszonkowy teleskop,,
 Point-defence laser,Point-defence laser,laser obrony bliskiej,,
+Polyethylene shielding plates,Polyethylene shielding plates,płyty osłonowe z polietylenu,,Ruach Suitworks (Andrzej 14.12.2026)
 Port Grain Ribbon,Port Grain Ribbon,Wstęga Zbożowa,,
 Post-quantum cryptography,Post-quantum cryptography,kryptografia postkwantowa,,
 Power distribution,Power distribution,rozdzielnia mocy,,
@@ -1083,6 +1085,7 @@ Quarters and galley,Quarters and galley,kwatery i kambuz,,
 Quarters at Lassell Station; rented flat on Earth (AR),Quarters at Lassell Station; rented flat on Earth (AR),wynajmowane mieszkanie na Ziemi,,
 Quarters at Lassell Station; rented flat on Earth (BD),Quarters at Lassell Station; rented flat on Earth (BD),wynajmowane mieszkanie na Ziemi,,
 Quarters at Lassell Station; rented flat on Earth (CN),Quarters at Lassell Station; rented flat on Earth (CN),wynajmowane mieszkanie na Ziemi,,
+Quarters at Lassell Station; rented flat on Earth (DE),Quarters at Lassell Station; rented flat on Earth (DE),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
 Quarters at Lassell Station; rented flat on Earth (DK),Quarters at Lassell Station; rented flat on Earth (DK),wynajmowane mieszkanie na Ziemi,,
 Quarters at Lassell Station; rented flat on Earth (EE),Quarters at Lassell Station; rented flat on Earth (EE),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
 Quarters at Lassell Station; rented flat on Earth (GH),Quarters at Lassell Station; rented flat on Earth (GH),wynajmowane mieszkanie na Ziemi,wynajmowane mieszkanie na Ziemi,
@@ -1304,7 +1307,11 @@ student loan,student loan,kredyt studencki,,
 "Student, physics","Student, physics","student, fizyka","studentka, fizyka",
 Stun gun,Stun gun,ogłuszacz,,
 Suborbital point-to-point rockets,Suborbital point-to-point rockets,rakiety Ziemia–Ziemia,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
+Suit assembler,Suit assembler,monter kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
+Suit designer and owner,Suit designer and owner,projektantka kombinezonów i właścicielka,,Ruach Suitworks (Andrzej 14.12.2026)
 Suit room,Suit room,szatnia skafandrów,,
+Suit workshop,Suit workshop,warsztat kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
+Suit workshop stores and sales,Suit workshop stores and sales,magazyn i sprzedaż kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
 Sulfide ore,Sulfide ore,Ruda siarczkowa,,
 Sulfur,Sulfur,Siarka,,
 Sulfuric acid,Sulfuric acid,Kwas siarkowy,,
@@ -1371,6 +1378,7 @@ Vertical farms and city greenhouses,Vertical farms and city greenhouses,farmy pi
 "veteran, complains","veteran, complains","weteran, narzeka",,
 Viewing lounge,Viewing lounge,salon widokowy,,
 "Violin, old","Violin, old",stare skrzypce,,
+Waiting on Earth for the courier,Waiting on Earth for the courier,czeka na Ziemi na kuriera,,
 Warden,Warden,Wartownik,,
 Warden of the Order,Warden of the Order,wartownik Zakonu,wartowniczka Zakonu,
 Warden rank (Order),Warden rank (Order),stopień Wartowników (Zakon),,insygnia_v2 grupa
@@ -1403,8 +1411,3 @@ Wound Bar,Wound Bar,Belka Rannego,,
 youngest in the detachment,youngest in the detachment,najmłodszy w oddziale,,
 youngest of the crew,youngest of the crew,najmłodsza z załogi,,
 Zero-g fibre and crystal factories,Zero-g fibre and crystal factories,włókna i kryształy z nieważkości,,technologie.csv:nazwa (Andrzej 07.12.2026: 15 nowych technologii)
-Suit designer and owner,Suit designer and owner,projektantka kombinezonów i właścicielka,,Ruach Suitworks (Andrzej 14.12.2026)
-Suit assembler,Suit assembler,monter kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
-Suit workshop stores and sales,Suit workshop stores and sales,magazyn i sprzedaż kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)
-Polyethylene shielding plates,Polyethylene shielding plates,płyty osłonowe z polietylenu,,Ruach Suitworks (Andrzej 14.12.2026)
-Suit workshop,Suit workshop,warsztat kombinezonów,,Ruach Suitworks (Andrzej 14.12.2026)

@@ -388,7 +388,7 @@ PL-42057,Single,1,One alive,"Polish, English, Irish",None,AuDHD,8,Ship and crew,
 IN-74615,Married,3,Both alive,English,Faith of Proof,Good,8,Ship and crew,the Seam,Cabin on Ryugu; flat on Earth (IN),PRF,8,frugal,street chips,Indian,South Asian,,0,,1,0
 CN-93726,Single,0,Both alive,"Chinese, English",Faith of Proof,Good,7,Ship and crew,own career,Cabin on Ryugu; flat on Earth (CN),PRF,7,frugal,,Chinese,East Asian,,0,,0,0
 CN-87140,Single,1,Both alive,"Chinese, English",The Counted,Good,8,Ship and crew,ship and crew,Cabin on Ryugu; house on Earth (CN),CNT,7,normal,,Chinese,East Asian,,0,,0,0
-CN-79381,Divorced,2,Both alive,"Chinese, English, Estonian",None,Good,9,Ship and crew,family,Cabin on Ryugu; flat on Earth (CN),,8,frugal,,Chinese,East Asian,,0,,0,0
+CN-79381,Divorced,2,Both alive,"Chinese, English, Estonian",None,Good,10,Ship and crew,family,Cabin on Ryugu; flat on Earth (CN),,8,frugal,,Chinese,East Asian,,0,,0,0
 ID-68499,Single,2,Both alive,English,Houses of Silence (the Encompassing),"Myopia, wears glasses",8,Ship and crew,home country,Cabin on Itokawa; flat on Earth (ID),SIL,8,frugal,,Indonesian,Southeast Asian,,0,,0,0
 IN-17406,Partner,0,Both dead,English,None,Good,7,Ship and crew,own career,Cabin on Itokawa; rented flat on Earth (IN),,7,lavish,,Indian,South Asian,,0,,0,0
 IT-81664,Single,0,Both alive,"Italian, English",None,Bad back,7,Ship and crew,home country,Cabin on Itokawa; flat on Earth (IT),,7,normal,,Italian,Southern European,,0,,0,0
@@ -405,3 +405,6 @@ RU-45414,Partner,1,Both dead,"Russian, English",Houses of Silence (the Encompass
 IN-64771,Single,0,Both alive,English,None,Old knee injury,8,Ship and crew,home country,Cabin on Yeboah; rented flat on Earth (IN),,8,frugal,,Indian,South Asian,,0,,0,0
 IN-97323,Married,2,Both alive,English,Faith of Proof,Good,9,Ship and crew,the Seam,Cabin on Yeboah; rented flat on Earth (IN),PRF,9,frugal,,Indian,South Asian,,0,,0,0
 FR-92943,Divorced,0,Both alive,English,None,Good,8,Ship and crew,own career,Cabin on Yeboah; rented house on Earth (FR),,8,lavish,,French,Western European,,0,,0,0
+DE-62260,Widowed,0,One alive,"German, English","Private, not stated",Good,7,Company and the base,family,Quarters at Lassell Station; rented flat on Earth (DE),,7,lavish,,German,Central European,,0,,0,0
+IN-35098,Divorced,0,Both alive,"English, Chinese",Faith of Proof,Good,6,Company and the base,ship and crew,Quarters at Lassell Station; flat on Earth (IN),PRF,6,frugal,,Indian,South Asian,,0,,0,0
+TR-60497,Single,0,One alive,"English, Polish",Christianity,Good,7,Company and the base,home country,Quarters at Lassell Station; house on Earth (TR),CHR,7,lavish,alcohol,Turkish,Middle Eastern,,0,,0,0
