@@ -146,3 +146,5 @@ direct_air_capture,Direct air capture,climate,large,ENG,smr,no,2035,,,,,,,,,,,20
 suborbital_p2p,Suborbital point-to-point rockets,transport,medium,ENG,reusable_rockets,no,2042,,,,,,,,,,,2085-08-24
 antimatter_fusion,Antimatter-catalysed fusion,space_drive,giant,PHY;ENG,pulsed_fusion,no,,,,,,,,,,,,2085-08-24
 metallic_hydrogen,Metallic hydrogen fuel,space_drive,giant,PHY;ENG,rt_superconductors,no,,,,,,,,,,,,2085-08-24
+witness_eye,Witness Eye,medicine,medium,DOC;ELE;REC,memory_market;bci,no,,,,,,,,,,,,2085-09-03
+connectome_mapping,Connectome mapping,medicine,large,DOC;BIO;ELE,bci;dna_storage;full_hibernation,no,,,,,,,,,,,,2085-09-03
