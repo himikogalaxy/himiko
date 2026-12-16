@@ -83,6 +83,8 @@ NL,Netherlands,Holandia,country code (people numbers),kod kraju (numery ludzi),c
 NO,Norway,Norwegia,country code (people numbers),kod kraju (numery ludzi),country
 NTR,nuclear thermal rocket,napęd jądrowo-cieplny,drive heating hydrogen in a reactor,napęd grzejący wodór w reaktorze,technology
 OT,Orbital tug,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+Opening,the Opening,Otwarcie,"the night the Rift appeared, 19 October 2084 (0·000 ATR); the count After the Rift starts the next day","noc, w której pojawiła się Szczelina, 19.10.2084 (0·000 ATR); rachuba po Szczelinie zaczyna się dnia następnego",time
+Opening of the Card,the Opening of the Card,Otwarcie Karty,"a habit of the Order: before writing, the Chronicler sits still until the card in his head is clean (not the night of the Rift)","zwyczaj Zakonu: przed pisaniem Kronikarz siedzi bez ruchu, aż karta w głowie będzie czysta (to nie noc Szczeliny)",custom
 PC,Patrol cutter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 PE,Peru,Peru,country code (people numbers),kod kraju (numery ludzi),country
 PH,Philippines,Filipiny,country code (people numbers),kod kraju (numery ludzi),country
@@ -98,6 +100,7 @@ REC,Records,zapis i archiwa,skill (level 1–10),umiejętność (poziom 1–10),
 RES,Research,badania naukowe,skill (level 1–10),umiejętność (poziom 1–10),skill
 ROB,Shipyard robot,robot stoczniowy,robot of the Lagrange Yards shipyard (roboty.csv),robot stoczni Lagrange Yards (roboty.csv),equipment
 RU,Russia,Rosja,country code (people numbers),kod kraju (numery ludzi),country
+Rift,the Rift,Szczelina,"the crack in the sky, 75 AU from the Sun; the Order calls it the Seam (the same thing); it appeared on the night of the Opening, 19 October 2084 (0·000 ATR)","pęknięcie na niebie, 75 AU od Słońca; Zakon nazywa je Szwem (to samo); pojawiło się w noc Otwarcia, 19.10.2084 (0·000 ATR)",place
 SA,Saudi Arabia,Arabia Saudyjska,country code (people numbers),kod kraju (numery ludzi),country
 SC,Atmospheric mining aerospacecraft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 SCR,Small craft and fighters,pilotaż małych jednostek i myśliwców,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -108,6 +111,7 @@ SN,Senegal,Senegal,country code (people numbers),kod kraju (numery ludzi),countr
 SOC,People,ludzie i rozmowa,skill (level 1–10),umiejętność (poziom 1–10),skill
 ST,Supply Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 SV,Long-Range Survey Vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+Seam,the Seam,Szew,the Order's name for the Rift (the same thing),nazwa Szczeliny używana przez Zakon (to samo),place
 TH,Thailand,Tajlandia,country code (people numbers),kod kraju (numery ludzi),country
 TN,Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 TR,Turkey,Turcja,country code (people numbers),kod kraju (numery ludzi),country
