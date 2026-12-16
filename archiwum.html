@@ -263,11 +263,11 @@ body>:not(.gnav):not(.drawer) summary{font-family:Cinzel,Georgia,serif!important
 if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez paska */
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
 var PLIK={overview:'archiwum.html',people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
-  glossary:'slowniczek.html',kosmoradar:'kosmoradar.html',models:'modele3d.html'};
+  glossary:'slowniczek.html',kosmoradar:'kosmoradar.html',models:'modele3d.html',companies:'firmy.html',ships:'statek.html'};
 var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
-  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],glossary:['glossary','GLOSSARY']};
-var TU={start:'overview',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',glossary:'glossary'}[D]||'';
+  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],glossary:['glossary','GLOSSARY']};
+var TU={start:'overview',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',ships:'ships',glossary:'glossary'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function link(v,rn,t,sm){var cur=(v===TU)?' aria-current="page"':'';
@@ -283,15 +283,16 @@ h.innerHTML='<nav class="way" aria-label="Back, home and category">'
 var dr=document.createElement('aside');dr.className='drawer';dr.id='drawer';dr.setAttribute('aria-label','Menu');dr.setAttribute('aria-hidden','true');
 dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦<\/span><span class="dname">CHRONICLES OF HIMIKO<small>ORDER OF ARCHIVISTS<\/small><\/span>'
  +'<button class="drawer-close" type="button" id="drawer-close" aria-label="Close the menu">✕<\/button><\/div><nav aria-label="The whole road">'
- +'<div class="d-head">THE ROAD<\/div>'+link('home','✦','Home')+link('books','I','The Books')+link('apocrypha','II','Apocrypha')
+ +'<div class="d-head">THE ROAD<\/div>'+link('start','▶','Start here')+link('home','✦','Home')+link('books','I','The Books')+link('apocrypha','II','Apocrypha')
  +link('register','III','The Registers')+link('archive','IV','The Warm Archive')
  +'<div class="d-head">THE WORLD<\/div>'+link('institutions','·','Institutions')+link('kosmoradar','·','Kosmoradar')+link('timeline','·','Timeline')+link('models','·','3D Models')
  +'<div class="d-head">PEOPLE<\/div>'+link('heroes','·','Heroes')+link('people','·','People')
- +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('overview','·','Engine Overview')+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')
+ +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('overview','·','Engine Overview')+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')+link('companies','·','Company files')+link('ships','·','Ship files')
  +link('records','·','Records')+link('glossary','·','Glossary')
  +'<div class="d-head">INSTITUTIONS · THEIR OWN DOORS<\/div>'+link('bureau','','Solar Research Bureau','OBSERVARE · METIRI · SCIRE')
  +link('cwn','','Concord World News','CWN · ON AIR NOW')+link('compact','','Compact of Charters','BY CHARTER AND CONSENT')
  +link('bank','','Charter Bank','BANKING FOR THE ROAD OUT')+link('assurance','','Third Signature Assurance','THREE SIGNATURES · ONE PROMISE')
+ +'<div class="d-head">FIND YOUR WAY<\/div>'+link('sitemap','⌖','Site map')
  +'<\/nav><div class="drawer-foot">'+esc(window.HK_STOPKA||'WWW.HIMIKO.WORLD')+'<\/div>';
 var sc=document.createElement('div');sc.className='drawer-scrim';sc.id='drawer-scrim';
 var b=document.body;b.insertBefore(dr,b.firstChild);b.insertBefore(sc,b.firstChild);b.insertBefore(h,b.firstChild);

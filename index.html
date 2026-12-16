@@ -62,6 +62,34 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .entry .num{font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.24em;color:var(--gold)}
 .entry h2{margin:5px 0 4px;font-size:1.12rem;letter-spacing:.06em;line-height:1.25}
 .entry p{margin:0;font-size:1rem;line-height:1.35;color:var(--muted-dark)}
+/* START HERE (Andrzej 16.12.2026): one long entrance above the four, for someone who comes for the first time */
+.entry-start{grid-column:1/-1;display:flex;align-items:center;gap:16px;border-color:var(--gold-bright);
+  background:linear-gradient(90deg,rgba(60,40,14,.9),rgba(20,13,6,.78));padding:18px 18px 16px}
+.entry-start .es-play{flex:none;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold-bright);display:grid;place-items:center;
+  color:var(--gold-bright);font-size:1.2rem;padding-left:4px}
+.entry-start h2{font-size:1.32rem}
+.entry-start .es-go{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.2em;color:var(--gold-bright);white-space:nowrap}
+#start-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
+#start-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
+.st-film{aspect-ratio:16/9;width:100%;border:1px solid var(--line-gold);background:radial-gradient(80% 80% at 50% 40%,rgba(201,164,92,.16),rgba(0,0,0,.6));
+  display:grid;place-items:center;text-align:center;padding:18px;margin:18px 0 8px}
+.st-film b{display:block;font-family:"IBM Plex Mono",monospace;letter-spacing:.2em;font-size:.78rem;color:var(--gold-bright);margin-top:10px}
+.st-film .es-play{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--gold-bright);display:grid;place-items:center;margin:0 auto;color:var(--gold-bright);font-size:1.5rem;padding-left:5px}
+.st-map{margin:10px 0 0;padding-left:20px;display:grid;gap:8px}.st-map b{color:var(--gold-bright);font-weight:600}
+#sitemap-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#sitemap-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
+.sm-h{margin:26px 0 8px;font-family:"IBM Plex Mono",monospace;font-size:.74rem;letter-spacing:.22em;color:var(--gold)}
+.sm-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}@media(min-width:820px){.sm-list{grid-template-columns:repeat(2,1fr)}}
+.sm-item{display:block;width:100%;text-align:left;font:inherit;cursor:pointer;color:var(--cream);background:rgba(20,13,6,.72);border:1px solid var(--line-gold);padding:12px 14px}
+.sm-item:hover,.sm-item:focus-visible{border-color:var(--gold-bright)}.sm-item strong{display:block;font-size:1.08rem;letter-spacing:.03em}.sm-item span{color:var(--muted-dark);font-size:.98rem}
+.st-steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;counter-reset:st}
+.st-steps li{counter-increment:st}
+.st-step{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;font:inherit;text-align:left;cursor:pointer;
+  color:var(--cream);background:rgba(20,13,6,.72);border:1px solid var(--line-gold);padding:14px 14px}
+.st-step:hover,.st-step:focus-visible{border-color:var(--gold-bright)}
+.st-step::before{content:counter(st);width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;font-family:Cinzel,Georgia,serif;color:var(--gold-bright);font-size:1.1rem}
+.st-step strong{display:block;font-size:1.12rem;letter-spacing:.04em}
+.st-step span{color:var(--muted-dark);font-size:1rem;line-height:1.35}
+.st-step em{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.2em;color:var(--gold-bright)}
 .scroll-cue{position:relative;z-index:2;text-align:center;padding:22px 0 26px;
   font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.3em;color:var(--muted-dark)}
 /* phone: the first version again — the original Seam photograph,
@@ -1218,6 +1246,7 @@ img{max-width:100%}
   </div>
   <nav aria-label="The whole road">
     <div class="d-head">THE ROAD</div>
+    <button class="d-link" type="button" data-page="start" data-nav="start"><span class="rn">▶</span>Start here</button>
     <button class="d-link" type="button" data-home data-nav="home"><span class="rn">✦</span>Home</button>
     <button class="d-link" type="button" data-page="books" data-nav="books"><span class="rn">I</span>The Books</button>
     <button class="d-link" type="button" data-page="apocrypha" data-nav="apocrypha"><span class="rn">II</span>Apocrypha</button>
@@ -1237,6 +1266,8 @@ img{max-width:100%}
     <button class="d-link" type="button" data-page="devices" data-nav="devices"><span class="rn">·</span>Devices</button>
     <button class="d-link" type="button" data-page="tech" data-nav="tech"><span class="rn">·</span>Tech Tree</button>
     <button class="d-link" type="button" data-page="market" data-nav="market"><span class="rn">·</span>Market</button>
+    <button class="d-link" type="button" data-page="companies" data-nav="companies"><span class="rn">·</span>Company files</button>
+    <button class="d-link" type="button" data-page="ships" data-nav="ships"><span class="rn">·</span>Ship files</button>
     <button class="d-link" type="button" data-page="records" data-nav="records"><span class="rn">·</span>Records</button>
     <button class="d-link" type="button" data-page="glossary" data-nav="glossary"><span class="rn">·</span>Glossary</button>
     <div class="d-head">INSTITUTIONS · THEIR OWN DOORS</div>
@@ -1254,6 +1285,8 @@ img{max-width:100%}
     <button class="d-link d-inst" type="button" data-open="org-cnsa"><span>Chinese Space Administration</span></button>
     <button class="d-link d-inst" type="button" data-open="org-russia"><span>Russian Federation</span></button>
     <button class="d-link d-inst" type="button" data-open="org-isro"><span>Indian Space Research Organisation</span></button>
+    <div class="d-head">FIND YOUR WAY</div>
+    <button class="d-link" type="button" data-page="sitemap" data-nav="sitemap"><span class="rn">⌖</span>Site map</button>
   </nav>
   <div class="drawer-foot">0·319 ATR · 3 SEP 2085<br>WWW.HIMIKO.WORLD</div>
 </aside>
@@ -1267,10 +1300,17 @@ img{max-width:100%}
   <div class="hero-mid">
     <p class="kept">Kept by the Order of Archivists</p>
     <h1><span class="l1">CHRONICLES</span><span class="of">OF</span><span class="l2">HIMIKO</span></h1>
-    <p class="atr">0·319 ATR<small>29 AUGUST 2085 · TODAY IN THE WORLD</small></p>
+    <p class="atr">0·319 ATR<small>3 SEPTEMBER 2085 · TODAY IN THE WORLD</small></p>
     <p class="hero-line">The <em>UNS Halley</em> is flying for the Seam. We record her days. Beyond it lies <em>Himiko</em> — one galaxy now, holding three ancient cores.</p>
   </div>
-  <nav class="entries" aria-label="Four entrances">
+  <nav class="entries" aria-label="Start here and four entrances">
+    <button class="entry entry-start" type="button" data-page="start">
+      <span class="es-play" aria-hidden="true">▶</span>
+      <span><span class="num">START HERE</span>
+      <h2>New to Himiko?</h2>
+      <p>What this is, what the story is, and where to begin.</p></span>
+      <span class="es-go" aria-hidden="true">BEGIN →</span>
+    </button>
     <button class="entry" type="button" data-page="books">
       <span class="num">I</span>
       <h2>The Books</h2>
@@ -1555,6 +1595,14 @@ img{max-width:100%}
         <span class="md-tag">CHARTERS · CARGO · BONDS</span>
         <strong>The Market</strong>
         <span class="md-sub">What is offered, carried, insured and sealed.</span>
+      </span>
+      <span class="md-go">OPEN →</span>
+    </button>
+    <button class="mini-door door-kosmo" type="button" data-page="companies" aria-label="Open the Company files">
+      <span class="md-text">
+        <span class="md-tag">TWIN BOOKS · SEALED</span>
+        <strong>Company files</strong>
+        <span class="md-sub">Every company: its owners, its money month by month, its charters and dividends.</span>
       </span>
       <span class="md-go">OPEN →</span>
     </button>
@@ -2556,6 +2604,121 @@ img{max-width:100%}
 </div>
 
 <!-- Apocrypha, in full: the shorter texts beside the books -->
+<!-- START HERE (Andrzej 16.12.2026): the first page for someone who comes for the first time.
+     Only sentences already kept elsewhere on this site; the film is still to be made. -->
+<div id="start-view" class="sub-view" hidden>
+  <div class="sub-top">
+    <div class="st-name"><strong>START HERE</strong><span>WHAT THIS IS · WHERE TO BEGIN</span></div>
+  </div>
+  <main class="wrap" style="padding-top:44px">
+    <div class="sec-head">
+      <p class="kicker" style="color:var(--gold)">START HERE</p>
+      <h2>Welcome to the Chronicles of Himiko</h2>
+      <p style="color:var(--muted-dark)">The <em>UNS Halley</em> is flying for the Seam, ninety souls aboard. Beyond it lies <em>Himiko</em> — one galaxy now, holding three ancient cores.</p>
+    </div>
+    <div class="st-film" role="img" aria-label="Place for a short film about the world, still being made">
+      <div><span class="es-play" aria-hidden="true">▶</span><b>A SHORT FILM ABOUT THE WORLD · COMING SOON</b></div>
+    </div>
+    <p>The Order of Archivists keeps the Chronicles: the <strong>Books</strong>, told by a narrator, and the <strong>Registers</strong> of people, ships, places and institutions.</p>
+    <p>Beside them runs the <strong>Warm Archive</strong>: the living engine, counting the world day by day. Every person, every ship and every credit here is counted, and one more day is counted every night.</p>
+    <h3 style="margin-top:30px">Begin in five steps</h3>
+    <ol class="st-steps">
+      <li><button class="st-step" type="button" data-page="books"><span><strong>Read the Books</strong><span>The volumes, one after another, beginning in the Time of the Fog.</span></span><em>OPEN →</em></button></li>
+      <li><button class="st-step" type="button" data-page="halley"><span><strong>Meet the UNS Halley</strong><span>The ship flying for the Seam, and her ninety souls.</span></span><em>OPEN →</em></button></li>
+      <li><button class="st-step" type="button" data-page="heroes"><span><strong>Meet the heroes</strong><span>The great ones, each with a page of their own.</span></span><em>OPEN →</em></button></li>
+      <li><button class="st-step" type="button" data-page="kosmoradar"><span><strong>Watch the world live</strong><span>The map of the Solar System: planets, the Seam and every known ship.</span></span><em>OPEN →</em></button></li>
+      <li><button class="st-step" type="button" data-page="archive"><span><strong>Open the Warm Archive</strong><span>People, ships, companies and their money, counted day by day.</span></span><em>OPEN →</em></button></li>
+    </ol>
+    <h3 style="margin-top:34px">Where everything is</h3>
+    <ul class="st-map">
+      <li><b>People</b> — everyone in the registry, each with a personal file.</li>
+      <li><b>Units</b> — the tree of planets, bases, ships and vehicles.</li>
+      <li><b>Records</b> — every public register in one place.</li>
+      <li><b>Ship files</b> — one page per ship: model, interior, data, crew, history.</li>
+      <li><b>3D models</b> — every ship, base and ground vehicle to turn in your hand.</li>
+      <li><b>Tech tree</b> — what is in use, in development and still ahead.</li>
+      <li><b>Kosmoradar</b> — the live map of the Solar System and every known ship.</li>
+      <li><b>Market</b> — prices, charter rates, the used goods exchange.</li>
+      <li><b>Company files</b> — every company: owners, money month by month, charters, dividends.</li>
+      <li><b>Glossary</b> — every word and abbreviation explained.</li>
+    </ul>
+    <h3 style="margin-top:34px">Seals: what you can trust</h3>
+    <ul class="st-map">
+      <li><b>Sealed by the Order of Archivists</b> — the Books and the records. Written by a human, changed by nobody; true as far as the writer knew.</li>
+      <li><b>Twin Books</b> — the money. Every payment is written twice, in the ledger of the Charter Bank and in the Order's copy; the Order vouches that both agree.</li>
+      <li><b>Research Bureau</b> — the instruments: Kosmoradar, 3D models, the Tech tree. Consistent with current scientific knowledge.</li>
+      <li><b>Unsealed</b> — rumours, propaganda and news such as CWN. Nobody vouches that it is true.</li>
+    </ul>
+    <h3 style="margin-top:34px">What you cannot see</h3>
+    <p>Not everything is on these pages. Some people carry roles nobody knows about. Some accounts are secret and never enter Twin Books. Some companies do business under the surface, and some work in the laboratories is kept quiet. You will not find these things here — but you may notice what they leave behind.</p>
+    <p>Lost? The <b>Site map</b> at the end of the menu lists every page, one tap away.</p>
+    <p>Everything you can see is counted: the Warm Archive moves the world one day forward every night, and the pages change with it. Come back tomorrow and something will have happened.</p>
+  </main>
+  <div class="sub-foot">START HERE · KEPT BY THE ORDER OF ARCHIVISTS<br>0·319 ATR · 3 SEP 2085<br>
+    <button class="sub-back" type="button" data-home>⌂ HOME</button></div>
+</div>
+
+<!-- SITE MAP (Andrzej 16.12.2026: „mapa strony jest bardzo potrzebna”, na końcu menu); kontrola pilnuje, żeby każda strona tu była -->
+<div id="sitemap-view" class="sub-view" hidden>
+  <div class="sub-top">
+    <div class="st-name"><strong>SITE MAP</strong><span>EVERY PAGE · ONE TAP AWAY</span></div>
+  </div>
+  <main class="wrap" style="padding-top:44px">
+    <div class="sec-head">
+      <p class="kicker" style="color:var(--gold)">FIND YOUR WAY</p>
+      <h2>Site map</h2>
+      <p style="color:var(--muted-dark)">Every page of the Chronicles in one place. New here? Begin with <em>Start here</em>.</p>
+    </div>
+    <h3 class="sm-h">THE ROAD</h3>
+    <ul class="sm-list">
+      <li><button class="sm-item" type="button" data-page="start"><strong>Start here</strong><span>What this is and where to begin.</span></button></li>
+      <li><button class="sm-item" type="button" data-home><strong>Home</strong><span>The front page.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="books"><strong>The Books</strong><span>The volumes, beginning in the Time of the Fog.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="apocrypha"><strong>Apocrypha</strong><span>Shorter texts from the margins.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="register"><strong>The Registers</strong><span>People, ships, places and institutions.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="archive"><strong>The Warm Archive</strong><span>The living engine, counting the world day by day.</span></button></li>
+    </ul>
+    <h3 class="sm-h">THE WORLD</h3>
+    <ul class="sm-list">
+      <li><button class="sm-item" type="button" data-page="institutions"><strong>Institutions</strong><span>Bureaus, orders, powers and firms.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="kosmoradar"><strong>Kosmoradar</strong><span>The live map of the Solar System.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="timeline"><strong>Timeline</strong><span>What happened, day by day.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="models"><strong>3D Models</strong><span>Ships, bases and vehicles to turn in your hand.</span></button></li>
+    </ul>
+    <h3 class="sm-h">PEOPLE</h3>
+    <ul class="sm-list">
+      <li><button class="sm-item" type="button" data-page="heroes"><strong>Heroes</strong><span>The main characters.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="elias"><strong>Elias Marden</strong><span>His own page.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="john"><strong>John Smith</strong><span>His own page.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="people"><strong>People</strong><span>Everyone in the registry.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="halley"><strong>UNS Halley</strong><span>The ship flying for the Seam.</span></button></li>
+    </ul>
+    <h3 class="sm-h">COUNTED BY THE ENGINE</h3>
+    <ul class="sm-list">
+      <li><button class="sm-item" type="button" data-page="overview"><strong>Engine Overview</strong><span>How the Warm Archive counts the world.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="units"><strong>Units</strong><span>The tree of planets, bases, ships and vehicles.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="ships"><strong>Ship files</strong><span>One page per ship.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="devices"><strong>Devices</strong><span>Equipment, shelf by shelf.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="tech"><strong>Tech Tree</strong><span>In use, in development, ahead.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="market"><strong>Market</strong><span>Prices, charters, the used goods exchange.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="companies"><strong>Company files</strong><span>Owners, money month by month, dividends.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="records"><strong>Records</strong><span>Every public register in one place.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="glossary"><strong>Glossary</strong><span>Every word explained.</span></button></li>
+    </ul>
+    <h3 class="sm-h">INSTITUTIONS · THEIR OWN DOORS</h3>
+    <ul class="sm-list">
+      <li><button class="sm-item" type="button" data-bureau><strong>Solar Research Bureau</strong><span>The scientific seal.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="cwn"><strong>Concord World News</strong><span>News: unsealed.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="compact"><strong>Compact of Charters</strong><span>By charter and consent.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="bank"><strong>Charter Bank</strong><span>Keeps Twin Books with the Order.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="assurance"><strong>Third Signature Assurance</strong><span>Insurance of the road out.</span></button></li>
+      <li><button class="sm-item" type="button" data-open="org-archivists"><strong>Order of Archivists</strong><span>Keeps the Chronicles.</span></button></li>
+    </ul>
+  </main>
+  <div class="sub-foot">SITE MAP · KEPT BY THE ORDER OF ARCHIVISTS<br>0·319 ATR · 3 SEP 2085<br>
+    <button class="sub-back" type="button" data-home>⌂ HOME</button></div>
+</div>
+
 <div id="apocrypha-view" class="sub-view" hidden>
   <div class="sub-top">
     <div class="st-name"><strong>APOCRYPHA</strong><span>II · FROM THE MARGINS</span></div>
@@ -5188,7 +5351,7 @@ var VIEWS={home:document.getElementById("home-view"),bureau:document.getElementB
   heroes:document.getElementById("heroes-view"),elias:document.getElementById("elias-view"),
   john:document.getElementById("john-view"),devices:document.getElementById("devices-view"),
   tech:document.getElementById("tech-view"),market:document.getElementById("market-view"),
-  glossary:document.getElementById("glossary-view"),
+  glossary:document.getElementById("glossary-view"),start:document.getElementById("start-view"),sitemap:document.getElementById("sitemap-view"),
   units:document.getElementById("units-view"),records:document.getElementById("records-view")};
 function jumpTo(y){
   try{window.scrollTo({top:y,left:0,behavior:"instant"});}
@@ -5206,7 +5369,7 @@ function markNav(name){
     else el.removeAttribute("aria-current");
   });
 }
-var TITLES={halley:"UNS Halley",heroes:"Heroes",elias:"Elias Marden",john:"John Smith",
+var TITLES={sitemap:"Site map",start:"Start here",halley:"UNS Halley",heroes:"Heroes",elias:"Elias Marden",john:"John Smith",
   devices:"Devices",tech:"Tech Tree",market:"Market",glossary:"Glossary",
   units:"Units",records:"Records",
   books:"The Books",apocrypha:"Apocrypha",register:"The Registers",
@@ -5226,7 +5389,7 @@ var CATEGORY={books:["books","THE BOOKS"],apocrypha:["apocrypha","APOCRYPHA"],
   archive:["archive","THE WARM ARCHIVE"],kosmoradar:["kosmoradar","KOSMORADAR"],
   timeline:["timeline","TIMELINE"],models:["models","3D MODELS"],
   devices:["devices","DEVICES"],tech:["tech","TECH TREE"],market:["market","MARKET"],
-  glossary:["glossary","GLOSSARY"],units:["units","UNITS"],records:["records","RECORDS"]};
+  glossary:["glossary","GLOSSARY"],units:["units","UNITS"],records:["records","RECORDS"],start:["start","START HERE"],sitemap:["sitemap","SITE MAP"]};
 var navStack=[], currentView="home", currentEntry=null, currentUnder="register";
 function categoryFor(name){
   if(name==="article") return CATEGORY[currentUnder]||CATEGORY.register;
@@ -5739,7 +5902,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   }
   /* strony silnika są częścią strony (bez ramek): przejście na stronę silnika z tym samym paskiem BACK · HOME · kategoria */
   var ENG={overview:"archiwum.html",people:"ludzie.html",units:"jednostki.html",tech:"drzewko.html",market:"rynek.html",records:"kartoteka.html",
-    glossary:"slowniczek.html",kosmoradar:"kosmoradar.html",models:"modele3d.html"};
+    glossary:"slowniczek.html",kosmoradar:"kosmoradar.html",models:"modele3d.html",companies:"firmy.html",ships:"statek.html"};
   var KLUCZ="hk-strona-stan";
   function zapisz(){try{sessionStorage.setItem(KLUCZ,JSON.stringify({hash:location.hash,stack:navStack,
     view:currentView,entry:currentEntry,under:currentUnder,scroll:window.scrollY||0}));}catch(x){}}
