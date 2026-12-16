@@ -395,14 +395,15 @@ function nav(){
   var h=function(){var ab=$('#hk-about>summary');document.documentElement.style.setProperty('--hknav',n.offsetHeight+'px');
     document.documentElement.style.setProperty('--hkh',(D==='models'?n.offsetHeight+(ab?ab.offsetHeight:0):0)+'px')};h();addEventListener('resize',h);
 }
-// PANEL „About this page” (Andrzej 07.12.2026): treść z strony_opisy.csv; przy pierwszej wizycie zakładki otwarty, potem zwinięty (pamięć przeglądarki, gdy jest)
+// PANEL „About this page” (Andrzej 07.12.2026): treść z strony_opisy.csv. Jak zgoda RODO (Andrzej 0·319 ATR, 16.12.2026): otwiera się sam przy każdej wizycie
+// na każdej stronie, DOPÓKI czytelnik nie kliknie „Got it”; dopiero to kliknięcie zapisuje się w przeglądarce (nowy klucz hk-about-ok, więc stara pamięć się nie liczy)
 function about(){
   if(EMB||!window.HK_ABOUT||$('#hk-about'))return;
   var d=document.createElement('details');d.id='hk-about';d.innerHTML=window.HK_ABOUT;
-  var k='hk-about:'+D,byl=null;try{byl=localStorage.getItem(k)}catch(e){}
-  d.open=byl!=='1';try{localStorage.setItem(k,'1')}catch(e){}
+  var k='hk-about-ok:'+D,byl=null;try{byl=localStorage.getItem(k)}catch(e){}
+  d.open=byl!=='1';
   var n=$('#hk-nav');if(n&&n.parentNode)n.parentNode.insertBefore(d,n.nextSibling);else document.body.insertBefore(d,document.body.firstChild);
-  var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{d.querySelector('summary').focus()}catch(e){}});
+  var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{localStorage.setItem(k,'1')}catch(e){}try{d.querySelector('summary').focus()}catch(e){}});
   d.addEventListener('toggle',function(){try{dispatchEvent(new Event('resize'))}catch(e){}});
   try{dispatchEvent(new Event('resize'))}catch(e){}
 }
