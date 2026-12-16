@@ -273,6 +273,9 @@ body>:not(.gnav):not(.drawer) nav button{flex:none!important}
 body>:not(.gnav):not(.drawer) .sub{font-size:1.05rem}
 body>:not(.gnav):not(.drawer) summary{font-family:Cinzel,Georgia,serif!important;letter-spacing:.04em}
 #hk-about summary small,#hk-about summary span{font-family:"EB Garamond",Georgia,serif!important;letter-spacing:0}
+/* Records: wybór rejestru czytelny na telefonie (test Muse'a 16.12.2026: „lista wyboru biała na białym”). Skrót background z reguły wyżej kasował rozmiar strzałek, a białe gradienty strzałki zalewały całe pole. */
+body>:not(.gnav):not(.drawer) #file{background:#24170a!important;background-image:none!important;color:#f2ead8!important;border:1px solid #c9a45c!important;-webkit-appearance:menulist!important;appearance:auto!important;padding:0 12px!important;box-shadow:none!important}
+body>:not(.gnav):not(.drawer) select option{background:#14100a;color:#f2ead8}
 </style><script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head><body data-hk="units"><script>window.HK_SITE="index.html";window.HK_STOPKA="";window.HK_MENU=[["", [["start", "▶", "Start here"], ["home", "✦", "Home"]]], ["THE STORY", [["books", "I", "The Books"], ["apocrypha", "II", "Apocrypha"], ["heroes", "·", "Heroes"], ["timeline", "·", "Timeline"]]], ["THE WORLD", [["register", "III", "The Registers"], ["people", "·", "People"], ["ships", "·", "Ship files"], ["units", "·", "Units"], ["institutions", "·", "Institutions"], ["companies", "·", "Company files"]]], ["LIVE FROM THE ENGINE", [["archive", "IV", "The Warm Archive"], ["kosmoradar", "·", "Kosmoradar"], ["models", "·", "3D Models"], ["tech", "·", "Tech Tree"], ["market", "·", "Market"], ["devices", "·", "Devices"]]], ["HELP", [["records", "·", "Records"], ["glossary", "·", "Glossary"], ["sitemap", "⌖", "Site map"]]]];/* Nagłówek strony świata na stronach silnika (Andrzej 13.12.2026: silnik ma być częścią strony, bez ramek).
    Ten sam pasek co na stronie głównej: BACK · HOME · kategoria + MENU z szufladą. Kolorystyka działu silnika zostaje.
@@ -505,8 +508,8 @@ async function drzewo(){
  const DZ={};J.forEach(y=>{(DZ[y.nadrzedna]=DZ[y.nadrzedna]||[]).push(y.numer)});const LU={};L.forEach(p=>{if(ZYWI.has(p.status))LU[p.statek]=(LU[p.statek]||0)+1});const ILE={};
  const ile=(n,h=0)=>{if(ILE[n])return ILE[n];let u=0,p=LU[n]||0;if(h<20)(DZ[n]||[]).forEach(c=>{const r=ile(c,h+1);u+=1+r[0];p+=r[1]});return ILE[n]=[u,p]};
  const plakietka=n=>{if(!/^(SYS|PLAN|ROCK|STN|CITY|SHIP)-/.test(n))return '';const [u,p]=ile(n);   // tylko miejsca i statki (gospodarstwo, firma, przedmiot: nie są pojemnikiem)
- if(!u&&!p)return '<span class="ile pusto" title="nothing inside [nic w środku]">empty [pusto]</span>';
-  return `<span class="ile ${u>=20||p>=50?'duzo':'sr'}" title="units and living people inside [jednostki i żywi ludzie w środku]">${u?'🧩 '+u:''}${u&&p?' · ':''}${p?'👥 '+p:''}</span>`};
+ if(!u&&!p)return '<span class="ile pusto" title="'+(window.HK_PUB?'nothing inside':'nothing inside [nic w środku]')+'">empty [pusto]</span>';   // strona publiczna bez polskich dymków (test Muse'a 16.12.2026)
+  return `<span class="ile ${u>=20||p>=50?'duzo':'sr'}" title="${window.HK_PUB?'units and living people inside':'units and living people inside [jednostki i żywi ludzie w środku]'}">${u?'🧩 '+u:''}${u&&p?' · ':''}${p?'👥 '+p:''}</span>`};
  const wezel=(j,g)=>{const dz=g<20?J.filter(y=>y.nadrzedna===j.numer):[];const lu=L.filter(p=>p.statek===j.numer);const zw=Z.filter(a=>a.statek===j.numer);
   
   const KAT=[['HOME','🏠 Households [gospodarstwa domowe]'],['CORP|BANK|CLR|SOLE|PART','🏢 Firms [firmy]'],['SHIP','🚀 Ships and craft [statki i pojazdy]'],['STN|CITY','🏗️ Stations and cities [stacje i miasta]'],['PLAN|ROCK','🪐 Bodies [ciała niebieskie]'],['ITEM|MOD','📦 Items [przedmioty]']];
@@ -515,7 +518,7 @@ async function drzewo(){
   KAT.forEach(([k,naz])=>{const ks=k.split('|');const gr=reszta.filter(y=>ks.includes(kod(y.numer)));if(!gr.length)return;gr.forEach(y=>reszta.splice(reszta.indexOf(y),1));
    // licznik: bezpośrednio + wszystko w środku; katalogi pod korzeniem otwarte (Andrzej 07.12.2026: „są tylko 4 rzeczy”, choć w środku jest wszystko)
    const wsz=gr.reduce((s,y)=>s+1+pod(y.numer),0);
-   w+=`<li><details${g===0?' open':''}><summary>${naz} (${gr.length}${wsz>gr.length?' · '+wsz+' inside [w środku]':''})</summary><ul>${gr.map(y=>wezel(y,g+1)).join('')}</ul></details></li>`});
+   w+=`<li><details${g===0?' open':''}><summary>${naz} (${gr.length}${wsz>gr.length?' · '+wsz+(window.HK_PUB?' inside':' inside [w środku]'):''})</summary><ul>${gr.map(y=>wezel(y,g+1)).join('')}</ul></details></li>`});
   w+=reszta.map(y=>wezel(y,g+1)).join('');
   if(lu.length){const dzialy={};lu.forEach(p=>{(dzialy[p.dzial||'—']=dzialy[p.dzial||'—']||[]).push(p)});const kl=Object.keys(dzialy).sort();
    const li=p=>`<li>${lnk(p.numer,p.numer+' '+p.imie+' '+p.nazwisko)} <span class="note">${esc(p.stopien||'')}</span></li>`;

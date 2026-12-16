@@ -179,6 +179,7 @@ dlug_modyfikacji_lata,10,life decisions W11: the body-modification debt is repai
 przybysz_rola_miner,ROLA-094,żywy świat: rola przybysza typu miner bez statku (jak prospector)
 leki_zapas_mnoznik_Mining Barge,3,"barka górnicza wozi trzykrotny zapas leków na osobę (komplet leki_100proc_t × 3), bo w rocznym locie nie ma gdzie dokupić; Andrzej 14.12.2026: zapas ma starczyć na najgorszy zwykły przypadek, bez zabezpieczeń na bardzo rzadkie katastrofy; z sanitariuszem (sanitariusz_poziom_care) choroba trwa 5–10 dni: 4 choroby × 10 dni = 40 dni chorego, × 3 starcza na 44 dni (bez sanitariusza × 3 starczało tylko na 2 długie choroby, stąd chwilowo × 9); zużycie na chorego dziennie i rutyna / 3"
 sanitariusz_poziom_care,5,"np. kapitan); Care 5 = choroba i uraz trwają normalnie (jakosc_mnoznik 5:1); kreator nadaje sam, --kontrola pilnuje"
+bez_medyka_postoj,tak,"lot w toku kończy się w porcie docelowym; zastępca z Ziemi przychodzi z Care 5; kontrola tylko ostrzega, gdy zastępca jest zamówiony"
 choroba_lekka_proc,70,"stopień choroby z wydarzenia CHOROBA: % lekkich (1–3 dni, pracuje)"
 choroba_srednia_proc,25,"% średnich (4–10 dni, status chory, morale −1)"
 choroba_ciezka_proc,5,"% ciężkich (11–30 dni, łóżko w izbie chorych, morale −2, ryzyko powikłań)"

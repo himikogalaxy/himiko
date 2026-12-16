@@ -377,7 +377,7 @@ var T=PL?{tyt:'Rynek',pod:function(a,z){return 'Ceny na dzień '+a+' (Ziemia: '+
   ce:'Na co ludzie zbierają',oce:'Każdy dorosły ma jeden cel i odkłada na niego z pensji. Dotknij osoby, żeby otworzyć jej teczkę.',
   wy:'Wypadki rynku',owy:'Zdarzenia, które ruszyły cenę mocniej niż zwykle.',
   dr:'Drukarnie części',odr:'Druk metalu jest wolny: kilogramy na godzinę, potem obróbka i kontrola. Drukuje się tylko to, do czego jest wzorzec; elektronika i części precyzyjne dalej płyną z Ziemi. Zużyte części wracają jako złom i recykler robi z nich proszek.',
-  drk:'drukarki sprawne',drz:'zdolność',drd:'kg na dobę',drq:'kolejka',drdn:'dni',drp:'proszek',drs:'złom',drw:'w druku',drm:'stała praca dla innych klientów',drpok:'warsztat pokładowy (bez sprzedaży)',drbrak:'Nie ma jeszcze żadnej drukarni.',drud:'masy części',drzi:'Ziemia',drob:'obróbka i kontrola',drna:'Druk na miejscu',drcena:'z druku',
+  drk:'drukarki sprawne',drz:'zdolność',drd:'kg na dobę',drq:'kolejka',drdn:'dni',drdn1:'dzień',drp:'proszek',drs:'złom',drw:'w druku',drm:'stała praca dla innych klientów',drpok:'warsztat pokładowy (bez sprzedaży)',drbrak:'Nie ma jeszcze żadnej drukarni.',drud:'masy części',drzi:'Ziemia',drob:'obróbka i kontrola',drna:'Druk na miejscu',drcena:'z druku',
   jed:{t:'Kr / t',szt:'Kr / szt.',dzien:'Kr / dzień'},zr:'Źródło',nz:'Narzut handlowy',fr:'Fracht',sp:'Sprzedawca',st:'Na półce',pusta:'pusta półka',wd:'Zamówione, w drodze',wda:'dostawa',wdk:'czeka na następny kurs zaopatrzenia',ev:'Wypadek rynku w tym miesiącu',
   kotw:'cena u źródła',tab:'Pokaż jako tabelę',data:'Data',cena:'Cena',brakh:'Historia zacznie się przy pierwszej wypłacie (1. dzień miesiąca).',
   stan:'stan',pryw:'sprzedaje osoba prywatna',diler:'ze składu giełdy',wyst:'wystawione',brakof:'Dziś nie ma żadnej oferty.',brakce:'Nikt jeszcze nie ma celu: cele losują się przy pierwszej wypłacie.',
@@ -391,7 +391,7 @@ var T=PL?{tyt:'Rynek',pod:function(a,z){return 'Ceny na dzień '+a+' (Ziemia: '+
   ce:'What people are saving for',oce:'Every adult has one goal and puts money aside from pay. Tap a person to open their file.',
   wy:'Market events',owy:'Events that moved a price more than usual.',
   dr:'Parts print shops',odr:'Metal printing is slow: kilograms per hour, then finishing and inspection. Only parts with a pattern can be printed; electronics and precision parts still come from Earth. Worn parts come back as scrap and a recycler turns them into powder.',
-  drk:'printers working',drz:'capacity',drd:'kg per day',drq:'queue',drdn:'days',drp:'powder',drs:'scrap',drw:'being printed',drm:'steady work for other customers',drpok:'on-board workshop (no sales)',drbrak:'There is no print shop yet.',drud:'of parts by mass',drzi:'Earth',drob:'finishing and inspection',drna:'Printed on site',drcena:'printed',
+  drk:'printers working',drz:'capacity',drd:'kg per day',drq:'queue',drdn:'days',drdn1:'day',drp:'powder',drs:'scrap',drw:'being printed',drm:'steady work for other customers',drpok:'on-board workshop (no sales)',drbrak:'There is no print shop yet.',drud:'of parts by mass',drzi:'Earth',drob:'finishing and inspection',drna:'Printed on site',drcena:'printed',
   jed:{t:'Kr / t',szt:'Kr each',dzien:'Kr / day'},zr:'Source',nz:'Trade markup',fr:'Freight',sp:'Seller',st:'In stock',pusta:'empty shelf',wd:'Ordered, on the way',wda:'due',wdk:'waiting for the next supply run',ev:'Market event this month',
   kotw:'price at source',tab:'Show as table',data:'Date',cena:'Price',brakh:'History starts at the first payday (1st day of the month).',
   stan:'condition',pryw:'private seller',diler:'from exchange stock',wyst:'listed',brakof:'No offers today.',brakce:'Nobody has a goal yet: goals are drawn at the first payday.',
@@ -477,7 +477,7 @@ D.czarter.forEach(function(x){$('czarter').appendChild(wiersz(x,true))});
   D.druk.forEach(function(x){var z=el('div','zd');z.appendChild(el('b',null,x.nazwa));z.appendChild(document.createElement('br'));
     var a=[x.miejsce_nazwa];if(x.firma_nazwa&&x.firma_nazwa!==x.nazwa)a.push(x.firma_nazwa);a.push(T.drk+' '+x.sprawne+' / '+x.drukarki);
     if(x.status==='dziala'){a.push(T.drz+' '+kr(x.zdolnosc_kg_doba)+' '+T.drd);if(x.mgla_kg_doba)a.push(T.drm+' '+kr(x.mgla_kg_doba)+' '+T.drd);
-      a.push(T.drq+' '+kr(x.kolejka_kg)+' kg'+(x.kolejka_dni!=null?' ('+String(x.kolejka_dni).replace('.',PL?',':'.')+' '+T.drdn+')':''));
+      a.push(T.drq+' '+kr(x.kolejka_kg)+' kg'+(x.kolejka_dni!=null?' ('+String(x.kolejka_dni).replace('.',PL?',':'.')+' '+(x.kolejka_dni==1?T.drdn1:T.drdn)+')':''));   // test Muse'a 16.12.2026: „1 days”
       if(x.w_druku_kg)a.push(T.drw+' '+kr(x.w_druku_kg)+' kg');if(x.proszek_kg!=null)a.push(T.drp+' '+kr(x.proszek_kg)+' kg');if(x.zlom_kg!=null)a.push(T.drs+' '+kr(x.zlom_kg)+' kg')}
     else a.push(T.drpok);
     z.appendChild(el('span',null,a.join(' · ')));
