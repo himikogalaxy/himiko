@@ -1176,6 +1176,7 @@ img{max-width:100%}
   .gnav-burger{padding:9px 10px;letter-spacing:.1em;gap:8px;flex:none}
 }
 </style>
+<style id="hk-menu">.secondary .doors .door-head{grid-column:1/-1;margin:18px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.26em;color:var(--gold)}.secondary .doors .door-head:first-child{margin-top:0}@media(max-width:560px){.secondary .doors .sec-door:last-child{grid-column:auto}.secondary .doors .sec-door.door-wide{grid-column:1/-1}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}</style>
 <script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -1190,47 +1191,48 @@ img{max-width:100%}
     <button class="way-btn way-cat" type="button" id="way-cat" aria-label="Category" hidden><span id="way-cat-label"></span></button>
   </nav>
   <nav class="gnav-links" aria-label="The whole road">
-    <button class="gnav-link" type="button" data-page="books" data-nav="books">The Books</button>
-    <button class="gnav-link" type="button" data-page="apocrypha" data-nav="apocrypha">Apocrypha</button>
-    <button class="gnav-link" type="button" data-page="register" data-nav="register">The Registers</button>
+    <button class="gnav-link" type="button" data-page="start" data-nav="start">Start here</button>
     <span class="gnav-inst">
-      <button class="gnav-link" type="button" data-page="institutions" data-nav="institutions" aria-haspopup="true">Institutions<span class="caret" aria-hidden="true">▾</span></button>
-      <span class="inst-menu" role="menu" aria-label="Institutions">
-        <span class="im-head">THEIR OWN DOORS</span>
-        <button type="button" data-bureau>Solar Research Bureau<small>OBSERVARE · METIRI · SCIRE</small></button>
-        <button type="button" data-page="cwn">Concord World News<small>CWN · ON AIR NOW</small></button>
-        <button type="button" data-page="compact">Compact of Charters<small>BY CHARTER AND CONSENT</small></button>
-        <button type="button" data-page="bank">Charter Bank<small>BANKING FOR THE ROAD OUT</small></button>
-        <button type="button" data-page="assurance">Third Signature Assurance<small>THREE SIGNATURES · ONE PROMISE</small></button>
-        <span class="im-head">ALSO ENTERED</span>
-        <button type="button" data-open="org-archivists">Order of Archivists</button>
-        <button type="button" data-open="org-seam-order">Order of the Seam</button>
-        <button type="button" data-open="org-clearing">Clearing Union</button>
-        <button type="button" data-open="org-usa">United States</button>
-        <button type="button" data-open="org-eu">European Union</button>
-        <button type="button" data-open="org-cnsa">Chinese Space Administration</button>
-        <button type="button" data-open="org-russia">Russian Federation</button>
-        <button type="button" data-open="org-isro">Indian Space Research Organisation</button>
+      <button class="gnav-link" type="button" data-page="books" data-nav="books" aria-haspopup="true">The Story<span class="caret" aria-hidden="true">▾</span></button>
+      <span class="inst-menu" role="menu" aria-label="The Story">
+        <span class="im-head">THE STORY</span>
+        <button type="button" data-page="books" data-nav="books">The Books</button>
+        <button type="button" data-page="apocrypha" data-nav="apocrypha">Apocrypha</button>
+        <button type="button" data-page="heroes" data-nav="heroes">Heroes</button>
+        <button type="button" data-page="timeline" data-nav="timeline">Timeline</button>
       </span>
     </span>
-    <button class="gnav-link" type="button" data-page="archive" data-nav="archive">The Warm Archive</button>
     <span class="gnav-inst">
-      <button class="gnav-link" type="button" data-page="devices" data-nav="devices" aria-haspopup="true">The Engine<span class="caret" aria-hidden="true">▾</span></button>
-      <span class="inst-menu" role="menu" aria-label="The Engine">
-        <span class="im-head">COUNTED BY THE WARM ARCHIVE</span>
-        <button type="button" data-page="people" data-nav="people">People<small>1097 PEOPLE IN THE REGISTRY</small></button>
-        <button type="button" data-page="heroes" data-nav="heroes">Heroes<small>MAIN CHARACTERS</small></button>
-        <button type="button" data-page="overview" data-nav="overview">Engine Overview<small>TODAY IN THE ENGINE</small></button>
-        <button type="button" data-page="units" data-nav="units">Units<small>424 UNITS COUNTED</small></button>
-        <button type="button" data-page="devices">Devices<small>EQUIPMENT, BY KIND</small></button>
-        <button type="button" data-page="tech" data-nav="tech">Tech Tree<small>147 TECHNOLOGIES</small></button>
-        <button type="button" data-page="market" data-nav="market">Market<small>CHARTERS · CARGO · BONDS</small></button>
-        <button type="button" data-page="records" data-nav="records">Records<small>THE RULES OF THE WORLD</small></button>
-        <button type="button" data-page="glossary" data-nav="glossary">Glossary<small>THE WORDS OF THE WORLD</small></button>
-        <span class="im-head">ALSO FROM THE ENGINE</span>
-        <button type="button" data-page="kosmoradar" data-nav="kosmoradar">Kosmoradar<small>SECTOR R-12, MEASURED</small></button>
-        <button type="button" data-page="timeline" data-nav="timeline">Timeline<small>DATE BY DATE</small></button>
-        <button type="button" data-page="models" data-nav="models">3D Models<small>SHIPS AND STATIONS</small></button>
+      <button class="gnav-link" type="button" data-page="register" data-nav="register" aria-haspopup="true">The World<span class="caret" aria-hidden="true">▾</span></button>
+      <span class="inst-menu" role="menu" aria-label="The World">
+        <span class="im-head">THE WORLD</span>
+        <button type="button" data-page="register" data-nav="register">The Registers</button>
+        <button type="button" data-page="people" data-nav="people">People</button>
+        <button type="button" data-page="ships" data-nav="ships">Ship files</button>
+        <button type="button" data-page="units" data-nav="units">Units</button>
+        <button type="button" data-page="institutions" data-nav="institutions">Institutions</button>
+        <button type="button" data-page="companies" data-nav="companies">Company files</button>
+      </span>
+    </span>
+    <span class="gnav-inst">
+      <button class="gnav-link" type="button" data-page="archive" data-nav="archive" aria-haspopup="true">Live<span class="caret" aria-hidden="true">▾</span></button>
+      <span class="inst-menu" role="menu" aria-label="Live">
+        <span class="im-head">LIVE FROM THE ENGINE</span>
+        <button type="button" data-page="archive" data-nav="archive">The Warm Archive</button>
+        <button type="button" data-page="kosmoradar" data-nav="kosmoradar">Kosmoradar</button>
+        <button type="button" data-page="models" data-nav="models">3D Models</button>
+        <button type="button" data-page="tech" data-nav="tech">Tech Tree</button>
+        <button type="button" data-page="market" data-nav="market">Market</button>
+        <button type="button" data-page="devices" data-nav="devices">Devices</button>
+      </span>
+    </span>
+    <span class="gnav-inst">
+      <button class="gnav-link" type="button" data-page="sitemap" data-nav="sitemap" aria-haspopup="true">Help<span class="caret" aria-hidden="true">▾</span></button>
+      <span class="inst-menu" role="menu" aria-label="Help">
+        <span class="im-head">HELP</span>
+        <button type="button" data-page="records" data-nav="records">Records</button>
+        <button type="button" data-page="glossary" data-nav="glossary">Glossary</button>
+        <button type="button" data-page="sitemap" data-nav="sitemap">Site map</button>
       </span>
     </span>
   </nav>
@@ -1246,47 +1248,30 @@ img{max-width:100%}
     <button class="drawer-close" type="button" id="drawer-close" aria-label="Close the menu">✕</button>
   </div>
   <nav aria-label="The whole road">
-    <div class="d-head">THE ROAD</div>
     <button class="d-link" type="button" data-page="start" data-nav="start"><span class="rn">▶</span>Start here</button>
     <button class="d-link" type="button" data-home data-nav="home"><span class="rn">✦</span>Home</button>
+    <div class="d-head">THE STORY</div>
     <button class="d-link" type="button" data-page="books" data-nav="books"><span class="rn">I</span>The Books</button>
     <button class="d-link" type="button" data-page="apocrypha" data-nav="apocrypha"><span class="rn">II</span>Apocrypha</button>
-    <button class="d-link" type="button" data-page="register" data-nav="register"><span class="rn">III</span>The Registers</button>
-    <button class="d-link" type="button" data-page="archive" data-nav="archive"><span class="rn">IV</span>The Warm Archive</button>
-    <div class="d-head">THE WORLD</div>
-    <button class="d-link" type="button" data-page="institutions" data-nav="institutions"><span class="rn">·</span>Institutions</button>
-    <button class="d-link" type="button" data-page="kosmoradar" data-nav="kosmoradar"><span class="rn">·</span>Kosmoradar</button>
-    <button class="d-link" type="button" data-page="timeline" data-nav="timeline"><span class="rn">·</span>Timeline</button>
-    <button class="d-link" type="button" data-page="models" data-nav="models"><span class="rn">·</span>3D Models</button>
-    <div class="d-head">PEOPLE</div>
     <button class="d-link" type="button" data-page="heroes" data-nav="heroes"><span class="rn">·</span>Heroes</button>
+    <button class="d-link" type="button" data-page="timeline" data-nav="timeline"><span class="rn">·</span>Timeline</button>
+    <div class="d-head">THE WORLD</div>
+    <button class="d-link" type="button" data-page="register" data-nav="register"><span class="rn">III</span>The Registers</button>
     <button class="d-link" type="button" data-page="people" data-nav="people"><span class="rn">·</span>People</button>
-    <div class="d-head">COUNTED BY THE ENGINE</div>
-    <button class="d-link" type="button" data-page="overview" data-nav="overview"><span class="rn">·</span>Engine Overview</button>
+    <button class="d-link" type="button" data-page="ships" data-nav="ships"><span class="rn">·</span>Ship files</button>
     <button class="d-link" type="button" data-page="units" data-nav="units"><span class="rn">·</span>Units</button>
-    <button class="d-link" type="button" data-page="devices" data-nav="devices"><span class="rn">·</span>Devices</button>
+    <button class="d-link" type="button" data-page="institutions" data-nav="institutions"><span class="rn">·</span>Institutions</button>
+    <button class="d-link" type="button" data-page="companies" data-nav="companies"><span class="rn">·</span>Company files</button>
+    <div class="d-head">LIVE FROM THE ENGINE</div>
+    <button class="d-link" type="button" data-page="archive" data-nav="archive"><span class="rn">IV</span>The Warm Archive</button>
+    <button class="d-link" type="button" data-page="kosmoradar" data-nav="kosmoradar"><span class="rn">·</span>Kosmoradar</button>
+    <button class="d-link" type="button" data-page="models" data-nav="models"><span class="rn">·</span>3D Models</button>
     <button class="d-link" type="button" data-page="tech" data-nav="tech"><span class="rn">·</span>Tech Tree</button>
     <button class="d-link" type="button" data-page="market" data-nav="market"><span class="rn">·</span>Market</button>
-    <button class="d-link" type="button" data-page="companies" data-nav="companies"><span class="rn">·</span>Company files</button>
-    <button class="d-link" type="button" data-page="ships" data-nav="ships"><span class="rn">·</span>Ship files</button>
+    <button class="d-link" type="button" data-page="devices" data-nav="devices"><span class="rn">·</span>Devices</button>
+    <div class="d-head">HELP</div>
     <button class="d-link" type="button" data-page="records" data-nav="records"><span class="rn">·</span>Records</button>
     <button class="d-link" type="button" data-page="glossary" data-nav="glossary"><span class="rn">·</span>Glossary</button>
-    <div class="d-head">INSTITUTIONS · THEIR OWN DOORS</div>
-    <button class="d-link d-inst" type="button" data-bureau><span>Solar Research Bureau<small>OBSERVARE · METIRI · SCIRE</small></span></button>
-    <button class="d-link d-inst" type="button" data-page="cwn"><span>Concord World News<small>CWN · ON AIR NOW</small></span></button>
-    <button class="d-link d-inst" type="button" data-page="compact"><span>Compact of Charters<small>BY CHARTER AND CONSENT</small></span></button>
-    <button class="d-link d-inst" type="button" data-page="bank"><span>Charter Bank<small>BANKING FOR THE ROAD OUT</small></span></button>
-    <button class="d-link d-inst" type="button" data-page="assurance"><span>Third Signature Assurance<small>THREE SIGNATURES · ONE PROMISE</small></span></button>
-    <div class="d-head">ALSO ENTERED</div>
-    <button class="d-link d-inst" type="button" data-open="org-archivists"><span>Order of Archivists</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-seam-order"><span>Order of the Seam</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-clearing"><span>Clearing Union</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-usa"><span>United States</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-eu"><span>European Union</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-cnsa"><span>Chinese Space Administration</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-russia"><span>Russian Federation</span></button>
-    <button class="d-link d-inst" type="button" data-open="org-isro"><span>Indian Space Research Organisation</span></button>
-    <div class="d-head">FIND YOUR WAY</div>
     <button class="d-link" type="button" data-page="sitemap" data-nav="sitemap"><span class="rn">⌖</span>Site map</button>
   </nav>
   <div class="drawer-foot">0·319 ATR · 3 SEP 2085<br>WWW.HIMIKO.WORLD</div>
@@ -1340,46 +1325,11 @@ img{max-width:100%}
   <div class="sec-in">
     <div class="sep" aria-hidden="true"><span>✦</span></div>
     <nav class="doors" aria-label="Lesser entrances">
+      <p class="door-head">THE STORY</p>
       <button class="sec-door" type="button" data-page="heroes">
         <span class="sd-tag">MAIN CHARACTERS</span>
         <strong>Heroes</strong>
         <span class="sd-desc">The great ones, each with a page of their own.</span>
-        <span class="sd-go">OPEN →</span>
-      </button>
-      <button class="sec-door" type="button" data-page="people">
-        <span class="sd-tag">1097 PEOPLE</span>
-        <strong>People</strong>
-        <span class="sd-desc">Everyone alive in the world, each with a file of their own.</span>
-        <span class="sd-go">OPEN →</span>
-      </button>
-      <button class="sec-door" type="button" data-page="units">
-        <span class="sd-tag">424 UNITS</span>
-        <strong>Units</strong>
-        <span class="sd-desc">Every crew, watch and team, counted.</span>
-        <span class="sd-go">OPEN →</span>
-      </button>
-      <button class="sec-door" type="button" data-page="devices">
-        <span class="sd-tag">EQUIPMENT</span>
-        <strong>Devices</strong>
-        <span class="sd-desc">Every device, browsed by kind.</span>
-        <span class="sd-go">OPEN →</span>
-      </button>
-      <button class="sec-door" type="button" data-page="tech">
-        <span class="sd-tag">147 TECHNOLOGIES</span>
-        <strong>Tech Tree</strong>
-        <span class="sd-desc">Branch upon branch, tier upon tier.</span>
-        <span class="sd-go">OPEN →</span>
-      </button>
-      <button class="sec-door" type="button" data-page="institutions">
-        <span class="sd-tag">ALSO KEPT</span>
-        <strong>Institutions</strong>
-        <span class="sd-desc">Bureaus, orders and powers.</span>
-        <span class="sd-go">OPEN →</span>
-      </button>
-      <button class="sec-door" type="button" data-page="kosmoradar">
-        <span class="sd-tag">SECTOR CHART</span>
-        <strong>Kosmoradar</strong>
-        <span class="sd-desc">Sector R-12, measured.</span>
         <span class="sd-go">OPEN →</span>
       </button>
       <button class="sec-door" type="button" data-page="timeline">
@@ -1388,10 +1338,54 @@ img{max-width:100%}
         <span class="sd-desc">Date by date, mark by mark.</span>
         <span class="sd-go">OPEN →</span>
       </button>
+      <p class="door-head">THE WORLD</p>
+      <button class="sec-door" type="button" data-page="people">
+        <span class="sd-tag">1097 PEOPLE</span>
+        <strong>People</strong>
+        <span class="sd-desc">Everyone alive in the world, each with a file of their own.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door" type="button" data-page="ships">
+        <span class="sd-tag">ONE PAGE PER SHIP</span>
+        <strong>Ship files</strong>
+        <span class="sd-desc">Model, interior, data, crew and history of every ship.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door" type="button" data-page="units">
+        <span class="sd-tag">424 UNITS</span>
+        <strong>Units</strong>
+        <span class="sd-desc">Every crew, watch and team, counted.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door" type="button" data-page="institutions">
+        <span class="sd-tag">ALSO KEPT</span>
+        <strong>Institutions</strong>
+        <span class="sd-desc">Bureaus, orders and powers.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door door-wide" type="button" data-page="companies">
+        <span class="sd-tag">TWIN BOOKS</span>
+        <strong>Company files</strong>
+        <span class="sd-desc">Every company: owners, money month by month, charters, dividends.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <p class="door-head">LIVE FROM THE ENGINE</p>
+      <button class="sec-door" type="button" data-page="kosmoradar">
+        <span class="sd-tag">SECTOR CHART</span>
+        <strong>Kosmoradar</strong>
+        <span class="sd-desc">Sector R-12, measured.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
       <button class="sec-door" type="button" data-page="models">
         <span class="sd-tag">SHIPS &amp; STATIONS</span>
         <strong>3D Models</strong>
         <span class="sd-desc">Ships and stations, turned in the hand.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door" type="button" data-page="tech">
+        <span class="sd-tag">147 TECHNOLOGIES</span>
+        <strong>Tech Tree</strong>
+        <span class="sd-desc">Branch upon branch, tier upon tier.</span>
         <span class="sd-go">OPEN →</span>
       </button>
       <button class="sec-door" type="button" data-page="market">
@@ -1400,6 +1394,13 @@ img{max-width:100%}
         <span class="sd-desc">What is offered, carried and sealed.</span>
         <span class="sd-go">OPEN →</span>
       </button>
+      <button class="sec-door door-wide" type="button" data-page="devices">
+        <span class="sd-tag">EQUIPMENT</span>
+        <strong>Devices</strong>
+        <span class="sd-desc">Every device, browsed by kind.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <p class="door-head">HELP</p>
       <button class="sec-door" type="button" data-page="records">
         <span class="sd-tag">RULES OF THE WORLD</span>
         <strong>Records</strong>
@@ -1410,6 +1411,12 @@ img{max-width:100%}
         <span class="sd-tag">WORDS OF THE WORLD</span>
         <strong>Glossary</strong>
         <span class="sd-desc">ATR, the Seam, and every word beside them.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door door-wide" type="button" data-page="sitemap">
+        <span class="sd-tag">EVERY PAGE</span>
+        <strong>Site map</strong>
+        <span class="sd-desc">Lost? Every page of the world, one tap away.</span>
         <span class="sd-go">OPEN →</span>
       </button>
     </nav>

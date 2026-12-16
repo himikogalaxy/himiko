@@ -245,7 +245,7 @@ body>:not(.gnav):not(.drawer) summary{font-family:Cinzel,Georgia,serif!important
 #hk-about summary small,#hk-about summary span{font-family:"EB Garamond",Georgia,serif!important;letter-spacing:0}
 </style><script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body data-hk="glossary"><script>window.HK_SITE="index.html";window.HK_STOPKA="";/* Nagłówek strony świata na stronach silnika (Andrzej 13.12.2026: silnik ma być częścią strony, bez ramek).
+<body data-hk="glossary"><script>window.HK_SITE="index.html";window.HK_STOPKA="";window.HK_MENU=[["", [["start", "▶", "Start here"], ["home", "✦", "Home"]]], ["THE STORY", [["books", "I", "The Books"], ["apocrypha", "II", "Apocrypha"], ["heroes", "·", "Heroes"], ["timeline", "·", "Timeline"]]], ["THE WORLD", [["register", "III", "The Registers"], ["people", "·", "People"], ["ships", "·", "Ship files"], ["units", "·", "Units"], ["institutions", "·", "Institutions"], ["companies", "·", "Company files"]]], ["LIVE FROM THE ENGINE", [["archive", "IV", "The Warm Archive"], ["kosmoradar", "·", "Kosmoradar"], ["models", "·", "3D Models"], ["tech", "·", "Tech Tree"], ["market", "·", "Market"], ["devices", "·", "Devices"]]], ["HELP", [["records", "·", "Records"], ["glossary", "·", "Glossary"], ["sitemap", "⌖", "Site map"]]]];/* Nagłówek strony świata na stronach silnika (Andrzej 13.12.2026: silnik ma być częścią strony, bez ramek).
    Ten sam pasek co na stronie głównej: BACK · HOME · kategoria + MENU z szufladą. Kolorystyka działu silnika zostaje.
    Wstawiany przez strona/buduj.py; window.HK_SITE = adres strony głównej (np. "../index.html"). */
 (function(){
@@ -272,16 +272,7 @@ h.innerHTML='<nav class="way" aria-label="Back, home and category">'
 var dr=document.createElement('aside');dr.className='drawer';dr.id='drawer';dr.setAttribute('aria-label','Menu');dr.setAttribute('aria-hidden','true');
 dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦<\/span><span class="dname">CHRONICLES OF HIMIKO<small>ORDER OF ARCHIVISTS<\/small><\/span>'
  +'<button class="drawer-close" type="button" id="drawer-close" aria-label="Close the menu">✕<\/button><\/div><nav aria-label="The whole road">'
- +'<div class="d-head">THE ROAD<\/div>'+link('start','▶','Start here')+link('home','✦','Home')+link('books','I','The Books')+link('apocrypha','II','Apocrypha')
- +link('register','III','The Registers')+link('archive','IV','The Warm Archive')
- +'<div class="d-head">THE WORLD<\/div>'+link('institutions','·','Institutions')+link('kosmoradar','·','Kosmoradar')+link('timeline','·','Timeline')+link('models','·','3D Models')
- +'<div class="d-head">PEOPLE<\/div>'+link('heroes','·','Heroes')+link('people','·','People')
- +'<div class="d-head">COUNTED BY THE ENGINE<\/div>'+link('overview','·','Engine Overview')+link('units','·','Units')+link('devices','·','Devices')+link('tech','·','Tech Tree')+link('market','·','Market')+link('companies','·','Company files')+link('ships','·','Ship files')
- +link('records','·','Records')+link('glossary','·','Glossary')
- +'<div class="d-head">INSTITUTIONS · THEIR OWN DOORS<\/div>'+link('bureau','','Solar Research Bureau','OBSERVARE · METIRI · SCIRE')
- +link('cwn','','Concord World News','CWN · ON AIR NOW')+link('compact','','Compact of Charters','BY CHARTER AND CONSENT')
- +link('bank','','Charter Bank','BANKING FOR THE ROAD OUT')+link('assurance','','Third Signature Assurance','THREE SIGNATURES · ONE PROMISE')
- +'<div class="d-head">FIND YOUR WAY<\/div>'+link('sitemap','⌖','Site map')
+ +(window.HK_MENU||[]).map(function(g){return (g[0]?'<div class="d-head">'+esc(g[0])+'<\/div>':'')+g[1].map(function(p){return link(p[0],p[1],p[2])}).join('')}).join('')   /* jedno menu: strona/menu.py (Andrzej 16.12.2026) */
  +'<\/nav><div class="drawer-foot">'+esc(window.HK_STOPKA||'WWW.HIMIKO.WORLD')+'<\/div>';
 var sc=document.createElement('div');sc.className='drawer-scrim';sc.id='drawer-scrim';
 var b=document.body;b.insertBefore(dr,b.firstChild);b.insertBefore(sc,b.firstChild);b.insertBefore(h,b.firstChild);
