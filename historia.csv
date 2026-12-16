@@ -221,6 +221,10 @@ CA-41473,2026-09-04,58·060 BTR,birth,1,Born (CA)
 CA-41473,2085-09-02,0·318 ATR,arrival,2,Arrived
 CA-41473,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-382
 CA-41473,2085-09-02,0·318 ATR,work,1,Post: Workshop fitter and welder (Lagrange Yards)
+CA-53244,2036-12-20,47·315 BTR,birth,1,Born (CA)
+CA-53244,2085-09-03,0·319 ATR,arrival,2,Entered service
+CA-53244,2085-09-03,0·319 ATR,home,1,Quarters assigned: Torres D3-002
+CA-53244,2085-09-03,0·319 ATR,work,1,"Post: Engineer, reactor and drive (Torres)"
 CA-68204,2053-02-18,31·251 BTR,birth,1,Born (CA)
 CA-68204,2085-09-02,0·318 ATR,arrival,2,Arrived
 CA-68204,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-565
@@ -231,6 +235,10 @@ CA-85121,2057-12-12,26·318 BTR,birth,1,Born (CA)
 CA-85121,2085-09-02,0·318 ATR,arrival,2,Arrived
 CA-85121,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-076
 CA-85121,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
+CA-88054,2034-12-29,49·307 BTR,birth,1,Born (CA)
+CA-88054,2085-09-03,0·319 ATR,arrival,2,Arrived
+CA-88054,2085-09-03,0·319 ATR,home,1,Quarters assigned: Lagrange Y1-L1-028
+CA-88054,2085-09-03,0·319 ATR,work,1,"Post: Managing director, Irtysh Salvage & Tow (Lagrange Yards)"
 CA-89464,2042-12-01,41·333 BTR,birth,1,Born (CA)
 CA-89464,2085-09-02,0·318 ATR,arrival,2,Arrived
 CA-89464,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-571
@@ -611,6 +619,11 @@ CN-49505,2045-12-23,38·310 BTR,birth,1,Born (CN)
 CN-49505,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-49505,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-097
 CN-49505,2085-08-22,0·307 ATR,work,1,Post: Chief Operating Officer (Lassell Station)
+CN-52528,2034-05-22,50·163 BTR,birth,1,Born (CN)
+CN-52528,2085-09-03,0·319 ATR,arrival,2,Entered service
+CN-52528,2085-09-03,0·319 ATR,record,2,Story hook
+CN-52528,2085-09-03,0·319 ATR,home,1,Quarters assigned: Kristoffersen D3-001
+CN-52528,2085-09-03,0·319 ATR,work,1,Post: Tug master of the Kristoffersen (Kristoffersen)
 CN-52690,2043-07-24,41·098 BTR,birth,1,Born (CN)
 CN-52690,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-52690,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-092
@@ -692,6 +705,11 @@ CN-63274,2038-10-17,46·014 BTR,birth,1,Born (CN)
 CN-63274,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-63274,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-086
 CN-63274,2085-08-22,0·307 ATR,work,1,Post: Senior communications technician (Lassell Station)
+CN-63893,2044-01-18,40·285 BTR,birth,1,Born (CN)
+CN-63893,2085-09-03,0·319 ATR,arrival,2,Entered service
+CN-63893,2085-09-03,0·319 ATR,record,2,Story hook
+CN-63893,2085-09-03,0·319 ATR,home,1,Quarters assigned: Torres D3-001
+CN-63893,2085-09-03,0·319 ATR,work,1,Post: Tug master of the Torres (Torres)
 CN-65703,2058-09-15,26·041 BTR,birth,1,Born (CN)
 CN-65703,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-65703,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-046
@@ -846,6 +864,10 @@ CN-87584,2037-05-12,47·172 BTR,birth,1,Born (CN)
 CN-87584,2085-09-02,0·318 ATR,arrival,2,Arrived
 CN-87584,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y3-L1-093
 CN-87584,2085-09-02,0·318 ATR,work,1,Post: Finance and charter-law officer (Lagrange Yards)
+CN-88851,2044-07-07,40·114 BTR,birth,1,Born (CN)
+CN-88851,2085-09-03,0·319 ATR,arrival,2,Entered service
+CN-88851,2085-09-03,0·319 ATR,home,1,Quarters assigned: Torres D3-003
+CN-88851,2085-09-03,0·319 ATR,work,1,Post: Cargo handler (Torres)
 CN-88896,2050-11-02,33·360 BTR,birth,1,Born (CN)
 CN-88896,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-88896,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-078
@@ -882,6 +904,10 @@ CN-97501,2060-01-03,24·296 BTR,birth,1,Born (CN)
 CN-97501,2085-09-02,0·318 ATR,arrival,2,Entered service
 CN-97501,2085-09-02,0·318 ATR,home,1,Quarters assigned: Bowline D3-002
 CN-97501,2085-09-02,0·318 ATR,work,1,"Post: Engineer, reactor and drive (Bowline)"
+CN-97596,2065-08-12,19·073 BTR,birth,1,Born (CN)
+CN-97596,2085-09-03,0·319 ATR,arrival,2,Entered service
+CN-97596,2085-09-03,0·319 ATR,home,1,Quarters assigned: Kristoffersen D3-002
+CN-97596,2085-09-03,0·319 ATR,work,1,Post: Cargo handler (Kristoffersen)
 CN-98760,2046-05-29,38·153 BTR,birth,1,Born (CN)
 CN-98760,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-98760,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-079
@@ -981,6 +1007,7 @@ CORP-0015,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
 CORP-0016,2085-09-01,0·317 ATR,arrival,1,Registered: corporation
 CORP-0017,2085-09-02,0·318 ATR,arrival,1,Registered: corporation
 CORP-0018,2085-09-03,0·319 ATR,arrival,1,Registered: corporation
+CORP-0019,2085-09-03,0·319 ATR,arrival,1,Registered: corporation
 CZ-0001,2047-07-06,37·115 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
@@ -1061,6 +1088,10 @@ CZ-48926,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-565
 CZ-48926,2085-09-02,0·318 ATR,work,1,Post: Power plant operator (Lagrange Yards)
 CZ-49243,2073-01-10,11·285 BTR,birth,1,Born (CZ)
 CZ-49243,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-619
+CZ-61012,2045-08-03,39·087 BTR,birth,1,Born (CZ)
+CZ-61012,2085-09-03,0·319 ATR,arrival,2,Arrived
+CZ-61012,2085-09-03,0·319 ATR,home,1,Quarters assigned: Lagrange Y3-L1-111
+CZ-61012,2085-09-03,0·319 ATR,work,1,Post: Finance officer (Lagrange Yards)
 CZ-62083,2049-03-01,35·241 BTR,birth,1,Born (CZ)
 CZ-62083,2085-09-02,0·318 ATR,arrival,2,Arrived
 CZ-62083,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-622
@@ -1882,6 +1913,10 @@ GB-24951,2025-05-06,59·181 BTR,birth,1,Born (GB)
 GB-24951,2085-09-02,0·318 ATR,arrival,2,Arrived
 GB-24951,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y3-L1-096
 GB-24951,2085-09-02,0·318 ATR,work,1,Post: Marine superintendent (Lagrange Yards)
+GB-25901,2044-04-16,40·196 BTR,birth,1,Born (GB)
+GB-25901,2085-09-03,0·319 ATR,arrival,2,Entered service
+GB-25901,2085-09-03,0·319 ATR,home,1,Quarters assigned: Torres D3-004
+GB-25901,2085-09-03,0·319 ATR,work,1,"Post: Cargo handler, EVA (Torres)"
 GB-27706,2045-11-29,38·334 BTR,birth,1,Born (GB)
 GB-27706,2085-09-02,0·318 ATR,arrival,2,Arrived
 GB-27706,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-304
@@ -2512,6 +2547,8 @@ HOME-0331,2085-09-02,0·318 ATR,arrival,1,Registered: household
 HOME-0332,2085-09-02,0·318 ATR,arrival,1,Registered: household
 HOME-0333,2085-09-02,0·318 ATR,arrival,1,Registered: household
 HOME-0334,2085-09-02,0·318 ATR,arrival,1,Registered: household
+HOME-0335,2085-09-03,0·319 ATR,arrival,1,Registered: household
+HOME-0336,2085-09-03,0·319 ATR,arrival,1,Registered: household
 HR-0001,2048-06-02,36·148 BTR,birth,1,Born (HR)
 HR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-005
 HR-0001,2085-08-15,0·300 ATR,work,1,Post: Offset statistics (Halley)
@@ -2944,6 +2981,10 @@ IN-17406,2027-07-03,57·123 BTR,birth,1,Born (IN)
 IN-17406,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-17406,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-002
 IN-17406,2085-08-31,0·316 ATR,work,1,"Post: Engineer, reactor and thrusters (Itokawa)"
+IN-17576,2035-02-23,49·251 BTR,birth,1,Born (IN)
+IN-17576,2085-09-03,0·319 ATR,arrival,2,Arrived
+IN-17576,2085-09-03,0·319 ATR,home,1,Quarters assigned: Lagrange Y3-L1-114
+IN-17576,2085-09-03,0·319 ATR,work,1,Post: Salvage master (Lagrange Yards)
 IN-20181,2072-04-28,12·177 BTR,birth,1,Born (IN)
 IN-20181,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-602
 IN-20590,2035-12-07,48·329 BTR,birth,1,Born (IN)
@@ -2969,6 +3010,10 @@ IN-37252,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-37252,2085-08-31,0·316 ATR,record,2,Story hook
 IN-37252,2085-08-31,0·316 ATR,home,1,Quarters assigned: Kaguya D3-001
 IN-37252,2085-08-31,0·316 ATR,work,1,Post: Master of the Kaguya (Kaguya)
+IN-47738,2059-06-29,25·119 BTR,birth,1,Born (IN)
+IN-47738,2085-09-03,0·319 ATR,arrival,2,Entered service
+IN-47738,2085-09-03,0·319 ATR,home,1,Quarters assigned: Kristoffersen D3-003
+IN-47738,2085-09-03,0·319 ATR,work,1,"Post: Cargo handler, EVA (Kristoffersen)"
 IN-51713,2037-12-03,46·332 BTR,birth,1,Born (IN)
 IN-51713,2085-09-02,0·318 ATR,arrival,2,Arrived
 IN-51713,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-140
@@ -3992,6 +4037,10 @@ RU-67965,2085-08-22,0·307 ATR,work,1,Post: Head of fleet operations (Lassell St
 RU-90408,2080-04-19,4·184 BTR,birth,1,Born (RU)
 RU-90408,2085-08-22,0·307 ATR,arrival,2,"Kenta Kobayashi (JP-75976), Orla Kelly (IE-99993), Eoin O’Brien (IE-82934) and 17 others: new people —"
 RU-90408,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-104
+RU-99552,2047-02-22,37·249 BTR,birth,1,Born (RU)
+RU-99552,2085-09-03,0·319 ATR,arrival,2,Entered service
+RU-99552,2085-09-03,0·319 ATR,home,1,Quarters assigned: Kristoffersen D3-004
+RU-99552,2085-09-03,0·319 ATR,work,1,"Post: Engineer, reactor and drive (Kristoffersen)"
 SA-35824,2027-10-06,57·028 BTR,birth,1,Born (SA)
 SA-35824,2085-09-02,0·318 ATR,arrival,2,Arrived
 SA-35824,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-478
@@ -4267,6 +4316,9 @@ SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Arrived: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,2,Mostafa Saleh (EG-0002): NO QUARTERS on SHIP-KITTIWAKE for EG-0002 (needed: officer) (Kittiwake)
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,1,Registered: ship
 SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Kittiwake: evacuation drill — Evacuation drill: 15 present, 3 lifeboats"
+SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
+SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,record,2,Story hook
+SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-LANTERN,2085-09-02,0·318 ATR,record,2,Story hook
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Lantern (single-ship company))
@@ -4323,6 +4375,9 @@ SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,Arrived
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,Arrived
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,Arrived
 SHIP-TERN,2085-08-15,0·300 ATR,arrival,1,Registered: craft
+SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
+SHIP-TORRES,2085-09-03,0·319 ATR,record,2,Story hook
+SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
 SHIP-TUDI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SHIP-VIGIL,2083-08-22,1·059 BTR,arrival,1,Registered: ship (Kovács Security)
 SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
@@ -4423,6 +4478,8 @@ SOLE-0008,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
 SOLE-0009,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
 SOLE-0010,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
 SOLE-0011,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
+SOLE-0012,2085-09-03,0·319 ATR,arrival,1,Registered: sole trader
+SOLE-0013,2085-09-03,0·319 ATR,arrival,1,Registered: sole trader
 STN-14191,2085-08-30,0·315 ATR,arrival,1,Registered: base
 STN-21713,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 STN-21713,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
@@ -4482,6 +4539,12 @@ STN-59798,2085-09-02,0·318 ATR,arrival,2,Arrived
 STN-59798,2085-09-02,0·318 ATR,arrival,2,Arrived
 STN-59798,2085-09-02,0·318 ATR,arrival,2,Arrived
 STN-59798,2085-09-02,0·318 ATR,arrival,2,Arrived
+STN-59798,2085-09-03,0·319 ATR,record,2,Story hook
+STN-59798,2085-09-03,0·319 ATR,record,2,Story hook
+STN-59798,2085-09-03,0·319 ATR,arrival,2,Arrived
+STN-59798,2085-09-03,0·319 ATR,arrival,2,Arrived
+STN-59798,2085-09-03,0·319 ATR,arrival,2,Arrived
+STN-59798,2085-09-03,0·319 ATR,arrival,2,Arrived
 STN-59798,2085-09-03,0·319 ATR,work,1,Lifeboat drill
 STN-60846,2074-01-01,10·294 BTR,arrival,1,Registered: base
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
@@ -4807,6 +4870,10 @@ ZA-47021,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505
 ZA-47021,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-047
 ZA-47021,2085-08-22,0·307 ATR,work,1,Post: Administrative clerk (Lassell Station)
 ZA-47021,2085-09-01,0·317 ATR,money,2,Large transaction
+ZA-57386,2056-03-22,28·218 BTR,birth,1,Born (ZA)
+ZA-57386,2085-09-03,0·319 ATR,arrival,2,Arrived
+ZA-57386,2085-09-03,0·319 ATR,home,1,Quarters assigned: Lagrange Y3-L1-117
+ZA-57386,2085-09-03,0·319 ATR,work,1,Post: Tug dispatcher (Lagrange Yards)
 ZA-59691,2054-04-21,30·189 BTR,birth,1,Born (ZA)
 ZA-59691,2085-09-02,0·318 ATR,arrival,2,Arrived
 ZA-59691,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y3-L1-069

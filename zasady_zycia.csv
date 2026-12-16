@@ -177,6 +177,7 @@ loteria_szansa_los,0.000001,life decisions M04: chance to win per ticket (canon:
 kontrakt_lata,5,life decisions W11: an ordinary space work contract lasts this many years and can be extended (Andrzej 07.12.2026)
 dlug_modyfikacji_lata,10,life decisions W11: the body-modification debt is repaid over this many years (repair is expensive; Andrzej 07.12.2026); the contract start is derived from it
 przybysz_rola_miner,ROLA-094,żywy świat: rola przybysza typu miner bez statku (jak prospector)
+przybysz_rola_tug_operator,ROLA-203,żywy świat: rola przybysza typu tug operator (holownik firmy holowniczo-ratowniczej)
 leki_zapas_mnoznik_Mining Barge,3,"barka górnicza wozi trzykrotny zapas leków na osobę (komplet leki_100proc_t × 3), bo w rocznym locie nie ma gdzie dokupić; Andrzej 14.12.2026: zapas ma starczyć na najgorszy zwykły przypadek, bez zabezpieczeń na bardzo rzadkie katastrofy; z sanitariuszem (sanitariusz_poziom_care) choroba trwa 5–10 dni: 4 choroby × 10 dni = 40 dni chorego, × 3 starcza na 44 dni (bez sanitariusza × 3 starczało tylko na 2 długie choroby, stąd chwilowo × 9); zużycie na chorego dziennie i rutyna / 3"
 sanitariusz_poziom_care,5,"np. kapitan); Care 5 = choroba i uraz trwają normalnie (jakosc_mnoznik 5:1); kreator nadaje sam, --kontrola pilnuje"
 bez_medyka_postoj,tak,"lot w toku kończy się w porcie docelowym; zastępca z Ziemi przychodzi z Care 5; kontrola tylko ostrzega, gdy zastępca jest zamówiony"

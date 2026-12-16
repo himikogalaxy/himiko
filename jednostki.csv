@@ -423,3 +423,10 @@ HOME-0331,HOME-0331,,Household Jain / Saxena,household,,IN-83394 50%; Z-3123 50%
 HOME-0332,HOME-0332,,Household Verma,household,,IN-11335 50%; Z-3138 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
 HOME-0333,HOME-0333,,Household Zhang / Zhao,household,,CN-87584 50%; Z-3162 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
 HOME-0334,HOME-0334,,Household Yuan / Zhu,household,,CN-82787 50%; Z-3170 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
+CORP-0019,CORP-0019,,Irtysh Salvage & Tow,corporation,,udzialy.csv,STN-59798,istnieje,2085-09-03,,2085-09-03
+SOLE-0012,SOLE-0012,,Irtysh Salvage & Tow: Torres (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-03,,2085-09-03
+SHIP-TORRES,SHIP-0030,PSV-OT-1099,Torres,ship,Orbital Tug,SOLE-0012,STN-59798,w służbie,2085-09-03,"An orbital tug of Irtysh Salvage & Tow, towing hulls and doing salvage work at Lagrange Yards.",2085-09-03
+SOLE-0013,SOLE-0013,,Irtysh Salvage & Tow: Kristoffersen (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-03,,2085-09-03
+SHIP-KRISTOFFERSEN,SHIP-0031,PSV-OT-8793,Kristoffersen,ship,Orbital Tug,SOLE-0013,STN-59798,w służbie,2085-09-03,"An orbital tug of Irtysh Salvage & Tow, towing hulls and doing salvage work at Lagrange Yards.",2085-09-03
+HOME-0335,HOME-0335,,Household Chan / Morin,household,,CA-88054 50%; Z-3204 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-03,,2085-09-03
+HOME-0336,HOME-0336,,Household Jacobs / Pretorius,household,,ZA-57386 50%; Z-3212 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-03,,2085-09-03

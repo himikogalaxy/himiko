@@ -201,3 +201,8 @@ ROLA-199,Compact Charter Lines,Management,,Specialist,Fleet dispatcher,,,LOG,4-6
 ROLA-200,Compact Charter Lines,Management,,Specialist,Charter broker,,,SOC,4-6,LOG:4-6,28-55,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,
 ROLA-201,Compact Charter Lines,Management,,Specialist,Finance and charter-law officer,,,LOG,4-6,SOC:3-5,30-58,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,
 ROLA-202,Compact Charter Lines,Management,,Specialist,Marine superintendent,,,ENG,5-7,EVA:2-4;SEC:2-4,35-60,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,
+ROLA-203,Self-employed,Self-employed,,Civilian,Tug master,,,NAV,4-6,ENG:3-5;EVA:2-4,28-58,University,,,,3,,,,zwykły,zatwierdzona,,
+ROLA-204,Irtysh Salvage & Tow,Management,,Director,"Managing director, Irtysh Salvage & Tow",,,CMD,6-8,LOG:4-6;SOC:3-5,45-62,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,
+ROLA-205,Irtysh Salvage & Tow,Management,,Specialist,Salvage master,,,ENG,5-7,EVA:4-6;NAV:3-5,35-60,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,
+ROLA-206,Irtysh Salvage & Tow,Management,,Specialist,Tug dispatcher,,,LOG,4-6,NAV:4-6;COM:3-5,28-55,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,
+ROLA-207,Irtysh Salvage & Tow,Management,,Specialist,Finance officer,,,LOG,4-6,SOC:3-5,30-58,University,Y5 Operations,Refuge shelter,Operations,1,,,,zwykły,zatwierdzona,,

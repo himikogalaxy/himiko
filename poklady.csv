@@ -719,3 +719,33 @@ SHIP-LANTERN,C9,23,Deck 23,70.4,,0.1 (thrust; 0 coasting),0,"Fuel tank level, ac
 SHIP-LANTERN,C10,24,Deck 24,73.6,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","18:Main drive, fusion"
 SHIP-LANTERN,C10,25,Deck 25,76.8,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",19:Thrusters
 SHIP-LANTERN,C10,26,Deck 26,80,,0.1 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-TORRES,C1,1,Deck 1,0,,0,193,Bridge and sensors,1:Antenna; 2:Helm and navigation console
+SHIP-TORRES,C1,2,Deck 2,3.2,,0,193,Bridge and sensors,3:Docking radar
+SHIP-TORRES,C2,3,Deck 3,6.4,,0,193,Quarters and galley,4:Crew quarters; 5:Galley and mess; 6:Air plant
+SHIP-TORRES,C2,4,Deck 4,9.6,,0,193,Quarters and galley,7:Water recycler; 17:Escape pods 1–2
+SHIP-TORRES,C3,5,Deck 5,12.8,,0,193,Airlock and docking collar,8:Airlock
+SHIP-TORRES,C3,6,Deck 6,16,,0,193,Airlock and docking collar,9:Docking collar
+SHIP-TORRES,C4,7,Deck 7,19.2,,0,193,Cargo frame,10:Cargo clamps
+SHIP-TORRES,C4,8,Deck 8,22.4,,0,193,Cargo frame,11:Cryogenic cargo tanks
+SHIP-TORRES,C5,9,Deck 9,25.6,,0,193,"Reactor — machinery deck, full hull width",12:Fusion reactor
+SHIP-TORRES,C5,10,Deck 10,28.8,,0,193,"Reactor — machinery deck, full hull width",13:Radiators
+SHIP-TORRES,C5,11,Deck 11,32,,0,193,"Reactor — machinery deck, full hull width",
+SHIP-TORRES,C6,12,Deck 12,35.2,,0,0,"Fuel tank level, access ladder only",14:Fuel tanks
+SHIP-TORRES,C7,13,Deck 13,38.4,,0,0,"Main drive — machinery, no crew deck",15:Main drive
+SHIP-TORRES,C7,14,Deck 14,41.6,,0,0,"Main drive — machinery, no crew deck",16:Thrusters
+SHIP-TORRES,C7,15,Deck 15,44.8,,0,0,"Main drive — machinery, no crew deck",
+SHIP-KRISTOFFERSEN,C1,1,Deck 1,0,,0,193,Bridge and sensors,1:Antenna; 2:Helm and navigation console
+SHIP-KRISTOFFERSEN,C1,2,Deck 2,3.2,,0,193,Bridge and sensors,3:Docking radar
+SHIP-KRISTOFFERSEN,C2,3,Deck 3,6.4,,0,193,Quarters and galley,4:Crew quarters; 5:Galley and mess; 6:Air plant
+SHIP-KRISTOFFERSEN,C2,4,Deck 4,9.6,,0,193,Quarters and galley,7:Water recycler; 17:Escape pods 1–2
+SHIP-KRISTOFFERSEN,C3,5,Deck 5,12.8,,0,193,Airlock and docking collar,8:Airlock
+SHIP-KRISTOFFERSEN,C3,6,Deck 6,16,,0,193,Airlock and docking collar,9:Docking collar
+SHIP-KRISTOFFERSEN,C4,7,Deck 7,19.2,,0,193,Cargo frame,10:Cargo clamps
+SHIP-KRISTOFFERSEN,C4,8,Deck 8,22.4,,0,193,Cargo frame,11:Cryogenic cargo tanks
+SHIP-KRISTOFFERSEN,C5,9,Deck 9,25.6,,0,193,"Reactor — machinery deck, full hull width",12:Fusion reactor
+SHIP-KRISTOFFERSEN,C5,10,Deck 10,28.8,,0,193,"Reactor — machinery deck, full hull width",13:Radiators
+SHIP-KRISTOFFERSEN,C5,11,Deck 11,32,,0,193,"Reactor — machinery deck, full hull width",
+SHIP-KRISTOFFERSEN,C6,12,Deck 12,35.2,,0,0,"Fuel tank level, access ladder only",14:Fuel tanks
+SHIP-KRISTOFFERSEN,C7,13,Deck 13,38.4,,0,0,"Main drive — machinery, no crew deck",15:Main drive
+SHIP-KRISTOFFERSEN,C7,14,Deck 14,41.6,,0,0,"Main drive — machinery, no crew deck",16:Thrusters
+SHIP-KRISTOFFERSEN,C7,15,Deck 15,44.8,,0,0,"Main drive — machinery, no crew deck",

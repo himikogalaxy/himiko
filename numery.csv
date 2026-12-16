@@ -12,7 +12,7 @@ CL,0001,random
 CLR,0001,seq
 CN,0001,random
 CO,0001,random
-CORP,0018,seq
+CORP,0019,seq
 CZ,0001,random
 DE,0006,random
 DK,0003,random
@@ -27,7 +27,7 @@ FR,0000,random
 GB,0012,random
 GH,0002,random
 GR,0002,random
-HOME,0334,seq
+HOME,0336,seq
 HR,0001,random
 HU,0003,random
 ID,0000,random
@@ -64,9 +64,9 @@ SA,0000,random
 SE,0002,random
 SEAL,0003,seq
 SG,0001,random
-SHIP,0029,seq
+SHIP,0031,seq
 SN,0001,random
-SOLE,0011,seq
+SOLE,0013,seq
 STN,0000,random
 SYS,0001,random
 TH,0000,random
@@ -76,5 +76,5 @@ UA,0000,random
 US,0000,random
 VEH,0008,seq
 VN,0000,random
-WAT,0039,seq
+WAT,0041,seq
 ZA,0001,random
