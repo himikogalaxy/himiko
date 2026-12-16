@@ -73,7 +73,8 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 #start-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
 #start-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 .st-film{aspect-ratio:16/9;width:100%;border:1px solid var(--line-gold);background:radial-gradient(80% 80% at 50% 40%,rgba(201,164,92,.16),rgba(0,0,0,.6));
-  display:grid;place-items:center;text-align:center;padding:18px;margin:18px 0 8px}
+  display:grid;place-items:center;text-align:center;padding:0;margin:18px 0 8px;overflow:hidden}
+.st-film video{width:100%;height:100%;display:block;background:#000}
 .st-film b{display:block;font-family:"IBM Plex Mono",monospace;letter-spacing:.2em;font-size:.78rem;color:var(--gold-bright);margin-top:10px}
 .st-film .es-play{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--gold-bright);display:grid;place-items:center;margin:0 auto;color:var(--gold-bright);font-size:1.5rem;padding-left:5px}
 .st-map{margin:10px 0 0;padding-left:20px;display:grid;gap:8px}.st-map b{color:var(--gold-bright);font-weight:600}
@@ -2518,8 +2519,10 @@ img{max-width:100%}
       <p class="st-def"><strong>Chronicles of Himiko</strong> is a hard science fiction novel series and living simulation engine: humanity's road through the Seam into the Himiko galaxy, where every person, ship and credit is counted day by day.</p>
       <p style="color:var(--muted-dark)">The <em>UNS Halley</em> is on her way to the Seam, braking at half a gravity, ninety souls aboard. Beyond it lies <em>Himiko</em> — one galaxy now, holding three ancient cores.</p>
     </div>
-    <div class="st-film" role="img" aria-label="Place for a short film about the world, still being made">
-      <div><b>A SHORT FILM ABOUT THE WORLD · COMING SOON</b></div>
+    <div class="st-film">
+      <video controls playsinline preload="none" poster="assets/how_to_start_plakat.jpg" aria-label="How to start: a short film about Chronicles of Himiko and where to begin">
+        <source src="assets/how_to_start_1920x1080.mp4" type="video/mp4">
+      </video>
     </div>
     <p class="st-rift">The <strong>Rift</strong> (the Order calls it the <strong>Seam</strong>: the same thing) appeared on the night of the <strong>Opening</strong>, 19 October 2084 (0·000 ATR). The days of the world are counted from the next morning: <strong>ATR</strong>, After the Rift.</p>
     <p>The Order of Archivists keeps the Chronicles: the <strong>Books</strong>, told by a narrator, the <strong>Apocrypha</strong> beside them, and the <strong>Registers</strong> of people, ships, places and institutions.</p>
