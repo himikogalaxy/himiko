@@ -980,6 +980,7 @@ CORP-0014,2085-08-31,0·316 ATR,arrival,1,Registered: corporation (Brandt-Mercie
 CORP-0015,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
 CORP-0016,2085-09-01,0·317 ATR,arrival,1,Registered: corporation
 CORP-0017,2085-09-02,0·318 ATR,arrival,1,Registered: corporation
+CORP-0018,2085-09-03,0·319 ATR,arrival,1,Registered: corporation
 CZ-0001,2047-07-06,37·115 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
@@ -3521,6 +3522,7 @@ NL-0002,2039-08-04,45·088 BTR,birth,1,Born (NL)
 NL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-012
 NL-0002,2085-08-15,0·300 ATR,work,1,Post: Ship's doctor (Halley)
 NL-0002,2085-09-02,0·318 ATR,record,2,Story hook
+NL-0002,2085-09-03,0·319 ATR,work,2,Promoted
 NL-10109,2048-09-09,36·049 BTR,birth,1,Born (NL)
 NL-10109,2085-09-02,0·318 ATR,arrival,2,Arrived
 NL-10109,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-571
@@ -4232,6 +4234,7 @@ SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Story event
 SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Story hook
 SHIP-HALLEY,2085-09-02,0·318 ATR,failure,1,Failure: Medbay
 SHIP-HALLEY,2085-09-03,0·319 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-03,0·319 ATR,work,2,Promoted
 SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,arrival,1,Registered: craft
