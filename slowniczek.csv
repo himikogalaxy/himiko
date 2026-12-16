@@ -43,6 +43,7 @@ FK,Colony Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klas
 FR,France,Francja,country code (people numbers),kod kraju (numery ludzi),country
 FS,Slow Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 FT,"Space fighter, interceptor",,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+Fog,the Fog (Time of the Fog),Mgła,"the years 2027–2028, when people stopped trusting their screens; the Books begin there","lata 2027–2028, w których ludzie przestali ufać swoim ekranom; od nich zaczynają się Księgi",time
 GB,United Kingdom,Wielka Brytania,country code (people numbers),kod kraju (numery ludzi),country
 GCR,galactic cosmic rays,promieniowanie kosmiczne,the radiation of deep space,promieniowanie dalekiego kosmosu,technology
 GH,Ghana,Ghana,country code (people numbers),kod kraju (numery ludzi),country
