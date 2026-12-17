@@ -1,5 +1,5 @@
 statek,przedzial,urzadzenie,od_kiedy,zdarzenie,status,stopien,roboczodni,postep,czesci,sprzet_pkt,naprawione_dnia,uwaga,czesci_kg
 VEH-0008,DRIVE,Drive,2085-08-24,awaria pojazdu naziemnego (praca),naprawione,lekkie,10,10.00,nie potrzeba,0,2085-08-26,,5
 VEH-0006,DRIVE,Drive,2085-08-25,awaria pojazdu naziemnego (praca),naprawione,lekkie,10,10.00,nie potrzeba,0,2085-08-29,,4
-VEH-0007,WORK,Work tool,2085-08-26,awaria pojazdu naziemnego (praca),w naprawie,ciężkie,30,24.00,nie potrzeba,0,,,16
+VEH-0007,WORK,Work tool,2085-08-26,awaria pojazdu naziemnego (praca),w naprawie,ciężkie,30,28.00,nie potrzeba,0,,,16
 SHIP-HALLEY,R2,Medbay,2085-09-02,ZD-0001,naprawione,lekkie,5,5.00,nie potrzeba,1.0,2085-09-03,,11

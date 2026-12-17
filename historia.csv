@@ -88,6 +88,7 @@ BD-0001,2084-10-19,0·000 ATR,relations,1,Rivalry with Emil Strand
 BD-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-011
 BD-0001,2085-08-15,0·300 ATR,work,1,Post: Instrument power supply (Halley)
 BD-0001,2085-09-01,0·317 ATR,money,2,Large transaction
+BD-0001,2085-09-05,0·321 ATR,money,2,Large transaction
 BD-18151,2036-05-11,48·173 BTR,birth,1,Born (BD)
 BD-18151,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 BD-18151,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-003
@@ -514,6 +515,7 @@ CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
+CN-35435,2085-09-05,0·321 ATR,money,2,Large transaction
 CN-35547,2060-03-03,24·236 BTR,birth,1,Born (CN)
 CN-35547,2081-03-21,3·213 BTR,relations,1,Became friends with Arif Ahmed
 CN-35547,2085-08-22,0·307 ATR,arrival,2,"Wei Liu (CN-35547), Arif Ahmed (BD-24729): new people — CN-35547: assignment C5 Archive / Archive does not exist at STN-60846: to be decided; BD-24729: assignment C5 Archive / Archive does not exist at STN-60846: to be decided"
@@ -852,6 +854,7 @@ CN-84733,2032-09-05,52·057 BTR,birth,1,Born (CN)
 CN-84733,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-84733,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-058
 CN-84733,2085-08-22,0·307 ATR,work,1,Post: Storekeeper (Lassell Station)
+CN-84733,2085-09-05,0·321 ATR,family,1,Birthday
 CN-87140,2037-09-11,47·050 BTR,birth,1,Born (CN)
 CN-87140,2085-08-31,0·316 ATR,arrival,2,Entered service
 CN-87140,2085-08-31,0·316 ATR,home,1,Quarters assigned: Ryugu D3-003
@@ -922,6 +925,7 @@ CN-98971,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-063
 CN-98971,2085-08-22,0·307 ATR,work,1,Post: Station services worker (Lassell Station)
 CN-98971,2085-08-27,0·312 ATR,health,1,Xiu Su (CN-98971): illness — ill for 4 days (until 0·316 ATR)
 CN-98971,2085-08-27,0·312 ATR,decision,1,Decision: Strange symptoms → ask for leave
+CN-98971,2085-09-05,0·321 ATR,money,2,Large transaction
 CN-99634,2051-03-24,33·218 BTR,birth,1,Born (CN)
 CN-99634,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-99634,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-089
@@ -1566,6 +1570,7 @@ ES-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-018
 ES-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, calibration (Halley)"
 ES-0001,2085-09-01,0·317 ATR,decision,1,Decision: Take on an apprentice → mentor them
 ES-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Daniel Mercer
+ES-0001,2085-09-05,0·321 ATR,money,2,Large transaction
 ES-0002,2038-11-15,45·350 BTR,birth,1,Born (ES)
 ES-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-019
 ES-0002,2085-08-15,0·300 ATR,work,1,Post: Experimental physicist (Halley)
@@ -1826,6 +1831,7 @@ GB-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Inés Calderón
 GB-0002,2048-11-10,35·352 BTR,birth,1,Born (GB)
 GB-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-021
 GB-0002,2085-08-15,0·300 ATR,work,1,Post: Cold Machines programmer (Halley)
+GB-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0003,2061-06-20,23·127 BTR,birth,1,Born (GB)
 GB-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Piotr Zalewski
 GB-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-022
@@ -1861,6 +1867,11 @@ GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
 GB-0006,2085-09-01,0·317 ATR,money,2,Large transaction
 GB-0006,2085-09-03,0·319 ATR,money,2,Large transaction
 GB-0006,2085-09-04,0·320 ATR,money,2,Large transaction
+GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
+GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
+GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
+GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
+GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0007,2039-11-21,44·344 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
@@ -1874,6 +1885,7 @@ GB-0011,2052-06-17,32·132 BTR,birth,1,Born (GB)
 GB-0011,2085-08-15,0·300 ATR,arrival,2,"Felix Schneider (DE-0006), Su-bin Jang (KR-0004), Yannis Oikonomou (GR-0002) and 2 others: new people — crew: 5 people (Halley)"
 GB-0011,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-021
 GB-0011,2085-08-15,0·300 ATR,work,1,Post: Hydroponics technician (Halley)
+GB-0011,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0012,2043-02-12,41·260 BTR,birth,1,Born (GB)
 GB-0012,2085-08-15,0·300 ATR,arrival,2,Arrived
 GB-0012,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043a
@@ -2039,6 +2051,7 @@ GH-26696,2042-09-05,42·055 BTR,birth,1,Born (GH)
 GH-26696,2085-09-02,0·318 ATR,arrival,2,Arrived
 GH-26696,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-554
 GH-26696,2085-09-02,0·318 ATR,work,1,Post: Teacher (Lagrange Yards)
+GH-26696,2085-09-05,0·321 ATR,family,1,Birthday
 GH-33023,2081-04-12,3·191 BTR,birth,1,Born (GH)
 GH-33023,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-676
 GH-62203,2057-12-05,26·325 BTR,birth,1,Born (GH)
@@ -2787,6 +2800,7 @@ ID-94515,2085-09-02,0·318 ATR,work,1,Post: Navigator (Lantern)
 IE-0001,2043-05-25,41·158 BTR,birth,1,Born (IE)
 IE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-024
 IE-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, coolant lines (Halley)"
+IE-0001,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2034-10-15,50·017 BTR,birth,1,Born (IE)
 IE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-009
 IE-0002,2085-08-15,0·300 ATR,work,1,Post: Quartermaster (Halley)
@@ -2809,6 +2823,11 @@ IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
 IE-0002,2085-09-01,0·317 ATR,money,2,Large transaction
 IE-0002,2085-09-03,0·319 ATR,money,2,Large transaction
 IE-0002,2085-09-04,0·320 ATR,money,2,Large transaction
+IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
+IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
+IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
+IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
+IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0003,2059-06-29,25·119 BTR,birth,1,Born (IE)
 IE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-038
 IE-0003,2085-08-15,0·300 ATR,work,1,Post: Guard (Halley)
@@ -2963,6 +2982,7 @@ IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
+IL-63162,2085-09-05,0·321 ATR,money,2,Large transaction
 IL-74090,2068-07-10,16·105 BTR,birth,1,Born (IL)
 IL-74090,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-599
 IL-94875,2034-12-17,49·319 BTR,birth,1,Born (IL)
@@ -3423,6 +3443,7 @@ MX-32107,2041-09-05,43·055 BTR,birth,1,Born (MX)
 MX-32107,2085-09-02,0·318 ATR,arrival,2,Arrived
 MX-32107,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-584
 MX-32107,2085-09-02,0·318 ATR,work,1,Post: Workshop fitter and welder (Lagrange Yards)
+MX-32107,2085-09-05,0·321 ATR,family,1,Birthday
 MX-35804,2042-12-04,41·330 BTR,birth,1,Born (MX)
 MX-35804,2085-09-02,0·318 ATR,arrival,2,Arrived
 MX-35804,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-605
@@ -4291,6 +4312,11 @@ SHIP-HALLEY,2085-09-03,0·319 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-03,0·319 ATR,work,2,Promoted
 SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
 SHIP-HALLEY,2085-09-04,0·320 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
@@ -4326,6 +4352,9 @@ SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,record,2,Story hook
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
 SHIP-KRISTOFFERSEN,2085-09-04,0·320 ATR,work,1,Lifeboat drill
+SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,record,2,Story hook
+SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,money,2,Large transaction
+SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-LANTERN,2085-09-02,0·318 ATR,record,2,Story hook
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Lantern (single-ship company))
@@ -4371,6 +4400,7 @@ SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Stonechat: evacuation drill — Eva
 SHIP-STONECHAT,2085-09-01,0·317 ATR,record,2,Story hook
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,Large transaction
+SHIP-STONECHAT,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-SUIREN,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,Arrived: Marcin Woźniak
@@ -4386,6 +4416,8 @@ SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-TORRES,2085-09-03,0·319 ATR,record,2,Story hook
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
 SHIP-TORRES,2085-09-04,0·320 ATR,work,1,Lifeboat drill
+SHIP-TORRES,2085-09-05,0·321 ATR,record,2,Story hook
+SHIP-TORRES,2085-09-05,0·321 ATR,record,2,Story hook
 SHIP-TUDI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SHIP-VIGIL,2083-08-22,1·059 BTR,arrival,1,Registered: ship (Kovács Security)
 SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
