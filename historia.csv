@@ -1872,10 +1872,12 @@ GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
+GB-0006,2085-09-06,0·322 ATR,money,2,Large transaction
 GB-0007,2039-11-21,44·344 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
 GB-0007,2085-08-15,0·300 ATR,work,1,"Post: Major, flight liaison officer and Tern pilot (Halley)"
+GB-0007,2085-09-06,0·322 ATR,money,2,Large transaction
 GB-0010,2054-07-22,30·097 BTR,birth,1,Born (GB)
 GB-0010,2085-08-15,0·300 ATR,arrival,2,"Felix Schneider (DE-0006), Su-bin Jang (KR-0004), Yannis Oikonomou (GR-0002) and 2 others: new people — crew: 5 people (Halley)"
 GB-0010,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-020
@@ -2828,6 +2830,7 @@ IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
+IE-0002,2085-09-06,0·322 ATR,money,2,Large transaction
 IE-0003,2059-06-29,25·119 BTR,birth,1,Born (IE)
 IE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-038
 IE-0003,2085-08-15,0·300 ATR,work,1,Post: Guard (Halley)
@@ -3634,6 +3637,7 @@ NL-49925,2051-09-21,33·037 BTR,birth,1,Born (NL)
 NL-49925,2085-09-02,0·318 ATR,arrival,2,Arrived
 NL-49925,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-545
 NL-49925,2085-09-02,0·318 ATR,work,1,Post: Office clerk (Lagrange Yards)
+NL-49925,2085-09-06,0·322 ATR,health,1,Illness
 NL-61001,2034-02-12,50·262 BTR,birth,1,Born (NL)
 NL-61001,2085-09-02,0·318 ATR,arrival,2,Arrived
 NL-61001,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-016
@@ -4317,6 +4321,7 @@ SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-06,0·322 ATR,money,2,Large transaction
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
@@ -4476,6 +4481,7 @@ SN-48592,2040-05-01,44·182 BTR,birth,1,Born (SN)
 SN-48592,2085-09-02,0·318 ATR,arrival,2,Arrived
 SN-48592,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-338
 SN-48592,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
+SN-48592,2085-09-06,0·322 ATR,health,1,Injury
 SN-51206,2082-02-15,2·247 BTR,birth,1,Born (SN)
 SN-51206,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-647
 SN-52446,2065-05-08,19·169 BTR,birth,1,Born (SN)
@@ -4850,6 +4856,7 @@ VEH-0006,2085-08-29,0·314 ATR,failure,1,Repaired: Drive
 VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0007,2085-08-26,0·311 ATR,failure,2,"LS-LD-2: heavy vehicle failure — FAILURE VEH-0007 Work tool: heavy (working), 30 working days: attachment out of action (bucket, drum, hook), machine grounded for repair; vehicle grounded for repair"
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool
+VEH-0007,2085-09-06,0·322 ATR,failure,1,Repaired: Work tool
 VEH-0008,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0008,2085-08-24,0·309 ATR,failure,1,"LS-TG-1: minor vehicle failure — FAILURE VEH-0008 Drive: minor (working), 10 working days: slower, higher energy use"
 VEH-0008,2085-08-24,0·309 ATR,failure,1,Failure: Drive
