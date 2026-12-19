@@ -34,10 +34,16 @@ h1,h2,h3,.cinzel{font-family:"Cinzel",Georgia,serif;font-weight:600}
 
 /* ---------- first screen ---------- */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;background:var(--black)}
-.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+
+.hero{--seam-w:max(115vw,205svh);--seam-tekst:760px}
+.seam-sep{flex:none;position:relative;width:100vw;height:calc(.1442*min(100vw,var(--seam-tekst)) + .0274*var(--seam-w) + 28px)}
+.seam-img{position:absolute;left:50%;top:50%;width:var(--seam-w);max-width:none;height:auto;z-index:-1;pointer-events:none;
+  transform:translate(-48.83%,-50%);
+  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%);
+  mask-image:linear-gradient(180deg,transparent 0,#000 22%,#000 78%,transparent 100%)}
 .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,rgba(6,5,4,.55) 0%,transparent 26%,transparent 52%,rgba(6,5,4,.88) 86%,var(--black) 100%)}
-.hero-top{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+.hero-top{position:relative;z-index:3;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   padding:18px 20px 0;font-family:"IBM Plex Mono",monospace;font-size:.72rem;letter-spacing:.18em;color:var(--muted-dark)}
 .hero-top .seal{color:var(--gold)}
 .hero-mid{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
@@ -48,7 +54,7 @@ h1 .l1{display:block;font-size:clamp(2rem,9.5vw,4.6rem);letter-spacing:.14em}
 h1 .of{display:block;font-size:clamp(1rem,4vw,1.7rem);letter-spacing:.5em;margin:.35em 0 .3em .5em;color:var(--parchment)}
 h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;margin-left:.18em}
 /* No drawn separator here: the Seam itself runs between the title
-   and the date, so the gap below HIMIKO is left empty for its light. */
+   and the text below it (.seam-sep), so its light always has room. */
 .atr{margin:64px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.95rem;letter-spacing:.22em;color:var(--gold-bright)}
 .atr small{display:block;margin-top:6px;font-size:.72rem;letter-spacing:.18em;color:var(--muted-dark)}
 .hero-line{margin:18px auto 0;max-width:34ch;font-size:1.22rem;color:var(--cream)}
@@ -94,20 +100,13 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .st-step em{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.2em;color:var(--gold-bright)}
 .scroll-cue{position:relative;z-index:2;text-align:center;padding:22px 0 26px;
   font-family:"IBM Plex Mono",monospace;font-size:.68rem;letter-spacing:.3em;color:var(--muted-dark)}
-/* phone: the first version again — the original Seam photograph,
-   large and stretched across the whole first screen, the words
-   composed close against it and lightly over it. The one correction
-   against that first version: it is stretched a little less. The
-   photograph is shown 230vw wide, centred on the Seam's bright core,
-   so about three quarters of the line is in frame — edge to edge,
-   both ends running off the screen — instead of only its middle.
-   The sky fades into the black at the photograph's top and bottom
-   edges, so there is no visible border, only the Seam shining. */
+/* phone: the original Seam photograph, large, 230vw wide and centred
+   on the Seam's bright core, so the line runs edge to edge across the
+   screen. It now sits in the separator below the title (.seam-sep), so
+   the words never lie on the line. */
 @media(max-width:819px){
-  .hero img.bg{inset:auto;top:6vw;left:50%;width:230vw;height:auto;
-    transform:translateX(-51.5%);filter:brightness(1.12);
-    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 80%,transparent 100%);
-    mask-image:linear-gradient(180deg,transparent 0,#000 20%,#000 80%,transparent 100%)}
+  .hero{--seam-w:230vw}
+  .seam-img{filter:brightness(1.12)}
   .kept{margin-bottom:10px}
   .atr{margin-top:52px}
   .hero-line{margin-top:14px}
@@ -1280,7 +1279,6 @@ img{max-width:100%}
 </aside>
 <div id="home-view">
 <header class="hero">
-  <img class="bg" fetchpriority="high" src="assets/b100da4f4d84.jpg" alt="The Seam: a thin bright line across a black, star-filled sky">
   <div class="hero-top">
     <span class="seal">✦ ORDER OF ARCHIVISTS</span>
     <span>WARM ARCHIVE · LIVE</span>
@@ -1288,7 +1286,8 @@ img{max-width:100%}
   <div class="hero-mid">
     <p class="kept">Kept by the Order of Archivists</p>
     <h1><span class="l1">CHRONICLES</span><span class="of">OF</span><span class="l2">HIMIKO</span></h1>
-    <p class="hero-what">A hard science fiction story told in books, with a living world behind it: every person, ship and credit is counted, one day every night.</p>
+    <div class="seam-sep"><img class="seam-img" fetchpriority="high" src="assets/b100da4f4d84.jpg" alt="The Seam: a thin bright line across a black, star-filled sky"></div>
+    <p class="hero-what">A hard science fiction story told in books, with a living world behind it: every person, ship and credit is counted, because here every life “counts”.</p>
     <p class="atr">0·322 ATR<small>6 SEPTEMBER 2085 · TODAY IN THE WORLD</small></p>
     <p class="hero-line">The <em>UNS Halley</em> is on her way to the Seam, braking at half a gravity. We record her days. Beyond it lies <em>Himiko</em> — one galaxy now, holding three ancient cores.</p>
   </div>
