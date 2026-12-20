@@ -133,7 +133,7 @@ SG-11603,Single,2,Both alive,"English, Czech",None,Good,9,Company and the base,s
 KR-63400,Single,2,One alive,"Korean, English",Houses of Silence (the Encompassing),Good,8,Company and the base,the Seam,Quarters at Lassell Station; rented house on Earth (KR),SIL,8,frugal,,Korean,East Asian,,0,,0,0
 IT-43083,Married (crewmate),5,One alive,"Italian, English, Bengali","Private, not stated",Good,7,Company and the base,own career,Quarters at Lassell Station; house on Earth (IT),,7,normal,,Italian,Southern European,,0,,0,0
 ZA-20150,Partner,0,Both alive,English,"Private, not stated",Good,9,Company and the base,family,Quarters at Lassell Station; house on Earth (ZA),,9,lavish,,South African,Southern African,,0,,0,0
-JO-95787,Partner,3,Both alive,"Arabic, English, Mandarin",None,Good,9,Company and the base,own career,Quarters at Lassell Station; rented house on Earth (JO),,9,normal,,Jordanian,Middle Eastern,,0,,0,0
+JO-95787,Partner,3,Both alive,"Arabic, English, Mandarin",None,Good,10,Company and the base,own career,Quarters at Lassell Station; rented house on Earth (JO),,9,normal,,Jordanian,Middle Eastern,,0,,0,0
 US-27502,Married,2,One alive,English,"Private, not stated",Good,8,Company and the base,family,Quarters at Lassell Station; house on Earth (US),,8,normal,,American,North American,,0,,0,0
 CN-83756,Partner (crewmate),1,Both alive,"Chinese, English, Hebrew",Houses of Silence (the Encompassing),Good,6,Company and the base,family,Quarters at Lassell Station; rented house on Earth (CN),SIL,6,normal,,Chinese,East Asian,,0,,0,0
 CN-91846,Single,1,One alive,"Chinese, English",None,Good,8,Company and the base,own career,Quarters at Lassell Station; flat on Earth (CN),,8,normal,,Chinese,East Asian,,0,,0,0
@@ -881,7 +881,7 @@ NL-49925,Married (crewmate),1,Both alive,"Dutch, English",Christianity,Good,8,Co
 MY-21429,Single,0,Both alive,"English, German",None,Good,8,Company and the base,the Seam,Quarters at Lagrange Yards; rented flat on Earth (MY),,8,frugal,,Malaysian,Southeast Asian,,0,,0,0
 CZ-36060,Married (crewmate),2,One alive,"Czech, English","Private, not stated",Bad back,8,Company and the base,home country,Quarters at Lagrange Yards; rented house on Earth (CZ),,8,frugal,,Czech,Central European,,0,,0,0
 PH-15507,Married,0,Both alive,English,Islam,Good,7,Company and the base,home country,Quarters at Lagrange Yards; flat on Earth (PH),ISL,7,normal,,Filipino,Southeast Asian,,0,,0,0
-SG-70635,Married (crewmate),2,One alive,English,Faith of Proof,Good,9,Company and the base,family,Quarters at Lagrange Yards; house on Earth (SG),PRF,9,normal,,Singaporean,Southeast Asian,,0,,0,0
+SG-70635,Married (crewmate),2,One alive,English,Faith of Proof,Good,10,Company and the base,family,Quarters at Lagrange Yards; house on Earth (SG),PRF,9,normal,,Singaporean,Southeast Asian,,0,,0,0
 DE-72139,Married (crewmate),3,One alive,"German, English",None,Migraines,7,Company and the base,own career,Quarters at Lagrange Yards; flat on Earth (DE),,7,frugal,,German,Central European,,0,,0,0
 LB-28766,Single,0,Both alive,"Arabic, English",None,Good,6,Company and the base,family,Quarters at Lagrange Yards; house on Earth (LB),,6,normal,,Lebanese,Middle Eastern,,0,,0,0
 NG-32344,Married (crewmate),3,Both alive,English,None,Recovering from surgery,7,Company and the base,family,Quarters at Lagrange Yards; house on Earth (NG),,7,frugal,street chips,Nigerian,West African,,0,,0,0

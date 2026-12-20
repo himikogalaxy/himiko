@@ -516,6 +516,7 @@ CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35435,2085-09-01,0·317 ATR,money,2,Large transaction
 CN-35435,2085-09-05,0·321 ATR,money,2,Large transaction
+CN-35435,2085-09-07,0·323 ATR,money,2,Large transaction
 CN-35547,2060-03-03,24·236 BTR,birth,1,Born (CN)
 CN-35547,2081-03-21,3·213 BTR,relations,1,Became friends with Arif Ahmed
 CN-35547,2085-08-22,0·307 ATR,arrival,2,"Wei Liu (CN-35547), Arif Ahmed (BD-24729): new people — CN-35547: assignment C5 Archive / Archive does not exist at STN-60846: to be decided; BD-24729: assignment C5 Archive / Archive does not exist at STN-60846: to be decided"
@@ -546,6 +547,7 @@ CN-39576,2053-07-26,31·093 BTR,birth,1,Born (CN)
 CN-39576,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-39576,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-037
 CN-39576,2085-08-22,0·307 ATR,work,1,Post: Cook (Lassell Station)
+CN-39576,2085-09-07,0·323 ATR,money,2,Large transaction
 CN-40659,2040-09-21,44·039 BTR,birth,1,Born (CN)
 CN-40659,2077-06-05,7·138 BTR,relations,1,Became friends with Darragh O’Connor
 CN-40659,2077-06-05,7·138 BTR,relations,1,Became friends with Darragh O’Connor
@@ -1873,6 +1875,7 @@ GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0006,2085-09-05,0·321 ATR,money,2,Large transaction
 GB-0006,2085-09-06,0·322 ATR,money,2,Large transaction
+GB-0006,2085-09-07,0·323 ATR,money,2,Large transaction
 GB-0007,2039-11-21,44·344 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
@@ -2831,6 +2834,7 @@ IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2085-09-05,0·321 ATR,money,2,Large transaction
 IE-0002,2085-09-06,0·322 ATR,money,2,Large transaction
+IE-0002,2085-09-07,0·323 ATR,money,2,Large transaction
 IE-0003,2059-06-29,25·119 BTR,birth,1,Born (IE)
 IE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-038
 IE-0003,2085-08-15,0·300 ATR,work,1,Post: Guard (Halley)
@@ -2986,6 +2990,7 @@ IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-63162,2085-09-01,0·317 ATR,money,2,Large transaction
 IL-63162,2085-09-05,0·321 ATR,money,2,Large transaction
+IL-63162,2085-09-07,0·323 ATR,money,2,Large transaction
 IL-74090,2068-07-10,16·105 BTR,birth,1,Born (IL)
 IL-74090,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-599
 IL-94875,2034-12-17,49·319 BTR,birth,1,Born (IL)
@@ -3228,6 +3233,7 @@ JO-95787,2061-09-07,23·048 BTR,birth,1,Born (JO)
 JO-95787,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 JO-95787,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-010
 JO-95787,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
+JO-95787,2085-09-07,0·323 ATR,family,1,Birthday
 JP-0001,2026-10-17,58·017 BTR,birth,1,Born (JP)
 JP-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-027
 JP-0001,2085-08-15,0·300 ATR,work,1,"Post: Cosmologist, Seam model (Halley)"
@@ -3816,6 +3822,7 @@ PH-91729,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-626
 PK-0001,2053-01-16,31·284 BTR,birth,1,Born (PK)
 PK-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-035
 PK-0001,2085-08-15,0·300 ATR,work,1,Post: Time offset analysis (Halley)
+PK-0001,2085-09-07,0·323 ATR,money,2,Large transaction
 PK-0002,2044-11-21,39·342 BTR,birth,1,Born (PK)
 PK-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-014
 PK-0002,2085-08-15,0·300 ATR,work,1,"Post: Life support, air and water (Halley)"
@@ -4254,6 +4261,7 @@ SG-70635,2046-09-07,38·052 BTR,birth,1,Born (SG)
 SG-70635,2085-09-02,0·318 ATR,arrival,2,Arrived
 SG-70635,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-554
 SG-70635,2085-09-02,0·318 ATR,work,1,Post: Office clerk (Lagrange Yards)
+SG-70635,2085-09-07,0·323 ATR,family,1,Birthday
 SG-76576,2083-03-22,1·212 BTR,birth,1,Born (SG)
 SG-76576,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-583
 SG-76735,2061-07-04,23·113 BTR,birth,1,Born (SG)
@@ -4322,6 +4330,7 @@ SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-05,0·321 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-06,0·322 ATR,money,2,Large transaction
+SHIP-HALLEY,2085-09-07,0·323 ATR,money,2,Large transaction
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,arrival,1,Registered: craft
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
@@ -4423,6 +4432,7 @@ SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & T
 SHIP-TORRES,2085-09-04,0·320 ATR,work,1,Lifeboat drill
 SHIP-TORRES,2085-09-05,0·321 ATR,record,2,Story hook
 SHIP-TORRES,2085-09-05,0·321 ATR,record,2,Story hook
+SHIP-TORRES,2085-09-07,0·323 ATR,money,2,Large transaction
 SHIP-TUDI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
 SHIP-VIGIL,2083-08-22,1·059 BTR,arrival,1,Registered: ship (Kovács Security)
 SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL in statki.csv (masses and exhaust velocity from the Patrol Cutter template); jednostki.csv: SHIP-VIGIL = SHIP-0019; number… (Chen)"
