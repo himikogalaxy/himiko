@@ -385,26 +385,26 @@ CZ-15711,Vigil (SOLE-0004),5300,20,1550,0,82164,0,Cabin on Vigil; rented house o
 CN-10245,Vigil (SOLE-0004),5540,20,300,6399,321335,0,Cabin on Vigil; house on Earth (CN),306000,savings,0,0,EARTH
 MX-50854,Order,12010,20,500,21437,70207,0,Cabin on Vigil; rented flat on Earth (MX),0,savings,0,0,EARTH
 PL-42057,Voyager (SOLE-0005),0,20,250,23215,0,0,Cabin on Voyager; no home on Earth,0,savings,0,0,BANK-0001
-IN-74615,Ryugu (CORP-0015),12710,20,450,0,161537,0,Cabin on Ryugu; flat on Earth (IN),123000,savings,0,0,BANK-0001
-CN-93726,Ryugu (CORP-0015),8040,20,200,27850,10007,0,Cabin on Ryugu; flat on Earth (CN),239000,savings,0,0,BANK-0001
-CN-87140,Ryugu (CORP-0015),8920,20,550,12246,37002,0,Cabin on Ryugu; house on Earth (CN),401000,savings,0,0,BANK-0001
-CN-79381,Ryugu (CORP-0015),7250,20,700,23767,7172,0,Cabin on Ryugu; flat on Earth (CN),100000,savings,0,0,BANK-0001
-ID-68499,Itokawa (CORP-0015),9620,20,700,10916,30811,0,Cabin on Itokawa; flat on Earth (ID),117000,savings,0,0,BANK-0001
-IN-17406,Itokawa (CORP-0015),9420,20,500,10338,16918,0,Cabin on Itokawa; rented flat on Earth (IN),0,savings,0,0,BANK-0001
-IT-81664,Itokawa (CORP-0015),8480,20,200,15117,10447,0,Cabin on Itokawa; flat on Earth (IT),214000,savings,0,0,BANK-0001
-IN-86180,Itokawa (CORP-0015),7430,20,1000,16025,5149,0,Cabin on Itokawa; rented flat on Earth (IN),0,savings,0,0,BANK-0001
-IN-37252,Kaguya (CORP-0015),12790,20,1300,24841,9736,0,Cabin on Kaguya; rented house on Earth (IN),0,savings,0,0,BANK-0001
-NG-47610,Kaguya (CORP-0015),7250,20,800,16876,38534,0,Cabin on Kaguya; rented house on Earth (NG),0,savings,0,0,BANK-0001
-CN-44521,Kaguya (CORP-0015),9100,20,500,23636,10227,0,Cabin on Kaguya; rented flat on Earth (CN),0,savings,0,0,BANK-0001
-CN-25073,Kaguya (CORP-0015),7080,20,550,1782,363054,0,Cabin on Kaguya; house on Earth (CN),417000,savings,0,0,BANK-0001
-PK-41946,Sokolov (SOLE-0006),0,20,800,21430,0,0,Cabin on Sokolov; rented house on Earth (PK),0,savings,0,0,BANK-0001
-RU-27487,Sokolov (SOLE-0006),8390,20,550,0,191066,0,Cabin on Sokolov; house on Earth (RU),222000,savings,0,0,BANK-0001
-BR-52358,Sokolov (SOLE-0006),9240,20,200,0,96894,0,Cabin on Sokolov; flat on Earth (BR),230000,savings,0,0,BANK-0001
-CN-74494,Sokolov (SOLE-0006),6730,20,500,9793,17028,0,Cabin on Sokolov; rented flat on Earth (CN),0,savings,0,0,BANK-0001
-RU-45414,Yeboah (SOLE-0007),0,20,550,0,43096,0,Cabin on Yeboah; house on Earth (RU),291000,savings,0,0,BANK-0001
-IN-64771,Yeboah (SOLE-0007),7600,20,500,11126,6571,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0001
-IN-97323,Yeboah (SOLE-0007),9590,20,1000,30572,30361,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0001
-FR-92943,Yeboah (SOLE-0007),7520,20,800,18280,70847,23600,Cabin on Yeboah; rented house on Earth (FR),0,savings,0,0,BANK-0001
+IN-74615,Ryugu (CORP-0015),12710,20,450,0,161537,0,Cabin on Ryugu; flat on Earth (IN),123000,savings,0,0,BANK-0003
+CN-93726,Ryugu (CORP-0015),8040,20,200,27850,10007,0,Cabin on Ryugu; flat on Earth (CN),239000,savings,0,0,BANK-0003
+CN-87140,Ryugu (CORP-0015),8920,20,550,12246,37002,0,Cabin on Ryugu; house on Earth (CN),401000,savings,0,0,BANK-0003
+CN-79381,Ryugu (CORP-0015),7250,20,700,23767,7172,0,Cabin on Ryugu; flat on Earth (CN),100000,savings,0,0,BANK-0003
+ID-68499,Itokawa (CORP-0015),9620,20,700,10916,30811,0,Cabin on Itokawa; flat on Earth (ID),117000,savings,0,0,BANK-0003
+IN-17406,Itokawa (CORP-0015),9420,20,500,10338,16918,0,Cabin on Itokawa; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+IT-81664,Itokawa (CORP-0015),8480,20,200,15117,10447,0,Cabin on Itokawa; flat on Earth (IT),214000,savings,0,0,BANK-0003
+IN-86180,Itokawa (CORP-0015),7430,20,1000,16025,5149,0,Cabin on Itokawa; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+IN-37252,Kaguya (CORP-0015),12790,20,1300,24841,9736,0,Cabin on Kaguya; rented house on Earth (IN),0,savings,0,0,BANK-0003
+NG-47610,Kaguya (CORP-0015),7250,20,800,16876,38534,0,Cabin on Kaguya; rented house on Earth (NG),0,savings,0,0,BANK-0003
+CN-44521,Kaguya (CORP-0015),9100,20,500,23636,10227,0,Cabin on Kaguya; rented flat on Earth (CN),0,savings,0,0,BANK-0003
+CN-25073,Kaguya (CORP-0015),7080,20,550,1782,363054,0,Cabin on Kaguya; house on Earth (CN),417000,savings,0,0,BANK-0003
+PK-41946,Sokolov (SOLE-0006),0,20,800,21430,0,0,Cabin on Sokolov; rented house on Earth (PK),0,savings,0,0,BANK-0003
+RU-27487,Sokolov (SOLE-0006),8390,20,550,0,191066,0,Cabin on Sokolov; house on Earth (RU),222000,savings,0,0,BANK-0003
+BR-52358,Sokolov (SOLE-0006),9240,20,200,0,96894,0,Cabin on Sokolov; flat on Earth (BR),230000,savings,0,0,BANK-0003
+CN-74494,Sokolov (SOLE-0006),6730,20,500,9793,17028,0,Cabin on Sokolov; rented flat on Earth (CN),0,savings,0,0,BANK-0003
+RU-45414,Yeboah (SOLE-0007),0,20,550,0,43096,0,Cabin on Yeboah; house on Earth (RU),291000,savings,0,0,BANK-0003
+IN-64771,Yeboah (SOLE-0007),7600,20,500,11126,6571,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+IN-97323,Yeboah (SOLE-0007),9590,20,1000,30572,30361,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+FR-92943,Yeboah (SOLE-0007),7520,20,800,18280,70847,23600,Cabin on Yeboah; rented house on Earth (FR),0,savings,0,0,BANK-0003
 DE-62260,Lassell Station (Zhao Helium Corporation),6680,20,500,13710,15890,0,Quarters at Lassell Station; rented flat on Earth (DE),0,savings,0,0,BANK-0002
 IN-35098,Lassell Station (Zhao Helium Corporation),7700,20,200,6410,0,0,Quarters at Lassell Station; flat on Earth (IN),199000,savings,0,0,BANK-0002
 TR-60497,Lassell Station (Zhao Helium Corporation),8060,20,300,23500,40510,0,Quarters at Lassell Station; house on Earth (TR),309000,savings,0,0,BANK-0002
