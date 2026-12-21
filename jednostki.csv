@@ -430,3 +430,4 @@ SOLE-0013,SOLE-0013,,Irtysh Salvage & Tow: Kristoffersen (single-ship company),s
 SHIP-KRISTOFFERSEN,SHIP-0031,PSV-OT-8793,Kristoffersen,ship,Orbital Tug,SOLE-0013,STN-59798,w służbie,2085-09-03,"An orbital tug of Irtysh Salvage & Tow, towing hulls and doing salvage work at Lagrange Yards.",2085-09-03
 HOME-0335,HOME-0335,,Household Chan / Morin,household,,CA-88054 50%; Z-3204 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-03,,2085-09-03
 HOME-0336,HOME-0336,,Household Jacobs / Pretorius,household,,ZA-57386 50%; Z-3212 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-03,,2085-09-03
+BANK-0003,BANK-0003,,"Charter Bank, Lagrange branch",bank,,Charter Bank (headquarters on Earth),STN-59798,istnieje,2085-09-09,"The Lagrange Yards branch of Charter Bank, holding the accounts of the station's residents and of the companies around it. Its books are kept as Twin Books, with a copy held by the Order.",2085-09-09

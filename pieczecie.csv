@@ -2,3 +2,5 @@ numer,statek,gdzie,co,zalozona,zalozona_atr,zalozyl,swiadek_zalozenia,zerwana,ze
 SEAL-0001,SHIP-HALLEY,"C5 Archive, vault door",vault,2085-08-15,0·300 ATR,GB-0006,GB-0005,,,,,,
 SEAL-0002,SHIP-HALLEY,"C5 Archive, guard room",stun gun box,2085-08-15,0·300 ATR,GB-0006,RU-0006,,,,,,
 SEAL-0003,SHIP-KITTIWAKE,C1 Bridge and sensors,records locker,2085-08-15,0·300 ATR,EG-0002,US-29674,,,,,,
+SEAL-0004,STN-59798,"Y3 Habitat C, Lagrange House, vault door",vault,2085-09-09,0·325 ATR,RU-35036,IN-88602,,,,,,
+SEAL-0005,STN-59798,"Y3 Habitat C, Lagrange House, guard post",stun gun box,2085-09-09,0·325 ATR,RU-35036,IN-92769,,,,,,

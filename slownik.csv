@@ -314,7 +314,7 @@ Child,Child,dziecko,,
 Child’s drawing,Child’s drawing,rysunek dziecka,,
 Chinese bloc,Chinese bloc,Blok chiński,,frakcje.csv:nazwa (Andrzej 07.12.2026: bloki państw jako grupy)
 Chronicler,Chronicler,Kronikarz,,
-Chronicler of the Order,Chronicler of the Order,Kronikarz Zakonu,,
+Chronicler of the Order,Chronicler of the Order,Kronikarz Zakonu,Kronikarka Zakonu,
 Civil brain–computer interfaces,Civil brain–computer interfaces,interfejsy mózg–komputer,,
 Civil Fleet,Civil Fleet,flota cywilna,,
 Civilian,Civilian,cywil,,role.csv
@@ -363,6 +363,7 @@ Coolant and power,Coolant and power,chłodzenie i zasilanie,,
 Cooling technician,Cooling technician,technik chłodzenia,,
 Copper,Copper,Miedź,,
 Copyist,Copyist,kopista,,
+Copyist of the Order,Copyist of the Order,kopista Zakonu,kopistka Zakonu,
 Corporal,Corporal,kapral,,
 Corporate representative,Corporate representative,przedstawiciel korporacji,przedstawicielka korporacji,role.csv
 Corporate representative,Corporate representative,przedstawiciel korporacji,przedstawicielka korporacji,role.csv
@@ -1403,6 +1404,7 @@ Quarters at Lagrange Yards; rented house on Earth (BR),Quarters at Lagrange Yard
 Quarters at Lagrange Yards; rented house on Earth (CA),Quarters at Lagrange Yards; rented house on Earth (CA),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Quarters at Lagrange Yards; rented house on Earth (CD),Quarters at Lagrange Yards; rented house on Earth (CD),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Quarters at Lagrange Yards; rented house on Earth (CL),Quarters at Lagrange Yards; rented house on Earth (CL),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
+Quarters at Lagrange Yards; rented house on Earth (CN),Quarters at Lagrange Yards; rented house on Earth (CN),wynajmowany dom na Ziemi,,
 Quarters at Lagrange Yards; rented house on Earth (CZ),Quarters at Lagrange Yards; rented house on Earth (CZ),wynajmowany dom na Ziemi,wynajmowany dom na Ziemi,
 Quarters at Lagrange Yards; rented house on Earth (DE),Quarters at Lagrange Yards; rented house on Earth (DE),wynajmowany dom na Ziemi,,
 Quarters at Lagrange Yards; rented house on Earth (DK),Quarters at Lagrange Yards; rented house on Earth (DK),wynajmowany dom na Ziemi,,

@@ -2,7 +2,7 @@ kod,ostatni_numer,tryb
 ANIM,0010,seq
 AR,0001,random
 AU,0000,random
-BANK,0002,seq
+BANK,0003,seq
 BD,0003,random
 BR,0002,random
 CA,0000,random
@@ -36,7 +36,7 @@ IL,0001,random
 IN,0000,random
 IR,0000,random
 IT,0001,random
-ITEM,0019,seq
+ITEM,0024,seq
 JO,0001,random
 JP,0005,random
 KE,0000,random
@@ -62,7 +62,7 @@ ROCK,0000,random
 RU,0006,random
 SA,0000,random
 SE,0002,random
-SEAL,0003,seq
+SEAL,0005,seq
 SG,0001,random
 SHIP,0031,seq
 SN,0001,random

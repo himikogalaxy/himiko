@@ -345,3 +345,5 @@ najem_czynnik_max,2.5,"RYNEK NAJMU (najem.py, Audyt część 9 ogniwo 4; decyzja
 najem_czynnik_min,0.4,badania nie dają dolnej granicy
 najem_umowa_mies,12,"stawka stała do końca umowy, odnowienie po cenie z dnia odnowienia"
 najem_firma_mnoznik,1.232,"RYNEK NAJMU (najem.py, Audyt część 9 ogniwo 4; decyzja Andrzeja 0·321 ATR: ceny ruchome z zarobków, wolnych lokali i rodzaju najemcy; 40 m² = 75 Kr/m², Andrzej 14.12.2026) ÷ kotwica mieszkań Lassell Station 60,86 Kr/m² policzona skryptem 0·321 ATR (12 % × śr. pensja netto 8 067 Kr ÷ 15,91 m² na osobę); Andrzej 0·321 ATR: „firmy zawsze płacą wyższy czynsz”"
+zakon_wyzywienie_kr_dzien,45,"Zakon (budżet we mgle) zwraca gospodarzowi jedzenie ludzi Domu i posterunków: 3 posiłki × 15 Kr (stawka kantyny Lassell, posilek_kantyna_STN-60846); Andrzej P220 (jedzenie od Zakonu)"
+bank_obszar_BANK-0003,STN-59798;STN-21713,"jednostki, których ludzie i firmy mają konta w Charter Bank, Lagrange branch (BANK-0003) (Andrzej P230); reszta układu Ziemi: centrala we mgle (EARTH)"

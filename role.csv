@@ -233,3 +233,4 @@ ROLA-231,Civil Fleet,Crew,Security,Specialist,Security team leader,,,SEC,3-5,CBT
 ROLA-232,Civil Fleet,Crew,Medical,Specialist,Slow-berth medic,,,CAR,5-7,DOC:3-3;LSU:2-2,52-62,Nursing school,C4 Slow berths deck,Casualty station,Medbay,1,,,,zwykły,zatwierdzona,CN-45117,
 ROLA-233,Civil Fleet,Crew,Supply,Crewman,Steward,,,SOC,3-5,CAR:5-5;COO:1-1,45-55,Vocational school,C2 Crew quarters and galley,Supply and stretcher party,Galley and quarters,1,,,,zwykły,zatwierdzona,ES-19335,
 ROLA-234,Civil Fleet,Crew,Command,Captain,Tug master of the {nazwa},,,CMD,4-8,CAR:5-5;EVA:2-3;HLM:4-6;NAV:4-5,36-60,Merchant fleet academy,C1 Bridge and sensors,Commanding officer,Bridge,2,,,,zwykły,zatwierdzona,BD-42720;DE-85475;CN-63893;CN-52528,
+ROLA-235,Order,Crew,,Copyist,Copyist of the Order,,,WRI,4-6,REC:3-5,22-45,Order school,C5 Archive,Keeper of the record in battle,Archive,2,,Copyist,Full office,zwykły,zatwierdzona,,
