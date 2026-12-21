@@ -526,6 +526,14 @@ function zbuduj(u){
   if(u.radiatory&&u.rad){
     const hp=m=>{const p=u.prof;for(let i=0;i<p.length-1;i++){const[m0,h0]=p[i],[m1,h1]=p[i+1];if(m>=m0&&m<=m1)return h0+(h1-h0)*(m-m0)/((m1-m0)||1)}return p[p.length-1][1]};
     const ramM=mat(0x8a9099,0.6,0.45);
+    // MOCOWANIE DO KADŁUBA (Andrzej 0·325 ATR, 21.12.2026, P305: „te jego panele, to w powietrzu jakoś są… nie są w ogóle przytwierdzone”):
+    // radiator stoi poza najgrubszym miejscem kadłuba, a kadłub ma różną grubość, więc każdy pręt sięga do poszycia w SWOIM miejscu (hp = profil kadłuba z danych)
+    const pret=(o,p,q,d)=>{const v=q.clone().sub(p),m=new THREE.Mesh(new THREE.CylinderGeometry(d/2,d/2,v.length(),10),ramM);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),v.clone().normalize());m.position.copy(p).addScaledVector(v,0.5);o.add(m)};
+    const mocuj=(o,ri,ys)=>{const V=(x,y,z)=>new THREE.Vector3(x,y,z), stopa=(y,z)=>{const R=hp(y),t=new THREE.Mesh(new THREE.CylinderGeometry(1.3,1.6,0.9,16),ramM),f=Math.asin(z/R);
+        t.position.set((R+0.1)*Math.cos(f),y,(R+0.1)*Math.sin(f)); t.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),V(Math.cos(f),0,Math.sin(f))); o.add(t); return V((R-0.3)*Math.cos(f),y,(R-0.3)*Math.sin(f))};
+      ys.forEach((y,i)=>{const zb=hp(y)*0.24; for(const s of[-1,1])pret(o,stopa(y,s*zb),V(ri,y,0),1.0);   // para rozpór w kształcie V: trzyma na boki
+        pret(o,stopa(y,0),V(ri,y,0),1.3);                                                              // słupek prosto z kadłuba
+        if(i<ys.length-1&&ys[i+1]-y<20){const s=(y+ys[i+1])/2; pret(o,V(hp(y)-0.3,y,0),V(ri,s,0),0.7); pret(o,V(hp(ys[i+1])-0.3,ys[i+1],0),V(ri,s,0),0.7)}})};   // zastrzały wzdłuż statku: trzymają przy ciągu
     u.radiatory.forEach(r=>{
       const a=(r.x0!=null?r.x0:Math.max(0,u.rad.b-r.dl)), b=(r.x0!=null?r.x0+r.dl:u.rad.b), ri=hp((a+b)/2)+1.5+(r.r0||0), grp=new THREE.Group();   // x0: radiator na kadłubie w swoim miejscu (radiatory.csv od_dziobu_m)   // r0: kroplowy na końcu skrzydła (radiatory.csv: mocowanie)
       if(r.typ==='droplet'&&/along axis/i.test(r.lot||'')){
@@ -540,8 +548,8 @@ function zbuduj(u){
         const gen=new THREE.Mesh(new THREE.BoxGeometry(r.szer,1.4,1.4),ramM); gen.position.set(ri+r.szer/2,a,0); grp.add(gen);          // generator kropel: belka po stronie dziobu
         const col=new THREE.Mesh(new THREE.BoxGeometry(r.szer,2.4,2.4),ramM); col.position.set(ri+r.szer/2,b,0); grp.add(col);          // kolektor: grubsza belka po stronie rufy
         if(/truss/i.test(r.krat||'')){   // własna kratownica: dwie belki od kadłuba wzdłuż krawędzi skrzydła + krzyżulce
-          const r0=ri-(r.r0||0), dl=ri+r.szer-r0, km=mat(0x6b7077,0.6,0.45);
-          for(const y of[a-1.6,b+1.6]){const bl=new THREE.Mesh(new THREE.BoxGeometry(dl,0.9,0.9),km); bl.position.set(r0+dl/2,y,0); grp.add(bl);
+          const km=mat(0x6b7077,0.6,0.45); if(!r.r0)mocuj(grp,ri+1,[a-1.6,b+1.6]);
+          for(const y of[a-1.6,b+1.6]){const r0=r.r0?ri-r.r0:hp(y)-0.3, dl=ri+r.szer-r0, bl=new THREE.Mesh(new THREE.BoxGeometry(dl,0.9,0.9),km); bl.position.set(r0+dl/2,y,0); grp.add(bl);
             const n=Math.max(6,Math.round(dl/12)); for(let k=0;k<n;k++){const x0=r0+k*dl/n, s=new THREE.Mesh(new THREE.BoxGeometry(0.35,0.35,Math.hypot(dl/n,1.8)),km);
               s.position.set(x0+dl/n/2,y,(k%2?0.45:-0.45)); s.rotation.y=Math.atan2(dl/n,1.8)*(k%2?1:-1); grp.add(s)}}
           for(const y of[a-1.6,b+1.6])for(const x of[ri,ri+r.szer]){const w=new THREE.Mesh(new THREE.BoxGeometry(0.6,Math.abs(y-(y<a?a:b))+0.6,0.6),km); w.position.set(x,(y+(y<a?a:b))/2,0); grp.add(w)}
@@ -560,6 +568,7 @@ function zbuduj(u){
         const pl=new THREE.Mesh(new THREE.BoxGeometry(r.szer,r.dl,0.5),rm); pl.position.set(ri+r.szer/2,(a+b)/2,0); grp.add(pl);
         const bm=new THREE.Mesh(new THREE.BoxGeometry(r.szer,1.2,1.2),ramM); bm.position.set(ri+r.szer/2,b-1,0); grp.add(bm);
         const kr=new THREE.Mesh(new THREE.BoxGeometry(1.6,r.dl,1.6),ramM); kr.position.set(ri,(a+b)/2,0); grp.add(kr);
+        if(!r.r0){const n=Math.max(2,Math.round(r.dl/14)); mocuj(grp,ri,Array.from({length:n+1},(_,i)=>a+1+i*(r.dl-2)/n))}
       }
       grp.rotation.y=-r.phi*Math.PI/180; g.add(grp);
     });

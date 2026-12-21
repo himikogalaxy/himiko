@@ -1179,7 +1179,7 @@ img{max-width:100%}
   .gnav-burger{padding:9px 10px;letter-spacing:.1em;gap:8px;flex:none}
 }
 </style>
-<style id="hk-menu">.secondary .doors .door-head{grid-column:1/-1;margin:18px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.26em;color:var(--gold)}.secondary .doors .door-head:first-child{margin-top:0}@media(max-width:560px){.secondary .doors .sec-door:last-child{grid-column:auto}.secondary .doors .sec-door.door-wide{grid-column:1/-1}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}</style>
+<style id="hk-menu">.secondary .doors .door-head{grid-column:1/-1;margin:18px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.66rem;letter-spacing:.26em;color:var(--gold)}.secondary .doors .door-head:first-child{margin-top:0}@media(max-width:560px){.secondary .doors .sec-door:last-child{grid-column:auto}.secondary .doors .sec-door.door-wide{grid-column:1/-1}}@media(min-width:561px){.secondary .doors{grid-template-columns:repeat(12,minmax(0,1fr))}.secondary .doors .sec-door{grid-column:span var(--tab,4);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}.secondary .doors .sec-door .sd-go{margin-top:auto;padding-top:9px}.entries .entry:not(.entry-start){display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}}@media(min-width:901px){.secondary .doors .sec-door{grid-column:span var(--kom,3)}}@media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.22em;color:var(--gold);text-transform:uppercase}</style>
 <script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body><div id="hk-budowa" role="note" aria-label="Under construction" style="display:flex;align-items:center;justify-content:center;gap:12px;padding:7px 14px;background:linear-gradient(180deg,#f4e7c9,#e4d0a6);color:#3b2412;border-bottom:3px solid #8f1d1d;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.82rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;line-height:1.2;position:relative;z-index:70"><img src="assets/zakon_lak_64.png" alt="" width="32" height="32" style="width:32px;height:32px;flex:none;filter:drop-shadow(0 1px 1.5px rgba(60,30,10,.5))"><span>Under construction</span><script>(function(){function g(){var e=document.getElementById("hk-budowa"),b=document.body;if(e&&b&&b.firstChild!==e)b.insertBefore(e,b.firstChild)}document.addEventListener("DOMContentLoaded",function(){g();setTimeout(g,0)});window.addEventListener("load",g)})()</script></div>
@@ -1329,100 +1329,100 @@ img{max-width:100%}
     <div class="sep" aria-hidden="true"><span>✦</span></div>
     <nav class="doors" aria-label="Lesser entrances">
       <p class="door-head">THE STORY</p>
-      <button class="sec-door" type="button" data-page="heroes">
+      <button class="sec-door" style="--kom:6;--tab:6" type="button" data-page="heroes">
         <span class="sd-tag">MAIN CHARACTERS</span>
         <strong>Heroes</strong>
         <span class="sd-desc">The great ones, each with a page of their own.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="timeline">
+      <button class="sec-door" style="--kom:6;--tab:6" type="button" data-page="timeline">
         <span class="sd-tag">THE COUNT</span>
         <strong>Timeline</strong>
         <span class="sd-desc">Date by date, mark by mark.</span>
         <span class="sd-go">OPEN →</span>
       </button>
       <p class="door-head">THE WORLD</p>
-      <button class="sec-door" type="button" data-page="people">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="people">
         <span class="sd-tag">1139 PEOPLE</span>
         <strong>People</strong>
         <span class="sd-desc">Everyone alive in the world, each with a file of their own.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="ships">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="ships">
         <span class="sd-tag">ONE PAGE PER SHIP</span>
         <strong>Ship files</strong>
         <span class="sd-desc">Model, interior, data, crew and history of every ship.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="units">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="units">
         <span class="sd-tag">432 UNITS</span>
         <strong>Units</strong>
         <span class="sd-desc">Every crew, watch and team, counted.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="institutions">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="institutions">
         <span class="sd-tag">ALSO KEPT</span>
         <strong>Institutions</strong>
         <span class="sd-desc">Bureaus, orders and powers.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="companies">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="companies">
         <span class="sd-tag">TWIN BOOKS</span>
         <strong>Company files</strong>
         <span class="sd-desc">Every company: owners, money month by month, charters, dividends.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="families">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="families">
         <span class="sd-tag">TWIN BOOKS</span>
         <strong>Family files</strong>
         <span class="sd-desc">Every household: who belongs to it, where they live, its money month by month.</span>
         <span class="sd-go">OPEN →</span>
       </button>
       <p class="door-head">LIVE FROM THE ENGINE</p>
-      <button class="sec-door" type="button" data-page="kosmoradar">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="kosmoradar">
         <span class="sd-tag">SECTOR CHART</span>
         <strong>Kosmoradar</strong>
         <span class="sd-desc">Sector R-12, measured.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="models">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="models">
         <span class="sd-tag">SHIPS &amp; STATIONS</span>
         <strong>3D Models</strong>
         <span class="sd-desc">Ships and stations, turned in the hand.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="tech">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="tech">
         <span class="sd-tag">149 TECHNOLOGIES</span>
         <strong>Tech Tree</strong>
         <span class="sd-desc">Branch upon branch, tier upon tier.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="market">
+      <button class="sec-door" style="--kom:6;--tab:6" type="button" data-page="market">
         <span class="sd-tag">CHARTERS &amp; CARGO</span>
         <strong>Market</strong>
         <span class="sd-desc">What is offered, carried and sealed.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door door-wide" type="button" data-page="devices">
+      <button class="sec-door door-wide" style="--kom:6;--tab:6" type="button" data-page="devices">
         <span class="sd-tag">EQUIPMENT</span>
         <strong>Devices</strong>
         <span class="sd-desc">Every device, browsed by kind.</span>
         <span class="sd-go">OPEN →</span>
       </button>
       <p class="door-head">HELP</p>
-      <button class="sec-door" type="button" data-page="records">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="records">
         <span class="sd-tag">RULES OF THE WORLD</span>
         <strong>Records</strong>
         <span class="sd-desc">Economy, life and combat, marked plainly.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" type="button" data-page="glossary">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="glossary">
         <span class="sd-tag">WORDS OF THE WORLD</span>
         <strong>Glossary</strong>
         <span class="sd-desc">ATR, the Seam, and every word beside them.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door door-wide" type="button" data-page="sitemap">
+      <button class="sec-door door-wide" style="--kom:4;--tab:4" type="button" data-page="sitemap">
         <span class="sd-tag">EVERY PAGE</span>
         <strong>Site map</strong>
         <span class="sd-desc">Lost? Every page of the world, one tap away.</span>
@@ -5150,5 +5150,5 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   }catch(x){}
 })();
 </script>
-<script>(function(){var V="38e98e53dd5e064e",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><script>(function(){var h='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href);document.querySelectorAll('.sub-foot,.story-foot,footer').forEach(function(f){if(f.querySelector('#hk-report-error,.hk-report-error'))return;var p=document.createElement('p');p.style.marginTop='18px';var a=document.createElement('a');a.className='hk-report-error';a.href=h;a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='color:#d4af37;font-family:monospace;font-size:.85rem;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);f.appendChild(p)})})()</script></body>
+<script>(function(){var V="cfb2c6f565323c49",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><script>(function(){var h='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href);document.querySelectorAll('.sub-foot,.story-foot,footer').forEach(function(f){if(f.querySelector('#hk-report-error,.hk-report-error'))return;var p=document.createElement('p');p.style.marginTop='18px';var a=document.createElement('a');a.className='hk-report-error';a.href=h;a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='color:#d4af37;font-family:monospace;font-size:.85rem;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);f.appendChild(p)})})()</script></body>
 </html>
