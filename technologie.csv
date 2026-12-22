@@ -75,12 +75,12 @@ dose_cards,Dose Cards,medicine,small,DOC;REC,,no,2079,,,,,,,,,,,2085-08-23
 engineered_animals,Engineered working animals,medicine,small,BIO,gene_editing,no,2057,,,,,,,,,,,2085-08-22
 cryo_banks,Cryogenic seed and embryo banks,medicine,medium,BIO;LSU,,no,2008,,,,,,,,,,,2085-09-10
 lab_meat,Lab-grown meat and protein,food,medium,BIO,,no,2041,,,,,,,,,,,2085-08-22
-vertical_farms,Vertical farms and city greenhouses,food,medium,BIO;ENG,,no,2043,,,,,,,,,,,2085-08-22
-algae_food,Algae and fungi food,food,small,BIO,,no,2042,,,,,,,,,,,2085-08-22
-fermentation,Precision fermentation,food,small,BIO,,no,2039,,,,,,,,,,,2085-08-22
-drought_crops,Drought- and salt-resistant crops,food,medium,BIO,gene_editing,no,2037,,,,,,,,,,,2085-08-22
-precision_farming,Precision agriculture,food,small,ELE;BIO,transport_drones,no,2035,,,,,,,,,,,2085-08-22
-desalination,Large-scale desalination,food,medium,ENG,,no,2040,,,,,,,,,,,2085-08-22
+vertical_farms,Vertical farms and city greenhouses,food,medium,BIO;ENG,,no,2026,,,,,,,,,,,2085-09-10
+algae_food,Algae and fungi food,food,small,BIO,,no,1985,,,,,,,,,,,2085-09-10
+fermentation,Precision fermentation,food,small,BIO,,no,2026,,,,,,,,,,,2085-09-10
+drought_crops,Drought- and salt-resistant crops,food,medium,BIO,gene_editing,no,2023,,,,,,,,,,,2085-09-10
+precision_farming,Precision agriculture,food,small,ELE;BIO,transport_drones,no,2016,,,,,,,,,,,2085-09-10
+desalination,Large-scale desalination,food,medium,ENG,,no,2020,,,,,,,,,,,2085-09-10
 space_hydroponics,Space hydroponics,food,medium,BIO;LSU,vertical_farms,no,canon,,,,,,,,,,,2085-08-22
 electric_planes,Electric regional aircraft,transport,medium,ENG,sodium_ion_battery,no,2044,,,,,,,,,,,2085-08-22
 rotor_ships,Rotor-sail and hydrogen ships,transport,medium,ENG,,no,2041,,,,,,,,,,,2085-08-22

@@ -755,6 +755,12 @@ img{max-width:100%}
    above the title; wide screen = the portrait on the right, the title
    on the left, so no words cross the face */
 .story-hero img.bg.portrait{object-position:50% 12%}
+/* a face that fills the picture up to its upper edge: on a narrow screen the
+   portrait starts under the page mark and fades in, so the mark never crosses the hair */
+@media not all and (min-width:820px) and (min-aspect-ratio:5/4){
+  .story-hero img.bg.portrait.high{top:52px;bottom:auto;height:calc(100% - 52px);object-position:50% 0;
+    -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 34px);mask-image:linear-gradient(180deg,transparent 0,#000 34px)}
+}
 @media(min-width:820px) and (min-aspect-ratio:5/4){
   .story-hero img.bg.portrait{left:auto;right:0;width:100svh;max-width:66%;object-position:50% 20%;
     -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 32%);mask-image:linear-gradient(90deg,transparent 0%,#000 32%)}
@@ -771,6 +777,8 @@ img{max-width:100%}
 .story-body p{margin:0 0 22px;font-size:1.28rem;line-height:1.68;color:#d8c9a8}
 .story-body p strong{color:var(--cream)}
 .story-body p.lede{font-size:1.42rem;color:var(--cream)}
+.story-body p.story-sign{margin:34px 0 0;text-align:right;font-size:1.14rem;line-height:1.5;color:var(--muted-dark)}
+.story-body .ord-seal p{font-size:1.02rem;line-height:1.4;margin:0;color:#cdb98f}
 .story-body p.lede::first-letter{font-family:"Cinzel",serif;font-size:3.1em;line-height:.82;
   float:left;padding:6px 12px 0 0;color:var(--gold-bright)}
 .story-quote{margin:38px 0;padding:26px 0;border-top:1px solid var(--line-gold);border-bottom:1px solid var(--line-gold);
@@ -2855,6 +2863,7 @@ img{max-width:100%}
       <li><button class="sm-item" type="button" data-page="apocrypha"><strong>Apocrypha</strong><span>Shorter texts from the margins.</span></button></li>
       <li><button class="sm-item" type="button" data-page="heroes"><strong>Heroes</strong><span>The main characters.</span></button></li>
       <li><button class="sm-item sm-sub" type="button" data-page="elias"><strong>Elias Marden</strong><span>His own page.</span></button></li>
+      <li><button class="sm-item sm-sub" type="button" data-page="ilka"><strong>Ilka Varga</strong><span>Her page, written by Elias Marden.</span></button></li>
       <li><button class="sm-item" type="button" data-page="timeline"><strong>Timeline</strong><span>What happened, day by day.</span></button></li>
     </ul>
     <h3 class="sm-h">THE WORLD</h3>
@@ -3000,7 +3009,10 @@ img{max-width:100%}
           <h3>Ilka Varga</h3>
           <p>Chief scientist of the Halley mission. Stubborn, and trusts only measurements — the Rift will have to answer her instruments.</p>
           <div class="hc-meta"><span class="badge">UNS Halley</span><span class="badge">Science</span></div>
-          <div class="hc-actions"><button class="open-btn" type="button" data-open="p-hu-0001" data-open-from="heroes">IN THE REGISTERS →</button></div>
+          <div class="hc-actions">
+            <button class="open-btn" type="button" data-page="ilka">ENTER HER PAGE →</button>
+            <button class="open-btn" type="button" data-open="p-hu-0001" data-open-from="heroes">REGISTER CARD</button>
+          </div>
         </div>
       </article>
       <article class="hero-card">
@@ -3032,7 +3044,7 @@ img{max-width:100%}
 </div>
 
 
-<div id="elias-view" class="story-view" hidden>
+<div id="elias-view" class="story-view" data-voice="order" hidden>
   <header class="story-hero">
     <img class="bg portrait" decoding="async" src="assets/elias_marden.jpg" alt="Elias Marden">
     <div class="story-top">
@@ -3073,6 +3085,66 @@ img{max-width:100%}
     </button>
   </div>
   <div class="story-foot">ELIAS MARDEN · KEPT BY THE ORDER OF ARCHIVISTS<br>0·326 ATR · 10 SEP 2085<br>
+    <button class="story-back" type="button" data-page="heroes">← HEROES</button>
+    <button class="story-back" type="button" data-home>⌂ HOME</button></div>
+</div>
+
+
+<div id="ilka-view" class="story-view" data-voice="order" hidden>
+  <header class="story-hero">
+    <img class="bg portrait high" decoding="async" src="portrety/HU-0001.jpg" alt="Ilka Varga">
+    <div class="story-top">
+      <span class="st-mark">HEROES · <b>ILKA VARGA</b></span>
+    </div>
+    <div class="story-hero-text">
+      <p class="story-kicker">CHIEF SCIENTIST</p>
+      <h1>ILKA<br>VARGA</h1>
+      <p class="standfirst">Elias Marden, Chronicler of the Order, writes about <em>the woman whose journal he copied.</em></p>
+      <p class="story-cue">↓ &nbsp; HER PAGE &nbsp; ↓</p>
+    </div>
+  </header>
+  <div class="mission-strip"><div class="ms-in">
+    <div class="ms-item"><span class="v">BUDAPEST</span><span class="l">HOME ON EARTH</span></div>
+    <div class="ms-item"><span class="v">ASTROPHYSICS</span><span class="l">HER FIELD</span></div>
+    <div class="ms-item"><span class="v">UNS HALLEY</span><span class="l">HER SHIP</span></div>
+    <div class="ms-item"><span class="v">BOOK ONE</span><span class="l">HER JOURNAL</span></div>
+  </div></div>
+  <div class="story-body">
+    <p class="lede">I copied Ilka Varga before I ever saw her. In the summer of Year One, when I was still a young copyist and had not written a single card of my own, I was entrusted with making the fair copy of her journal. It begins on the night of the Opening, which she spent on duty with two students, and I on a roof, counting the seals on a delivery. One of the students asked what it was. “I said I did not know, and that this was the right first answer,” she wrote, and the Order says the same thing, only at greater length: we hold no opinion on what cannot be checked; we hold only cards.</p>
+    <p>On the fourth day our people came to her, a Chronicler and a Sealkeeper, and from then on every page of her journal bears three signatures: hers, ours and a witness’s. She admits that for an hour she was angry, and then understood that it is “the only reason anyone will believe this in fifty years.” I know no better account of why we exist, and it was written by a woman we had first made angry.</p>
+    <p>Two days later she was appointed chief scientist of the Halley. She began by requesting forty tonnes of spare recorders, and when the quartermaster asked how many of them she really needed, she answered: all of them. She is stubborn and trusts only measurements, and she does not take even her own arithmetic on trust: on the road to the Seam she set her students to repeat it and did not tell them where she was looking for the answer. Two of them found an error. “I thanked them, and was surprised to find that I meant it,” she wrote that day. We are taught to make error come in slowly. She sent students after it.</p>
+    <div class="story-quote">“I record it and do not explain it.”<span>ILKA VARGA · HER JOURNAL · 0·340 ATR (2085-09-24)</span></div>
+    <p>I first saw her with my own eyes only in November of Year Two, when the Council heard her and I stood at the back of the hall, carrying the House’s bag behind our Chronicler. The hall was full of people who wanted to hear a plan. They asked what she recommended, and she answered: “Count.” The copyists of three different Houses later wrote it down in three slightly different ways, so I give the word that sounds most like her.</p>
+    <p><strong>The Chronicler’s caveat.</strong> Of what stands here I saw only my own roof and that hall. The rest I copied from her journal and from other people’s notes, and the hand errs, mine too. If you must choose whom to believe, believe her.</p>
+    <p class="story-sign"><strong>Elias Marden</strong><br>Chronicler of the Order of Archivists<br>aboard the Aquitania<br>10·027 ATR (2094-11-15)</p>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+  </div>
+  <div class="story-doors">
+    <p class="sd-head">DOORS ONWARD</p>
+    <h2>From her page</h2>
+    <p class="sd-sub">Her journal, her register card, her ship, and the hand that wrote this page.</p>
+    <button class="story-door" type="button" data-page="books">
+      <span class="sd-text"><span class="sd-tag">I · THE VOLUMES</span><strong>Book One: The Rift</strong>
+      <span class="sd-desc">Her journal, in her own words.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </button>
+    <button class="story-door" type="button" data-open="p-hu-0001" data-open-from="heroes">
+      <span class="sd-text"><span class="sd-tag">THE REGISTERS</span><strong>Her register card</strong>
+      <span class="sd-desc">The record as the Warm Archive keeps it.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </button>
+    <button class="story-door" type="button" data-page="halley">
+      <span class="sd-text"><span class="sd-tag">HER SHIP</span><strong>UNS Halley</strong>
+      <span class="sd-desc">The ship and her road.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </button>
+    <button class="story-door" type="button" data-page="elias">
+      <span class="sd-text"><span class="sd-tag">WHO WROTE THIS PAGE</span><strong>Elias Marden</strong>
+      <span class="sd-desc">The Chronicler of the early books.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </button>
+  </div>
+  <div class="story-foot">ILKA VARGA · KEPT BY THE ORDER OF ARCHIVISTS<br>0·326 ATR · 10 SEP 2085<br>
     <button class="story-back" type="button" data-page="heroes">← HEROES</button>
     <button class="story-back" type="button" data-home>⌂ HOME</button></div>
 </div>
@@ -3998,7 +4070,7 @@ var VIEWS={home:document.getElementById("home-view"),bureau:document.getElementB
   archive:document.getElementById("archive-view"),article:document.getElementById("article-view"),
   halley:document.getElementById("halley-view"),institutions:document.getElementById("institutions-view"),
   timeline:document.getElementById("timeline-view"),models:document.getElementById("models-view"),
-  heroes:document.getElementById("heroes-view"),elias:document.getElementById("elias-view"),
+  heroes:document.getElementById("heroes-view"),elias:document.getElementById("elias-view"),ilka:document.getElementById("ilka-view"),
   devices:document.getElementById("devices-view"),
   tech:document.getElementById("tech-view"),market:document.getElementById("market-view"),
   glossary:document.getElementById("glossary-view"),start:document.getElementById("start-view"),sitemap:document.getElementById("sitemap-view"),himiko:document.getElementById("himiko-view"),news:document.getElementById("news-view"),about:document.getElementById("about-view"),
@@ -4013,13 +4085,13 @@ function jumpTo(y){
 function markNav(name){
   var under={article:articleUnder,halley:"register",bureau:"institutions",
     order:"institutions",cwn:"institutions",compact:"institutions",bank:"institutions",
-    assurance:"institutions",elias:"heroes"}[name]||name;
+    assurance:"institutions",elias:"heroes",ilka:"heroes"}[name]||name;
   Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"),function(el){
     if(el.getAttribute("data-nav")===under) el.setAttribute("aria-current","page");
     else el.removeAttribute("aria-current");
   });
 }
-var TITLES={order:"Order of Archivists",sitemap:"Site map",himiko:"Himiko and the Rift",news:"What is new",about:"About the project",start:"Start here",halley:"UNS Halley",heroes:"Heroes",elias:"Elias Marden",
+var TITLES={order:"Order of Archivists",sitemap:"Site map",himiko:"Himiko and the Rift",news:"What is new",about:"About the project",start:"Start here",halley:"UNS Halley",heroes:"Heroes",elias:"Elias Marden",ilka:"Ilka Varga",
   devices:"Devices",tech:"Tech Tree",market:"Market",glossary:"Glossary",
   units:"Units",records:"Records",
   books:"The Books",apocrypha:"Apocrypha",register:"The Registers",
@@ -4031,7 +4103,7 @@ var TITLES={order:"Order of Archivists",sitemap:"Site map",himiko:"Himiko and th
    under Institutions, a hero under Heroes, a register card under
    the shelf it was opened from, every other page under itself. */
 var CATEGORY={books:["books","THE BOOKS"],apocrypha:["apocrypha","APOCRYPHA"],
-  heroes:["heroes","HEROES"],elias:["heroes","HEROES"],
+  heroes:["heroes","HEROES"],elias:["heroes","HEROES"],ilka:["heroes","HEROES"],
   register:["register","THE REGISTERS"],halley:["register","THE REGISTERS"],
   institutions:["institutions","INSTITUTIONS"],bureau:["institutions","INSTITUTIONS"],
   order:["institutions","INSTITUTIONS"],cwn:["institutions","INSTITUTIONS"],compact:["institutions","INSTITUTIONS"],
@@ -4617,7 +4689,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   }catch(x){}
 })();
 </script>
-<script>window.HK_SZUKAJ_V="61b5aac3e8"</script>
+<script>window.HK_SZUKAJ_V="7e5a1f545d"</script>
 <style>
 #search-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#search-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 .sz{max-width:820px;margin:0 auto}.sz-pole{display:flex;gap:8px}.sz-pole input{flex:1;min-width:0}
@@ -4775,7 +4847,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   zHasha();
 })();
 </script>
-<script>(function(){var V="971c842f0025a3de",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
+<script>(function(){var V="a304e95d6b15ab32",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
 function rob(){if(!T)return;var h=decodeURIComponent(location.hash.slice(1)),n=h.replace(/^p-/i,'').split('&')[0].toUpperCase(),g=/^p-/i.test(h)?document.getElementById('art-links'):document.getElementById('tw');
  [].forEach.call(document.querySelectorAll('.hk-secrets'),function(x){if(x.getAttribute('data-n')!==n||!g||!g.contains(x))x.remove()});if(!g||T.indexOf(n)<0||g.querySelector('.hk-secrets')||!g.textContent.trim()&&g.id==='tw')return;var a=b(n);a.setAttribute('data-n',n);g.appendChild(a)}
 fetch('sekrety_kto.json').then(function(r){return r.ok?r.json():null}).then(function(j){T=j;rob();setInterval(rob,700)}).catch(function(){})})();</script><script>(function(){var h='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href);document.querySelectorAll('.sub-foot,.story-foot,footer').forEach(function(f){if(f.querySelector('#hk-report-error,.hk-report-error'))return;var p=document.createElement('p');p.style.marginTop='18px';var a=document.createElement('a');a.className='hk-report-error';a.href=h;a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='color:#d4af37;font-family:monospace;font-size:.85rem;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);f.appendChild(p)})})()</script></body>

@@ -41,7 +41,7 @@ FAC-0001,dna_repair_drugs,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0001,dna_storage,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,drone_swarms,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0001,drought_crops,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0001,drought_crops,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,dtn,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0001,ectogenesis,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,electric_planes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -66,7 +66,7 @@ FAC-0001,hts_cables,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0001,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0001,lab_meat,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,learning_chips,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -798,7 +798,7 @@ FAC-0008,embryo_screening,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,engineered_animals,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,exoskeletons,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,fabricator,2,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0008,fermentation,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,fermentation,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,flexible_screens,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,full_hibernation,4,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,fusion_pilot,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -813,7 +813,7 @@ FAC-0008,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0008,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,lab_meat,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,learning_chips,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -887,7 +887,7 @@ FAC-0008,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,vactrains,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0008,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -958,7 +958,7 @@ FAC-0009,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,lab_meat,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,learning_chips,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1022,7 +1022,7 @@ FAC-0009,smart_homes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,smr,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,sodium_ion_battery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,space_elevator,4,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,space_hydroponics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,space_hydroponics,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,space_solar_power,4,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,spin_gravity,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1033,7 +1033,7 @@ FAC-0009,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,vactrains,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1089,7 +1089,7 @@ FAC-0010,embryo_screening,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,engineered_animals,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,exoskeletons,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,fabricator,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,fermentation,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,fermentation,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,flexible_screens,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,full_hibernation,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,fusion_pilot,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1104,7 +1104,7 @@ FAC-0010,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,lab_meat,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,learning_chips,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1167,7 +1167,7 @@ FAC-0010,smart_homes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,smr,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,sodium_ion_battery,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,space_elevator,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,space_hydroponics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,space_hydroponics,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,space_solar_power,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,spin_gravity,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1178,7 +1178,7 @@ FAC-0010,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,vactrains,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1234,7 +1234,7 @@ FAC-0011,embryo_screening,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,engineered_animals,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,exoskeletons,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,fabricator,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,fermentation,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,fermentation,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,flexible_screens,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,full_hibernation,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,fusion_pilot,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1249,7 +1249,7 @@ FAC-0011,hts_cables,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,hydrogen_economy,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,hypersonic,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,ion_drives,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,lab_meat,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,lab_meat,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,large_printing,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,learning_chips,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1312,7 +1312,7 @@ FAC-0011,smart_homes,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,smr,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,sodium_ion_battery,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,space_elevator,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,space_hydroponics,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,space_hydroponics,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,space_solar_power,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,speech_implant,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,spin_gravity,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1323,7 +1323,7 @@ FAC-0011,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,unmanned_warships,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,vactrains,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,vertical_farms,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,warm_archive,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,weather_engineering,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,whipple_ice,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1379,7 +1379,7 @@ FAC-0012,embryo_screening,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,engineered_animals,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,exoskeletons,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,fabricator,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,fermentation,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,fermentation,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,flexible_screens,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,full_hibernation,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,fusion_pilot,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1458,7 +1458,7 @@ FAC-0012,smart_homes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,smr,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,sodium_ion_battery,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,space_elevator,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,space_hydroponics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,space_hydroponics,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,space_solar_power,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,spin_gravity,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
