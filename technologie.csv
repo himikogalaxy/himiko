@@ -44,26 +44,26 @@ planetary_relays,Planetary relay networks,communications,large,COM;ENG,sat_inter
 deep_laser_comm,Deep-space laser communication,communications,medium,COM;AST,laser_links;planetary_relays,no,canon,,,,,,,,,,,2085-08-22
 caged_ai,Caged AI,ai,large,ELE;RES,datacenters,no,2036,,,,,,,,,,,2085-08-22
 warm_archive,Warm Archive,ai,medium,REC;ELE,caged_ai,no,canon,,,,,,,,,,,2085-08-22
-ai_interpretability,AI black-box interpretation,ai,medium,RES;ELE,caged_ai,no,2040,,,,,,,,,,,2085-08-22
-companions,Digital companions,ai,small,ELE;SOC,,no,2034,,,,,,,,,,,2085-08-22
+ai_interpretability,AI black-box interpretation,ai,medium,RES;ELE,caged_ai,no,,,,,,,,,,,,2085-09-10
+companions,Digital companions,ai,small,ELE;SOC,,no,2022,,,,,,,,,,,2085-09-10
 avatars,Avatars and remote hands,ai,medium,ELE;ENG,caged_ai,no,2054,,,,,,,,,,,2085-08-23
-autonomous_vehicles,Autonomous vehicles,ai,medium,ELE,,no,2039,,,,,,,,,,,2085-08-22
-transport_drones,"Transport, delivery and medical drones",ai,small,ELE,,no,2034,,,,,,,,,,,2085-08-22
-exoskeletons,Exoskeletons,ai,medium,ENG;DOC,,no,2047,,,,,,,,,,,2085-08-22
-drone_swarms,Drone swarms,ai,medium,ELE,transport_drones;caged_ai,no,2056,,,,,,,,,,,2085-08-22
-gene_editing,"Gene editing (CRISPR, base editing)",medicine,medium,BIO,,no,2035,,,,,,,,,,,2085-08-22
-embryo_screening,Embryo screening,medicine,small,BIO;DOC,,no,2037,,,,,,,,,,,2085-08-22
+autonomous_vehicles,Autonomous vehicles,ai,medium,ELE,,no,2020,,,,,,,,,,,2085-09-10
+transport_drones,"Transport, delivery and medical drones",ai,small,ELE,,no,2016,,,,,,,,,,,2085-09-10
+exoskeletons,Exoskeletons,ai,medium,ENG;DOC,,no,2018,,,,,,,,,,,2085-09-10
+drone_swarms,Drone swarms,ai,medium,ELE,transport_drones;caged_ai,no,2037,,,,,,,,,,,2085-09-10
+gene_editing,"Gene editing (CRISPR, base editing)",medicine,medium,BIO,,no,2023,,,,,,,,,,,2085-09-10
+embryo_screening,Embryo screening,medicine,small,BIO;DOC,,no,2017,,,,,,,,,,,2085-09-10
 de_extinction,De-extinction,medicine,medium,BIO,gene_editing,no,2051,,,,,,,,,,,2085-08-22
 mrna_vaccines,On-demand mRNA vaccines,medicine,small,BIO;DOC,,no,2034,,,,,,,,,,,2085-08-22
 breath_diagnostics,Breath and sweat diagnostics,medicine,small,DOC;ELE,,no,2038,,,,,,,,,,,2085-08-22
-remote_surgery,Remote surgical robots,medicine,medium,DOC;ELE,,no,2036,,,,,,,,,,,2085-08-22
-neural_prosthetics,Nerve-controlled prosthetics,medicine,medium,DOC;ELE,,no,2042,,,,,,,,,,,2085-08-22
+remote_surgery,Remote surgical robots,medicine,medium,DOC;ELE,,no,2026,,,,,,,,,,,2085-09-10
+neural_prosthetics,Nerve-controlled prosthetics,medicine,medium,DOC;ELE,,no,2023,,,,,,,,,,,2085-09-10
 artificial_organs,Artificial device organs,medicine,medium,DOC;ENG,,no,2048,,,,,,,,,,,2085-08-22
 tissue_printing,Organ cloning and tissue printing,medicine,medium,BIO;DOC,printing_3d;gene_editing,no,2049,,,,,,,,,,,2085-08-22
 senolytics,Senolytic life extension,medicine,medium,BIO;DOC,,no,2055,,,,,,,,,,,2085-08-22
 nanobots,Medical nanobots and smart pills,medicine,medium,DOC;ELE,,no,2056,,,,,,,,,,,2085-08-22
-bci,Civil brain–computer interfaces,medicine,medium,DOC;ELE,neural_prosthetics,no,2050,,,,,,,,,,,2085-08-22
-translators,Real-time speech translators,medicine,small,ELE;COM,,no,2033,,,,,,,,,,,2085-08-22
+bci,Civil brain–computer interfaces,medicine,medium,DOC;ELE,neural_prosthetics,no,2026,,,,,,,,,,,2085-09-10
+translators,Real-time speech translators,medicine,small,ELE;COM,,no,2025,,,,,,,,,,,2085-09-10
 speech_implant,Speech Implant,medicine,medium,DOC;ELE,translators;bci,no,2031,,,,,,,,,,,2085-08-23
 learning_chips,Learning Chips,medicine,medium,DOC;ELE,speech_implant,no,2044,,,,,,,,,,,2085-08-23
 ectogenesis,Ectogenesis,medicine,large,BIO;DOC,tissue_printing,no,2053,,,,,,,,,,,2085-08-23
@@ -73,7 +73,7 @@ full_hibernation,Full hibernation (years),medicine,large,DOC;LSU,slow_berths,no,
 quiet_cure,Quiet Cure (AI-found drugs),medicine,medium,BIO;DOC,caged_ai,no,2069,,,,,,,,,,,2085-08-23
 dose_cards,Dose Cards,medicine,small,DOC;REC,,no,2079,,,,,,,,,,,2085-08-23
 engineered_animals,Engineered working animals,medicine,small,BIO,gene_editing,no,2057,,,,,,,,,,,2085-08-22
-cryo_banks,Cryogenic seed and embryo banks,medicine,medium,BIO;LSU,,no,2061,,,,,,,,,,,2085-08-22
+cryo_banks,Cryogenic seed and embryo banks,medicine,medium,BIO;LSU,,no,2008,,,,,,,,,,,2085-09-10
 lab_meat,Lab-grown meat and protein,food,medium,BIO,,no,2041,,,,,,,,,,,2085-08-22
 vertical_farms,Vertical farms and city greenhouses,food,medium,BIO;ENG,,no,2043,,,,,,,,,,,2085-08-22
 algae_food,Algae and fungi food,food,small,BIO,,no,2042,,,,,,,,,,,2085-08-22
