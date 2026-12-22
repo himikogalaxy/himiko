@@ -247,7 +247,7 @@ img,svg,video,canvas{max-width:100%}
 .drawer .drawer-close{border-radius:50%}
 
 .gnav{position:relative!important}
-</style><style id="hk-motyw" data-motyw="firmy">
+.gnav-search{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:center;flex:none;margin-left:auto;min-height:38px;padding:8px 12px;cursor:pointer;text-decoration:none;font:600 .72rem "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;color:#efe3c8;background:rgba(36,23,8,.55);border:1px solid rgba(201,164,92,.35);border-radius:0;box-shadow:none}.gnav-search svg{color:#f0d48a;flex:none}.gnav-search:hover,.gnav-search:focus-visible{border-color:#f0d48a;color:#f0d48a}.gnav-search~.gnav-burger{margin-left:0}.gnav-links~.gnav-search{margin-left:auto}@media(min-width:1180px){.gnav-links~.gnav-search{margin-left:8px}}@media(max-width:760px){.gnav-search{padding:8px 10px;min-height:40px}.gnav-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}</style><style id="hk-motyw" data-motyw="firmy">
 :root{--hk-bg:#0a111c!important;--hk-panel:#101b2b!important;--hk-ink:#ecebe3!important;--hk-dim:#93a3b6!important;--hk-line:#24364f!important;--hk-acc:#4fbf8b!important;
  --hk-ok:#4fbf8b!important;--hk-bad:#e87a6a!important;color-scheme:dark!important}
 html,body{background:#0a111c!important;color:#ecebe3!important}
@@ -298,6 +298,7 @@ h.innerHTML='<nav class="way" aria-label="Back, home and category">'
  +'<button class="way-btn" type="button" id="way-back" aria-label="Back to the previous page"><span class="wic" aria-hidden="true">←<\/span>BACK<\/button>'
  +'<a class="way-btn" id="way-home" href="'+esc(SITE)+'" aria-label="Home — the main page"><span class="wic" aria-hidden="true">⌂<\/span>HOME<\/a>'
  +'<a class="way-btn way-cat" id="way-cat" href="'+esc(catUrl)+'"'+(cat[0]===TU?' aria-current="page"':'')+'><span id="way-cat-label">'+cat[1]+'<\/span><\/a><\/nav>'
+ +'<a class="gnav-search" href="'+esc(SITE)+'#search" aria-label="Search the whole site"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><\/svg><span>SEARCH<\/span><\/a>'
  +'<button class="gnav-burger" type="button" id="drawer-open" aria-expanded="false" aria-controls="drawer" aria-label="Open the menu"><span class="bars" aria-hidden="true"><i><\/i><i><\/i><i><\/i><\/span>MENU<\/button>';
 var dr=document.createElement('aside');dr.className='drawer';dr.id='drawer';dr.setAttribute('aria-label','Menu');dr.setAttribute('aria-hidden','true');
 dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦<\/span><span class="dname">CHRONICLES OF HIMIKO<small>ORDER OF ARCHIVISTS<\/small><\/span>'
