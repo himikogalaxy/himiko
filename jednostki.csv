@@ -487,3 +487,6 @@ HOME-0384,HOME-0384,,Household Kwiatkowska / Kwiatkowski,household,,PL-18823 50%
 HOME-0385,HOME-0385,,Household Okonkwo / Yusuf,household,,NG-77708 50%; Z-3959 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
 HOME-0386,HOME-0386,,Household Murphy,household,,CA-97678 50%; Z-3965 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
 HOME-0387,HOME-0387,,Household Sánchez,household,,MX-94645 50%; Z-3980 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+CORP-0025,CORP-0025,,Merchant Fleet Academy,corporation,,not public,PLAN-0001,istnieje,2085-09-10,"The school on Earth where most merchant officers learned their trade. It teaches by radio wherever a signal reaches, and in person at its branch in the Lagrange Yards.",before mission
+CORP-0026,CORP-0026,,"Merchant Fleet Academy, Lagrange branch",corporation,,CORP-0025,STN-59798,istnieje,2085-09-10,"The space branch of the Merchant Fleet Academy, set among the docks of the Lagrange Yards. Crews come here for what cannot be learned by radio: the helm, the spacewalk, the fire drill, the engine room. They live at the yard while they study and go home to their own ships and stations with a new skill.",2085-09-10
+HOME-0388,HOME-0388,,Household Moreno,household,,AR-21957 50%; Z-4000 50%,PLAN-0001,istnieje,2085-09-10,,2085-09-10

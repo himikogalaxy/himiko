@@ -17,6 +17,10 @@ AR-21521,2033-05-24,52·217 BTR,birth,1,Born (AR)
 AR-21521,2085-09-09,0·325 ATR,arrival,2,Arrived
 AR-21521,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-164
 AR-21521,2085-09-09,0·325 ATR,work,1,Post: Food and nutrition scientist (Varnholt L1 Exchange)
+AR-21957,2040-01-25,45·098 BTR,birth,1,Born (AR)
+AR-21957,2085-09-10,0·326 ATR,arrival,2,Arrived
+AR-21957,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-174
+AR-21957,2085-09-10,0·326 ATR,work,1,Post: Engineering instructor (Lagrange Yards)
 AR-23970,2054-10-21,30·002 BTR,birth,1,Born (AR)
 AR-23970,2085-09-02,0·318 ATR,arrival,2,Arrived
 AR-23970,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-373
@@ -1265,6 +1269,8 @@ CORP-0021,2085-09-09,0·325 ATR,arrival,1,Registered: corporation (Third Signatu
 CORP-0022,2085-09-09,0·325 ATR,arrival,1,Registered: corporation
 CORP-0023,2085-09-09,0·325 ATR,arrival,1,Registered: corporation (Concord World News)
 CORP-0024,2085-09-09,0·325 ATR,arrival,1,Registered: corporation
+CORP-0025,2085-09-10,0·326 ATR,arrival,1,Registered: corporation
+CORP-0026,2085-09-10,0·326 ATR,arrival,1,Registered: corporation (Merchant Fleet Academy)
 CZ-0001,2047-07-06,38·260 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
@@ -1488,6 +1494,10 @@ DE-72139,2045-06-12,40·236 BTR,birth,1,Born (DE)
 DE-72139,2085-09-02,0·318 ATR,arrival,2,Arrived
 DE-72139,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-640
 DE-72139,2085-09-02,0·318 ATR,work,1,Post: Habitat services worker (Lagrange Yards)
+DE-74642,2046-07-27,39·281 BTR,birth,1,Born (DE)
+DE-74642,2085-09-10,0·326 ATR,arrival,2,Arrived
+DE-74642,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-177
+DE-74642,2085-09-10,0·326 ATR,work,1,Post: Shipboard skills instructor (Lagrange Yards)
 DE-80616,2044-01-06,41·079 BTR,birth,1,Born (DE)
 DE-80616,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 DE-80616,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-003
@@ -3018,6 +3028,7 @@ HOME-0384,2085-09-09,0·325 ATR,arrival,1,Registered: household
 HOME-0385,2085-09-09,0·325 ATR,arrival,1,Registered: household
 HOME-0386,2085-09-09,0·325 ATR,arrival,1,Registered: household
 HOME-0387,2085-09-09,0·325 ATR,arrival,1,Registered: household
+HOME-0388,2085-09-10,0·326 ATR,arrival,1,Registered: household
 HR-0001,2048-06-02,37·227 BTR,birth,1,Born (HR)
 HR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-005
 HR-0001,2085-08-15,0·300 ATR,work,1,Post: Offset statistics (Halley)
@@ -3766,6 +3777,10 @@ JP-45530,2046-12-04,38·046 BTR,birth,1,Born (JP)
 JP-45530,2085-09-09,0·325 ATR,arrival,2,Arrived
 JP-45530,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-079
 JP-45530,2085-09-09,0·325 ATR,work,1,Post: Guest rooms attendant (Varnholt L1 Exchange)
+JP-55168,2047-04-03,38·166 BTR,birth,1,Born (JP)
+JP-55168,2085-09-10,0·326 ATR,arrival,2,Arrived
+JP-55168,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-180
+JP-55168,2085-09-10,0·326 ATR,work,1,Post: Spacewalk and rescue instructor (Lagrange Yards)
 JP-59675,2031-06-07,54·231 BTR,birth,1,Born (JP)
 JP-59675,2085-09-02,0·318 ATR,arrival,2,Arrived
 JP-59675,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-472
@@ -5384,6 +5399,11 @@ STN-59798,2085-09-09,0·325 ATR,arrival,2,Arrived
 STN-59798,2085-09-09,0·325 ATR,arrival,2,Arrived
 STN-59798,2085-09-09,0·325 ATR,arrival,2,Arrived
 STN-59798,2085-09-10,0·326 ATR,money,2,Large transaction
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
 STN-60846,2074-01-01,11·074 BTR,arrival,1,Registered: base
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Kenta Kobayashi (JP-75976), Orla Kelly (IE-99993), Eoin O’Brien (IE-82934) and 17 others: new people —"
@@ -5448,6 +5468,10 @@ TW-25079,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-003
 TW-25079,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN (masses and exhaust velocity from the Light Freighter template); (Hongyun)"
 TW-25079,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Hongyun)"
 TW-25079,2085-08-22,0·307 ATR,relations,1,Became friends with Hao Shen
+TW-25154,2039-09-10,46·326 BTR,birth,1,Born (TW)
+TW-25154,2085-09-10,0·326 ATR,arrival,2,Arrived
+TW-25154,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-183
+TW-25154,2085-09-10,0·326 ATR,work,1,Post: Principal of the Academy branch (Lagrange Yards)
 TW-31738,2048-04-03,37·167 BTR,birth,1,Born (TW)
 TW-31738,2085-09-02,0·318 ATR,arrival,2,Arrived
 TW-31738,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-353
@@ -5550,6 +5574,10 @@ US-16923,2031-10-21,53·002 BTR,birth,1,Born (US)
 US-16923,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 US-16923,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-083
 US-16923,2085-08-22,0·307 ATR,work,1,Post: Head of gas plant (Lassell Station)
+US-19666,2045-12-01,39·043 BTR,birth,1,Born (US)
+US-19666,2085-09-10,0·326 ATR,arrival,2,Arrived
+US-19666,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-186
+US-19666,2085-09-10,0·326 ATR,work,1,Post: Helm and flight instructor (Lagrange Yards)
 US-25662,2049-01-25,36·098 BTR,birth,1,Born (US)
 US-25662,2085-08-15,0·300 ATR,arrival,2,"Emily Wright (US-29674), Emily Young (US-72505), David Garcia (US-32972) and 11 others: new unit — sections: 11 with a d100 hit table; supplies: 10 items from the template; crew: 14 people; US-29674 Emily Wright (Captain, Captain of the Kittiwake); US-72505 Emily Young (First officer, First officer); US-32972 David…"
 US-25662,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D7-003

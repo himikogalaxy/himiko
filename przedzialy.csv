@@ -171,10 +171,10 @@ STN-59798,Y1,Habitat A,,,,orbit,Habitat A,01-10,1:Quarters A; 2:Refuges 1–6; 3
 STN-59798,Y2,Habitat B,,,,orbit,Habitat B,11-20,4:Quarters B; 5:Refuges 7–12; 6:Air and water loop B,
 STN-59798,Y3,Habitat C,,,,orbit,Habitat C,21-30,7:Quarters C; 8:Refuges 13–18; 9:Air and water loop C,
 STN-59798,Y4,Commons,,,,orbit,Commons,31-40,10:Canteen and galley; 11:Clinic; 12:School; 13:Store; 14:Refuges 19–24; 15:Hydroponics,
-STN-59798,Y5,Operations,,,,orbit,Operations,41-50,16:Yard control and dock traffic; 17:Offices; 18:Refuges 25–30,
+STN-59798,Y5,Operations,,,,orbit,Operations,41-50,16:Yard control and dock traffic; 17:Offices; 18:Refuges 25–29,
 STN-59798,Y6,Grand dock,,,,orbit,Grand dock,51-60,19:Grand dock (Halley class); 20:Gantry cranes,
 STN-59798,Y7,Medium docks,,,,orbit,Medium docks,61-70,21:Medium dock 1; 22:Medium dock 2; 23:Repair dock,
-STN-59798,Y8,Workshops and smelter,,,,orbit,Workshops and smelter,71-80,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuges 31–35,
+STN-59798,Y8,Workshops and smelter,,,,orbit,Workshops and smelter,71-80,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuges 30–34,
 STN-59798,Y9,Power,,,,orbit,Power,81-90,28:Solar arrays; 29:Fission reactor; 30:Radiators,
 STN-59798,Y10,Life support and stores,,,,orbit,Life support and stores,91-00,31:Water treatment; 32:Air plant; 33:Stores and cold store,
 SHIP-HALYARD,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15

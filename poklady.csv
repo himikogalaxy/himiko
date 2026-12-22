@@ -612,10 +612,10 @@ STN-59798,Y1,Y1-L1,Habitat A level 1,,,0.3,,Habitat A,1:Quarters A; 2:Refuges 1�
 STN-59798,Y2,Y2-L1,Habitat B level 1,,,0.3,,Habitat B,4:Quarters B; 5:Refuges 7–12; 6:Air and water loop B
 STN-59798,Y3,Y3-L1,Habitat C level 1,,,0.3,,Habitat C,7:Quarters C; 8:Refuges 13–18; 9:Air and water loop C
 STN-59798,Y4,Y4-L1,Commons level 1,,,0.3,,Commons,10:Canteen and galley; 11:Clinic; 12:School; 13:Store; 14:Refuges 19–24; 15:Hydroponics
-STN-59798,Y5,Y5-L1,Operations level 1,,,0,,Operations,16:Yard control and dock traffic; 17:Offices; 18:Refuges 25–30
+STN-59798,Y5,Y5-L1,Operations level 1,,,0,,Operations,16:Yard control and dock traffic; 17:Offices; 18:Refuges 25–29
 STN-59798,Y6,Y6-L1,Grand dock level 1,,,0,,Grand dock,19:Grand dock (Halley class); 20:Gantry cranes
 STN-59798,Y7,Y7-L1,Medium docks level 1,,,0,,Medium docks,21:Medium dock 1; 22:Medium dock 2; 23:Repair dock
-STN-59798,Y8,Y8-L1,Workshops and smelter level 1,,,0,,Workshops and smelter,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuges 31–35
+STN-59798,Y8,Y8-L1,Workshops and smelter level 1,,,0,,Workshops and smelter,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuges 30–34
 STN-59798,Y9,Y9-L1,Power level 1,,,0,,Power,28:Solar arrays; 29:Fission reactor; 30:Radiators
 STN-59798,Y10,Y10-L1,Life support and stores level 1,,,0,,Life support and stores,31:Water treatment; 32:Air plant; 33:Stores and cold store
 SHIP-HALYARD,C1,1,Deck 1,0,,0.05 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
