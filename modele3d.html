@@ -29,9 +29,10 @@ button{cursor:pointer;white-space:nowrap}
 button:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 button.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .dol{position:fixed;left:0;right:0;bottom:0;padding:8px 10px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(transparent,var(--bg) 30%);display:grid;gap:8px}
-.rzad{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}@media(max-width:640px){.rzad{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:22px}}
-.rzad::-webkit-scrollbar{display:none}
+.rzad{display:flex;flex-wrap:wrap;gap:6px}
 .rzad button{flex:none}
+@media(max-width:640px){.rzad:not(#ciecieRzad){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.rzad:not(#ciecieRzad) button{padding:2px 3px;min-height:42px;font-size:14px;line-height:1.1;white-space:normal}}
+html.okno #hk-konta{display:none!important}
 .zapis{background:#2b3a2e;border-color:#3d5a43}
 #karta{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--panel);backdrop-filter:blur(8px);border-left:1px solid var(--line);overflow-y:auto;padding:16px 16px 40px;transform:translateX(105%);transition:transform .25s}
 #karta.otw{transform:none}
@@ -1579,7 +1580,7 @@ async function zapisz(ext){
 $('png').onclick=()=>zapisz('png'); $('jpg').onclick=()=>zapisz('jpg');
 
 if(PUB){$('tlo').textContent='Background: stars';$('wydech').textContent='Exhaust: on';$('napis').textContent='Markings: on';$('zar').textContent='Glow: on';$('zar').title='The radiators shed the drive heat: at 1500 K they glow like red-hot metal';$('ciecie').textContent='✂️ Cutaway';$('ciecieEt').textContent='Knife';$('suwak').setAttribute('aria-label','Cutaway depth')}
-if(EMBED)document.querySelector('.gora').classList.add('ukryj');
+if(EMBED){document.querySelector('.gora').classList.add('ukryj');document.documentElement.classList.add('okno')}
 let start=D.jednostki[0]&&D.jednostki[0].id; try{const s=localStorage.getItem('m3d');if(s&&$('wybor').querySelector(`option[value="${CSS.escape(s)}"]:not([disabled])`))start=s}catch(e){}
 const zHasha=()=>{const h=location.hash.slice(1).split('&').filter(Boolean).map(x=>decodeURIComponent(x).toLowerCase());
   const u=[...D.jednostki,...(D.klasy_jednostki||[]),...(D.pojazdy||[])].find(j=>h.includes(j.id.toLowerCase())||h.includes(j.id.toLowerCase().replace(/^ship-/,''))||(j.forma==='pojazd'&&h.includes(String(j.nr).toLowerCase())));
