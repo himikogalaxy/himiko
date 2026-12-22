@@ -277,12 +277,12 @@ img,svg,video,canvas{max-width:100%}
 (function(){
 if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez paska */
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
-var PLIK={overview:'archiwum.html',people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
+var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
   glossary:'slowniczek.html',secrets:'secrets.html',kosmoradar:'kosmoradar.html',models:'modele3d.html',companies:'firmy.html',families:'rodziny.html',ships:'statek.html'};
 var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
   radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
-var TU={start:'overview',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',families:'families',ships:'ships',glossary:'glossary',secrets:'secrets'}[D]||'';
+var TU={start:'archive',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',families:'families',ships:'ships',glossary:'glossary',secrets:'secrets'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function link(v,rn,t,sm){var cur=(v===TU)?' aria-current="page"':'';
