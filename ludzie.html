@@ -424,11 +424,19 @@ const $=id=>document.getElementById(id);let head=[],rows=[];const PORCJA=50;let 
 const DEFAULT_LANG='en';let LANG=DEFAULT_LANG;try{LANG=localStorage.getItem('himiko_lang')||DEFAULT_LANG}catch(e){}
 let SLW={};const SLW_P=fetch('slownik.csv',{cache:'no-store'}).then(r=>r.ok?r.text():'').then(t=>{const a=parseCSV(t||'');const h=a[0]||[];a.slice(1).forEach(r=>{const o=Object.fromEntries(h.map((k,i)=>[k,r[i]||'']));if(o.en&&!o.kontekst&&!SLW[o.en])SLW[o.en]=o.pl})}).catch(()=>{});
 function tr(x){const s=String(x);if(LANG!=='pl')return s;const p=SLW[s.trim()];return p?s+' ['+p+']':s}
-function esc(x){return tr(x).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]))}
+
+
+function dATR(d){const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(d);if(!m)return '';const t=Date.UTC(+m[1],m[2]-1,+m[3]);if(new Date(t).toISOString().slice(0,10)!==d)return '';
+ const r=t<Date.UTC(+m[1],9,19)?m[1]-1:+m[1],n=Math.round((t-Date.UTC(r,9,19))/864e5);return Math.abs(r-2084)+'·'+String(n).padStart(3,'0')+(r<2084?' BTR':' ATR')}
+function daty(s){return /\d{4}-\d\d-\d\d/.test(s)?s.replace(/(\d+·\d{3} [AB]TR(?: \(|, | · | ))?(?<![\d-])(\d{4}-\d\d-\d\d)(?![\d-])(?: \((\d+·\d{3} [AB]TR)\))?/g,(m,pre,d,po)=>{const a=dATR(d);return pre||!a?m:(po||a)+' ('+d+')'}):s}
+function zie(d){return d?'('+String(d).replace(/[&<>]/g,'')+')':''}
+const PARA={data:'data_atr',data_ziemia:'data_atr',data_urodzenia:'urodzony_atr'};
+function esc(x){return daty(tr(x)).replace(/[&<>]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[m]))}
 document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('lang');if(!b)return;const u=()=>{b.textContent=LANG==='pl'?'🇵🇱 PL → EN':'🇬🇧 EN → PL'};u();b.onclick=()=>{LANG=LANG==='pl'?'en':'pl';try{localStorage.setItem('himiko_lang',LANG)}catch(e){};u();location.reload()}});
-function draw(){const q=$('q').value.trim().toLowerCase();const f=q?rows.filter(r=>r.join(' ').toLowerCase().includes(q)):rows;
+function draw(){const q=$('q').value.trim().toLowerCase();const f=q?rows.filter(r=>daty(r.join(' ')).toLowerCase().includes(q)):rows;
+ const obok=head.map(k=>PARA[k]?head.indexOf(PARA[k])+1:0);   // 1 + numer kolumny ATR, która stoi obok ziemskiej
  let h='<thead><tr>'+head.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>';
- f.slice(0,MAX).forEach(r=>{h+='<tr>'+r.map(x=>'<td'+(x.length>40?' class="long"':'')+'>'+esc(x)+'</td>').join('')+'</tr>'});
+ f.slice(0,MAX).forEach(r=>{h+='<tr>'+r.map((x,i)=>'<td'+(x.length>40?' class="long"':'')+'>'+(obok[i]&&r[obok[i]-1]?zie(x):esc(x))+'</td>').join('')+'</tr>'});
  $('t').innerHTML=h+'</tbody>';
  const st=[['Wpisów',rows.length],['Pasuje',f.length]];const si=head.indexOf('status');
  if(si>=0){const m={};rows.forEach(r=>{m[r[si]]=(m[r[si]]||0)+1});if(m['żyje'])for(const k of ['ranny','chory'])if(m[k]){m['żyje']+=m[k];m['w tym '+k]=m[k];delete m[k]}/* ranny i chory też żyją (S21) */Object.keys(m).forEach(k=>st.push([k||'bez statusu',m[k]]))}
@@ -457,14 +465,14 @@ function poNazwie(q,L,Z,J){const t=q.trim().toLowerCase().replace(/\s+/g,' ');if
  L.forEach(p=>K.push([p.numer,[p.imie+' '+p.nazwisko,p.nazwisko+' '+p.imie]]));Z.forEach(a=>K.push([a.numer,[a.imie]]));
  const rowne=K.filter(k=>k[1].some(n=>n&&n.toLowerCase()===t));if(rowne.length)return rowne[0][0];
  const pocz=K.filter(k=>k[1].some(n=>n&&n.toLowerCase().startsWith(t)));return pocz.length===1?pocz[0][0]:null}
-function kv(o,skip){return '<dl class="kv">'+Object.entries(o).filter(([k,v])=>v!==''&&!(skip||new Set()).has(k)).map(([k,v])=>`<dt${TAJNE.has(k)?' class="tajne"':''}>${esc(PL[k]||k.replace(/_/g,' '))}</dt><dd${TAJNE.has(k)?' class="tajne"':''}>${esc(nz(v))}${TAJNE.has(k)?'<span class="badge">TAJNE</span>':''}</dd>`).join('')+'</dl>'}
+function kv(o,skip){return '<dl class="kv">'+Object.entries(o).filter(([k,v])=>v!==''&&!(skip||new Set()).has(k)&&!(k==='urodzony_atr'&&o.data_urodzenia)).map(([k,v])=>`<dt${TAJNE.has(k)?' class="tajne"':''}>${esc(PL[k]||k.replace(/_/g,' '))}</dt><dd${TAJNE.has(k)?' class="tajne"':''}>${esc(nz(v))}${TAJNE.has(k)?'<span class="badge">TAJNE</span>':''}</dd>`).join('')+'</dl>'}
 function tab(rows,cols,secret){if(!rows.length)return '<p class="note">brak</p>';return '<table class="mini"><thead><tr>'+cols.map(c=>'<th>'+esc(c.replace(/_/g,' '))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{const t=secret&&secret(r);return '<tr'+(t?' class="tajne"':'')+'>'+cols.map(c=>'<td>'+esc(/^(numer|id|kod)$/.test(c)?r[c]||'':nz(r[c]||''))+'</td>').join('')+(t?'<td><span class="badge">TAJNE</span></td>':'')+'</tr>'}).join('')+'</tbody></table>'}
 
 // ważne (waga 2–3) zawsze widoczne, drobiazgi (waga 1) zwinięte pod „pokaż wszystko”; prywatnie z polskimi szczegółami i 🔒 TAJNE, publicznie tylko jawne EN
 const HIK={birth:'👶',work:'💼',home:'🏠',health:'🩺',relations:'💞',decision:'🧭',flight:'🚀',failure:'🔧',money:'💰',arrival:'🛬',award:'🎖️',faith:'🙏',family:'👪',death:'🕯️',seam:'🌀',record:'📜',secret:'🔒',other:'•'};
 async function histHtml(id,ludzka){const H=(await csv('historia.csv')).filter(x=>x.id===id).sort((p,q)=>(q.data||'').localeCompare(p.data||'')||(+q.waga)-(+p.waga));
  const tyt=ludzka?'📜 Life story [historia życia]':'📒 Logbook [dziennik pokładowy]';if(!H.length)return sec(tyt,'<p class="note">no entries [brak wpisów]</p>');
- const li=x=>`<li class="w${esc(x.waga)}${x.tajne==='tak'?' tajne':''}"><span class="d">${esc(x.data_atr)}<small>${esc(x.data)}</small></span><span>${HIK[x.rodzaj]||'•'}</span><span>${esc(x.tekst)}${x.tekst_pl&&x.tekst_pl!==x.tekst?'<span class="pl">'+esc(x.tekst_pl)+'</span>':''}${x.tajne==='tak'?'<span class="badge">TAJNE</span>':''}</span></li>`;
+ const li=x=>`<li class="w${esc(x.waga)}${x.tajne==='tak'?' tajne':''}"><span class="d">${esc(x.data_atr)}<small>${zie(x.data)}</small></span><span>${HIK[x.rodzaj]||'•'}</span><span>${esc(x.tekst)}${x.tekst_pl&&x.tekst_pl!==x.tekst?'<span class="pl">'+esc(x.tekst_pl)+'</span>':''}${x.tajne==='tak'?'<span class="badge">TAJNE</span>':''}</span></li>`;
  const wazne=H.filter(x=>+x.waga>=2),drob=H.filter(x=>+x.waga<2);
  return sec(`${tyt} (${H.length})`,'<ul class="hist">'+(wazne.length?wazne.map(li).join(''):'')+'</ul>'+(drob.length?`<details${wazne.length?'':' open'}><summary>${wazne.length?'show all [pokaż wszystko]':'minor entries [drobne wpisy]'} (${drob.length})</summary><ul class="hist">${(wazne.length?H:drob).map(li).join('')}</ul></details>`:''))}
 function sec(t,b,tajny){return `<div class="sec${tajny?' tajne-blok':''}"><h3>${t}${tajny?'<span class="badge">TAJNE</span>':''}</h3>${b}</div>`}
