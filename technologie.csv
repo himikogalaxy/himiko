@@ -24,12 +24,12 @@ cold_patterns,Cold patterns on paper,production,small,REC;ENG,printing_3d,no,can
 cold_vaults,Cold Vaults (machine-readable paper patterns),production,small,REC;ENG,cold_patterns,no,2062,,,,,,,,,,,2085-08-22
 fabricator,Fabricator,production,large,ENG;ELE,cold_vaults;orbital_printing;caged_ai,no,,,,,,,,,,,,2085-08-22
 replicator,Replicator,production,giant,PHY;ENG,fabricator;compact_fusion,no,,,,,,,,,,,,2085-08-22
-pq_crypto,Post-quantum cryptography,information,small,CRY,,no,2035,,,,,,,,,,,2085-08-22
+pq_crypto,Post-quantum cryptography,information,small,CRY,,no,2026,,,,,,,,,,,2085-09-10
 quantum_computers,Quantum computers,information,large,PHY;ELE,,no,2040,,,,,,,,,,,2085-08-22
-homomorphic,Homomorphic encryption and zero-knowledge proofs,information,small,CRY,pq_crypto,no,2038,,,,,,,,,,,2085-08-22
-biometrics,Biometrics,information,small,ELE,,no,2032,,,,,,,,,,,2085-08-22
-deepfakes,Deepfakes and forged evidence,information,small,ELE;COM,,no,2030,,,,,,,,,,,2085-08-22
-ledgers,Distributed ledgers,information,small,CRY,,no,2030,,,,,,,,,,,2085-08-22
+homomorphic,Homomorphic encryption and zero-knowledge proofs,information,small,CRY,pq_crypto,no,2026,,,,,,,,,,,2085-09-10
+biometrics,Biometrics,information,small,ELE,,no,2026,,,,,,,,,,,2085-09-10
+deepfakes,Deepfakes and forged evidence,information,small,ELE;COM,,no,2024,,,,,,,,,,,2085-09-10
+ledgers,Distributed ledgers,information,small,CRY,,no,2026,,,,,,,,,,,2085-09-10
 datacenters,Hyperscale data centers,information,large,ELE;ENG,,no,2033,,,,,,,,,,,2085-08-22
 dna_storage,DNA data storage,information,medium,BIO;ELE,,no,2046,,,,,,,,,,,2085-08-22
 cold_imprints,Cold Imprints (paper hashes),information,small,REC;CRY,ledgers,no,canon,,,,,,,,,,,2085-08-22
