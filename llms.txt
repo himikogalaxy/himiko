@@ -1,6 +1,6 @@
 # Chronicles of Himiko
 
-> Chronicles of Himiko is a hard science fiction novel series and living simulation engine: humanity's road through the Rift into the Himiko galaxy, where every person, ship and credit is counted day by day.
+> Chronicles of Himiko is a hard science fiction novel series and living simulation engine: humanity's road through the Rift into the Himiko galaxy, where every person, ship and credit is counted.
 
 Everything on himiko.world is in English. The world moves forward by itself, and the pages are rebuilt from the game engine.
 
@@ -22,7 +22,7 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [Research Bureau](https://himiko.world/#bureau): press releases and the scientific seal
 
 ## Live from the engine
-- [The Warm Archive](https://himiko.world/#archive): the living records, counted day by day
+- [The Warm Archive](https://himiko.world/#archive): the living records, counted by the engine
 - [Tech tree](https://himiko.world/drzewko.html): Shared technology tree and progress of each group.
 - [Company files](https://himiko.world/firmy.html): Every company counted by the engine: owners, money month by month, services, dividends.
 - [Units](https://himiko.world/jednostki.html): Tree of units: planets, bases, ships, vehicles.
