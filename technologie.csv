@@ -1,22 +1,22 @@
 id,nazwa,galaz,wielkosc,umiejetnosci,wymaga,tajne,rok_ziemi,wdrozenie_masa_t,wdrozenie_koszt_kr,wdrozenie_roboczodni,wdrozenie_obsada,wdrozenie_umiejetnosc,zlozonosc_pkt,efekt,koperta,prog_danych,uwaga,data_zmiany
-sodium_ion_battery,Sodium-ion batteries,energy,small,ENG;RES,,no,2032,,,,,,,,,,,2085-08-22
-microgrid,Neighbourhood microgrids,energy,small,ELE,,no,2031,,,,,,,,,,,2085-08-22
+sodium_ion_battery,Sodium-ion batteries,energy,small,ENG;RES,,no,2026,,,,,,,,,,,2085-09-10
+microgrid,Neighbourhood microgrids,energy,small,ELE,,no,2011,,,,,,,,,,,2085-09-10
 perovskite_solar,Perovskite solar panels,energy,small,ELE;PHY,,no,2033,,,,,,,,,,,2085-08-22
-offshore_wind,Floating offshore wind farms,energy,medium,ENG,,no,2036,,,,,,,,,,,2085-08-22
-smr,Small modular reactors,energy,large,ENG;PHY,,no,2038,,,,,,,,,,,2085-08-22
-grid_storage,Gravity and salt-cavern storage,energy,medium,ENG,microgrid,no,2040,,,,,,,,,,,2085-08-22
+offshore_wind,Floating offshore wind farms,energy,medium,ENG,,no,2017,,,,,,,,,,,2085-09-10
+smr,Small modular reactors,energy,large,ENG;PHY,,no,2020,,,,,,,,,,,2085-09-10
+grid_storage,Gravity and salt-cavern storage,energy,medium,ENG,microgrid,no,2026,,,,,,,,,,,2085-09-10
 hydrogen_economy,Hydrogen fuel and storage,energy,medium,ENG,offshore_wind,no,2045,,,,,,,,,,,2085-08-22
 deep_geothermal,Deep geothermal (plasma drilling),energy,large,ENG;PHY,,no,2047,,,,,,,,,,,2085-08-22
 nuclear_battery,Long-life nuclear batteries,energy,medium,PHY;ELE,smr,no,2048,,,,,,,,,,,2085-08-22
 hts_cables,Superconducting power cables,energy,medium,PHY;ELE,,no,2051,,,,,,,,,,,2085-08-22
-power_beaming,Microwave and laser power beaming,energy,medium,ELE;PHY,military_lasers,no,2060,,,,,,,,,,,2085-08-22
+power_beaming,Microwave and laser power beaming,energy,medium,ELE;PHY,military_lasers,no,,,,,,,,,,,,2085-09-10
 fusion_pilot,Fusion Pilot (grid fusion plant),energy,giant,PHY;ENG,hts_cables,no,2062,,,,,,,,,,,2085-08-22
-compact_fusion,Compact fusion reactor,energy,large,PHY;ENG,fusion_pilot,no,2068,,,,,,,,,,,2085-08-22
+compact_fusion,Compact fusion reactor,energy,large,PHY;ENG,fusion_pilot,no,2074,,,,,,,,,,,2085-09-10
 space_solar_power,Space solar power beamed to Earth,energy,giant,ENG;PHY,power_beaming;perovskite_solar;orbital_printing,no,,,,,,,,,,,,2085-08-22
 rt_superconductors,Room-temperature superconductors,energy,large,PHY;RES,hts_cables,no,,,,,,,,,,,,2085-08-22
-printing_3d,3D printing,production,small,ENG,,no,2029,,,,,,,,,,,2085-08-22
-large_printing,Large-format construction printing,production,medium,ENG,printing_3d,no,2035,,,,,,,,,,,2085-08-22
-self_healing,Self-healing materials (bioconcrete),production,small,BIO;ENG,,no,2042,,,,,,,,,,,2085-08-22
+printing_3d,3D printing,production,small,ENG,,no,2016,,,,,,,,,,,2085-09-10
+large_printing,Large-format construction printing,production,medium,ENG,printing_3d,no,2026,,,,,,,,,,,2085-09-10
+self_healing,Self-healing materials (bioconcrete),production,small,BIO;ENG,,no,2026,,,,,,,,,,,2085-09-10
 nanomaterials,Graphene and nanotubes in construction,production,medium,PHY;ENG,,no,2045,,,,,,,,,,,2085-08-22
 metamaterials,"Metamaterials (cloaking, damping)",production,medium,PHY,nanomaterials,no,2050,,,,,,,,,,,2085-08-22
 orbital_printing,Orbital printing and printed ships,production,large,ENG,large_printing;reusable_rockets,no,2063,,,,,,,,,,,2085-08-23
