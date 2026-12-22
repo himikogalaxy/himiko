@@ -36,7 +36,7 @@ cold_imprints,Cold Imprints (paper hashes),information,small,REC;CRY,ledgers,no,
 mirror_net,Mirror Net,information,medium,ELE;COM,deepfakes,no,2046,,,,,,,,,,,2085-08-23
 named_net,Named Net (identity login),information,medium,ELE;CRY,biometrics;pq_crypto,no,canon,,,,,,,,,,,2085-08-22
 memory_market,Memory Market,information,medium,ELE;REC,dna_storage,no,2072,,,,,,,,,,,2085-08-23
-sat_internet,Satellite internet constellations,communications,medium,ELE;COM,reusable_rockets,no,2030,,,,,,,,,,,2085-08-22
+sat_internet,Satellite internet constellations,communications,medium,ELE;COM,reusable_rockets,no,2026,,,,,,,,,,,2085-09-10
 mesh,Mesh networks without operators,communications,small,COM,,no,2026,,,,,,,,,,,2085-09-10
 laser_links,Shortwave radio and laser links,communications,small,COM;ELE,,no,2026,,,,,,,,,,,2085-09-10
 quantum_links,Quantum (cold) fibre links,communications,medium,PHY;COM,laser_links;quantum_computers,no,2054,,,,,,,,,,,2085-08-22
@@ -91,18 +91,18 @@ electronic_warfare,Electronic warfare and GPS jamming,military,small,ELE;COM,,no
 military_lasers,Military and industrial lasers,military,medium,PHY;ELE,,no,2050,,,,,,,,,,,2085-08-22
 railgun,Kinetic weapons (railgun),military,large,ENG;PHY,hts_cables,no,2058,,,,,,,,,,,2085-08-22
 printed_armor,Printed armor and adaptive vests,military,small,ENG,printing_3d,no,2046,,,,,,,,,,,2085-08-22
-osint,Satellite reconnaissance and OSINT,military,small,COM;INV,sat_internet,no,2030,,,,,,,,,,,2085-08-22
+osint,Satellite reconnaissance and OSINT,military,small,COM;INV,sat_internet,no,2026,,,,,,,,,,,2085-09-10
 nonlethal,Non-lethal incapacitating weapons,military,small,ENG;DOC,,no,2026,,,,,,,,,,,2085-09-10
 cold_ignition,Cold Ignition and self-destruct,military,small,ENG;ELE,,no,2072,,,,,,,,,,,2085-08-23
 weather_engineering,Weather engineering,climate,large,PHY;ENG,,no,,,,,,,,,,,,2085-09-10
 local_terraforming,"Local terraforming (Mars, Moon)",climate,giant,BIO;ENG,lunar_bases;closed_loop,no,,,,,,,,,,,,2085-08-22
-flexible_screens,Flexible screens and e-paper,everyday,small,ELE,,no,2040,,,,,,,,,,,2085-08-22
-smart_homes,Smart homes,everyday,small,ELE,,no,2033,,,,,,,,,,,2085-08-22
-biometric_payments,Biometric payments and social credit,everyday,small,CRY,biometrics,no,2036,,,,,,,,,,,2085-08-22
+flexible_screens,Flexible screens and e-paper,everyday,small,ELE,,no,2026,,,,,,,,,,,2085-09-10
+smart_homes,Smart homes,everyday,small,ELE,,no,2026,,,,,,,,,,,2085-09-10
+biometric_payments,Biometric payments and social credit,everyday,small,CRY,biometrics,no,2026,,,,,,,,,,,2085-09-10
 ar_glasses,AR glasses and display lenses,everyday,small,ELE,,no,2044,,,,,,,,,,,2085-08-22
 persistent_vr,Persistent full-immersion worlds,everyday,medium,ELE,datacenters,no,2058,,,,,,,,,,,2085-08-22
-reusable_rockets,Reusable rockets,space_orbit,medium,ENG,,no,2030,,,,,,,,,,,2085-08-22
-commercial_stations,Commercial space stations,space_orbit,large,ENG;LSU,reusable_rockets,no,2036,,,,,,,,,,,2085-08-22
+reusable_rockets,Reusable rockets,space_orbit,medium,ENG,,no,2017,,,,,,,,,,,2085-09-10
+commercial_stations,Commercial space stations,space_orbit,large,ENG;LSU,reusable_rockets,no,2038,,,,,,,,,,,2085-09-10
 orbital_refueling,Orbital servicing and refuelling,space_orbit,medium,ENG;EVA,reusable_rockets,no,2045,,,,,,,,,,,2085-08-22
 debris_sweepers,Orbital debris sweepers,space_orbit,medium,ENG;EVA,orbital_refueling,no,2063,,,,,,,,,,,2085-08-23
 lunar_bases,Lunar polar bases,space_orbit,large,ENG;LSU,commercial_stations,no,2049,,,,,,,,,,,2085-08-22
@@ -110,10 +110,10 @@ space_elevator,Orbital elevator and launch loop,space_orbit,giant,ENG;PHY,nanoma
 spin_gravity,Spin gravity rings,space_orbit,large,ENG;PHY,commercial_stations,no,canon,,,,,,,,,,,2085-08-22
 ark_ships,Ark Ships,space_orbit,giant,ENG;LSU,spin_gravity;closed_loop;nuclear_electric,no,2079,,,,,,,,,,,2085-08-23
 hollow_asteroids,Hollowed asteroid habitats,space_orbit,giant,ENG;LSU,asteroid_mining;spin_gravity,no,,,,,,,,,,,,2085-08-22
-ion_drives,Ion and electric thrusters,space_drive,medium,PHY;ENG,,no,2048,,,,,,,,,,,2085-08-22
+ion_drives,Ion and electric thrusters,space_drive,medium,PHY;ENG,,no,2015,,,,,,,,,,,2085-09-10
 nuclear_thermal,Nuclear thermal rocket,space_drive,large,PHY;ENG,smr,no,2050,,,,,,,,,,,2085-08-22
 nuclear_electric,Nuclear-electric propulsion,space_drive,large,PHY;ENG,ion_drives;nuclear_battery,no,2055,,,,,,,,,,,2085-08-22
-pulsed_fusion,Pulsed fusion propulsion,space_drive,giant,PHY;ENG,compact_fusion,no,2072,,,,,,,,,,,2085-08-22
+pulsed_fusion,Pulsed fusion propulsion,space_drive,giant,PHY;ENG,compact_fusion,no,2074,,,,,,,,,,,2085-09-10
 dhe3_drive,D-He3 fusion drive,space_drive,giant,PHY;ENG,compact_fusion;he3_supply,no,canon,,,,,,,,,,,2085-08-22
 h2o2_craft,Hydrogen–oxygen small craft,space_drive,medium,ENG;SCR,reusable_rockets,no,canon,,,,,,,,,,,2085-08-22
 electrolysis,Water electrolysis for propellant,space_drive,small,LSU;ENG,hydrogen_economy,no,canon,,,,,,,,,,,2085-08-22
