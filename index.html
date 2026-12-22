@@ -1308,6 +1308,7 @@ img{max-width:100%}
         <button type="button" data-page="himiko" data-nav="himiko">Himiko & the Rift</button>
         <button type="button" data-page="register" data-nav="register">The Registers</button>
         <button type="button" data-page="people" data-nav="people">People</button>
+        <button type="button" data-page="goals" data-nav="goals">Life goals</button>
         <button type="button" data-page="ships" data-nav="ships">Ship files</button>
         <button type="button" data-page="units" data-nav="units">Units</button>
         <button type="button" data-page="institutions" data-nav="institutions">Institutions</button>
@@ -1362,6 +1363,7 @@ img{max-width:100%}
     <button class="d-link" type="button" data-page="himiko" data-nav="himiko"><span class="rn">·</span>Himiko & the Rift</button>
     <button class="d-link" type="button" data-page="register" data-nav="register"><span class="rn">III</span>The Registers</button>
     <button class="d-link" type="button" data-page="people" data-nav="people"><span class="rn">·</span>People</button>
+    <button class="d-link" type="button" data-page="goals" data-nav="goals"><span class="rn">·</span>Life goals</button>
     <button class="d-link" type="button" data-page="ships" data-nav="ships"><span class="rn">·</span>Ship files</button>
     <button class="d-link" type="button" data-page="units" data-nav="units"><span class="rn">·</span>Units</button>
     <button class="d-link" type="button" data-page="institutions" data-nav="institutions"><span class="rn">·</span>Institutions</button>
@@ -1448,49 +1450,55 @@ img{max-width:100%}
         <span class="sd-go">OPEN →</span>
       </button>
       <p class="door-head">THE WORLD</p>
-      <button class="sec-door" style="--kom:3;--tab:4" type="button" data-page="himiko">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="himiko">
         <span class="sd-tag">THE GALAXY</span>
         <strong>Himiko & the Rift</strong>
         <span class="sd-desc">What the galaxy is, and the road that leads there.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:4" type="button" data-page="people">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="people">
         <span class="sd-tag">1338 PEOPLE</span>
         <strong>People</strong>
         <span class="sd-desc">Everyone alive in the world, each with a file of their own.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:4" type="button" data-page="ships">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="goals">
+        <span class="sd-tag">TWIN BOOKS</span>
+        <strong>Life goals</strong>
+        <span class="sd-desc">What people save for, and how much they already have.</span>
+        <span class="sd-go">OPEN →</span>
+      </button>
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="ships">
         <span class="sd-tag">ONE PAGE PER SHIP</span>
         <strong>Ship files</strong>
         <span class="sd-desc">Model, interior, data, crew and history of every ship.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:4" type="button" data-page="units">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="units">
         <span class="sd-tag">491 UNITS</span>
         <strong>Units</strong>
         <span class="sd-desc">Every crew, watch and team, counted.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:4" type="button" data-page="institutions">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="institutions">
         <span class="sd-tag">ALSO KEPT</span>
         <strong>Institutions</strong>
         <span class="sd-desc">Bureaus, orders and powers.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:4" type="button" data-page="companies">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="companies">
         <span class="sd-tag">TWIN BOOKS</span>
         <strong>Company files</strong>
         <span class="sd-desc">Every company: owners, money month by month, charters, dividends.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:6" type="button" data-page="families">
+      <button class="sec-door" style="--kom:4;--tab:4" type="button" data-page="families">
         <span class="sd-tag">TWIN BOOKS</span>
         <strong>Family files</strong>
         <span class="sd-desc">Every household: who belongs to it, where they live, its money month by month.</span>
         <span class="sd-go">OPEN →</span>
       </button>
-      <button class="sec-door" style="--kom:3;--tab:6" type="button" data-page="secrets">
+      <button class="sec-door door-wide" style="--kom:4;--tab:4" type="button" data-page="secrets">
         <span class="sd-tag">UNSEALED</span>
         <strong>Secrets</strong>
         <span class="sd-desc">What people keep to themselves, and what their files do not say.</span>
@@ -1678,7 +1686,7 @@ img{max-width:100%}
       <p>Not everything is counted in detail. What is outside the counted world is “in the fog”: known to exist, shown as a black box.</p>
     </div>
     
-    <nav class="wa-doors" aria-label="The rooms of the Warm Archive"><a class="wa-door hk-eng" href="ludzie.html" data-eng="ludzie.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">👥</i><strong>People</strong><span>Everyone in the registry: search, open a personal file.</span></a><a class="wa-door hk-eng" href="jednostki.html" data-eng="jednostki.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🌳</i><strong>Units</strong><span>Tree of units: planets, bases, ships, vehicles.</span></a><a class="wa-door hk-eng" href="kartoteka.html" data-eng="kartoteka.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🗂️</i><strong>Records</strong><span>Every public register in one place.</span></a><a class="wa-door hk-eng" href="statek.html" data-eng="statek.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">📁</i><strong>Ship files</strong><span>One page per ship: model, interior, data, crew, history.</span></a><a class="wa-door hk-eng" href="modele3d.html" data-eng="modele3d.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🧊</i><strong>3D models</strong><span>Rotate every ship, base and ground vehicle in 3D.</span></a><a class="wa-door hk-eng" href="drzewko.html" data-eng="drzewko.html" style="--p:30;--t:20;--k:15"><i aria-hidden="true">🔬</i><strong>Tech tree</strong><span>Shared technology tree and progress of each group.</span></a><a class="wa-door hk-eng" href="kosmoradar.html" data-eng="kosmoradar.html" style="--p:30;--t:20;--k:15"><i aria-hidden="true">🛰️</i><strong>Kosmoradar</strong><span>Live map of the Solar System: planets, the Rift and every known ship.</span></a><a class="wa-door hk-eng" href="rynek.html" data-eng="rynek.html" style="--p:30;--t:20;--k:15"><i aria-hidden="true">💱</i><strong>Market</strong><span>Prices with charts, ship charter rates, the used goods exchange, what people save for.</span></a><button class="wa-door" type="button" data-page="devices" style="--p:30;--t:20;--k:15"><i aria-hidden="true">⚙️</i><strong>Devices</strong><span>Every device the engine counts, browsed shelf by shelf.</span></button><a class="wa-door hk-eng" href="firmy.html" data-eng="firmy.html" style="--p:30;--t:30;--k:15"><i aria-hidden="true">🏢</i><strong>Company files</strong><span>Every company counted by the engine: owners, money month by month, services, dividends.</span></a><a class="wa-door hk-eng" href="rodziny.html" data-eng="rodziny.html" style="--p:30;--t:30;--k:15"><i aria-hidden="true">👪</i><strong>Family files</strong><span>Every household counted by the engine: who makes it up, where they live, shared money month by month.</span></a><a class="wa-door hk-eng" href="secrets.html" data-eng="secrets.html" style="--p:30;--t:30;--k:15"><i aria-hidden="true">🗝️</i><strong>Secrets</strong><span>What people keep to themselves, and what their files do not say.</span></a><a class="wa-door hk-eng" href="slowniczek.html" data-eng="slowniczek.html" style="--p:60;--t:30;--k:15"><i aria-hidden="true">🔤</i><strong>Glossary</strong><span>Every abbreviation explained: skills, codes, units.</span></a></nav>
+    <nav class="wa-doors" aria-label="The rooms of the Warm Archive"><a class="wa-door hk-eng" href="ludzie.html" data-eng="ludzie.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">👥</i><strong>People</strong><span>Everyone in the registry: search, open a personal file.</span></a><a class="wa-door hk-eng" href="goals.html" data-eng="goals.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🎯</i><strong>Life goals</strong><span>What people put part of their pay aside for, and how much they already have.</span></a><a class="wa-door hk-eng" href="jednostki.html" data-eng="jednostki.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🌳</i><strong>Units</strong><span>Tree of units: planets, bases, ships, vehicles.</span></a><a class="wa-door hk-eng" href="kartoteka.html" data-eng="kartoteka.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🗂️</i><strong>Records</strong><span>Every public register in one place.</span></a><a class="wa-door hk-eng" href="statek.html" data-eng="statek.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">📁</i><strong>Ship files</strong><span>One page per ship: model, interior, data, crew, history.</span></a><a class="wa-door hk-eng" href="modele3d.html" data-eng="modele3d.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🧊</i><strong>3D models</strong><span>Rotate every ship, base and ground vehicle in 3D.</span></a><a class="wa-door hk-eng" href="drzewko.html" data-eng="drzewko.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🔬</i><strong>Tech tree</strong><span>Shared technology tree and progress of each group.</span></a><a class="wa-door hk-eng" href="kosmoradar.html" data-eng="kosmoradar.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">🛰️</i><strong>Kosmoradar</strong><span>Live map of the Solar System: planets, the Rift and every known ship.</span></a><a class="wa-door hk-eng" href="rynek.html" data-eng="rynek.html" style="--p:30;--t:20;--k:12"><i aria-hidden="true">💱</i><strong>Market</strong><span>Prices with charts, ship charter rates, parts print shops, the used goods exchange.</span></a><button class="wa-door" type="button" data-page="devices" style="--p:30;--t:20;--k:12"><i aria-hidden="true">⚙️</i><strong>Devices</strong><span>Every device the engine counts, browsed shelf by shelf.</span></button><a class="wa-door hk-eng" href="firmy.html" data-eng="firmy.html" style="--p:30;--t:20;--k:15"><i aria-hidden="true">🏢</i><strong>Company files</strong><span>Every company counted by the engine: owners, money month by month, services, dividends.</span></a><a class="wa-door hk-eng" href="rodziny.html" data-eng="rodziny.html" style="--p:30;--t:20;--k:15"><i aria-hidden="true">👪</i><strong>Family files</strong><span>Every household counted by the engine: who makes it up, where they live, shared money month by month.</span></a><a class="wa-door hk-eng" href="secrets.html" data-eng="secrets.html" style="--p:30;--t:30;--k:15"><i aria-hidden="true">🗝️</i><strong>Secrets</strong><span>What people keep to themselves, and what their files do not say.</span></a><a class="wa-door hk-eng" href="slowniczek.html" data-eng="slowniczek.html" style="--p:30;--t:30;--k:15"><i aria-hidden="true">🔤</i><strong>Glossary</strong><span>Every abbreviation explained: skills, codes, units.</span></a></nav>
     <p class="wa-how">HOW IT COUNTS</p>
     <button class="mini-door door-kosmo" type="button" data-page="rift" aria-label="Open the Kosmoradar sector chart">
       <span class="md-text">
@@ -2656,6 +2664,7 @@ img{max-width:100%}
       <li><button class="st-go" type="button" data-page="news">What is new</button> — the last seven days of the world, told in a few sentences.</li>
       <li><button class="st-go" type="button" data-page="search">Search</button> — the whole site in one place: people, ships, the Books, days and events.</li>
       <li><button class="st-go" type="button" data-page="people">People</button> — everyone in the registry, each with a personal file.</li>
+      <li><button class="st-go" type="button" data-page="goals">Life goals</button> — what people put part of their pay aside for, and how much they already have.</li>
       <li><button class="st-go" type="button" data-page="units">Units</button> — the tree of planets, bases, ships and vehicles.</li>
       <li><button class="st-go" type="button" data-page="records">Records</button> — every public register in one place.</li>
       <li><button class="st-go" type="button" data-page="ships">Ship files</button> — one page per ship: model, interior, data, crew, history.</li>
@@ -2857,6 +2866,7 @@ img{max-width:100%}
       <li><button class="sm-item" type="button" data-page="himiko"><strong>Himiko &amp; the Rift</strong><span>The galaxy and the road to her, in plain words.</span></button></li>
       <li><button class="sm-item" type="button" data-page="register"><strong>The Registers</strong><span>People, ships, places and institutions.</span></button></li>
       <li><button class="sm-item" type="button" data-page="people"><strong>People</strong><span>Everyone in the registry.</span></button></li>
+      <li><button class="sm-item" type="button" data-page="goals"><strong>Life goals</strong><span>What people save for, and how much they have.</span></button></li>
       <li><button class="sm-item" type="button" data-page="ships"><strong>Ship files</strong><span>One page per ship.</span></button></li>
       <li><button class="sm-item sm-sub" type="button" data-page="halley"><strong>UNS Halley</strong><span>The ship of the mission to the Rift.</span></button></li>
       <li><button class="sm-item" type="button" data-page="units"><strong>Units</strong><span>The tree of planets, bases, ships and vehicles.</span></button></li>
@@ -4855,7 +4865,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   window.HK_ROZDZIAL=openChapter;   /* szukajka otwiera rozdział na trafionym akapicie (Z445) */
   
   var ENG={overview:"index.html#archive",people:"ludzie.html",units:"jednostki.html",tech:"drzewko.html",market:"rynek.html",records:"kartoteka.html",
-    glossary:"slowniczek.html",secrets:"secrets.html",kosmoradar:"kosmoradar.html",models:"modele3d.html",companies:"firmy.html",families:"rodziny.html",ships:"statek.html"};
+    glossary:"slowniczek.html",secrets:"secrets.html",kosmoradar:"kosmoradar.html",models:"modele3d.html",companies:"firmy.html",families:"rodziny.html",goals:"goals.html",ships:"statek.html"};
   var KLUCZ="hk-strona-stan";
   function zapisz(){try{sessionStorage.setItem(KLUCZ,JSON.stringify({hash:location.hash,stack:navStack,
     view:currentView,entry:currentEntry,under:currentUnder,scroll:window.scrollY||0}));}catch(x){}}
@@ -4899,7 +4909,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   }catch(x){}
 })();
 </script>
-<script>window.HK_SZUKAJ_V="47e53d3de5"</script>
+<script>window.HK_SZUKAJ_V="b25bfa1a26"</script>
 <style>
 #search-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#search-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 .sz{max-width:820px;margin:0 auto}.sz-pole{display:flex;gap:8px}.sz-pole input{flex:1;min-width:0}
@@ -5057,7 +5067,7 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-crew]"),function(e
   zHasha();
 })();
 </script>
-<script>(function(){var V="2cb77eb1a37acd25",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
+<script>(function(){var V="ee4033978794e767",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
 function rob(){if(!T)return;var h=decodeURIComponent(location.hash.slice(1)),n=h.replace(/^p-/i,'').split('&')[0].toUpperCase(),g=/^p-/i.test(h)?document.getElementById('art-links'):document.getElementById('tw');
  [].forEach.call(document.querySelectorAll('.hk-secrets'),function(x){if(x.getAttribute('data-n')!==n||!g||!g.contains(x))x.remove()});if(!g||T.indexOf(n)<0||g.querySelector('.hk-secrets')||!g.textContent.trim()&&g.id==='tw')return;var a=b(n);a.setAttribute('data-n',n);g.appendChild(a)}
 fetch('sekrety_kto.json').then(function(r){return r.ok?r.json():null}).then(function(j){T=j;rob();setInterval(rob,700)}).catch(function(){})})();</script><script>(function(){function r(){if(document.querySelector('.hk-report-error'))return;var p=document.createElement('p'),a=document.createElement('a');function h(){a.href='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href)}h();['pointerdown','focus','click'].forEach(function(z){a.addEventListener(z,h)});p.style.cssText='margin:18px 0 0;text-align:center';a.className='hk-report-error';a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='display:inline-block;padding:11px 12px;white-space:nowrap;color:#d4af37;font:.85rem/1.5 monospace!important;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);(document.getElementById('hk-konta')||document.body).appendChild(p)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',r);else r()})()</script></body>

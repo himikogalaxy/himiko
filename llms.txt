@@ -25,13 +25,14 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [The Warm Archive](https://himiko.world/#archive): the living records, counted by the engine
 - [Tech tree](https://himiko.world/drzewko.html): Shared technology tree and progress of each group.
 - [Company files](https://himiko.world/firmy.html): Every company counted by the engine: owners, money month by month, services, dividends.
+- [Life goals](https://himiko.world/goals.html): What people put part of their pay aside for, and how much they already have.
 - [Units](https://himiko.world/jednostki.html): Tree of units: planets, bases, ships, vehicles.
 - [Records](https://himiko.world/kartoteka.html): Every public register in one place.
 - [Kosmoradar](https://himiko.world/kosmoradar.html): Live map of the Solar System: planets, the Rift and every known ship.
 - [People](https://himiko.world/ludzie.html): Everyone in the registry: search, open a personal file.
 - [3D models](https://himiko.world/modele3d.html): Rotate every ship, base and ground vehicle in 3D.
 - [Family files](https://himiko.world/rodziny.html): Every household counted by the engine: who makes it up, where they live, shared money month by month.
-- [Market](https://himiko.world/rynek.html): Prices with charts, ship charter rates, the used goods exchange, what people save for.
+- [Market](https://himiko.world/rynek.html): Prices with charts, ship charter rates, parts print shops, the used goods exchange.
 - [Secrets](https://himiko.world/secrets.html): What people keep to themselves, and what their files do not say.
 - [Glossary](https://himiko.world/slowniczek.html): Every abbreviation explained: skills, codes, units.
 - [Ship files](https://himiko.world/statek.html): One page per ship: model, interior, data, crew, history.
