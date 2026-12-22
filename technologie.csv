@@ -119,7 +119,7 @@ h2o2_craft,Hydrogen–oxygen small craft,space_drive,medium,ENG;SCR,reusable_roc
 electrolysis,Water electrolysis for propellant,space_drive,small,LSU;ENG,hydrogen_economy,no,canon,,,,,,,,,,,2085-08-22
 closed_loop,Closed-loop life support,space_life,large,LSU;BIO,vertical_farms;desalination,no,2070,,,,,,,,,,,2085-08-22
 lifeboats,30-day lifeboats,space_life,medium,ENG;LSU,closed_loop,no,canon,,,,,,,,,,,2085-08-22
-advanced_eva,Advanced EVA suits,space_life,medium,EVA;ENG,,no,2060,,,,,,,,,,,2085-08-22
+advanced_eva,Advanced EVA suits,space_life,medium,EVA;ENG,,no,2049,,,,,,,,,,,2085-09-10
 radiation_shielding,"Radiation shielding (water, magnetic)",space_shield,medium,PHY;LSU,hts_cables,no,2068,,,,,,,,,,,2085-08-22
 whipple_ice,Ice Whipple shields,space_shield,medium,ENG;PHY,radiation_shielding,no,canon,,,,,,,,,,,2085-08-22
 storm_coil,Storm coil (superconducting magnet),space_shield,large,PHY;ELE,hts_cables;radiation_shielding,no,canon,,,,,,,,,,,2085-08-22
@@ -129,12 +129,12 @@ he3_supply,Helium-3 extraction,space_resources,giant,ENG;PHY,lunar_bases;asteroi
 deep_probes,Deep-space probes,space_probes,medium,AST;ENG,ion_drives,no,canon,,,,,,,,,,,2085-08-22
 seed_ship,Seed ship (pathfinder),space_probes,medium,AST;ENG,nuclear_electric,no,2080,,,,,,,,,,,2085-08-22
 gw_detectors,Space gravitational-wave detectors,space_probes,giant,PHY;AST,laser_links,no,2040,,,,,,,,,,,2085-08-22
-rift_detectors,Rift detectors,space_probes,large,PHY;AST,gw_detectors;quantum_computers,no,2079,,,,,,,,,,,2085-08-22
+rift_detectors,Rift detectors,space_probes,large,PHY;AST,gw_detectors;quantum_computers,no,,,,,,,,,,,,2085-09-10
 radiation_suit,Radiation-absorbing suit,space_life,medium,LSU;ENG,advanced_eva;radiation_shielding,no,2081,,,,,,,osoba z kombinezonem dostaje o prom_kombinezon_proc (30 %) mniej dawki promieniowania,,,,2085-08-23
 regolith_oxygen,In-situ oxygen from regolith,space_resources,medium,ENG;LSU,lunar_bases,no,2055,,,,,,,,,,,2085-08-24
 asteroid_ice,Asteroid ice harvesting,space_resources,large,ENG,asteroid_mining,no,2065,,,,,,,,,,,2085-08-24
 orbital_smelting,Orbital smelting,space_resources,large,ENG;PHY,asteroid_mining;orbital_printing,no,2070,,,,,,,,,,,2085-08-24
-bioregenerative_ls,Bioregenerative life support,space_life,large,BIO;LSU,closed_loop;space_hydroponics,no,2074,,,,,,,,,,,2085-08-24
+bioregenerative_ls,Bioregenerative life support,space_life,large,BIO;LSU,closed_loop;space_hydroponics,no,,,,,,,,,,,,2085-09-10
 mcp_suits,Mechanical counter-pressure suits,space_life,medium,EVA;ENG,advanced_eva,no,2066,,,,,,,,,,,2085-08-24
 bone_loss_therapy,Microgravity bone-loss therapy,medicine,medium,BIO;DOC,orbital_adaptation,no,2060,,,,,,,,,,,2085-08-24
 dna_repair_drugs,Radiation DNA-repair drugs,medicine,medium,BIO;DOC,quiet_cure;radiation_shielding,no,2076,,,,,,,,,,,2085-08-24
@@ -146,5 +146,4 @@ direct_air_capture,Direct air capture,climate,large,ENG,smr,no,2035,,,,,,,,,,,20
 suborbital_p2p,Suborbital point-to-point rockets,transport,medium,ENG,reusable_rockets,no,2042,,,,,,,,,,,2085-08-24
 antimatter_fusion,Antimatter-catalysed fusion,space_drive,giant,PHY;ENG,pulsed_fusion,no,,,,,,,,,,,,2085-08-24
 metallic_hydrogen,Metallic hydrogen fuel,space_drive,giant,PHY;ENG,rt_superconductors,no,,,,,,,,,,,,2085-08-24
-witness_eye,Witness Eye,medicine,medium,DOC;ELE;REC,memory_market;bci,no,,,,,,,,,,,,2085-09-03
 connectome_mapping,Connectome mapping,medicine,large,DOC;BIO;ELE,bci;dna_storage;full_hibernation,no,,,,,,,,,,,,2085-09-03
