@@ -7,6 +7,8 @@ Everything on himiko.world is in English. The world moves one day forward every 
 ## Start
 - [Home](https://himiko.world/): the front page of the world
 - [Start here](https://himiko.world/#start): what this is and where to begin
+- [What is new](https://himiko.world/#news): the last seven days of the world
+- [About the project](https://himiko.world/#about): who makes it, and how
 - [Site map](https://himiko.world/#sitemap): every page, one tap away
 
 ## The story
@@ -15,6 +17,7 @@ Everything on himiko.world is in English. The world moves one day forward every 
 - [Timeline](https://himiko.world/#timeline): what happened, day by day
 
 ## The world
+- [Himiko and the Rift](https://himiko.world/#himiko): what the galaxy and the Rift are, in plain words
 - [The Registers](https://himiko.world/#register): people, ships, places and institutions
 - [Research Bureau](https://himiko.world/#bureau): press releases and the scientific seal
 
