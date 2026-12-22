@@ -608,14 +608,14 @@ SHIP-YEBOAH,C9,49,Deck 49,153.6,,505 (thrust; 0 coasting),0,"Fuel tank level, ac
 SHIP-YEBOAH,C10,50,Deck 50,156.8,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","22:Main drive, plasma thrusters"
 SHIP-YEBOAH,C10,51,Deck 51,160,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",23:Thrusters
 SHIP-YEBOAH,C10,52,Deck 52,163.2,,505 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
-STN-59798,Y1,Y1-L1,Habitat A level 1,,,0.3,,Habitat A,1:Quarters A; 2:Refuges 1–4; 3:Air and water loop A
-STN-59798,Y2,Y2-L1,Habitat B level 1,,,0.3,,Habitat B,4:Quarters B; 5:Refuges 5–8; 6:Air and water loop B
-STN-59798,Y3,Y3-L1,Habitat C level 1,,,0.3,,Habitat C,7:Quarters C; 8:Refuges 9–12; 9:Air and water loop C
-STN-59798,Y4,Y4-L1,Commons level 1,,,0.3,,Commons,10:Canteen and galley; 11:Clinic; 12:School; 13:Store; 14:Refuges 13–14; 15:Hydroponics
-STN-59798,Y5,Y5-L1,Operations level 1,,,0,,Operations,16:Yard control and dock traffic; 17:Offices; 18:Refuge 15
+STN-59798,Y1,Y1-L1,Habitat A level 1,,,0.3,,Habitat A,1:Quarters A; 2:Refuges 1–6; 3:Air and water loop A
+STN-59798,Y2,Y2-L1,Habitat B level 1,,,0.3,,Habitat B,4:Quarters B; 5:Refuges 7–12; 6:Air and water loop B
+STN-59798,Y3,Y3-L1,Habitat C level 1,,,0.3,,Habitat C,7:Quarters C; 8:Refuges 13–18; 9:Air and water loop C
+STN-59798,Y4,Y4-L1,Commons level 1,,,0.3,,Commons,10:Canteen and galley; 11:Clinic; 12:School; 13:Store; 14:Refuges 19–24; 15:Hydroponics
+STN-59798,Y5,Y5-L1,Operations level 1,,,0,,Operations,16:Yard control and dock traffic; 17:Offices; 18:Refuges 25–30
 STN-59798,Y6,Y6-L1,Grand dock level 1,,,0,,Grand dock,19:Grand dock (Halley class); 20:Gantry cranes
 STN-59798,Y7,Y7-L1,Medium docks level 1,,,0,,Medium docks,21:Medium dock 1; 22:Medium dock 2; 23:Repair dock
-STN-59798,Y8,Y8-L1,Workshops and smelter level 1,,,0,,Workshops and smelter,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuge 16
+STN-59798,Y8,Y8-L1,Workshops and smelter level 1,,,0,,Workshops and smelter,24:Smelter and rolling mill; 25:Pressurized workshop hall; 26:Robot depot; 27:Refuges 31–35
 STN-59798,Y9,Y9-L1,Power level 1,,,0,,Power,28:Solar arrays; 29:Fission reactor; 30:Radiators
 STN-59798,Y10,Y10-L1,Life support and stores level 1,,,0,,Life support and stores,31:Water treatment; 32:Air plant; 33:Stores and cold store
 SHIP-HALYARD,C1,1,Deck 1,0,,0.05 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
@@ -751,9 +751,9 @@ SHIP-KRISTOFFERSEN,C7,14,Deck 14,41.6,,0,0,"Main drive — machinery, no crew de
 SHIP-KRISTOFFERSEN,C7,15,Deck 15,44.8,,0,0,"Main drive — machinery, no crew deck",
 STN-21713,D1,D1-L1,North docking hub level 1,,,0,,North docking hub,1:Antenna; 2:Docking collar; 3:Docking radar
 STN-21713,D2,D2-L1,Customs and transfer hall level 1,,,0,,Customs and transfer hall,4:Airlock A; 16:Traffic control; 17:Security post
-STN-21713,D3,D3-L1,Hub and storm shelter level 1,,,0,,Hub and storm shelter,5:Ring bearing; 6:Water tanks; 18:Refuges 1–4
+STN-21713,D3,D3-L1,Hub and storm shelter level 1,,,0,,Hub and storm shelter,5:Ring bearing; 6:Water tanks; 18:Refuges 1–2
 STN-21713,D4,D4-L1,Trading House warehouse level 1,,,0,,Trading House warehouse,7:Cargo hold; 8:Crane; 19:Cold store; 30:Weightless workshop (Research Bureau)
-STN-21713,D5,D5-L1,Harlow Print Works L1 level 1,,,0,,Harlow Print Works L1,9:Workshop; 20:Refuge 5
+STN-21713,D5,D5-L1,Harlow Print Works L1 level 1,,,0,,Harlow Print Works L1,9:Workshop; 20:Refuges 3–4
 STN-21713,D6,D6-L1,Power and radiators level 1,,,0,,Power and radiators,10:Fusion reactor; 11:Radiators; 21:Air plant; 22:Water treatment
 STN-21713,D7,D7-L1,South docking hub level 1,,,0,,South docking hub,12:Docking collar; 13:Docking radar
-STN-21713,R1,R1-L1,Ring level 1,,,0.4,,"Ring: Varnholt L1 Canteen, guest rooms, offices",14:Galley and mess; 15:Quarters A; 23:Clinic; 24:Offices; 25:Guest rooms; 26:Hydroponics; 27:Refuges 6–8; 28:Archive vault; 29:Labs (Research Bureau)
+STN-21713,R1,R1-L1,Ring level 1,,,0.4,,"Ring: Varnholt L1 Canteen, guest rooms, offices",14:Galley and mess; 15:Quarters A; 23:Clinic; 24:Offices; 25:Guest rooms; 26:Hydroponics; 27:Refuges 5–6; 28:Archive vault; 29:Labs (Research Bureau)
