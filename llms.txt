@@ -1,6 +1,6 @@
 # Chronicles of Himiko
 
-> Chronicles of Himiko is a hard science fiction novel series and living simulation engine: humanity's road through the Seam into the Himiko galaxy, where every person, ship and credit is counted day by day.
+> Chronicles of Himiko is a hard science fiction novel series and living simulation engine: humanity's road through the Rift into the Himiko galaxy, where every person, ship and credit is counted day by day.
 
 Everything on himiko.world is in English. The world moves one day forward every night; the pages are rebuilt from the game engine every day.
 
@@ -29,6 +29,7 @@ Everything on himiko.world is in English. The world moves one day forward every 
 - [3D models](https://himiko.world/modele3d.html): Rotate every ship, base and ground vehicle in 3D.
 - [Family files](https://himiko.world/rodziny.html): Every household counted by the engine: who makes it up, where they live, shared money month by month.
 - [Market](https://himiko.world/rynek.html): Prices with charts, ship charter rates, the used goods exchange, what people save for.
+- [Secrets](https://himiko.world/secrets.html): What people keep to themselves, and what their files do not say.
 - [Glossary](https://himiko.world/slowniczek.html): Every abbreviation explained: skills, codes, units.
 - [Ship files](https://himiko.world/statek.html): One page per ship: model, interior, data, crew, history.
 

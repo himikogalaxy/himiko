@@ -4,6 +4,7 @@ AST,Astronomy,astronomia,skill (level 1–10),umiejętność (poziom 1–10),ski
 ATR,After the Rift,po Szczelinie,game calendar: year·day counted from the Opening (0·000 ATR = 19 Oct 2084),kalendarz gry: rok·dzień od Otwarcia (0·000 ATR = 19.10.2084),time
 AU,astronomical unit,jednostka astronomiczna,"distance Earth–Sun, about 150 million km (also: country code Australia)","odległość Ziemia–Słońce, ok. 150 mln km (też: kod kraju Australia)",measure
 AU,Australia,Australia,country code (people numbers),kod kraju (numery ludzi),country
+Anchored,Anchored,Zakotwiczone,"written in the Chronicles, but the Archive has not counted this day yet","zapisane w Kronikach, ale Archiwum jeszcze nie doliczyło tego dnia",world
 BD,Bangladesh,Bangladesz,country code (people numbers),kod kraju (numery ludzi),country
 BIO,Biology,biologia,skill (level 1–10),umiejętność (poziom 1–10),skill
 BR,Brazil,Brazylia,country code (people numbers),kod kraju (numery ludzi),country
@@ -43,7 +44,7 @@ FK,Colony Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klas
 FR,France,Francja,country code (people numbers),kod kraju (numery ludzi),country
 FS,Slow Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 FT,"Space fighter, interceptor",,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-Fog,the Fog (Time of the Fog),Mgła,"the years 2027–2028, when people stopped trusting their screens; the Books begin there","lata 2027–2028, w których ludzie przestali ufać swoim ekranom; od nich zaczynają się Księgi",time
+Fog,the Fog (Time of the Fog),Mgła,"the years 2027–2028, when people stopped trusting their screens; the Books begin there","lata 2027–2028, w których ludzie przestali ufać swoim ekranom; od nich zaczynają się Księgi",world
 GB,United Kingdom,Wielka Brytania,country code (people numbers),kod kraju (numery ludzi),country
 GCR,galactic cosmic rays,promieniowanie kosmiczne,the radiation of deep space,promieniowanie dalekiego kosmosu,technology
 GH,Ghana,Ghana,country code (people numbers),kod kraju (numery ludzi),country
@@ -52,6 +53,7 @@ HLM,Ship helm,sterowanie okrętem,skill (level 1–10),umiejętność (poziom 1�
 HR,Croatia,Chorwacja,country code (people numbers),kod kraju (numery ludzi),country
 HT,Helium tanker,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 HU,Hungary,Węgry,country code (people numbers),kod kraju (numery ludzi),country
+Himiko,Himiko,Himiko,the galaxy on the far side of the Rift: one galaxy with three old cores,galaktyka po drugiej stronie Szczeliny: jedna galaktyka z trzema starymi jądrami,world
 ID,Indonesia,Indonezja,country code (people numbers),kod kraju (numery ludzi),country
 IE,Ireland,Irlandia,country code (people numbers),kod kraju (numery ludzi),country
 IL,Israel,Izrael,country code (people numbers),kod kraju (numery ludzi),country
@@ -63,6 +65,7 @@ JO,Jordan,Jordania,country code (people numbers),kod kraju (numery ludzi),countr
 JP,Japan,Japonia,country code (people numbers),kod kraju (numery ludzi),country
 KE,Kenya,Kenia,country code (people numbers),kod kraju (numery ludzi),country
 KR,South Korea,Korea Południowa,country code (people numbers),kod kraju (numery ludzi),country
+Kosmoradar,Kosmoradar,Kosmoradar,the live map of the Solar System with every known ship,żywa mapa Układu Słonecznego ze wszystkimi znanymi statkami,world
 Kr,Credit,Kredyt,the one currency of the world,jedyna waluta świata,measure
 L1,Lagrange point 1,punkt Lagrange'a L1,balance point between Earth and Moon,punkt równowagi między Ziemią a Księżycem,place
 LB,Lebanon,Liban,country code (people numbers),kod kraju (numery ludzi),country
@@ -72,6 +75,7 @@ LF,Light freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy
 LN,Liner,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 LOG,Logistics,logistyka,skill (level 1–10),umiejętność (poziom 1–10),skill
 LSU,Life support,podtrzymanie życia,skill (level 1–10),umiejętność (poziom 1–10),skill
+Lapsed,Lapsed,Wygasła,transaction card not sealed within a year of its signature,karta transakcji bez pieczęci przez rok od podpisu,world
 MB,Mining barge,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pikowana folia na zbiornikach,technology
 MX,Mexico,Meksyk,country code (people numbers),kod kraju (numery ludzi),country
@@ -84,8 +88,9 @@ NL,Netherlands,Holandia,country code (people numbers),kod kraju (numery ludzi),c
 NO,Norway,Norwegia,country code (people numbers),kod kraju (numery ludzi),country
 NTR,nuclear thermal rocket,napęd jądrowo-cieplny,drive heating hydrogen in a reactor,napęd grzejący wodór w reaktorze,technology
 OT,Orbital tug,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-Opening,the Opening,Otwarcie,"the night the Rift appeared, 19 October 2084 (0·000 ATR); the count After the Rift starts the next day","noc, w której pojawiła się Szczelina, 19.10.2084 (0·000 ATR); rachuba po Szczelinie zaczyna się dnia następnego",time
-Opening of the Card,the Opening of the Card,Otwarcie Karty,"a habit of the Order: before writing, the Chronicler sits still until the card in his head is clean (not the night of the Rift)","zwyczaj Zakonu: przed pisaniem Kronikarz siedzi bez ruchu, aż karta w głowie będzie czysta (to nie noc Szczeliny)",custom
+Opening,the Opening,Otwarcie,"the night the Rift appeared, 19 October 2084 (0·000 ATR); the count After the Rift starts the next day","noc, w której pojawiła się Szczelina, 19.10.2084 (0·000 ATR); rachuba po Szczelinie zaczyna się dnia następnego",world
+Opening of the Card,the Opening of the Card,Otwarcie Karty,"a habit of the Order: before writing, the Chronicler sits still until the card in his head is clean (not the night of the Rift)","zwyczaj Zakonu: przed pisaniem Kronikarz siedzi bez ruchu, aż karta w głowie będzie czysta (to nie noc Szczeliny)",world
+Order of Archivists,Order of Archivists,Zakon Archiwistów,the order that writes down what happened and seals it; also simply “the Order”,"zakon, który zapisuje, co się stało, i pieczętuje zapisy; krótko: Zakon",world
 PC,Patrol cutter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 PE,Peru,Peru,country code (people numbers),kod kraju (numery ludzi),country
 PH,Philippines,Filipiny,country code (people numbers),kod kraju (numery ludzi),country
@@ -99,9 +104,11 @@ PY,Paraguay,Paragwaj,country code (people numbers),kod kraju (numery ludzi),coun
 RCS,reaction control system,silniczki manewrowe,small thrusters for turning and docking,małe silniczki do obracania i dokowania,technology
 REC,Records,zapis i archiwa,skill (level 1–10),umiejętność (poziom 1–10),skill
 RES,Research,badania naukowe,skill (level 1–10),umiejętność (poziom 1–10),skill
-ROB,Shipyard robot,robot stoczniowy,robot of the Lagrange Yards shipyard (roboty.csv),robot stoczni Lagrange Yards (roboty.csv),equipment
+ROB,Shipyard robot,robot stoczniowy,robot of the Lagrange Yards shipyard,robot stoczni Lagrange Yards,equipment
 RU,Russia,Rosja,country code (people numbers),kod kraju (numery ludzi),country
-Rift,the Rift,Szczelina,"the crack in the sky, 75 AU from the Sun; the Order calls it the Seam (the same thing); it appeared on the night of the Opening, 19 October 2084 (0·000 ATR)","pęknięcie na niebie, 75 AU od Słońca; Zakon nazywa je Szwem (to samo); pojawiło się w noc Otwarcia, 19.10.2084 (0·000 ATR)",place
+Recorded,Recorded,Zapisane,the Warm Archive has already counted this day: it happened,Archiwum doliczyło już ten dzień: to się stało,world
+Research Bureau,Solar Research Bureau,Research Bureau,the scientific institution that studies the Rift and seals the instruments on this site,"instytucja naukowa, która bada Szczelinę i pieczętuje instrumenty na tej stronie",world
+Rift,the Rift,Szczelina,"the crack in the sky, 75 AU from the Sun; the Order calls it the Seam (the same thing); it appeared on the night of the Opening, 19 October 2084 (0·000 ATR)","pęknięcie na niebie, 75 AU od Słońca; Zakon nazywa je Szwem (to samo); pojawiło się w noc Otwarcia, 19.10.2084 (0·000 ATR)",world
 SA,Saudi Arabia,Arabia Saudyjska,country code (people numbers),kod kraju (numery ludzi),country
 SC,Atmospheric mining aerospacecraft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 SCR,Small craft and fighters,pilotaż małych jednostek i myśliwców,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -112,18 +119,24 @@ SN,Senegal,Senegal,country code (people numbers),kod kraju (numery ludzi),countr
 SOC,People,ludzie i rozmowa,skill (level 1–10),umiejętność (poziom 1–10),skill
 ST,Supply Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 SV,Long-Range Survey Vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-Seam,the Seam,Szew,the Order's name for the Rift (the same thing),nazwa Szczeliny używana przez Zakon (to samo),place
+Sealed,Sealed,Zapieczętowana,transaction card checked in person by a Sealkeeper,karta transakcji sprawdzona na miejscu przez Pieczętnika,world
+Sealkeeper,Sealkeeper,Pieczętnik,a member of the Order who checks a large transaction in person and seals its card,"człowiek Zakonu, który sprawdza dużą transakcję na miejscu i pieczętuje jej kartę",world
+Seam,the Seam,Szew,the Order's name for the Rift (the same thing),nazwa Szczeliny używana przez Zakon (to samo),world
+Signed only,Signed only,Tylko podpisana,"transaction card with signatures, still waiting for its Sealkeeper","karta transakcji z podpisami, która czeka na Pieczętnika",world
 TH,Thailand,Tajlandia,country code (people numbers),kod kraju (numery ludzi),country
 TN,Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 TR,Turkey,Turcja,country code (people numbers),kod kraju (numery ludzi),country
 TW,Taiwan,Tajwan,country code (people numbers),kod kraju (numery ludzi),country
 TX,Orbital taxi and courier,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+Twin Books,Twin Books,Bliźniacze Księgi,"the money register, written twice: in the ledger of the Charter Bank and in the copy of the Order",rejestr pieniędzy pisany dwa razy: w księdze Charter Bank i w kopii Zakonu,world
 UA,Ukraine,Ukraina,country code (people numbers),kod kraju (numery ludzi),country
 UNS,United Nations Ship,statek ONZ,hull prefix: UN + Compact of Charters,przedrostek burtowy: ONZ + Compact of Charters,ship prefix
 US,United States,Stany Zjednoczone,country code (people numbers),kod kraju (numery ludzi),country
 USS,United States Ship,statek USA,hull prefix: US Navy,przedrostek burtowy: US Navy,ship prefix
+Unsealed,Unsealed,Bez pieczęci,"rumours, propaganda and news that nobody vouches for","plotki, propaganda i wiadomości, za które nikt nie ręczy",world
 VN,Vietnam,Wietnam,country code (people numbers),kod kraju (numery ludzi),country
 WRI,Writing,pisanie,skill (level 1–10),umiejętność (poziom 1–10),skill
+Warm Archive,the Warm Archive,Ciepłe Archiwum,the living record that counts the world day by day; every register on this site is read from it,"żywy zapis, który liczy świat dzień po dniu; z niego są wszystkie rejestry na tej stronie",world
 Z,relative on Earth,krewny na Ziemi,family member who stayed on Earth,"członek rodziny, który został na Ziemi",unit code
 ZA,South Africa,Republika Południowej Afryki,country code (people numbers),kod kraju (numery ludzi),country
 g,standard gravity,przyspieszenie ziemskie,"acceleration 9.81 m/s², e.g. 0.5 g",przyspieszenie 9.81 m/s²; np. 0.5 g,measure

@@ -230,3 +230,11 @@ SHIP-KRISTOFFERSEN,C4,Cargo frame,,19.2,25.6,spine,Cargo hold,39-60,10:Cargo cla
 SHIP-KRISTOFFERSEN,C5,Reactor,,25.6,35.2,spine,Engine room,61-80,12:Fusion reactor; 13:Radiators,12:61-72; 13:73-80
 SHIP-KRISTOFFERSEN,C6,Fuel tanks,,35.2,38.4,spine,Engine room,81-88,14:Fuel tanks,14:81-88
 SHIP-KRISTOFFERSEN,C7,Main drive,,38.4,48,spine,Engine room,89-100,15:Main drive; 16:Thrusters,15:89-96; 16:97-100
+STN-21713,D1,North docking hub,,0,26,spine,North docking hub,01-12,1:Antenna; 2:Docking collar; 3:Docking radar,
+STN-21713,D2,Customs and transfer hall,,26,70,spine,Customs and transfer hall,13-25,4:Airlock A; 16:Traffic control; 17:Security post,
+STN-21713,D3,Hub and storm shelter,,70,110,spine,Hub and storm shelter,26-37,5:Ring bearing; 6:Water tanks; 18:Refuges 1–2,
+STN-21713,D4,Trading House warehouse,,110,160,spine,Trading House warehouse,38-50,7:Cargo hold; 8:Crane; 19:Cold store; 30:Weightless workshop (Research Bureau),
+STN-21713,D5,Harlow Print Works L1,,160,190,spine,Harlow Print Works L1,51-62,9:Workshop; 20:Refuges 3–4,
+STN-21713,D6,Power and radiators,,190,224,spine,Power and radiators,63-75,10:Fusion reactor; 11:Radiators; 21:Air plant; 22:Water treatment,
+STN-21713,D7,South docking hub,,224,250,spine,South docking hub,76-87,12:Docking collar; 13:Docking radar,
+STN-21713,R1,"Ring: Varnholt L1 Canteen, guest rooms, offices",,ring,ring,ring,Ring,88-00,14:Galley and mess; 15:Quarters A; 23:Clinic; 24:Offices; 25:Guest rooms; 26:Hydroponics; 27:Refuges 5–6; 28:Archive vault; 29:Labs (Research Bureau),

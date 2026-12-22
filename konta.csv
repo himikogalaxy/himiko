@@ -894,11 +894,11 @@ SN-52446,Lagrange Yards (CORP-0014),6140,20,500,14740,8820,0,Quarters at Lagrang
 PL-58044,Lagrange Yards (CORP-0014),8010,20,300,7240,15970,0,Quarters at Lagrange Yards; house on Earth (PL),358000,savings,0,0,BANK-0003
 ES-14037,Lagrange Yards (CORP-0014),6140,20,200,7020,102780,0,Quarters at Lagrange Yards; flat on Earth (ES),206000,savings,0,0,BANK-0003
 DK-68127,Lagrange Yards (CORP-0014),7230,20,200,13220,24890,0,Quarters at Lagrange Yards; flat on Earth (DK),143000,savings,0,0,BANK-0003
-GR-84672,Lagrange Yards (CORP-0014),0,20,200,0,5020,0,Quarters at Lagrange Yards; flat on Earth (GR),167000,savings,0,0,BANK-0003
+GR-84672,Lagrange Yards (CORP-0014),5980,20,0,0,5020,0,Quarters at Lagrange Yards; flat on Earth (GR),167000,savings,0,0,BANK-0003
 IE-47879,Lagrange Yards (CORP-0014),5980,20,200,13320,5120,0,Quarters at Lagrange Yards; flat on Earth (IE),238000,savings,0,0,BANK-0003
 HR-39364,Lagrange Yards (CORP-0014),5980,20,550,4270,95740,0,Quarters at Lagrange Yards; house on Earth (HR),419000,savings,0,0,BANK-0003
 PH-72291,Lagrange Yards (CORP-0014),5980,20,1050,16420,2830,0,Quarters at Lagrange Yards; rented house on Earth (PH),0,savings,0,0,BANK-0003
-UA-37442,Lagrange Yards (CORP-0014),0,20,200,0,82760,0,Quarters at Lagrange Yards; flat on Earth (UA),122000,savings,0,0,BANK-0003
+UA-37442,Lagrange Yards (CORP-0014),5980,20,0,0,82760,0,Quarters at Lagrange Yards; flat on Earth (UA),122000,savings,0,0,BANK-0003
 CZ-78624,Lagrange Yards (CORP-0014),5980,20,500,9480,18930,0,Quarters at Lagrange Yards; rented flat on Earth (CZ),0,savings,0,0,BANK-0003
 EE-55723,Lagrange Yards (CORP-0014),5980,20,700,10210,20260,0,Quarters at Lagrange Yards; flat on Earth (EE),108000,savings,0,0,BANK-0003
 CZ-86345,Lagrange Yards (CORP-0014),5980,20,800,3560,28180,0,Quarters at Lagrange Yards; house on Earth (CZ),400000,savings,0,0,BANK-0003
@@ -1138,3 +1138,197 @@ CN-32423,Order,14200,20,200,34240,27210,0,Quarters at Lassell Station; flat on E
 EG-53347,Order,14200,20,200,21810,12020,0,Quarters at Lassell Station; flat on Earth (EG),94000,savings,0,0,BANK-0002
 GB-69092,Order,12360,20,1300,19940,121690,0,Quarters at Lagrange Yards; rented house on Earth (GB),0,savings,0,0,BANK-0003
 IN-45913,Order,11900,20,550,20590,0,0,Quarters at Lagrange Yards; house on Earth (IN),381000,savings,0,0,BANK-0003
+NL-12014,Varnholt L1 Exchange (CORP-0020),21380,20,550,44800,68920,0,Quarters at Varnholt L1 Exchange; house on Earth (NL),188000,savings,0,0,BANK-0003
+NG-71240,Varnholt L1 Exchange (CORP-0020),17370,20,450,27650,2160,0,Quarters at Varnholt L1 Exchange; flat on Earth (NG),184000,savings,0,0,BANK-0003
+CA-78950,Varnholt L1 Exchange (CORP-0020),17060,20,450,31480,5530,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),209000,savings,0,0,BANK-0003
+GH-74604,Varnholt L1 Exchange (CORP-0020),8060,20,200,19950,59520,0,Quarters at Varnholt L1 Exchange; flat on Earth (GH),227000,savings,0,0,BANK-0003
+PE-65505,Varnholt L1 Exchange (CORP-0020),9130,20,750,18750,133320,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PE),0,savings,0,0,BANK-0003
+ES-95832,Varnholt L1 Exchange (CORP-0020),8940,20,550,5380,24140,0,Quarters at Varnholt L1 Exchange; house on Earth (ES),275000,savings,0,0,BANK-0003
+FR-91759,Varnholt L1 Exchange (CORP-0020),8350,20,1050,23440,22690,0,Quarters at Varnholt L1 Exchange; rented house on Earth (FR),0,savings,0,0,BANK-0003
+JP-72169,Varnholt L1 Exchange (CORP-0020),10010,20,300,7320,2770,0,Quarters at Varnholt L1 Exchange; house on Earth (JP),208000,savings,0,0,BANK-0003
+BR-37917,Varnholt L1 Exchange (CORP-0020),9420,20,200,12060,2500,0,Quarters at Varnholt L1 Exchange; flat on Earth (BR),165000,savings,0,0,BANK-0003
+US-85814,Varnholt L1 Exchange (CORP-0020),10200,20,750,8650,6300,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (US),0,savings,0,0,BANK-0003
+US-77311,Varnholt L1 Exchange (CORP-0020),10110,20,800,11810,28490,0,Quarters at Varnholt L1 Exchange; rented house on Earth (US),0,savings,0,0,BANK-0003
+MX-68825,Varnholt L1 Exchange (CORP-0020),10110,20,200,20170,104440,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),198000,savings,0,0,BANK-0003
+MX-35923,Varnholt L1 Exchange (CORP-0020),7700,20,450,5510,13760,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),112000,savings,0,0,BANK-0003
+CA-31398,Varnholt L1 Exchange (CORP-0020),6140,20,550,4690,2460,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),370000,savings,0,0,BANK-0003
+DE-88113,Varnholt L1 Exchange (CORP-0020),6210,20,500,14200,323890,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (DE),0,savings,0,0,BANK-0003
+EG-45692,Varnholt L1 Exchange (CORP-0020),8320,20,800,9690,11340,0,Quarters at Varnholt L1 Exchange; rented house on Earth (EG),0,savings,0,0,BANK-0003
+AR-98304,Varnholt L1 Exchange (CORP-0020),6140,20,800,11160,25900,0,Quarters at Varnholt L1 Exchange; house on Earth (AR),303000,savings,0,0,BANK-0003
+PL-11217,Varnholt L1 Exchange (CORP-0020),7310,20,450,21410,300070,0,Quarters at Varnholt L1 Exchange; flat on Earth (PL),110000,savings,0,0,BANK-0003
+CA-35976,Varnholt L1 Exchange (CORP-0020),6140,20,200,14560,37530,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),156000,savings,0,0,BANK-0003
+PE-72544,Varnholt L1 Exchange (CORP-0020),7230,20,300,15830,50860,0,Quarters at Varnholt L1 Exchange; house on Earth (PE),398000,savings,0,0,BANK-0003
+CO-24487,Varnholt L1 Exchange (CORP-0020),5980,20,500,16990,122960,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CO),0,savings,0,0,BANK-0003
+CA-51787,Varnholt L1 Exchange (CORP-0020),7150,20,550,7260,150100,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),381000,savings,0,0,BANK-0003
+DE-26220,Varnholt L1 Exchange (CORP-0020),8060,20,700,6370,5130,0,Quarters at Varnholt L1 Exchange; flat on Earth (DE),99000,savings,0,0,BANK-0003
+CA-87715,Varnholt L1 Exchange (CORP-0020),8160,20,550,16210,29290,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),225000,savings,0,0,BANK-0003
+CA-18329,Varnholt L1 Exchange (CORP-0020),6290,20,1300,6200,0,0,Quarters at Varnholt L1 Exchange; rented house on Earth (CA),0,savings,0,0,BANK-0003
+ZA-41552,Varnholt L1 Exchange (CORP-0020),8060,20,500,16880,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (ZA),0,savings,0,0,BANK-0003
+PH-40381,Varnholt L1 Exchange (CORP-0020),9910,20,800,21400,133370,0,Quarters at Varnholt L1 Exchange; rented house on Earth (PH),0,savings,0,0,BANK-0003
+FR-80111,Varnholt L1 Exchange (CORP-0020),10270,20,700,19450,3110,0,Quarters at Varnholt L1 Exchange; flat on Earth (FR),154000,savings,0,0,BANK-0003
+VN-91279,Varnholt L1 Exchange (CORP-0020),7960,20,700,4140,354390,0,Quarters at Varnholt L1 Exchange; flat on Earth (VN),207000,savings,0,0,BANK-0003
+US-60310,Varnholt L1 Exchange (CORP-0020),8740,20,1050,16550,0,0,Quarters at Varnholt L1 Exchange; rented house on Earth (US),0,savings,0,0,BANK-0003
+KR-25572,Varnholt L1 Exchange (CORP-0020),10110,20,200,23580,84250,0,Quarters at Varnholt L1 Exchange; flat on Earth (KR),209000,savings,0,0,BANK-0003
+US-13511,Varnholt L1 Exchange (CORP-0020),9230,20,550,19780,2980,0,Quarters at Varnholt L1 Exchange; house on Earth (US),337000,savings,0,0,BANK-0003
+NG-66836,Varnholt L1 Exchange (CORP-0020),8260,20,1000,20730,2100,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (NG),0,savings,0,0,BANK-0003
+CA-65650,Varnholt L1 Exchange (CORP-0020),10200,20,750,27570,145760,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+PH-35033,Varnholt L1 Exchange (CORP-0020),10270,20,450,24950,4330,0,Quarters at Varnholt L1 Exchange; flat on Earth (PH),225000,savings,0,0,BANK-0003
+CA-39617,Varnholt L1 Exchange (CORP-0020),6290,20,300,5250,2530,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),391000,savings,0,0,BANK-0003
+MX-89891,Varnholt L1 Exchange (CORP-0020),6990,20,800,18630,15620,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),314000,savings,0,0,BANK-0003
+TW-75337,Varnholt L1 Exchange (CORP-0020),7930,20,200,12350,0,0,Quarters at Varnholt L1 Exchange; flat on Earth (TW),162000,savings,0,0,BANK-0003
+ID-80399,Varnholt L1 Exchange (CORP-0020),7850,20,800,19850,28590,0,Quarters at Varnholt L1 Exchange; rented house on Earth (ID),0,savings,0,0,BANK-0003
+CL-12484,Varnholt L1 Exchange (CORP-0020),6920,20,750,19020,12790,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CL),0,savings,0,0,BANK-0003
+GB-92461,Varnholt L1 Exchange (CORP-0020),7620,20,800,12740,7880,0,Quarters at Varnholt L1 Exchange; house on Earth (GB),198000,savings,0,0,BANK-0003
+PE-24082,Varnholt L1 Exchange (CORP-0020),9720,20,300,7610,22410,0,Quarters at Varnholt L1 Exchange; house on Earth (PE),248000,savings,0,0,BANK-0003
+BR-99060,Varnholt L1 Exchange (CORP-0020),8740,20,700,24170,27670,0,Quarters at Varnholt L1 Exchange; flat on Earth (BR),197000,savings,0,0,BANK-0003
+US-64614,Varnholt L1 Exchange (CORP-0020),10460,20,200,23520,86040,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),111000,savings,0,0,BANK-0003
+ES-75600,Varnholt L1 Exchange (CORP-0020),9040,20,1000,5750,153810,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (ES),0,savings,0,0,BANK-0003
+AR-97139,Varnholt L1 Exchange (CORP-0020),9620,20,800,14740,70600,0,Quarters at Varnholt L1 Exchange; house on Earth (AR),387000,savings,0,0,BANK-0003
+NG-21426,Varnholt L1 Exchange (CORP-0020),7460,20,800,3910,359870,0,Quarters at Varnholt L1 Exchange; house on Earth (NG),344000,savings,0,0,BANK-0003
+CO-91684,Varnholt L1 Exchange (CORP-0020),6140,20,200,16870,175380,0,Quarters at Varnholt L1 Exchange; flat on Earth (CO),176000,savings,0,0,BANK-0003
+MX-79779,Varnholt L1 Exchange (CORP-0020),7460,20,1050,5630,382180,0,Quarters at Varnholt L1 Exchange; rented house on Earth (MX),0,savings,0,0,BANK-0003
+MX-61274,Varnholt L1 Exchange (CORP-0020),7770,20,200,20420,0,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),114000,savings,0,0,BANK-0003
+MX-35580,Varnholt L1 Exchange (CORP-0020),7700,20,550,9010,80430,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),375000,savings,0,0,BANK-0003
+PE-41453,Varnholt L1 Exchange (CORP-0020),7770,20,500,12430,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PE),0,savings,0,0,BANK-0003
+VN-72922,Varnholt L1 Exchange (CORP-0020),6600,20,200,19100,157780,0,Quarters at Varnholt L1 Exchange; flat on Earth (VN),164000,savings,0,0,BANK-0003
+VN-67934,Varnholt L1 Exchange (CORP-0020),8220,20,500,19700,33730,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (VN),0,savings,0,0,BANK-0003
+DE-48167,Varnholt L1 Exchange (CORP-0020),6450,20,200,5320,4490,0,Quarters at Varnholt L1 Exchange; flat on Earth (DE),182000,savings,0,0,BANK-0003
+KE-10889,Varnholt L1 Exchange (CORP-0020),6920,20,1050,11980,132520,0,Quarters at Varnholt L1 Exchange; rented house on Earth (KE),0,savings,0,0,BANK-0003
+CA-22446,Varnholt L1 Exchange (CORP-0020),6760,20,300,7180,12190,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),305000,savings,0,0,BANK-0003
+VN-24311,Varnholt L1 Exchange (CORP-0020),8060,20,550,10160,5220,0,Quarters at Varnholt L1 Exchange; house on Earth (VN),363000,savings,0,0,BANK-0003
+AR-43660,Varnholt L1 Exchange (CORP-0020),8240,20,750,11690,10440,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (AR),0,savings,0,0,BANK-0003
+CL-55216,Varnholt L1 Exchange (CORP-0020),6680,20,1000,10900,2710,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CL),0,savings,0,0,BANK-0003
+JP-92348,Varnholt L1 Exchange (CORP-0020),6450,20,1000,10060,25850,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (JP),0,savings,0,0,BANK-0003
+CA-60368,Varnholt L1 Exchange (CORP-0020),8370,20,500,5830,81900,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+ES-43741,Varnholt L1 Exchange (CORP-0020),6140,20,300,17270,184600,0,Quarters at Varnholt L1 Exchange; house on Earth (ES),206000,savings,0,0,BANK-0003
+MX-27998,Varnholt L1 Exchange (CORP-0020),6290,20,1550,13690,0,0,Quarters at Varnholt L1 Exchange; rented house on Earth (MX),0,savings,0,0,BANK-0003
+BR-83034,Varnholt L1 Exchange (CORP-0020),10010,20,750,7210,229030,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (BR),0,savings,0,0,BANK-0003
+TW-40444,Varnholt L1 Exchange (CORP-0020),6450,20,1250,9150,31650,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (TW),0,savings,0,0,BANK-0003
+PE-18137,Varnholt L1 Exchange (CORP-0020),7380,20,300,10540,280950,0,Quarters at Varnholt L1 Exchange; house on Earth (PE),404000,savings,0,0,BANK-0003
+DE-25193,Varnholt L1 Exchange (CORP-0020),6760,20,550,10660,366690,0,Quarters at Varnholt L1 Exchange; house on Earth (DE),223000,savings,0,0,BANK-0003
+DE-84035,Varnholt L1 Exchange (CORP-0020),7380,20,550,5810,8730,0,Quarters at Varnholt L1 Exchange; house on Earth (DE),372000,savings,0,0,BANK-0003
+US-99343,Varnholt L1 Exchange (CORP-0020),7930,20,450,9830,47440,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),203000,savings,0,0,BANK-0003
+MX-36204,Varnholt L1 Exchange (CORP-0020),6140,20,500,16850,346990,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (MX),0,savings,0,0,BANK-0003
+CL-23033,Varnholt L1 Exchange (CORP-0020),8060,20,550,23620,12470,0,Quarters at Varnholt L1 Exchange; house on Earth (CL),279000,savings,0,0,BANK-0003
+JP-45530,Varnholt L1 Exchange (CORP-0020),7230,20,500,12250,2660,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (JP),0,savings,0,0,BANK-0003
+MX-70626,Varnholt L1 Exchange (CORP-0020),6600,20,450,16170,4060,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),147000,savings,0,0,BANK-0003
+ID-55380,Varnholt L1 Exchange (CORP-0020),7930,20,300,5930,214890,0,Quarters at Varnholt L1 Exchange; house on Earth (ID),194000,savings,0,0,BANK-0003
+ES-91670,Varnholt L1 Exchange (CORP-0020),8060,20,1550,6970,53200,0,Quarters at Varnholt L1 Exchange; rented house on Earth (ES),0,savings,0,0,BANK-0003
+CA-61609,Varnholt L1 Exchange (CORP-0020),8840,20,1250,26460,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+ZA-16782,Varnholt L1 Exchange (CORP-0020),10460,20,800,18900,141850,0,Quarters at Varnholt L1 Exchange; rented house on Earth (ZA),0,savings,0,0,BANK-0003
+CA-17541,Varnholt L1 Exchange (CORP-0020),10110,20,750,26050,11680,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+US-37212,Varnholt L1 Exchange (CORP-0020),8550,20,200,19680,164190,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),126000,savings,0,0,BANK-0003
+US-62996,Varnholt L1 Exchange (CORP-0020),9820,20,800,6000,2390,0,Quarters at Varnholt L1 Exchange; rented house on Earth (US),0,savings,0,0,BANK-0003
+US-57709,Varnholt L1 Exchange (CORP-0020),9040,20,1550,12610,373530,0,Quarters at Varnholt L1 Exchange; rented house on Earth (US),0,savings,0,0,BANK-0003
+US-35830,Varnholt L1 Exchange (CORP-0020),9130,20,700,21920,334610,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),109000,savings,0,0,BANK-0003
+US-96509,Varnholt L1 Exchange (CORP-0020),8060,20,450,20710,117980,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),201000,savings,0,0,BANK-0003
+ZA-98292,Varnholt L1 Exchange (CORP-0020),7070,20,450,3940,24430,0,Quarters at Varnholt L1 Exchange; flat on Earth (ZA),219000,savings,0,0,BANK-0003
+PE-69444,Varnholt L1 Canteen (CORP-0009),10840,20,800,15440,7760,0,Quarters at Varnholt L1 Exchange; house on Earth (PE),228000,savings,0,0,BANK-0003
+MX-56770,Varnholt L1 Canteen (CORP-0009),6140,20,300,12580,109710,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),244000,savings,0,0,BANK-0003
+PE-51225,Varnholt L1 Canteen (CORP-0009),8220,20,500,16990,10340,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PE),0,savings,0,0,BANK-0003
+PL-78674,Varnholt L1 Canteen (CORP-0009),7230,20,550,7780,8460,0,Quarters at Varnholt L1 Exchange; house on Earth (PL),360000,savings,0,0,BANK-0003
+NL-45201,Varnholt L1 Canteen (CORP-0009),8060,20,200,15820,51990,0,Quarters at Varnholt L1 Exchange; flat on Earth (NL),91000,savings,0,0,BANK-0003
+US-91443,Varnholt L1 Canteen (CORP-0009),6290,20,450,17970,182400,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),186000,savings,0,0,BANK-0003
+JP-86410,Varnholt L1 Canteen (CORP-0009),6760,20,800,6730,4430,0,Quarters at Varnholt L1 Exchange; house on Earth (JP),302000,savings,0,0,BANK-0003
+US-44099,Varnholt L1 Canteen (CORP-0009),6840,20,450,16530,184510,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),215000,savings,0,0,BANK-0003
+US-68148,Varnholt L1 Canteen (CORP-0009),7540,20,750,5830,85030,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (US),0,savings,0,0,BANK-0003
+KE-65957,Varnholt L1 Canteen (CORP-0009),6210,20,750,9530,54750,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (KE),0,savings,0,0,BANK-0003
+KE-40249,Varnholt L1 Trading House (CORP-0010),13030,20,500,32010,81850,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (KE),0,savings,0,0,BANK-0003
+EG-60660,Varnholt L1 Trading House (CORP-0010),10270,20,550,21590,328610,0,Quarters at Varnholt L1 Exchange; house on Earth (EG),381000,savings,0,0,BANK-0003
+FR-87914,Varnholt L1 Trading House (CORP-0010),10270,20,500,25400,5570,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (FR),0,savings,0,0,BANK-0003
+CA-38810,Varnholt L1 Trading House (CORP-0010),10300,20,300,14540,58910,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),394000,savings,0,0,BANK-0003
+IN-81749,Varnholt L1 Trading House (CORP-0010),8740,20,1050,24280,116980,0,Quarters at Varnholt L1 Exchange; rented house on Earth (IN),0,savings,0,0,BANK-0003
+IE-66374,Varnholt L1 Trading House (CORP-0010),6760,20,300,18150,117050,0,Quarters at Varnholt L1 Exchange; house on Earth (IE),311000,savings,0,0,BANK-0003
+EG-83886,Varnholt L1 Trading House (CORP-0010),7540,20,450,13200,106520,0,Quarters at Varnholt L1 Exchange; flat on Earth (EG),238000,savings,0,0,BANK-0003
+MX-47598,Varnholt L1 Trading House (CORP-0010),7770,20,750,17940,64430,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (MX),0,savings,0,0,BANK-0003
+IN-96283,Varnholt L1 Trading House (CORP-0010),7150,20,1000,4770,23420,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+CA-77836,Varnholt L1 Trading House (CORP-0010),8220,20,800,11040,254890,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),276000,savings,0,0,BANK-0003
+MX-66838,Harlow Print Works L1 (CORP-0012),12360,20,550,21660,245520,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),369000,savings,0,0,BANK-0003
+EG-60483,Harlow Print Works L1 (CORP-0012),7460,20,500,14600,78960,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (EG),0,savings,0,0,BANK-0003
+JP-87228,Harlow Print Works L1 (CORP-0012),6760,20,1300,7380,299640,0,Quarters at Varnholt L1 Exchange; rented house on Earth (JP),0,savings,0,0,BANK-0003
+ZA-84469,Harlow Print Works L1 (CORP-0012),7770,20,500,14170,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (ZA),0,savings,0,0,BANK-0003
+CA-41896,Harlow Print Works L1 (CORP-0012),6290,20,300,9680,267050,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),215000,savings,0,0,BANK-0003
+IE-17087,Harlow Print Works L1 (CORP-0012),6140,20,1250,15800,32120,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (IE),0,savings,0,0,BANK-0003
+MX-10734,Harlow Print Works L1 (CORP-0012),8220,20,1250,15460,234410,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (MX),0,savings,0,0,BANK-0003
+CA-97000,Harlow Print Works L1 (CORP-0012),7070,20,1550,11040,239630,0,Quarters at Varnholt L1 Exchange; rented house on Earth (CA),0,savings,0,0,BANK-0003
+ZA-82803,Harlow Print Works L1 (CORP-0012),8220,20,200,10310,200700,0,Quarters at Varnholt L1 Exchange; flat on Earth (ZA),106000,savings,0,0,BANK-0003
+US-96433,Harlow Print Works L1 (CORP-0012),7380,20,1300,5850,0,0,Quarters at Varnholt L1 Exchange; rented house on Earth (US),0,savings,0,0,BANK-0003
+GB-66939,Harlow Print Works L1 (CORP-0012),6290,20,750,8380,46410,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (GB),0,savings,0,0,BANK-0003
+PH-83096,Harlow Print Works L1 (CORP-0012),6680,20,1250,10270,64590,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PH),0,savings,0,0,BANK-0003
+US-31353,Harlow Print Works L1 (CORP-0012),6840,20,500,7020,338190,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (US),0,savings,0,0,BANK-0003
+FR-91392,Harlow Print Works L1 (CORP-0012),8840,20,750,8020,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (FR),0,savings,0,0,BANK-0003
+FR-85128,Harlow Print Works L1 (CORP-0012),9720,20,300,18490,70180,0,Quarters at Varnholt L1 Exchange; house on Earth (FR),300000,savings,0,0,BANK-0003
+US-39863,Harlow Print Works L1 (CORP-0012),10660,20,300,15250,5850,0,Quarters at Varnholt L1 Exchange; house on Earth (US),318000,savings,0,0,BANK-0003
+IN-57742,Order,13260,20,800,33230,104610,0,Quarters at Varnholt L1 Exchange; rented house on Earth (IN),0,savings,0,0,BANK-0003
+RU-76447,Order,13060,20,800,14650,2050,0,Quarters at Varnholt L1 Exchange; house on Earth (RU),221000,savings,0,0,BANK-0003
+CN-75932,Order,12710,20,800,12500,6590,0,Quarters at Varnholt L1 Exchange; rented house on Earth (CN),0,savings,0,0,BANK-0003
+CN-95408,Order,8220,20,950,21390,10510,0,Quarters at Varnholt L1 Exchange; flat on Earth (CN),135000,savings,0,0,BANK-0003
+US-60023,Order,5980,20,750,5850,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (US),0,savings,0,0,BANK-0003
+IN-36068,Order,4780,20,750,12470,309300,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+CN-93899,Order,4540,20,800,5070,6360,0,Quarters at Varnholt L1 Exchange; house on Earth (CN),342000,savings,0,0,BANK-0003
+CA-34154,"Third Signature Assurance, L1 office (CORP-0021)",12710,20,800,21240,170290,0,Quarters at Varnholt L1 Exchange; rented house on Earth (CA),0,savings,0,0,BANK-0003
+US-58409,"Third Signature Assurance, L1 office (CORP-0021)",10500,20,1000,30790,4420,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (US),0,savings,0,0,BANK-0003
+CA-85364,"Third Signature Assurance, L1 office (CORP-0021)",9230,20,300,12660,3140,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),223000,savings,0,0,BANK-0003
+MX-83357,"Third Signature Assurance, L1 office (CORP-0021)",7380,20,200,11640,136580,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),107000,savings,0,0,BANK-0003
+FR-48708,"Third Signature Assurance, L1 office (CORP-0021)",6370,20,300,14120,0,0,Quarters at Varnholt L1 Exchange; house on Earth (FR),289000,savings,0,0,BANK-0003
+PL-42147,"Third Signature Assurance, L1 office (CORP-0021)",6290,20,450,8000,0,0,Quarters at Varnholt L1 Exchange; flat on Earth (PL),206000,savings,0,0,BANK-0003
+VN-76147,"Third Signature Assurance, L1 office (CORP-0021)",7850,20,550,9470,249260,0,Quarters at Varnholt L1 Exchange; house on Earth (VN),293000,savings,0,0,BANK-0003
+CA-87319,"Concord World News, L1 bureau (CORP-0023)",11900,20,200,32740,10330,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),142000,savings,0,0,BANK-0003
+US-31556,"Concord World News, L1 bureau (CORP-0023)",8450,20,950,14140,133710,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),98000,savings,0,0,BANK-0003
+CA-71375,"Concord World News, L1 bureau (CORP-0023)",8740,20,750,17350,42620,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+MX-21680,"Concord World News, L1 bureau (CORP-0023)",7850,20,550,4700,80350,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),334000,savings,0,0,BANK-0003
+FR-75766,"Concord World News, L1 bureau (CORP-0023)",8060,20,1000,17070,26370,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (FR),0,savings,0,0,BANK-0003
+PL-52900,"Concord World News, L1 bureau (CORP-0023)",9820,20,750,26460,73120,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PL),0,savings,0,0,BANK-0003
+VN-31150,"Concord World News, L1 bureau (CORP-0023)",7310,20,700,18130,22230,0,Quarters at Varnholt L1 Exchange; flat on Earth (VN),147000,savings,0,0,BANK-0003
+US-42823,"Concord World News, L1 bureau (CORP-0023)",8260,20,700,18960,162450,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),195000,savings,0,0,BANK-0003
+CA-85948,"Concord World News, L1 bureau (CORP-0023)",7960,20,750,7850,167910,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+CA-28329,"Solar Research Bureau, L1 branch (CORP-0024)",15200,20,500,10720,163630,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (CA),0,savings,0,0,BANK-0003
+US-66292,"Solar Research Bureau, L1 branch (CORP-0024)",17680,20,200,38980,2100,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),162000,savings,0,0,BANK-0003
+CA-41770,"Solar Research Bureau, L1 branch (CORP-0024)",12790,20,300,8710,230970,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),248000,savings,0,0,BANK-0003
+MX-42781,"Solar Research Bureau, L1 branch (CORP-0024)",11540,20,800,8890,171850,0,Quarters at Varnholt L1 Exchange; rented house on Earth (MX),0,savings,0,0,BANK-0003
+FR-10618,"Solar Research Bureau, L1 branch (CORP-0024)",12560,20,700,14880,28560,0,Quarters at Varnholt L1 Exchange; flat on Earth (FR),204000,savings,0,0,BANK-0003
+PL-28300,"Solar Research Bureau, L1 branch (CORP-0024)",12480,20,800,9800,0,0,Quarters at Varnholt L1 Exchange; rented house on Earth (PL),0,savings,0,0,BANK-0003
+VN-41523,"Solar Research Bureau, L1 branch (CORP-0024)",11660,20,1000,13520,392080,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (VN),0,savings,0,0,BANK-0003
+US-71883,"Solar Research Bureau, L1 branch (CORP-0024)",14830,20,300,22090,170070,0,Quarters at Varnholt L1 Exchange; house on Earth (US),219000,savings,0,0,BANK-0003
+CA-45654,"Solar Research Bureau, L1 branch (CORP-0024)",12560,20,800,26010,18210,0,Quarters at Varnholt L1 Exchange; rented house on Earth (CA),0,savings,0,0,BANK-0003
+MX-83669,"Solar Research Bureau, L1 branch (CORP-0024)",10720,20,550,8480,202250,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),233000,savings,0,0,BANK-0003
+KE-68017,"Solar Research Bureau, L1 branch (CORP-0024)",12600,20,450,33390,39360,0,Quarters at Varnholt L1 Exchange; flat on Earth (KE),205000,savings,0,0,BANK-0003
+CA-97017,"Solar Research Bureau, L1 branch (CORP-0024)",10370,20,550,30460,35280,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),211000,savings,0,0,BANK-0003
+CO-30982,"Solar Research Bureau, L1 branch (CORP-0024)",10610,20,800,13580,9820,0,Quarters at Varnholt L1 Exchange; house on Earth (CO),374000,savings,0,0,BANK-0003
+US-96579,"Solar Research Bureau, L1 branch (CORP-0024)",11310,20,200,21380,241620,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),223000,savings,0,0,BANK-0003
+MX-54267,"Solar Research Bureau, L1 branch (CORP-0024)",12480,20,200,8430,54890,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),202000,savings,0,0,BANK-0003
+EG-84846,"Solar Research Bureau, L1 branch (CORP-0024)",10110,20,200,12170,8550,0,Quarters at Varnholt L1 Exchange; flat on Earth (EG),231000,savings,0,0,BANK-0003
+GB-80230,"Solar Research Bureau, L1 branch (CORP-0024)",10270,20,200,10040,175810,0,Quarters at Varnholt L1 Exchange; flat on Earth (GB),103000,savings,0,0,BANK-0003
+BR-13244,"Solar Research Bureau, L1 branch (CORP-0024)",9720,20,950,12100,10330,0,Quarters at Varnholt L1 Exchange; flat on Earth (BR),183000,savings,0,0,BANK-0003
+EG-34655,"Solar Research Bureau, L1 branch (CORP-0024)",8550,20,700,12360,11260,0,Quarters at Varnholt L1 Exchange; flat on Earth (EG),98000,savings,0,0,BANK-0003
+KE-62150,"Solar Research Bureau, L1 branch (CORP-0024)",12560,20,450,29770,93300,0,Quarters at Varnholt L1 Exchange; flat on Earth (KE),230000,savings,0,0,BANK-0003
+NL-13011,"Solar Research Bureau, L1 branch (CORP-0024)",10020,20,200,17990,206150,0,Quarters at Varnholt L1 Exchange; flat on Earth (NL),196000,savings,0,0,BANK-0003
+AR-21521,"Solar Research Bureau, L1 branch (CORP-0024)",12790,20,800,11390,395890,0,Quarters at Varnholt L1 Exchange; rented house on Earth (AR),0,savings,0,0,BANK-0003
+CA-67567,"Solar Research Bureau, L1 branch (CORP-0024)",11190,20,800,26750,69080,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),230000,savings,0,0,BANK-0003
+BR-87915,"Solar Research Bureau, L1 branch (CORP-0024)",12710,20,200,24820,238980,0,Quarters at Varnholt L1 Exchange; flat on Earth (BR),210000,savings,0,0,BANK-0003
+MX-15641,"Solar Research Bureau, L1 branch (CORP-0024)",17680,20,200,17360,7290,0,Quarters at Varnholt L1 Exchange; flat on Earth (MX),137000,savings,0,0,BANK-0003
+KR-95679,"Solar Research Bureau, L1 branch (CORP-0024)",11310,20,300,11810,47610,0,Quarters at Varnholt L1 Exchange; house on Earth (KR),345000,savings,0,0,BANK-0003
+CA-97210,"Solar Research Bureau, L1 branch (CORP-0024)",12250,20,700,17100,7640,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),122000,savings,0,0,BANK-0003
+AR-64805,"Solar Research Bureau, L1 branch (CORP-0024)",10370,20,800,26080,32510,0,Quarters at Varnholt L1 Exchange; house on Earth (AR),270000,savings,0,0,BANK-0003
+CA-79206,"Solar Research Bureau, L1 branch (CORP-0024)",11780,20,200,22010,0,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),225000,savings,0,0,BANK-0003
+IN-61263,"Solar Research Bureau, L1 branch (CORP-0024)",12130,20,1000,9170,5090,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+MX-18607,"Solar Research Bureau, L1 branch (CORP-0024)",14290,20,300,37620,5180,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),190000,savings,0,0,BANK-0003
+GB-19931,"Solar Research Bureau, L1 branch (CORP-0024)",12560,20,800,26800,81180,0,Quarters at Varnholt L1 Exchange; rented house on Earth (GB),0,savings,0,0,BANK-0003
+FR-32711,"Solar Research Bureau, L1 branch (CORP-0024)",10260,20,750,29580,305010,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (FR),0,savings,0,0,BANK-0003
+MX-52303,"Solar Research Bureau, L1 branch (CORP-0024)",8640,20,500,18430,21200,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (MX),0,savings,0,0,BANK-0003
+ES-45402,"Solar Research Bureau, L1 branch (CORP-0024)",7860,20,300,19070,2010,0,Quarters at Varnholt L1 Exchange; house on Earth (ES),203000,savings,0,0,BANK-0003
+MX-78252,"Solar Research Bureau, L1 branch (CORP-0024)",9620,20,300,21420,17540,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),311000,savings,0,0,BANK-0003
+US-89876,"Solar Research Bureau, L1 branch (CORP-0024)",10720,20,800,5510,71120,0,Quarters at Varnholt L1 Exchange; rented house on Earth (US),0,savings,0,0,BANK-0003
+CA-60772,"Solar Research Bureau, L1 branch (CORP-0024)",9420,20,300,13790,307640,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),388000,savings,0,0,BANK-0003
+PL-18823,"Solar Research Bureau, L1 branch (CORP-0024)",12010,20,750,26240,0,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PL),0,savings,0,0,BANK-0003
+NG-66519,"Solar Research Bureau, L1 branch (CORP-0024)",15200,20,1000,32520,13090,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (NG),0,savings,0,0,BANK-0003
+CA-45176,"Solar Research Bureau, L1 branch (CORP-0024)",11540,20,1050,20220,2050,0,Quarters at Varnholt L1 Exchange; rented house on Earth (CA),0,savings,0,0,BANK-0003
+NG-77708,"Solar Research Bureau, L1 branch (CORP-0024)",12480,20,1300,28340,9010,0,Quarters at Varnholt L1 Exchange; rented house on Earth (NG),0,savings,0,0,BANK-0003
+CA-97678,"Solar Research Bureau, L1 branch (CORP-0024)",10490,20,200,23450,51600,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),168000,savings,0,0,BANK-0003
+JP-45320,"Solar Research Bureau, L1 branch (CORP-0024)",12100,20,450,31650,2170,0,Quarters at Varnholt L1 Exchange; flat on Earth (JP),229000,savings,0,0,BANK-0003
+BR-82393,"Solar Research Bureau, L1 branch (CORP-0024)",12560,20,200,10570,76640,0,Quarters at Varnholt L1 Exchange; flat on Earth (BR),156000,savings,0,0,BANK-0003
+CA-10247,"Solar Research Bureau, L1 branch (CORP-0024)",10370,20,800,15460,2320,0,Quarters at Varnholt L1 Exchange; house on Earth (CA),272000,savings,0,0,BANK-0003
+ES-50237,"Solar Research Bureau, L1 branch (CORP-0024)",11190,20,200,29450,25800,0,Quarters at Varnholt L1 Exchange; flat on Earth (ES),157000,savings,0,0,BANK-0003
+MX-94645,"Solar Research Bureau, L1 branch (CORP-0024)",9820,20,300,17640,16230,0,Quarters at Varnholt L1 Exchange; house on Earth (MX),241000,savings,0,0,BANK-0003
+VN-97391,"Solar Research Bureau, L1 branch (CORP-0024)",10460,20,700,31080,19440,0,Quarters at Varnholt L1 Exchange; flat on Earth (VN),123000,savings,0,0,BANK-0003
+US-77230,"Solar Research Bureau, L1 branch (CORP-0024)",6680,20,200,17630,24590,0,Quarters at Varnholt L1 Exchange; flat on Earth (US),217000,savings,0,0,BANK-0003

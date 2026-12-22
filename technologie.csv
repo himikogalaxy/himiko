@@ -130,7 +130,7 @@ deep_probes,Deep-space probes,space_probes,medium,AST;ENG,ion_drives,no,canon,,,
 seed_ship,Seed ship (pathfinder),space_probes,medium,AST;ENG,nuclear_electric,no,2080,,,,,,,,,,,2085-08-22
 gw_detectors,Space gravitational-wave detectors,space_probes,giant,PHY;AST,laser_links,no,2040,,,,,,,,,,,2085-08-22
 rift_detectors,Rift detectors,space_probes,large,PHY;AST,gw_detectors;quantum_computers,no,2079,,,,,,,,,,,2085-08-22
-radiation_suit,Radiation-absorbing suit,space_life,medium,LSU;ENG,advanced_eva;radiation_shielding,no,2081,,,,,,,osoba z kombinezonem (przedmioty.csv: Radiation-absorbing suit) dostaje o prom_kombinezon_proc (30 %) mniej dawki promieniowania (promieniowanie.py),,,,2085-08-23
+radiation_suit,Radiation-absorbing suit,space_life,medium,LSU;ENG,advanced_eva;radiation_shielding,no,2081,,,,,,,osoba z kombinezonem dostaje o prom_kombinezon_proc (30 %) mniej dawki promieniowania,,,,2085-08-23
 regolith_oxygen,In-situ oxygen from regolith,space_resources,medium,ENG;LSU,lunar_bases,no,2055,,,,,,,,,,,2085-08-24
 asteroid_ice,Asteroid ice harvesting,space_resources,large,ENG,asteroid_mining,no,2065,,,,,,,,,,,2085-08-24
 orbital_smelting,Orbital smelting,space_resources,large,ENG;PHY,asteroid_mining;orbital_printing,no,2070,,,,,,,,,,,2085-08-24

@@ -10,7 +10,7 @@ Gas Scoop,SC,Bifang,craft,Atmospheric mining aerospacecraft,craft,421.79,1309.65
 Orbital Tug,OT,Niulang,ship,Orbital tug,small,250,252,20000,4,"4 (pilot, engineer, 2 cargo handlers)",70,30,zatwierdzona,
 Lander,LD,Houtu,craft,Surface lander,craft,91.42,184.55,4.41,2,2 crew + 10 passengers,50,3,zatwierdzona,
 Helium Tanker,HT,Suiren,ship,Helium tanker,medium,1500,1705,20000,12,12 crew + up to 12 passengers,1500,200,zatwierdzona,
-Lassell Station,,STN-60846,base,Helium-3 mining base,large,,,,202,"202 adults at the base (+ children: group “Lassell Station children”, --dolacz; + fleet crews); about 250 in all (Andrzej 05.12.2026)",,400,zatwierdzona,
+Lassell Station,,STN-60846,base,Helium-3 mining base,large,,,,202,202 adults at the base; about 250 in all,,400,zatwierdzona,
 Light Freighter,LF,,ship,Light freighter,small,250,442,10000,3,3 crew,300,120,zatwierdzona,
 Passenger Packet,PK,,ship,Passenger packet,medium,900,1250,10000,8,8 crew + 40 passengers,100,150,zatwierdzona,
 Prospector,PR,,ship,Prospecting vessel,small,120,168,10000,3,3 crew,50,180,zatwierdzona,

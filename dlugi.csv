@@ -600,10 +600,7 @@ GR-63234,mortgage,125000,4.0,1266
 ID-14231,mortgage,207300,4.0,1256
 ID-14231,modification debt,41900,6.0,810
 DK-68127,mortgage,44300,4.0,449
-GR-84672,mortgage,113700,4.0,689
 HR-39364,mortgage,254300,4.0,1541
-UA-37442,mortgage,41000,4.0,415
-UA-37442,modification debt,56100,6.0,2486
 CZ-78624,modification debt,22400,6.0,681
 EE-55723,mortgage,68200,4.0,690
 EE-55723,modification debt,38200,6.0,1693
@@ -664,3 +661,128 @@ US-47447,mortgage,99900,4.0,1011
 CN-32423,consumer loan,6600,9.0,210
 EG-53347,mortgage,59000,4.0,358
 IN-45913,mortgage,182300,4.0,1846
+NL-12014,mortgage,110500,4.0,1119
+NL-12014,modification debt,15500,6.0,687
+NG-71240,mortgage,112700,4.0,683
+NG-71240,modification debt,42400,6.0,1879
+NG-71240,consumer loan,13600,9.0,282
+ES-95832,modification debt,59000,6.0,1141
+ES-95832,consumer loan,8600,9.0,393
+JP-72169,mortgage,71000,4.0,719
+BR-37917,modification debt,34000,6.0,1034
+BR-37917,consumer loan,7100,9.0,147
+MX-68825,mortgage,105300,4.0,1066
+CA-31398,consumer loan,18500,9.0,384
+AR-98304,mortgage,73500,4.0,445
+PL-11217,mortgage,48600,4.0,295
+PE-72544,modification debt,58200,6.0,2579
+CA-51787,mortgage,208200,4.0,2108
+DE-26220,mortgage,25800,4.0,261
+PH-40381,modification debt,16400,6.0,727
+FR-80111,mortgage,100500,4.0,609
+US-13511,mortgage,174900,4.0,1060
+CA-39617,mortgage,135300,4.0,1370
+CA-39617,modification debt,25400,6.0,491
+MX-89891,mortgage,118100,4.0,1196
+MX-89891,modification debt,46300,6.0,2052
+MX-89891,consumer loan,18100,9.0,376
+GB-92461,modification debt,39100,6.0,756
+PE-24082,modification debt,30600,6.0,592
+US-64614,modification debt,37600,6.0,1144
+ES-75600,consumer loan,17400,9.0,553
+AR-97139,consumer loan,5700,9.0,260
+NG-21426,consumer loan,5100,9.0,233
+CO-91684,mortgage,41300,4.0,418
+CO-91684,consumer loan,5500,9.0,175
+MX-79779,consumer loan,7300,9.0,333
+MX-61274,consumer loan,19100,9.0,607
+MX-35580,mortgage,234300,4.0,1420
+MX-35580,consumer loan,13800,9.0,286
+PE-41453,modification debt,25100,6.0,1112
+DE-48167,mortgage,107200,4.0,1085
+CA-22446,modification debt,16500,6.0,731
+VN-24311,mortgage,145200,4.0,880
+CL-55216,modification debt,43900,6.0,1336
+MX-27998,modification debt,33600,6.0,650
+PE-18137,consumer loan,11400,9.0,363
+DE-25193,modification debt,48900,6.0,1488
+DE-84035,mortgage,119900,4.0,1214
+CL-23033,modification debt,33200,6.0,642
+JP-45530,consumer loan,12400,9.0,566
+ID-55380,mortgage,104500,4.0,633
+ID-55380,modification debt,20600,6.0,913
+CA-61609,modification debt,16700,6.0,508
+US-37212,mortgage,33000,4.0,334
+US-57709,modification debt,38900,6.0,1183
+MX-56770,mortgage,107300,4.0,650
+NL-45201,modification debt,58000,6.0,2571
+US-91443,mortgage,121700,4.0,1232
+JP-86410,modification debt,16100,6.0,311
+JP-86410,consumer loan,15100,9.0,313
+US-44099,mortgage,87900,4.0,890
+EG-60660,modification debt,50600,6.0,2243
+CA-38810,mortgage,177100,4.0,1073
+CA-38810,modification debt,56400,6.0,2500
+IE-66374,mortgage,77000,4.0,467
+IE-66374,modification debt,53400,6.0,2367
+EG-83886,consumer loan,5900,9.0,188
+MX-47598,modification debt,35000,6.0,1551
+CA-41896,mortgage,56600,4.0,343
+IE-17087,modification debt,49800,6.0,1515
+MX-10734,modification debt,16700,6.0,323
+ZA-82803,mortgage,50100,4.0,507
+GB-66939,modification debt,21600,6.0,657
+US-31353,modification debt,35600,6.0,1083
+FR-91392,modification debt,56300,6.0,1713
+FR-85128,mortgage,98400,4.0,996
+FR-85128,consumer loan,6600,9.0,302
+RU-76447,mortgage,79200,4.0,480
+IN-36068,consumer loan,6000,9.0,191
+CN-93899,mortgage,204400,4.0,2069
+MX-83357,modification debt,23700,6.0,458
+FR-48708,mortgage,175600,4.0,1064
+FR-48708,modification debt,15100,6.0,669
+PL-42147,modification debt,15400,6.0,683
+VN-76147,mortgage,196600,4.0,1990
+CA-87319,mortgage,55800,4.0,338
+CA-71375,modification debt,36300,6.0,702
+MX-21680,mortgage,191000,4.0,1157
+MX-21680,modification debt,53900,6.0,1042
+FR-75766,modification debt,51300,6.0,1561
+US-42823,mortgage,129000,4.0,1306
+US-42823,modification debt,20800,6.0,922
+CA-28329,modification debt,18500,6.0,563
+US-66292,mortgage,101400,4.0,614
+CA-41770,mortgage,76400,4.0,463
+CA-41770,modification debt,46900,6.0,907
+PL-28300,modification debt,38400,6.0,1702
+MX-83669,mortgage,66500,4.0,673
+MX-83669,modification debt,40000,6.0,1773
+KE-68017,mortgage,76700,4.0,777
+CA-97017,mortgage,110900,4.0,1123
+CO-30982,mortgage,155200,4.0,1571
+MX-54267,mortgage,73200,4.0,741
+MX-54267,modification debt,49900,6.0,2212
+EG-84846,modification debt,20300,6.0,618
+BR-13244,modification debt,49400,6.0,955
+BR-13244,consumer loan,14800,9.0,676
+EG-34655,mortgage,42200,4.0,427
+KE-62150,mortgage,54900,4.0,333
+KE-62150,consumer loan,12700,9.0,580
+AR-21521,modification debt,40400,6.0,1229
+CA-67567,mortgage,91600,4.0,555
+BR-87915,mortgage,105900,4.0,642
+KR-95679,consumer loan,19300,9.0,882
+CA-79206,modification debt,27100,6.0,1201
+IN-61263,consumer loan,12900,9.0,268
+MX-18607,mortgage,100600,4.0,1019
+US-89876,modification debt,57700,6.0,1116
+CA-60772,mortgage,194000,4.0,1176
+NG-66519,modification debt,43700,6.0,1329
+NG-77708,modification debt,41500,6.0,1839
+JP-45320,modification debt,31000,6.0,599
+BR-82393,mortgage,94200,4.0,571
+MX-94645,mortgage,118100,4.0,1196
+VN-97391,consumer loan,7600,9.0,158
+US-77230,mortgage,149100,4.0,1510
+US-77230,modification debt,56100,6.0,1085

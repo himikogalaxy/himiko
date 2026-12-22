@@ -10,39 +10,39 @@ SHIP-HALLEY-S1,SHIP-0004,UNS-SV-9153/1,Shuttle 1,craft,,UN + Compact of Charters
 SHIP-HALLEY-S2,SHIP-0005,UNS-SV-9153/2,Shuttle 2,craft,,UN + Compact of Charters,SHIP-HALLEY,zadokowany,2085-08-15,"One of the Halley's two shuttles, docked in her hangar for the short hops between ship, station and surface.",before mission
 BANK-0001,BANK-0001,,Charter Bank,bank,,UN + Compact of Charters,PLAN-0001,istnieje,2085-08-15,"The bank of the UN and the Compact of Charters, headquartered on Earth. Its branch aboard the Halley keeps the main ledger of the Twin Books, and the ship's quartermaster acts for it on board.",before mission
 CORP-0001,CORP-0001,,Halley Canteen,corporation,,UN + Compact of Charters,SHIP-HALLEY,istnieje,2085-08-15,"The canteen aboard the Halley, owned by the UN and the Compact of Charters. What the crew spends on the small comforts of life passes across its counter.",before mission
-HOME-0001,HOME-0001,,Household Dahl / Dąbrowska,household,,DK-0002 50%; PL-0008 50% (udzialy.csv),SHIP-HALLEY,istnieje,2085-08-15,"Henrik Dahl (biologist, planetary safety) and Zofia Dąbrowska (captain, commander of the Defense detachment): one household at the Halley, married before the mission.",2085-08-15
-HOME-0002,HOME-0002,,Household Varga,household,,HU-0001 50%; Z-0249 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Ilka Varga (chief scientist of the Halley), now aboard the Halley; the Varga household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0003,HOME-0003,,Household Brenner / Müller,household,,DE-0001 50%; Z-0250 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Brenner–Müller household, registered on Earth: Lukas Brenner (astrophysicist, spectra) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0004,HOME-0004,,Household Wolska / Wolski,household,,PL-0001 50%; Z-0251 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Wolska–Wolski household of Katarzyna Wolska (astronomer, Rift observations), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0005,HOME-0005,,Household Aoki,household,,JP-0001 50%; Z-0252 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Hiroshi Aoki (cosmologist, Rift model), now aboard the Halley; the Aoki household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0006,HOME-0006,,Household Evans / Mercer,household,,GB-0001 50%; Z-0253 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Evans–Mercer household, registered on Earth: Daniel Mercer (astrophysicist, clock measurement) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0007,HOME-0007,,Household Oyelaran,household,,NG-0002 50%; Z-0254 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Oyelaran household of Kunle Oyelaran (navigator), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0008,HOME-0008,,Household Olsen / Vik,household,,NO-0001 50%; Z-0257 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Anders Vik (probe communications), now aboard the Halley; the Olsen–Vik household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0009,HOME-0009,,Household Siddiqui,household,,PK-0001 50%; Z-0260 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Siddiqui household, registered on Earth: Noor Siddiqui (time offset analysis) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0010,HOME-0010,,Household Lindqvist,household,,SE-0001 50%; Z-0261 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Lindqvist household of Beatrix Lindqvist (planetology), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0011,HOME-0011,,Household Ferreyra / González,household,,AR-0001 50%; Z-0262 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Lucía Ferreyra (materials engineering), now aboard the Halley; the Ferreyra–González household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0012,HOME-0012,,Household Rahman,household,,BD-0001 50%; Z-0263 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Rahman household, registered on Earth: Aisha Rahman (instrument power supply) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0013,HOME-0013,,Household Hargrove,household,,GB-0002 50%; Z-0265 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Hargrove household of Ellis Hargrove (cold Machines programmer), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0014,HOME-0014,,Household Hasegawa,household,,JP-0003 50%; Z-0269 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Yuki Hasegawa (helm pilot), now aboard the Halley; the Hasegawa household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0015,HOME-0015,,Household Szymańska / Szymański,household,,PL-0005 50%; Z-0270 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Szymańska–Szymański household, registered on Earth: Bogdan Szymański (hull, welding) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0016,HOME-0016,,Household Diallo,household,,SN-0001 50%; Z-0271 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Diallo household of Amina Diallo (hull, seals), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0017,HOME-0017,,Household Calloway,household,,IE-0001 50%; Z-0272 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Rory Calloway (hull, coolant lines), now aboard the Halley; the Calloway household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0018,HOME-0018,,Household Petrov / Petrova,household,,RU-0002 50%; Z-0273 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Petrov–Petrova household, registered on Earth: Nikolai Petrov (communications) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0019,HOME-0019,,Household Gajda / Lewandowska,household,,PL-0007 50%; Z-0277 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Gajda–Lewandowska household of Tomasz Gajda (assistant engineer), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0020,HOME-0020,,Household Nilsson / Strand,household,,SE-0002 50%; Z-0278 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Emil Strand (water recovery), now aboard the Halley; the Nilsson–Strand household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0021,HOME-0021,,Household Quintana / Ramírez,household,,MX-0002 50%; Z-0279 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Quintana–Ramírez household, registered on Earth: Hector Quintana (sergeant) serves aboard the Halley, married before the mission.",2085-08-15
-HOME-0022,HOME-0022,,Household Volkov / Volkova,household,,RU-0003 50%; Z-0280 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Volkov–Volkova household of Nadia Volkova (corporal), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0023,HOME-0023,,Household Garcia / Jackson,household,,US-32972 50%; Z-0293 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"David Garcia (navigator), now aboard Kittiwake; the Garcia–Jackson household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0024,HOME-0024,,Household Wilson,household,,US-83486 50%; Z-0297 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Wilson household, registered on Earth: Jessica Wilson (engineer, reactor) serves aboard Kittiwake, married before the mission.",2085-08-15
-HOME-0025,HOME-0025,,Household Anderson,household,,US-49572 50%; Z-0309 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Anderson household of John Anderson (loadmaster), now aboard Kittiwake; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0026,HOME-0026,,Household White / Clark,household,,US-25662 50%; Z-0320 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Jennifer White (corporal), now aboard Kittiwake; the White–Clark household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0027,HOME-0027,,Household Moore,household,,US-69129 50%; Z-0323 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Moore household, registered on Earth: Daniel Moore (senior guard) serves aboard Kittiwake, married before the mission.",2085-08-15
-HOME-0028,HOME-0028,,Household Allen,household,,US-38065 50%; Z-0326 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Allen household of Matthew Allen (senior guard), now aboard Kittiwake; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
-HOME-0029,HOME-0029,,Household Rodriguez / Thompson,household,,US-70338 50%; Z-0332 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"Jessica Rodriguez (guard), now aboard Kittiwake; the Rodriguez–Thompson household is registered on Earth, a marriage from before the mission.",2085-08-15
-HOME-0030,HOME-0030,,Household Schmidt / Schneider,household,,DE-0006 50%; Z-0335 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Schmidt–Schneider household, registered on Earth: Felix Schneider (botanist, long-flight food research) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0001,HOME-0001,,Household Dahl / Dąbrowska,household,,DK-0002 50%; PL-0008 50%,SHIP-HALLEY,istnieje,2085-08-15,"Henrik Dahl (biologist, planetary safety) and Zofia Dąbrowska (captain, commander of the Defense detachment): one household at the Halley, married before the mission.",2085-08-15
+HOME-0002,HOME-0002,,Household Varga,household,,HU-0001 50%; Z-0249 50%,PLAN-0001,istnieje,2085-08-15,"Ilka Varga (chief scientist of the Halley), now aboard the Halley; the Varga household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0003,HOME-0003,,Household Brenner / Müller,household,,DE-0001 50%; Z-0250 50%,PLAN-0001,istnieje,2085-08-15,"The Brenner–Müller household, registered on Earth: Lukas Brenner (astrophysicist, spectra) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0004,HOME-0004,,Household Wolska / Wolski,household,,PL-0001 50%; Z-0251 50%,PLAN-0001,istnieje,2085-08-15,"The Wolska–Wolski household of Katarzyna Wolska (astronomer, Rift observations), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0005,HOME-0005,,Household Aoki,household,,JP-0001 50%; Z-0252 50%,PLAN-0001,istnieje,2085-08-15,"Hiroshi Aoki (cosmologist, Rift model), now aboard the Halley; the Aoki household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0006,HOME-0006,,Household Evans / Mercer,household,,GB-0001 50%; Z-0253 50%,PLAN-0001,istnieje,2085-08-15,"The Evans–Mercer household, registered on Earth: Daniel Mercer (astrophysicist, clock measurement) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0007,HOME-0007,,Household Oyelaran,household,,NG-0002 50%; Z-0254 50%,PLAN-0001,istnieje,2085-08-15,"The Oyelaran household of Kunle Oyelaran (navigator), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0008,HOME-0008,,Household Olsen / Vik,household,,NO-0001 50%; Z-0257 50%,PLAN-0001,istnieje,2085-08-15,"Anders Vik (probe communications), now aboard the Halley; the Olsen–Vik household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0009,HOME-0009,,Household Siddiqui,household,,PK-0001 50%; Z-0260 50%,PLAN-0001,istnieje,2085-08-15,"The Siddiqui household, registered on Earth: Noor Siddiqui (time offset analysis) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0010,HOME-0010,,Household Lindqvist,household,,SE-0001 50%; Z-0261 50%,PLAN-0001,istnieje,2085-08-15,"The Lindqvist household of Beatrix Lindqvist (planetology), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0011,HOME-0011,,Household Ferreyra / González,household,,AR-0001 50%; Z-0262 50%,PLAN-0001,istnieje,2085-08-15,"Lucía Ferreyra (materials engineering), now aboard the Halley; the Ferreyra–González household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0012,HOME-0012,,Household Rahman,household,,BD-0001 50%; Z-0263 50%,PLAN-0001,istnieje,2085-08-15,"The Rahman household, registered on Earth: Aisha Rahman (instrument power supply) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0013,HOME-0013,,Household Hargrove,household,,GB-0002 50%; Z-0265 50%,PLAN-0001,istnieje,2085-08-15,"The Hargrove household of Ellis Hargrove (cold Machines programmer), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0014,HOME-0014,,Household Hasegawa,household,,JP-0003 50%; Z-0269 50%,PLAN-0001,istnieje,2085-08-15,"Yuki Hasegawa (helm pilot), now aboard the Halley; the Hasegawa household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0015,HOME-0015,,Household Szymańska / Szymański,household,,PL-0005 50%; Z-0270 50%,PLAN-0001,istnieje,2085-08-15,"The Szymańska–Szymański household, registered on Earth: Bogdan Szymański (hull, welding) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0016,HOME-0016,,Household Diallo,household,,SN-0001 50%; Z-0271 50%,PLAN-0001,istnieje,2085-08-15,"The Diallo household of Amina Diallo (hull, seals), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0017,HOME-0017,,Household Calloway,household,,IE-0001 50%; Z-0272 50%,PLAN-0001,istnieje,2085-08-15,"Rory Calloway (hull, coolant lines), now aboard the Halley; the Calloway household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0018,HOME-0018,,Household Petrov / Petrova,household,,RU-0002 50%; Z-0273 50%,PLAN-0001,istnieje,2085-08-15,"The Petrov–Petrova household, registered on Earth: Nikolai Petrov (communications) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0019,HOME-0019,,Household Gajda / Lewandowska,household,,PL-0007 50%; Z-0277 50%,PLAN-0001,istnieje,2085-08-15,"The Gajda–Lewandowska household of Tomasz Gajda (assistant engineer), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0020,HOME-0020,,Household Nilsson / Strand,household,,SE-0002 50%; Z-0278 50%,PLAN-0001,istnieje,2085-08-15,"Emil Strand (water recovery), now aboard the Halley; the Nilsson–Strand household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0021,HOME-0021,,Household Quintana / Ramírez,household,,MX-0002 50%; Z-0279 50%,PLAN-0001,istnieje,2085-08-15,"The Quintana–Ramírez household, registered on Earth: Hector Quintana (sergeant) serves aboard the Halley, married before the mission.",2085-08-15
+HOME-0022,HOME-0022,,Household Volkov / Volkova,household,,RU-0003 50%; Z-0280 50%,PLAN-0001,istnieje,2085-08-15,"The Volkov–Volkova household of Nadia Volkova (corporal), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0023,HOME-0023,,Household Garcia / Jackson,household,,US-32972 50%; Z-0293 50%,PLAN-0001,istnieje,2085-08-15,"David Garcia (navigator), now aboard Kittiwake; the Garcia–Jackson household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0024,HOME-0024,,Household Wilson,household,,US-83486 50%; Z-0297 50%,PLAN-0001,istnieje,2085-08-15,"The Wilson household, registered on Earth: Jessica Wilson (engineer, reactor) serves aboard Kittiwake, married before the mission.",2085-08-15
+HOME-0025,HOME-0025,,Household Anderson,household,,US-49572 50%; Z-0309 50%,PLAN-0001,istnieje,2085-08-15,"The Anderson household of John Anderson (loadmaster), now aboard Kittiwake; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0026,HOME-0026,,Household White / Clark,household,,US-25662 50%; Z-0320 50%,PLAN-0001,istnieje,2085-08-15,"Jennifer White (corporal), now aboard Kittiwake; the White–Clark household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0027,HOME-0027,,Household Moore,household,,US-69129 50%; Z-0323 50%,PLAN-0001,istnieje,2085-08-15,"The Moore household, registered on Earth: Daniel Moore (senior guard) serves aboard Kittiwake, married before the mission.",2085-08-15
+HOME-0028,HOME-0028,,Household Allen,household,,US-38065 50%; Z-0326 50%,PLAN-0001,istnieje,2085-08-15,"The Allen household of Matthew Allen (senior guard), now aboard Kittiwake; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0029,HOME-0029,,Household Rodriguez / Thompson,household,,US-70338 50%; Z-0332 50%,PLAN-0001,istnieje,2085-08-15,"Jessica Rodriguez (guard), now aboard Kittiwake; the Rodriguez–Thompson household is registered on Earth, a marriage from before the mission.",2085-08-15
+HOME-0030,HOME-0030,,Household Schmidt / Schneider,household,,DE-0006 50%; Z-0335 50%,PLAN-0001,istnieje,2085-08-15,"The Schmidt–Schneider household, registered on Earth: Felix Schneider (botanist, long-flight food research) serves aboard the Halley, married before the mission.",2085-08-15
 CLR-0001,CLR-0001,,Clearing Union,clearing union,,Clearing Union (members: states and charters),PLAN-0001,istnieje,2085-08-15,"The union of states and charters that issues the Credit, founded in 2058 and issuing since 2060. A promise, not metal, backed by reserves of energy, food and metals; its headquarters sits on Earth.",2058
 CORP-0002,CORP-0002,,Third Signature Assurance,corporation,,UN + Compact of Charters,PLAN-0001,istnieje,2085-08-15,"The insurer of the UN and the Compact of Charters, headquartered on Earth. Charter Bank sells its policies as its agent.",before mission
-HOME-0031,HOME-0031,,Household Kozlov / Kozlova,household,,RU-0006 50%; Z-0357 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-15,"The Kozlov–Kozlova household of Tatiana Kozlova (watch leader), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
+HOME-0031,HOME-0031,,Household Kozlov / Kozlova,household,,RU-0006 50%; Z-0357 50%,PLAN-0001,istnieje,2085-08-15,"The Kozlov–Kozlova household of Tatiana Kozlova (watch leader), now aboard the Halley; the marriage was made before the mission and the household is registered on Earth.",2085-08-15
 PLAN-78405,PLAN-78405,,Neptune,planet,,,SYS-0001,istnieje,2085-08-16,"The blue giant at the edge of the old system, thirty astronomical units out. Its moon Triton feeds the fusion age with helium-3.",before mission
 PLAN-41760,PLAN-41760,,Triton,moon,,,PLAN-78405,istnieje,2085-08-16,"Neptune's great moon, so cold that nitrogen lies on it as frost. It orbits backwards, and under its crust the Zhao Helium Corporation digs for helium-3.",before mission
 STN-60846,STN-60846,,Lassell Station,base,,Zhao Helium Corporation,PLAN-41760,w służbie,2085-08-16,"The mining town of the Zhao Helium Corporation on Triton, crewed all year round since 2074. A few hundred berths, storm shelters, a canteen and a company store at the end of the longest supply line in the system.",2074-01-01
@@ -55,97 +55,97 @@ SHIP-ZHINU,SHIP-0011,PSV-OT-6251,Zhinü,ship,Orbital Tug,Zhao Helium Corporation
 SHIP-HOUTU,SHIP-0012,PSV-LD-4344,Houtu,craft,Lander,Zhao Helium Corporation,STN-60846,zadokowany,2085-08-16,"A lander of the Zhao Helium fleet, the ferry between Triton's surface and the ships in orbit.",before mission
 SHIP-TUDI,SHIP-0013,PSV-LD-424,Tudi,craft,Lander,Zhao Helium Corporation,STN-60846,zadokowany,2085-08-16,"A lander of the Zhao Helium fleet, the ferry between Triton's surface and the ships in orbit.",before mission
 SHIP-SUIREN,SHIP-0014,PSV-HT-9407,Suiren,ship,Helium Tanker,Zhao Helium Corporation,PLAN-78405,w porcie,2085-08-16,"The helium tanker of the Zhao Helium Corporation: helium-3 to Earth, supplies back to Lassell Station, on the longest regular run in the system.",before mission
-CORP-0003,CORP-0003,,Zhao Helium Corporation,corporation,,udzialy.csv,STN-60846,istnieje,2085-08-16,"The corporation that mines helium-3 and deuterium from Neptune's atmosphere, working out of Lassell Station since 2074. It began as a one-man firm in 2063 and became a corporation in 2068.",2068-01-01
+CORP-0003,CORP-0003,,Zhao Helium Corporation,corporation,,CN-25739 30%; Compact of Charters 25%; CORP-0007 20%; BANK-0001 15%; Nominee company 10%,STN-60846,istnieje,2085-08-16,"The corporation that mines helium-3 and deuterium from Neptune's atmosphere, working out of Lassell Station since 2074. It began as a one-man firm in 2063 and became a corporation in 2068.",2068-01-01
 CORP-0004,CORP-0004,,Lassell Canteen,corporation,,Zhao Helium Corporation,STN-60846,istnieje,2085-08-16,"The canteen of Lassell Station, wholly owned by Zhao Helium. As in the old mining towns, the wages the company pays out find their way back across its counter.",2074-01-01
 CORP-0005,CORP-0005,,Lassell Company Store,corporation,,Zhao Helium Corporation,STN-60846,istnieje,2085-08-16,"The company store of Lassell Station, wholly owned by Zhao Helium, where the station's people do their buying.",2074-01-01
-HOME-0032,HOME-0032,,Household Becker / Kobayashi,household,,JP-33304 50%; DE-91590 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Becker–Kobayashi household at Lassell Station — Haruto Kobayashi (ice miner) and Julia Becker (station services worker), married before the mission.",2085-08-22
-HOME-0033,HOME-0033,,Household Ivanov / Kukk,household,,RU-67965 50%; EE-46849 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Mikhail Ivanov (head of fleet operations) and Kertu Kukk (station security officer), a marriage from before the mission.",2085-08-22
-HOME-0034,HOME-0034,,Household Huang / Kelly,household,,IE-28042 50%; TW-48426 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Ciarán Kelly (scoop operations supervisor) and Ya-ting Huang (ice miner): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0035,HOME-0035,,Household Li / Park,household,,KR-86261 50%; CN-55029 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Li–Park household at Lassell Station — Seung-ho Park (administrative clerk) and Ling Li (mechanic), married before the mission.",2085-08-22
-HOME-0036,HOME-0036,,Household Ma / Wang,household,,CN-98826 50%; CN-81308 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Tao Ma (scoop technician) and Min Wang (communications technician), a marriage from before the mission.",2085-08-22
-HOME-0037,HOME-0037,,Household Rizk / Yang,household,,CN-78243 50%; LB-50418 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Wei Yang (scoop operations supervisor) and Maya Rizk (scoop technician): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0038,HOME-0038,,Household Mamani / Ricci,household,,IT-43083 50%; PE-18112 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Mamani–Ricci household at Lassell Station — Giovanni Ricci (gas plant technician) and Gabriela Mamani (head of power), married before the mission.",2085-08-22
-HOME-0039,HOME-0039,,Household Lu / Ren,household,,CN-19153 50%; CN-38789 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Lin Ren (head of finance and administration) and Mei Lu (cargo handler), a marriage from before the mission.",2085-08-22
-HOME-0040,HOME-0040,,Household Huang / Ng,household,,SG-99231 50%; CN-12959 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Arjun Ng (senior gas plant technician) and Ling Huang (store clerk): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0041,HOME-0041,,Household Ma / Vlachou,household,,CN-82345 50%; GR-81989 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Ma–Vlachou household at Lassell Station — Peng Ma (ice miner) and Eleni Vlachou (scoop remote operator), married before the mission.",2085-08-22
-HOME-0042,HOME-0042,,Household Johansson / Liu,household,,CN-12951 50%; SE-59650 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Ming Liu (electrician) and Maja Johansson (scoop remote operator), a marriage from before the mission.",2085-08-22
-HOME-0043,HOME-0043,,Household Ahmed / Yuan,household,,PK-70646 50%; CN-88896 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Hamza Ahmed (life support technician) and Hong Yuan (gas plant technician): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0044,HOME-0044,,Household Flores / Yuan,household,,MX-46084 50%; CN-57389 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Flores–Yuan household at Lassell Station — Diego Flores (fuel handler) and Wen Yuan (mechanic), married before the mission.",2085-08-22
-HOME-0045,HOME-0045,,Household Murphy / Sheikh,household,,BD-74945 50%; IE-10648 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Masud Sheikh (senior scoop technician) and Niamh Murphy (gas plant technician), a marriage from before the mission.",2085-08-22
-HOME-0046,HOME-0046,,Household Sokolova / Wang,household,,CN-54235 50%; RU-32155 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Jun Wang (landing field controller) and Natalia Sokolova (life support technician): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0047,HOME-0047,,Household Wang,household,,CN-99634 50%; CN-32560 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Wang household at Lassell Station — Hong Wang (gas plant technician) and Yan Wang (cargo handler), married before the mission.",2085-08-22
-HOME-0048,HOME-0048,,Household Ding / Esposito,household,,IT-52050 50%; CN-78778 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Matteo Esposito (scoop remote operator) and Dan Ding (scoop technician), a marriage from before the mission.",2085-08-22
-HOME-0049,HOME-0049,,Household Andersen / Chen,household,,DK-97277 50%; CN-87181 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Mikkel Andersen (scoop technician) and Qing Chen (reactor technician): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0050,HOME-0050,,Household Fahmy / Larsen,household,,DK-45329 50%; EG-59945 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Fahmy–Larsen household at Lassell Station — Frederik Larsen (head of station security) and Salma Fahmy (ice miner), married before the mission.",2085-08-22
-HOME-0051,HOME-0051,,Household Dvořáková / Uddin,household,,BD-78028 50%; CZ-16261 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Imran Uddin (senior life support technician) and Veronika Dvořáková (hydroponics technician), a marriage from before the mission.",2085-08-22
-HOME-0052,HOME-0052,,Household Hughes / Procházka,household,,CZ-37840 50%; GB-17928 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Tomáš Procházka (ice miner) and Sophie Hughes (payroll officer): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0053,HOME-0053,,Household Dong / Song,household,,CN-91518 50%; CN-70958 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Dong–Song household at Lassell Station — Kai Dong (reactor technician) and Min Song (senior gas plant technician), married before the mission.",2085-08-22
-HOME-0054,HOME-0054,,Household Jones / Wu,household,,GB-22262 50%; CN-98760 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Callum Jones (reactor technician) and Wen Wu (gas plant technician), a marriage from before the mission.",2085-08-22
-HOME-0055,HOME-0055,,Household Andersson / Kim,household,,SE-55882 50%; KR-53687 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Gustav Andersson (bank teller, Charter Bank) and Seo-yeon Kim (mechanic): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0056,HOME-0056,,Household Huang / Nikolaidis,household,,GR-26555 50%; CN-44779 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Huang–Nikolaidis household at Lassell Station — Christos Nikolaidis (gas plant technician) and Mei Huang (mechanic), married before the mission.",2085-08-22
-HOME-0057,HOME-0057,,Household Dong / Huang,household,,CN-55647 50%; CN-57598 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Gang Dong (nurse) and Lan Huang (cook), a marriage from before the mission.",2085-08-22
-HOME-0058,HOME-0058,,Household Knežević / Lee,household,,US-16923 50%; HR-86417 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"Ethan Lee (head of gas plant) and Ana Knežević (ice miner): one household at Lassell Station, married before the mission.",2085-08-22
-HOME-0059,HOME-0059,,Household Lewis / Zheng,household,,US-48270 50%; CN-75954 50% (udzialy.csv),STN-60846,istnieje,2085-08-22,"The Lewis–Zheng household at Lassell Station — James Lewis (scoop remote operator) and Juan Zheng (gas plant shift supervisor), married before the mission.",2085-08-22
-HOME-0060,HOME-0060,,Household Wiśniewska / Wiśniewski,household,,PL-44189 50%; Z-0380 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Wiśniewska–Wiśniewski household, registered on Earth: Piotr Wiśniewski (head of mining operations) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0061,HOME-0061,,Household Li / Zheng,household,,CN-53695 50%; Z-0406 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Li–Zheng household of Lin Zheng (chief medical officer), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0062,HOME-0062,,Household Yoon,household,,KR-12271 50%; Z-0414 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Hyun-woo Yoon (gas plant technician), now at Lassell Station; the Yoon household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0063,HOME-0063,,Household Li,household,,CN-27990 50%; Z-0418 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Li household, registered on Earth: Mei Li (gas plant technician) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0064,HOME-0064,,Household Huang / Su,household,,CN-45363 50%; Z-0430 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Huang–Su household of Yue Su (gas plant technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0065,HOME-0065,,Household Byrne,household,,IE-30922 50%; Z-0439 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Ciara Byrne (gas plant technician), now at Lassell Station; the Byrne household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0066,HOME-0066,,Household Liu,household,,CN-70166 50%; Z-0453 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Liu household, registered on Earth: Jing Liu (gas plant technician) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0067,HOME-0067,,Household Appiah,household,,GH-25400 50%; Z-0467 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Appiah household of Yaw Appiah (gas plant technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0068,HOME-0068,,Household Davis / Smith,household,,US-27502 50%; Z-0494 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Amanda Smith (gas plant technician), now at Lassell Station; the Davis–Smith household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0069,HOME-0069,,Household Gueye / Sow,household,,SN-93111 50%; Z-0549 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Gueye–Sow household, registered on Earth: Moussa Sow (scoop technician) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0070,HOME-0070,,Household Ayala,household,,PY-65377 50%; Z-0590 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Ayala household of Mirna Ayala (scoop technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0071,HOME-0071,,Household Georgiou / Papadopoulos,household,,GR-38590 50%; Z-0594 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Kostas Papadopoulos (scoop technician), now at Lassell Station; the Georgiou–Papadopoulos household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0072,HOME-0072,,Household Chen,household,,CN-42014 50%; Z-0597 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Chen household, registered on Earth: Lei Chen (scoop technician) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0073,HOME-0073,,Household Yang,household,,CN-24688 50%; Z-0608 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Yang household of Ling Yang (scoop technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0074,HOME-0074,,Household Wang,household,,CN-10923 50%; Z-0688 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Bo Wang (ice miner), now at Lassell Station; the Wang household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0075,HOME-0075,,Household Sørensen,household,,DK-18059 50%; Z-0695 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Sørensen household, registered on Earth: Freja Sørensen (ice miner) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0076,HOME-0076,,Household Colombo,household,,IT-15213 50%; Z-0719 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Colombo household of Alessandro Colombo (senior ice miner), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0077,HOME-0077,,Household Yang / Zhu,household,,CN-15665 50%; Z-0728 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Hua Zhu (mining foreman), now at Lassell Station; the Yang–Zhu household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0078,HOME-0078,,Household Castro / Martínez,household,,CO-49488 50%; Z-0766 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Castro–Martínez household, registered on Earth: Camilo Castro (reactor engineer) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0079,HOME-0079,,Household Chen,household,,CN-18647 50%; Z-0780 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Chen household of Lan Chen (power shift supervisor), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0080,HOME-0080,,Household Li / Wang,household,,CN-14646 50%; Z-0801 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Xiu Wang (life support technician), now at Lassell Station; the Li–Wang household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0081,HOME-0081,,Household Wong,household,,SG-15616 50%; Z-0812 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Wong household, registered on Earth: Rachel Wong (life support technician) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0082,HOME-0082,,Household Brown / Turner,household,,GB-28219 50%; Z-0835 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Brown–Turner household of Rhys Brown (life support shift supervisor), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0083,HOME-0083,,Household Fischer / Hoffmann,household,,DE-66892 50%; Z-0853 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Tobias Hoffmann (hydroponics lead), now at Lassell Station; the Fischer–Hoffmann household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0084,HOME-0084,,Household Wang / Wu,household,,TW-64225 50%; Z-0909 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Wang–Wu household, registered on Earth: Kuan-ting Wang (storekeeper) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0085,HOME-0085,,Household Yang / Zhao,household,,CN-61147 50%; Z-0956 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Yang–Zhao household of Jing Zhao (electrician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0086,HOME-0086,,Household Cao / Wang,household,,CN-16456 50%; Z-0961 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Xia Cao (electrician), now at Lassell Station; the Cao–Wang household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0087,HOME-0087,,Household Zhang,household,,CN-33056 50%; Z-0972 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Zhang household, registered on Earth: Bo Zhang (welder) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0088,HOME-0088,,Household Jung,household,,KR-46950 50%; Z-1028 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Jung household of Ye-jin Jung (bank teller, Charter Bank), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0089,HOME-0089,,Household Chen,household,,CN-11959 50%; Z-1057 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Jun Chen (communications technician), now at Lassell Station; the Chen household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0090,HOME-0090,,Household Ba / Diop,household,,SN-39685 50%; Z-1063 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Ba–Diop household, registered on Earth: Mariama Ba (communications technician) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0091,HOME-0091,,Household Dlamini / Naidoo,household,,ZA-47021 50%; Z-1072 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Dlamini–Naidoo household of Sipho Dlamini (administrative clerk), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0092,HOME-0092,,Household Goh,household,,SG-57217 50%; Z-1076 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Darren Goh (administrative clerk), now at Lassell Station; the Goh household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0093,HOME-0093,,Household Lin / Wang,household,,CN-82517 50%; Z-1095 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Lin–Wang household, registered on Earth: Xin Lin (station services worker) serves at Lassell Station, married before the mission.",2085-08-22
-HOME-0094,HOME-0094,,Household Li,household,,CN-17083 50%; Z-1167 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Li household of Wei Li (engineer, reactor and drive), now aboard Niulang; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0095,HOME-0095,,Household Zoubi,household,,JO-80662 50%; Z-1170 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Dana Zoubi (cargo handler, EVA), now aboard Niulang; the Zoubi household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0096,HOME-0096,,Household Das / Uddin,household,,BD-18151 50%; Z-1181 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Das–Uddin household, registered on Earth: Rahim Das (engineer, reactor and drive) serves aboard Zhinü, married before the mission.",2085-08-22
-HOME-0097,HOME-0097,,Household Chen,household,,CN-10987 50%; Z-1194 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Chen household of Xiu Chen (lander co-pilot), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0098,HOME-0098,,Household Jang / Kang,household,,KR-30029 50%; Z-1214 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Dong-hyun Jang (communications officer), now aboard Suiren; the Jang–Kang household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0099,HOME-0099,,Household Agyeman,household,,GH-80912 50%; Z-1227 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Agyeman household, registered on Earth: Kwabena Agyeman (medic) serves aboard Suiren, married before the mission.",2085-08-22
+HOME-0032,HOME-0032,,Household Becker / Kobayashi,household,,JP-33304 50%; DE-91590 50%,STN-60846,istnieje,2085-08-22,"The Becker–Kobayashi household at Lassell Station — Haruto Kobayashi (ice miner) and Julia Becker (station services worker), married before the mission.",2085-08-22
+HOME-0033,HOME-0033,,Household Ivanov / Kukk,household,,RU-67965 50%; EE-46849 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Mikhail Ivanov (head of fleet operations) and Kertu Kukk (station security officer), a marriage from before the mission.",2085-08-22
+HOME-0034,HOME-0034,,Household Huang / Kelly,household,,IE-28042 50%; TW-48426 50%,STN-60846,istnieje,2085-08-22,"Ciarán Kelly (scoop operations supervisor) and Ya-ting Huang (ice miner): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0035,HOME-0035,,Household Li / Park,household,,KR-86261 50%; CN-55029 50%,STN-60846,istnieje,2085-08-22,"The Li–Park household at Lassell Station — Seung-ho Park (administrative clerk) and Ling Li (mechanic), married before the mission.",2085-08-22
+HOME-0036,HOME-0036,,Household Ma / Wang,household,,CN-98826 50%; CN-81308 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Tao Ma (scoop technician) and Min Wang (communications technician), a marriage from before the mission.",2085-08-22
+HOME-0037,HOME-0037,,Household Rizk / Yang,household,,CN-78243 50%; LB-50418 50%,STN-60846,istnieje,2085-08-22,"Wei Yang (scoop operations supervisor) and Maya Rizk (scoop technician): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0038,HOME-0038,,Household Mamani / Ricci,household,,IT-43083 50%; PE-18112 50%,STN-60846,istnieje,2085-08-22,"The Mamani–Ricci household at Lassell Station — Giovanni Ricci (gas plant technician) and Gabriela Mamani (head of power), married before the mission.",2085-08-22
+HOME-0039,HOME-0039,,Household Lu / Ren,household,,CN-19153 50%; CN-38789 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Lin Ren (head of finance and administration) and Mei Lu (cargo handler), a marriage from before the mission.",2085-08-22
+HOME-0040,HOME-0040,,Household Huang / Ng,household,,SG-99231 50%; CN-12959 50%,STN-60846,istnieje,2085-08-22,"Arjun Ng (senior gas plant technician) and Ling Huang (store clerk): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0041,HOME-0041,,Household Ma / Vlachou,household,,CN-82345 50%; GR-81989 50%,STN-60846,istnieje,2085-08-22,"The Ma–Vlachou household at Lassell Station — Peng Ma (ice miner) and Eleni Vlachou (scoop remote operator), married before the mission.",2085-08-22
+HOME-0042,HOME-0042,,Household Johansson / Liu,household,,CN-12951 50%; SE-59650 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Ming Liu (electrician) and Maja Johansson (scoop remote operator), a marriage from before the mission.",2085-08-22
+HOME-0043,HOME-0043,,Household Ahmed / Yuan,household,,PK-70646 50%; CN-88896 50%,STN-60846,istnieje,2085-08-22,"Hamza Ahmed (life support technician) and Hong Yuan (gas plant technician): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0044,HOME-0044,,Household Flores / Yuan,household,,MX-46084 50%; CN-57389 50%,STN-60846,istnieje,2085-08-22,"The Flores–Yuan household at Lassell Station — Diego Flores (fuel handler) and Wen Yuan (mechanic), married before the mission.",2085-08-22
+HOME-0045,HOME-0045,,Household Murphy / Sheikh,household,,BD-74945 50%; IE-10648 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Masud Sheikh (senior scoop technician) and Niamh Murphy (gas plant technician), a marriage from before the mission.",2085-08-22
+HOME-0046,HOME-0046,,Household Sokolova / Wang,household,,CN-54235 50%; RU-32155 50%,STN-60846,istnieje,2085-08-22,"Jun Wang (landing field controller) and Natalia Sokolova (life support technician): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0047,HOME-0047,,Household Wang,household,,CN-99634 50%; CN-32560 50%,STN-60846,istnieje,2085-08-22,"The Wang household at Lassell Station — Hong Wang (gas plant technician) and Yan Wang (cargo handler), married before the mission.",2085-08-22
+HOME-0048,HOME-0048,,Household Ding / Esposito,household,,IT-52050 50%; CN-78778 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Matteo Esposito (scoop remote operator) and Dan Ding (scoop technician), a marriage from before the mission.",2085-08-22
+HOME-0049,HOME-0049,,Household Andersen / Chen,household,,DK-97277 50%; CN-87181 50%,STN-60846,istnieje,2085-08-22,"Mikkel Andersen (scoop technician) and Qing Chen (reactor technician): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0050,HOME-0050,,Household Fahmy / Larsen,household,,DK-45329 50%; EG-59945 50%,STN-60846,istnieje,2085-08-22,"The Fahmy–Larsen household at Lassell Station — Frederik Larsen (head of station security) and Salma Fahmy (ice miner), married before the mission.",2085-08-22
+HOME-0051,HOME-0051,,Household Dvořáková / Uddin,household,,BD-78028 50%; CZ-16261 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Imran Uddin (senior life support technician) and Veronika Dvořáková (hydroponics technician), a marriage from before the mission.",2085-08-22
+HOME-0052,HOME-0052,,Household Hughes / Procházka,household,,CZ-37840 50%; GB-17928 50%,STN-60846,istnieje,2085-08-22,"Tomáš Procházka (ice miner) and Sophie Hughes (payroll officer): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0053,HOME-0053,,Household Dong / Song,household,,CN-91518 50%; CN-70958 50%,STN-60846,istnieje,2085-08-22,"The Dong–Song household at Lassell Station — Kai Dong (reactor technician) and Min Song (senior gas plant technician), married before the mission.",2085-08-22
+HOME-0054,HOME-0054,,Household Jones / Wu,household,,GB-22262 50%; CN-98760 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Callum Jones (reactor technician) and Wen Wu (gas plant technician), a marriage from before the mission.",2085-08-22
+HOME-0055,HOME-0055,,Household Andersson / Kim,household,,SE-55882 50%; KR-53687 50%,STN-60846,istnieje,2085-08-22,"Gustav Andersson (bank teller, Charter Bank) and Seo-yeon Kim (mechanic): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0056,HOME-0056,,Household Huang / Nikolaidis,household,,GR-26555 50%; CN-44779 50%,STN-60846,istnieje,2085-08-22,"The Huang–Nikolaidis household at Lassell Station — Christos Nikolaidis (gas plant technician) and Mei Huang (mechanic), married before the mission.",2085-08-22
+HOME-0057,HOME-0057,,Household Dong / Huang,household,,CN-55647 50%; CN-57598 50%,STN-60846,istnieje,2085-08-22,"One household at Lassell Station: Gang Dong (nurse) and Lan Huang (cook), a marriage from before the mission.",2085-08-22
+HOME-0058,HOME-0058,,Household Knežević / Lee,household,,US-16923 50%; HR-86417 50%,STN-60846,istnieje,2085-08-22,"Ethan Lee (head of gas plant) and Ana Knežević (ice miner): one household at Lassell Station, married before the mission.",2085-08-22
+HOME-0059,HOME-0059,,Household Lewis / Zheng,household,,US-48270 50%; CN-75954 50%,STN-60846,istnieje,2085-08-22,"The Lewis–Zheng household at Lassell Station — James Lewis (scoop remote operator) and Juan Zheng (gas plant shift supervisor), married before the mission.",2085-08-22
+HOME-0060,HOME-0060,,Household Wiśniewska / Wiśniewski,household,,PL-44189 50%; Z-0380 50%,PLAN-0001,istnieje,2085-08-22,"The Wiśniewska–Wiśniewski household, registered on Earth: Piotr Wiśniewski (head of mining operations) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0061,HOME-0061,,Household Li / Zheng,household,,CN-53695 50%; Z-0406 50%,PLAN-0001,istnieje,2085-08-22,"The Li–Zheng household of Lin Zheng (chief medical officer), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0062,HOME-0062,,Household Yoon,household,,KR-12271 50%; Z-0414 50%,PLAN-0001,istnieje,2085-08-22,"Hyun-woo Yoon (gas plant technician), now at Lassell Station; the Yoon household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0063,HOME-0063,,Household Li,household,,CN-27990 50%; Z-0418 50%,PLAN-0001,istnieje,2085-08-22,"The Li household, registered on Earth: Mei Li (gas plant technician) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0064,HOME-0064,,Household Huang / Su,household,,CN-45363 50%; Z-0430 50%,PLAN-0001,istnieje,2085-08-22,"The Huang–Su household of Yue Su (gas plant technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0065,HOME-0065,,Household Byrne,household,,IE-30922 50%; Z-0439 50%,PLAN-0001,istnieje,2085-08-22,"Ciara Byrne (gas plant technician), now at Lassell Station; the Byrne household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0066,HOME-0066,,Household Liu,household,,CN-70166 50%; Z-0453 50%,PLAN-0001,istnieje,2085-08-22,"The Liu household, registered on Earth: Jing Liu (gas plant technician) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0067,HOME-0067,,Household Appiah,household,,GH-25400 50%; Z-0467 50%,PLAN-0001,istnieje,2085-08-22,"The Appiah household of Yaw Appiah (gas plant technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0068,HOME-0068,,Household Davis / Smith,household,,US-27502 50%; Z-0494 50%,PLAN-0001,istnieje,2085-08-22,"Amanda Smith (gas plant technician), now at Lassell Station; the Davis–Smith household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0069,HOME-0069,,Household Gueye / Sow,household,,SN-93111 50%; Z-0549 50%,PLAN-0001,istnieje,2085-08-22,"The Gueye–Sow household, registered on Earth: Moussa Sow (scoop technician) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0070,HOME-0070,,Household Ayala,household,,PY-65377 50%; Z-0590 50%,PLAN-0001,istnieje,2085-08-22,"The Ayala household of Mirna Ayala (scoop technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0071,HOME-0071,,Household Georgiou / Papadopoulos,household,,GR-38590 50%; Z-0594 50%,PLAN-0001,istnieje,2085-08-22,"Kostas Papadopoulos (scoop technician), now at Lassell Station; the Georgiou–Papadopoulos household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0072,HOME-0072,,Household Chen,household,,CN-42014 50%; Z-0597 50%,PLAN-0001,istnieje,2085-08-22,"The Chen household, registered on Earth: Lei Chen (scoop technician) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0073,HOME-0073,,Household Yang,household,,CN-24688 50%; Z-0608 50%,PLAN-0001,istnieje,2085-08-22,"The Yang household of Ling Yang (scoop technician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0074,HOME-0074,,Household Wang,household,,CN-10923 50%; Z-0688 50%,PLAN-0001,istnieje,2085-08-22,"Bo Wang (ice miner), now at Lassell Station; the Wang household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0075,HOME-0075,,Household Sørensen,household,,DK-18059 50%; Z-0695 50%,PLAN-0001,istnieje,2085-08-22,"The Sørensen household, registered on Earth: Freja Sørensen (ice miner) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0076,HOME-0076,,Household Colombo,household,,IT-15213 50%; Z-0719 50%,PLAN-0001,istnieje,2085-08-22,"The Colombo household of Alessandro Colombo (senior ice miner), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0077,HOME-0077,,Household Yang / Zhu,household,,CN-15665 50%; Z-0728 50%,PLAN-0001,istnieje,2085-08-22,"Hua Zhu (mining foreman), now at Lassell Station; the Yang–Zhu household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0078,HOME-0078,,Household Castro / Martínez,household,,CO-49488 50%; Z-0766 50%,PLAN-0001,istnieje,2085-08-22,"The Castro–Martínez household, registered on Earth: Camilo Castro (reactor engineer) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0079,HOME-0079,,Household Chen,household,,CN-18647 50%; Z-0780 50%,PLAN-0001,istnieje,2085-08-22,"The Chen household of Lan Chen (power shift supervisor), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0080,HOME-0080,,Household Li / Wang,household,,CN-14646 50%; Z-0801 50%,PLAN-0001,istnieje,2085-08-22,"Xiu Wang (life support technician), now at Lassell Station; the Li–Wang household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0081,HOME-0081,,Household Wong,household,,SG-15616 50%; Z-0812 50%,PLAN-0001,istnieje,2085-08-22,"The Wong household, registered on Earth: Rachel Wong (life support technician) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0082,HOME-0082,,Household Brown / Turner,household,,GB-28219 50%; Z-0835 50%,PLAN-0001,istnieje,2085-08-22,"The Brown–Turner household of Rhys Brown (life support shift supervisor), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0083,HOME-0083,,Household Fischer / Hoffmann,household,,DE-66892 50%; Z-0853 50%,PLAN-0001,istnieje,2085-08-22,"Tobias Hoffmann (hydroponics lead), now at Lassell Station; the Fischer–Hoffmann household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0084,HOME-0084,,Household Wang / Wu,household,,TW-64225 50%; Z-0909 50%,PLAN-0001,istnieje,2085-08-22,"The Wang–Wu household, registered on Earth: Kuan-ting Wang (storekeeper) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0085,HOME-0085,,Household Yang / Zhao,household,,CN-61147 50%; Z-0956 50%,PLAN-0001,istnieje,2085-08-22,"The Yang–Zhao household of Jing Zhao (electrician), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0086,HOME-0086,,Household Cao / Wang,household,,CN-16456 50%; Z-0961 50%,PLAN-0001,istnieje,2085-08-22,"Xia Cao (electrician), now at Lassell Station; the Cao–Wang household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0087,HOME-0087,,Household Zhang,household,,CN-33056 50%; Z-0972 50%,PLAN-0001,istnieje,2085-08-22,"The Zhang household, registered on Earth: Bo Zhang (welder) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0088,HOME-0088,,Household Jung,household,,KR-46950 50%; Z-1028 50%,PLAN-0001,istnieje,2085-08-22,"The Jung household of Ye-jin Jung (bank teller, Charter Bank), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0089,HOME-0089,,Household Chen,household,,CN-11959 50%; Z-1057 50%,PLAN-0001,istnieje,2085-08-22,"Jun Chen (communications technician), now at Lassell Station; the Chen household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0090,HOME-0090,,Household Ba / Diop,household,,SN-39685 50%; Z-1063 50%,PLAN-0001,istnieje,2085-08-22,"The Ba–Diop household, registered on Earth: Mariama Ba (communications technician) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0091,HOME-0091,,Household Dlamini / Naidoo,household,,ZA-47021 50%; Z-1072 50%,PLAN-0001,istnieje,2085-08-22,"The Dlamini–Naidoo household of Sipho Dlamini (administrative clerk), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0092,HOME-0092,,Household Goh,household,,SG-57217 50%; Z-1076 50%,PLAN-0001,istnieje,2085-08-22,"Darren Goh (administrative clerk), now at Lassell Station; the Goh household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0093,HOME-0093,,Household Lin / Wang,household,,CN-82517 50%; Z-1095 50%,PLAN-0001,istnieje,2085-08-22,"The Lin–Wang household, registered on Earth: Xin Lin (station services worker) serves at Lassell Station, married before the mission.",2085-08-22
+HOME-0094,HOME-0094,,Household Li,household,,CN-17083 50%; Z-1167 50%,PLAN-0001,istnieje,2085-08-22,"The Li household of Wei Li (engineer, reactor and drive), now aboard Niulang; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0095,HOME-0095,,Household Zoubi,household,,JO-80662 50%; Z-1170 50%,PLAN-0001,istnieje,2085-08-22,"Dana Zoubi (cargo handler, EVA), now aboard Niulang; the Zoubi household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0096,HOME-0096,,Household Das / Uddin,household,,BD-18151 50%; Z-1181 50%,PLAN-0001,istnieje,2085-08-22,"The Das–Uddin household, registered on Earth: Rahim Das (engineer, reactor and drive) serves aboard Zhinü, married before the mission.",2085-08-22
+HOME-0097,HOME-0097,,Household Chen,household,,CN-10987 50%; Z-1194 50%,PLAN-0001,istnieje,2085-08-22,"The Chen household of Xiu Chen (lander co-pilot), now at Lassell Station; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0098,HOME-0098,,Household Jang / Kang,household,,KR-30029 50%; Z-1214 50%,PLAN-0001,istnieje,2085-08-22,"Dong-hyun Jang (communications officer), now aboard Suiren; the Jang–Kang household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0099,HOME-0099,,Household Agyeman,household,,GH-80912 50%; Z-1227 50%,PLAN-0001,istnieje,2085-08-22,"The Agyeman household, registered on Earth: Kwabena Agyeman (medic) serves aboard Suiren, married before the mission.",2085-08-22
 BANK-0002,BANK-0002,,"Charter Bank, Lassell branch",bank,,Charter Bank (headquarters on Earth),STN-60846,istnieje,2085-08-22,"The Lassell Station branch of Charter Bank, holding the accounts of the station's residents and of the Zhao Helium fleet. Its books are kept as Twin Books, with a copy held by the Order.",before mission
-CORP-0006,CORP-0006,,Varnholt Consortium,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-22,"The charter corporation first licensed to run a port for a state in 2039, and recognised in 2062 as sovereign of the Varnholt Dominion in North America, with its own law, flag and passports. Its people are members, its constitution a contract, and its armed guards are still called, politely, protection.",before mission
+CORP-0006,CORP-0006,,Varnholt Consortium,corporation,,not public,PLAN-0001,istnieje,2085-08-22,"The charter corporation first licensed to run a port for a state in 2039, and recognised in 2062 as sovereign of the Varnholt Dominion in North America, with its own law, flag and passports. Its people are members, its constitution a contract, and its armed guards are still called, politely, protection.",before mission
 PLAN-78365,PLAN-78365,,Nereid,moon,,,PLAN-78405,istnieje,2085-08-22,"A small, far-flung moon of Neptune on a long, lopsided orbit, its surface water ice. A prospector has staked a claim here.",before mission
-CORP-0007,CORP-0007,,Kestrel Deep Capital,corporation,,udzialy.csv,STN-60846,istnieje,2085-08-22,"An Earth investment fund, managed by Treadwell & Nakamura Asset Management. It is a shareholder in Zhao Helium and owns the ship Merlin.",before mission
+CORP-0007,CORP-0007,,Kestrel Deep Capital,corporation,,Treadwell & Nakamura Asset Management 100%,STN-60846,istnieje,2085-08-22,"An Earth investment fund, managed by Treadwell & Nakamura Asset Management. It is a shareholder in Zhao Helium and owns the ship Merlin.",before mission
 SHIP-HONGYUN,SHIP-0015,PSV-LF-485,Hongyun,ship,Light Freighter,SOLE-0001,STN-60846,w służbie,2085-08-22,"A light freighter of Hongyun Trading, working the cargo routes out of Lassell Station since 2079.",2079-01-01
-SOLE-0001,SOLE-0001,,Hongyun Trading,sole trader,,udzialy.csv,STN-60846,istnieje,2085-08-22,"Wei Wang's one-man trading firm at Lassell Station, working since 2079. Its ship Hongyun works out of the station.",2079-01-01
+SOLE-0001,SOLE-0001,,Hongyun Trading,sole trader,,CN-49247 100%,STN-60846,istnieje,2085-08-22,"Wei Wang's one-man trading firm at Lassell Station, working since 2079. Its ship Hongyun works out of the station.",2079-01-01
 SHIP-MERIDIAN,SHIP-0016,PSV-PK-8876,Meridian,ship,Passenger Packet,SOLE-0002,PLAN-0001,w służbie,2085-08-22,"A passenger packet of the Meridian Passenger Line, an old hull that still carries people and mail between the worlds.",2079-08-22
-SOLE-0002,SOLE-0002,,Meridian Passenger Line,sole trader,,udzialy.csv,PLAN-0001,istnieje,2085-08-22,"Ling Chen's passenger line, based on Earth. Its ship Meridian carries passengers between the worlds.",2079-08-22
+SOLE-0002,SOLE-0002,,Meridian Passenger Line,sole trader,,CN-67133 100%,PLAN-0001,istnieje,2085-08-22,"Ling Chen's passenger line, based on Earth. Its ship Meridian carries passengers between the worlds.",2079-08-22
 SHIP-STONECHAT,SHIP-0017,PSV-PR-6395,Stonechat,ship,Prospector,SOLE-0003,PLAN-78365,w służbie,2085-08-22,"The prospector of Stonechat Prospecting, flying since 2050 and now working a claim on Nereid.",2050-01-01
-SOLE-0003,SOLE-0003,,Stonechat Prospecting,sole trader,,udzialy.csv,PLAN-78365,istnieje,2085-08-22,"Ling Zhang's prospecting firm, working out of Nereid with the ship Stonechat.",2050-01-01
+SOLE-0003,SOLE-0003,,Stonechat Prospecting,sole trader,,CN-16857 100%,PLAN-78365,istnieje,2085-08-22,"Ling Zhang's prospecting firm, working out of Nereid with the ship Stonechat.",2050-01-01
 SHIP-MERLIN,SHIP-0018,PSV-CY-9602,Merlin,ship,Fast Courier,CORP-0007,STN-60846,w służbie,2085-08-22,"A fast courier owned by Kestrel Deep Capital: few berths, little cargo, a great deal of speed.",2085-08-22
 SHIP-VIGIL,SHIP-0019,PSV-PC-1958,Vigil,ship,Patrol Cutter,SOLE-0004,PLAN-0001,w służbie,2085-08-22,"A patrol cutter of Kovács Security, a private guard hired out to those who can pay for one.",2083-08-22
-SOLE-0004,SOLE-0004,,Kovács Security,sole trader,,udzialy.csv,PLAN-0001,istnieje,2085-08-22,"Zoltán Kovács's security firm, based on Earth. Its ship Vigil is hired out to those who can pay for a private guard.",2083-08-22
-HOME-0100,HOME-0100,,Household Li,household,,TW-25079 50%; Z-1256 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Li household of Hsin-yi Li (engineer, reactor and drive), now aboard Hongyun; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0101,HOME-0101,,Household Das / Haque,household,,BD-73837 50%; Z-1284 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Nusrat Das (purser and chief steward), now aboard Chowdhury; the Das–Haque household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0102,HOME-0102,,Household Liu / Zhang,household,,CN-14524 50%; Z-1292 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Liu–Zhang household, registered on Earth: Mei Liu (prospector, geologist) serves aboard Tsai, married before the mission.",2085-08-22
-HOME-0103,HOME-0103,,Household Jensen / Nielsen,household,,DK-89755 50%; Z-1302 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Jensen–Nielsen household of Mikkel Jensen (helmsman), now aboard Zhao; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
-HOME-0104,HOME-0104,,Household Lee,household,,SG-18342 50%; Z-1312 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"Rachel Lee (freelance journalist), now at Lassell Station; the Lee household is registered on Earth, a marriage from before the mission.",2085-08-22
-HOME-0105,HOME-0105,,Household Deng / Huang,household,,CN-78036 50%; Z-1323 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Deng–Huang household, registered on Earth: Qian Deng (navigator) serves aboard Chen, married before the mission.",2085-08-22
-HOME-0106,HOME-0106,,Household Chen / Li,household,,CN-10245 50%; Z-1344 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-22,"The Chen–Li household of Wei Chen (security guard), now aboard Chen; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+SOLE-0004,SOLE-0004,,Kovács Security,sole trader,,HU-60163 100%,PLAN-0001,istnieje,2085-08-22,"Zoltán Kovács's security firm, based on Earth. Its ship Vigil is hired out to those who can pay for a private guard.",2083-08-22
+HOME-0100,HOME-0100,,Household Li,household,,TW-25079 50%; Z-1256 50%,PLAN-0001,istnieje,2085-08-22,"The Li household of Hsin-yi Li (engineer, reactor and drive), now aboard Hongyun; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0101,HOME-0101,,Household Das / Haque,household,,BD-73837 50%; Z-1284 50%,PLAN-0001,istnieje,2085-08-22,"Nusrat Das (purser and chief steward), now aboard Chowdhury; the Das–Haque household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0102,HOME-0102,,Household Liu / Zhang,household,,CN-14524 50%; Z-1292 50%,PLAN-0001,istnieje,2085-08-22,"The Liu–Zhang household, registered on Earth: Mei Liu (prospector, geologist) serves aboard Tsai, married before the mission.",2085-08-22
+HOME-0103,HOME-0103,,Household Jensen / Nielsen,household,,DK-89755 50%; Z-1302 50%,PLAN-0001,istnieje,2085-08-22,"The Jensen–Nielsen household of Mikkel Jensen (helmsman), now aboard Zhao; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
+HOME-0104,HOME-0104,,Household Lee,household,,SG-18342 50%; Z-1312 50%,PLAN-0001,istnieje,2085-08-22,"Rachel Lee (freelance journalist), now at Lassell Station; the Lee household is registered on Earth, a marriage from before the mission.",2085-08-22
+HOME-0105,HOME-0105,,Household Deng / Huang,household,,CN-78036 50%; Z-1323 50%,PLAN-0001,istnieje,2085-08-22,"The Deng–Huang household, registered on Earth: Qian Deng (navigator) serves aboard Chen, married before the mission.",2085-08-22
+HOME-0106,HOME-0106,,Household Chen / Li,household,,CN-10245 50%; Z-1344 50%,PLAN-0001,istnieje,2085-08-22,"The Chen–Li household of Wei Chen (security guard), now aboard Chen; the marriage was made before the mission and the household is registered on Earth.",2085-08-22
 VEH-0001,VEH-0001,LS-PR-1,Kuafu,ground vehicle,Pressurized rover,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,"A ground vehicle of Lassell Station, owned by Zhao Helium and kept in the B4 shed. It is named for Kuafu, the giant of myth who chased the sun.",before mission
 VEH-0002,VEH-0002,LS-PR-2,Xuanwu,ground vehicle,Pressurized rover,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,"A ground vehicle of Lassell Station, owned by Zhao Helium and kept in the B4 shed. It is named for Xuanwu, the Black Tortoise of the North.",before mission
 VEH-0003,VEH-0003,LS-UR-1,LS-UR-1,ground vehicle,Utility rover,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,"VEH-0003: a ground vehicle of Lassell Station in Zhao Helium service, kept in the B4 shed.",before mission
@@ -154,13 +154,13 @@ VEH-0005,VEH-0005,LS-EX-1,LS-EX-1,ground vehicle,Excavator,Zhao Helium Corporati
 VEH-0006,VEH-0006,LS-LD-1,LS-LD-1,ground vehicle,Loader,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,"VEH-0006: a ground vehicle of Lassell Station in Zhao Helium service, kept in the B4 shed.",before mission
 VEH-0007,VEH-0007,LS-LD-2,LS-LD-2,ground vehicle,Loader,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,"VEH-0007: a ground vehicle of Lassell Station in Zhao Helium service, kept in the B4 shed.",before mission
 VEH-0008,VEH-0008,LS-TG-1,LS-TG-1,ground vehicle,Lander tug,Zhao Helium Corporation,STN-60846,w służbie,2085-08-22,"VEH-0008: a ground vehicle of Lassell Station in Zhao Helium service, kept in the B4 shed.",before mission
-CORP-0008,CORP-0008,,Orrin-Hale Fund,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-23,"The great creditor of the charter age, holding the debts of those who hold everything else. It issued its own coupon in 2056, and since 2068 it has ruled its own Dominion as a sovereign.",2068-01-01
-STN-21713,STN-21713,,Varnholt L1 Exchange,base,,CORP-0006,PLAN-0001,istnieje,2085-08-23,"The Varnholt Consortium's exchange at the Earth–Moon L1 point, halfway between the two worlds: transfers, a trading floor, and the home port of the taxis and couriers on the Earth–Moon run.",before mission
+CORP-0008,CORP-0008,,Orrin-Hale Fund,corporation,,not public,PLAN-0001,istnieje,2085-08-23,"The great creditor of the charter age, holding the debts of those who hold everything else. It issued its own coupon in 2056, and since 2068 it has ruled its own Dominion as a sovereign.",2068-01-01
+STN-21713,STN-21713,,Varnholt L1 Exchange,base,,CORP-0020,PLAN-0001,istnieje,2085-09-09,"The Varnholt Consortium's exchange at the Earth–Moon L1 point, halfway between the two worlds: transfers, a trading floor, and the home port of the taxis and couriers on the Earth–Moon run.",before mission
 CORP-0009,CORP-0009,,Varnholt L1 Canteen,corporation,,CORP-0006,STN-21713,istnieje,2085-08-23,"The guests' canteen of the Varnholt L1 Exchange, wholly owned by the Varnholt Consortium.",before mission
 SHIP-VOYAGER,SHIP-0020,PSV-TX-293,Voyager,ship,Orbital Taxi,SOLE-0005,STN-21713,w służbie,2085-08-23,"An orbital taxi on the Earth–Moon run, home-ported at the Varnholt L1 Exchange.",2085-08-23
-SOLE-0005,SOLE-0005,,"Andree Nomada, sole trader",sole trader,,udzialy.csv,STN-21713,istnieje,2085-08-23,"The one-man firm of Andree Nomada, set up at the Varnholt L1 Exchange in 2085.",2085-08-23
+SOLE-0005,SOLE-0005,,"Andree Nomada, sole trader",sole trader,,PL-42057 100%,STN-21713,istnieje,2085-08-23,"The one-man firm of Andree Nomada, set up at the Varnholt L1 Exchange in 2085.",2085-08-23
 CORP-0010,CORP-0010,,Varnholt L1 Trading House,corporation,,CORP-0006,STN-21713,istnieje,2085-08-23,"The trading house of the Varnholt L1 Exchange, wholly owned by the Consortium: a warehouse and an exchange for used goods.",before mission
-CORP-0011,CORP-0011,,Harlow Additive Works,corporation,,nie mam tej danej,PLAN-0001,istnieje,2085-08-24,"An Earth corporation of industrial printing, grown from the first orbital printers after the Kessler Cascade of 2063. Its print works serve the ports and nodes of the inner system, and its Cold Vaults hold the certified patterns of parts, licensed to its own workshops and to others.",2064-01-01
+CORP-0011,CORP-0011,,Harlow Additive Works,corporation,,not public,PLAN-0001,istnieje,2085-08-24,"An Earth corporation of industrial printing, grown from the first orbital printers after the Kessler Cascade of 2063. Its print works serve the ports and nodes of the inner system, and its Cold Vaults hold the certified patterns of parts, licensed to its own workshops and to others.",2064-01-01
 CORP-0012,CORP-0012,,Harlow Print Works L1,corporation,,CORP-0011,STN-21713,istnieje,2085-08-24,"The parts-printing workshop at the Varnholt L1 Exchange, wholly owned by Harlow Additive Works and a tenant of the node. It prints parts to order.",2071-01-01
 PLAN-41418,PLAN-41418,,Mars,planet,,,SYS-0001,istnieje,2085-08-30,"The red planet. Charter holders kept small outposts here from the seventies, and since 2080 the Arks have brought settlers.",before mission
 PLAN-68226,PLAN-68226,,Jupiter,planet,,,SYS-0001,istnieje,2085-08-30,"The giant of the system, five astronomical units out, ringed by radiation belts that kill the careless. Its moon Europa hides an ocean under the ice.",before mission
@@ -174,260 +174,316 @@ STN-95903,STN-95903,,Outpost Nine,base,,United States,PLAN-41418,istnieje,2085-0
 PLAN-50776,PLAN-50776,,Ceres,planet,,,SYS-0001,istnieje,2085-08-30,"The dwarf planet of the asteroid belt, nearly three astronomical units out: water ice under the dust, salt in Occator crater, and the barges' only port for months in any direction.",before mission
 STN-34912,STN-34912,,Ceres Port,base,,India 70%; Asia-Pacific bloc 30%,PLAN-50776,istnieje,2085-08-30,"A small Indian port on Ceres, by the salt-bright Occator crater. It melts the dwarf planet's ice into water and hydrogen, sells both to passing barges, and keeps a modest supply market stocked by the slow freighters from Earth. Ceres Salvage & Refit works old hulls in the hangar next door.",before mission
 STN-59798,STN-59798,,Lagrange Yards,base,,CORP-0014,PLAN-0001,istnieje,2085-08-30,"A shipyard station at the Earth–Moon L1 point, a few hundred kilometres from the Varnholt Exchange: assembly docks, a vacuum foundry, and a growing appetite for metal from the asteroid belt.",before mission
-CORP-0013,CORP-0013,,Brandt-Mercier Orbital,corporation,,udzialy.csv,PLAN-0001,istnieje,2085-08-31,"A private European shipbuilding company of the Brandt and Mercier families, with the European Union holding a minority stake. It is the parent of the company that runs the Lagrange Yards at L1.",before mission
+CORP-0013,CORP-0013,,Brandt-Mercier Orbital,corporation,,Brandt and Mercier families 80%; European Union 20%,PLAN-0001,istnieje,2085-08-31,"A private European shipbuilding company of the Brandt and Mercier families, with the European Union holding a minority stake. It is the parent of the company that runs the Lagrange Yards at L1.",before mission
 CORP-0014,CORP-0014,,Lagrange Yards Operations,corporation,,CORP-0013,STN-59798,istnieje,2085-08-31,"The shipyard operator at Lagrange Yards, wholly owned by Brandt-Mercier Orbital. It buys ore from the belt barges and builds and repairs ships at L1.",2085-08-31
-CORP-0015,CORP-0015,,Hayabusa Belt Mining,corporation,,udzialy.csv,STN-34912,istnieje,2085-08-31,"A Japanese asteroid-belt mining corporation, named for the Hayabusa probes and based at Ceres Port. Its combine and haul barges feed ore to the shipyards at L1.",2085-08-31
+CORP-0015,CORP-0015,,Hayabusa Belt Mining,corporation,,CORP-0018 100%,STN-34912,istnieje,2085-08-31,"A Japanese asteroid-belt mining corporation, named for the Hayabusa probes and based at Ceres Port. Its combine and haul barges feed ore to the shipyards at L1.",2085-08-31
 SHIP-RYUGU,SHIP-0021,PSV-MB-5274,Ryugu,ship,Mining Barge,CORP-0015,STN-34912,w służbie,2085-08-31,"The mining combine of Hayabusa Belt Mining: anchored to a rock in the belt, it drills and crushes without a pause and hands its ore to the barges that come for it.",2085-08-31
-HOME-0107,HOME-0107,,Household Bhatt / Pandey,household,,IN-74615 50%; Z-1353 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,"Preeti Pandey (master of the Ryugu), now aboard Ryugu; the Bhatt–Pandey household is registered on Earth, a marriage from before the mission.",2085-08-31
+HOME-0107,HOME-0107,,Household Bhatt / Pandey,household,,IN-74615 50%; Z-1353 50%,PLAN-0001,istnieje,2085-08-31,"Preeti Pandey (master of the Ryugu), now aboard Ryugu; the Bhatt–Pandey household is registered on Earth, a marriage from before the mission.",2085-08-31
 SHIP-ITOKAWA,SHIP-0022,PSV-MB-2334,Itokawa,ship,Mining Barge,CORP-0015,STN-34912,w służbie,2085-08-31,"A haul barge of Hayabusa Belt Mining: it fills its hold from the combine Ryugu and spirals the ore in to the shipyards at L1, a year each way.",2085-08-31
 SHIP-KAGUYA,SHIP-0023,PSV-MB-8444,Kaguya,ship,Mining Barge,CORP-0015,STN-34912,w służbie,2085-08-31,"A haul barge of Hayabusa Belt Mining: it fills its hold from the combine Ryugu and spirals the ore in to the shipyards at L1, a year each way.",2085-08-31
-HOME-0108,HOME-0108,,Household Kumar,household,,IN-37252 50%; Z-1381 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,"The Kumar household, registered on Earth: Mohan Kumar (master of the Kaguya) serves aboard Kaguya, married before the mission.",2085-08-31
-HOME-0109,HOME-0109,,Household Cheng / Peng,household,,CN-44521 50%; Z-1389 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,"The Cheng–Peng household of Hui Peng (mining foreman, driller), now aboard Kaguya; the marriage was made before the mission and the household is registered on Earth.",2085-08-31
+HOME-0108,HOME-0108,,Household Kumar,household,,IN-37252 50%; Z-1381 50%,PLAN-0001,istnieje,2085-08-31,"The Kumar household, registered on Earth: Mohan Kumar (master of the Kaguya) serves aboard Kaguya, married before the mission.",2085-08-31
+HOME-0109,HOME-0109,,Household Cheng / Peng,household,,CN-44521 50%; Z-1389 50%,PLAN-0001,istnieje,2085-08-31,"The Cheng–Peng household of Hui Peng (mining foreman, driller), now aboard Kaguya; the marriage was made before the mission and the household is registered on Earth.",2085-08-31
 SHIP-SOKOLOV,SHIP-0024,PSV-MB-4849,Sokolov,ship,Mining Barge,SOLE-0006,STN-34912,w służbie,2085-08-31,"An old refitted hull, the barge of the Niazi family: it digs its own ore in the belt and hauls it to L1 itself, slow and stubborn.",2071-05-14
-SOLE-0006,SOLE-0006,,Niazi Family Mining,sole trader,,udzialy.csv,STN-34912,istnieje,2085-08-31,"Ali Niazi's family mining firm, working from Ceres Port with the old refitted barge Sokolov.",2085-08-31
-HOME-0110,HOME-0110,,Household Hu / Luo,household,,CN-74494 50%; Z-1404 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,"Yun Hu (miner and loadmaster), now aboard Sokolov; the Hu–Luo household is registered on Earth, a marriage from before the mission.",2085-08-31
+SOLE-0006,SOLE-0006,,Niazi Family Mining,sole trader,,PK-41946 100%,STN-34912,istnieje,2085-08-31,"Ali Niazi's family mining firm, working from Ceres Port with the old refitted barge Sokolov.",2085-08-31
+HOME-0110,HOME-0110,,Household Hu / Luo,household,,CN-74494 50%; Z-1404 50%,PLAN-0001,istnieje,2085-08-31,"Yun Hu (miner and loadmaster), now aboard Sokolov; the Hu–Luo household is registered on Earth, a marriage from before the mission.",2085-08-31
 SHIP-YEBOAH,SHIP-0025,PSV-MB-7552,Yeboah,ship,Mining Barge,SOLE-0007,STN-34912,w służbie,2085-08-31,"An old refitted hull of Belyaeva Belt Mining: one barge, one crew, and a hold that has to be full before it is worth the year-long run to L1.",2076-09-02
-SOLE-0007,SOLE-0007,,Belyaeva Belt Mining,sole trader,,udzialy.csv,STN-34912,istnieje,2085-08-31,"Daria Belyaeva's belt-mining firm, working from Ceres Port with the old refitted barge Yeboah.",2085-08-31
-HOME-0111,HOME-0111,,Household Srinivasan,household,,IN-97323 50%; Z-1413 50% (udzialy.csv),PLAN-0001,istnieje,2085-08-31,"The Srinivasan household, registered on Earth: Karan Srinivasan (mining foreman, driller) serves aboard Yeboah, married before the mission.",2085-08-31
-CORP-0016,CORP-0016,,Ruach Suitworks,corporation,,udzialy.csv,STN-60846,istnieje,2085-09-01,"Line Christensen's suit workshop at Lassell Station, making suits that absorb radiation. It is named for Ruach Planitia on Triton, and its suits are sold through the station store.",2085-09-01
-HOME-0112,HOME-0112,,Household Kokkinos / Olsen,household,,GR-46783 50%; DK-50027 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0113,HOME-0113,,Household Brown / Křížová,household,,AU-94366 50%; CZ-93144 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0114,HOME-0114,,Household Gutiérrez / Pintér,household,,HU-61200 50%; CL-37564 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0115,HOME-0115,,Household Marjanović / Peralta,household,,HR-76177 50%; AR-23970 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0116,HOME-0116,,Household Doležal / Gagné,household,,CZ-48926 50%; CA-68204 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0117,HOME-0117,,Household Hernández / Radić,household,,HR-75391 50%; CO-97483 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0118,HOME-0118,,Household Mthembu / Zemanová,household,,ZA-94216 50%; CZ-40296 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0119,HOME-0119,,Household Lefèvre / Rodgers,household,,GB-35653 50%; FR-94906 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0120,HOME-0120,,Household Conti / Wright,household,,GB-41467 50%; IT-75145 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0121,HOME-0121,,Household Clarke / Hakim,household,,ID-33105 50%; IE-33823 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0122,HOME-0122,,Household Tarasova / Van der Linden,household,,NL-99084 50%; RU-43005 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0123,HOME-0123,,Household Lee / Lindberg,household,,AU-68891 50%; SE-76978 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0124,HOME-0124,,Household Dunne / Ramos,household,,ES-53184 50%; IE-24162 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0125,HOME-0125,,Household Kok / Møller,household,,DK-37425 50%; NL-28230 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0126,HOME-0126,,Household Flores / Morales,household,,PE-99721 50%; CL-66900 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0127,HOME-0127,,Household Bar / Chou,household,,TW-58284 50%; IL-98146 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0128,HOME-0128,,Household Araújo / Herrmann,household,,BR-63152 50%; DE-85534 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0129,HOME-0129,,Household Lai / Musilová,household,,TW-11923 50%; CZ-18225 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0130,HOME-0130,,Household Molnár / Rivera,household,,HU-83599 50%; MX-32107 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0131,HOME-0131,,Household Coetzee / Konečný,household,,CZ-84274 50%; ZA-23762 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0132,HOME-0132,,Household Adu / Engström,household,,GH-74736 50%; SE-21593 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0133,HOME-0133,,Household Moreno / Murphy,household,,AU-11750 50%; MX-55031 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0134,HOME-0134,,Household Sánchez / Wafula,household,,ES-70010 50%; KE-34915 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0135,HOME-0135,,Household O'Connor / Simon,household,,IE-35288 50%; FR-21219 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0136,HOME-0136,,Household Herrera / Kristensen,household,,DK-53798 50%; MX-61409 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0137,HOME-0137,,Household Bui / Gál,household,,VN-63556 50%; HU-35255 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0138,HOME-0138,,Household Brown / Nguyễn,household,,VN-71550 50%; IE-75302 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0139,HOME-0139,,Household Badawi / Maseko,household,,ZA-72568 50%; EG-39428 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0140,HOME-0140,,Household Forsberg / Olesen,household,,SE-15377 50%; DK-24891 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0141,HOME-0141,,Household Kébé / Sotiriou,household,,GR-79426 50%; SN-59873 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0142,HOME-0142,,Household Al-Dosari / Dimitriou,household,,GR-41592 50%; SA-73847 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0143,HOME-0143,,Household Mancini / Mavridou,household,,IT-64340 50%; GR-82964 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0144,HOME-0144,,Household Pan / Pelletier,household,,CA-96040 50%; TW-97548 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0145,HOME-0145,,Household Kalogeropoulou / Pillai,household,,SG-97279 50%; GR-28130 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0146,HOME-0146,,Household Kallas / Kuusk,household,,EE-42584 50%; EE-77921 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0147,HOME-0147,,Household Baran / Dias,household,,PL-52473 50%; BR-20709 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0148,HOME-0148,,Household Mazur / Nkulu,household,,PL-42886 50%; CD-39347 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0149,HOME-0149,,Household Onyeka / Pawlak,household,,NG-32344 50%; PL-17459 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0150,HOME-0150,,Household Ng / Saputra,household,,ID-66910 50%; MY-39195 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0151,HOME-0151,,Household Alonso / Díaz,household,,ES-74151 50%; ES-25151 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0152,HOME-0152,,Household Leroy / Orosz,household,,HU-49055 50%; FR-60440 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0153,HOME-0153,,Household Roussel / Růžička,household,,CZ-36060 50%; FR-83645 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0154,HOME-0154,,Household Ibrahim / Jansson,household,,SE-77659 50%; MY-75562 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0155,HOME-0155,,Household Török / Đoàn,household,,HU-14232 50%; VN-15220 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0156,HOME-0156,,Household Király / Lambrou,household,,GR-34126 50%; HU-19871 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0157,HOME-0157,,Household Papageorgiou / Simon,household,,GR-74339 50%; HU-66394 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0158,HOME-0158,,Household De Graaf / Lavoie,household,,NL-10109 50%; CA-89464 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0159,HOME-0159,,Household Eshetu / Ramos,household,,ET-40957 50%; PH-55363 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0160,HOME-0160,,Household Longo / Smits,household,,IT-60942 50%; NL-63656 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0161,HOME-0161,,Household Lund / Morales,household,,DK-78906 50%; ES-39623 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0162,HOME-0162,,Household Evans / Kozłowski,household,,PL-58534 50%; AU-36147 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0163,HOME-0163,,Household Phillips / Smit,household,,GB-39608 50%; NL-49925 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0164,HOME-0164,,Household Johnson / Mbuyi,household,,CD-89301 50%; GB-91203 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0165,HOME-0165,,Household Bautista / Das,household,,PH-89012 50%; IN-85228 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0166,HOME-0166,,Household Petit / Shawabkeh,household,,FR-64597 50%; JO-16691 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0167,HOME-0167,,Household Peng / Piir,household,,TW-14499 50%; EE-75280 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0168,HOME-0168,,Household Kipchoge / Sjöberg,household,,SE-19530 50%; KE-81722 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0169,HOME-0169,,Household Johansen / Liao,household,,TW-15470 50%; DK-28119 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0170,HOME-0170,,Household Polák / Zaitseva,household,,CZ-32835 50%; RU-63349 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0171,HOME-0171,,Household Mägi / Soares,household,,BR-56859 50%; EE-92634 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0172,HOME-0172,,Household Lehmann / Matsumoto,household,,JP-85188 50%; DE-66693 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0173,HOME-0173,,Household Amare / Sedláček,household,,CZ-90648 50%; ET-44168 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0174,HOME-0174,,Household Martinelli / Quintero,household,,CO-66194 50%; IT-83743 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0175,HOME-0175,,Household Fuentes / Henriksen,household,,CL-17350 50%; DK-20754 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0176,HOME-0176,,Household Ali / Romano,household,,MY-46257 50%; IT-39095 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0177,HOME-0177,,Household Mbayo / Persson,household,,SE-96154 50%; CD-78797 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0178,HOME-0178,,Household Nelson / Rand,household,,EE-45481 50%; US-12644 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0179,HOME-0179,,Household Dela Cruz / Moreno,household,,ES-89431 50%; PH-71049 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0180,HOME-0180,,Household Fouad / Suleiman,household,,NG-14496 50%; EG-54535 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0181,HOME-0181,,Household Castro / Pascual,household,,MX-78826 50%; PH-61762 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0182,HOME-0182,,Household Madsen / Robert,household,,DK-15911 50%; FR-12097 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0183,HOME-0183,,Household Al-Khaldi / De Bruin,household,,NL-67995 50%; SA-35824 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0184,HOME-0184,,Household Ibrahim / Mogensen,household,,NG-83737 50%; DK-43095 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0185,HOME-0185,,Household Clarke / Pospíšilová,household,,GB-17964 50%; CZ-37492 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0186,HOME-0186,,Household O'Connell / Valencia,household,,IE-50523 50%; CO-87477 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0187,HOME-0187,,Household Grabowska / Hunt,household,,EE-67106 50%; PL-17959 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0188,HOME-0188,,Household Jones / Yakubu,household,,NG-68568 50%; CA-41473 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0189,HOME-0189,,Household André / Lytvynenko,household,,FR-18526 50%; UA-12114 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0190,HOME-0190,,Household Jukić / López,household,,PE-92715 50%; HR-96266 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0191,HOME-0191,,Household Richter / Schäfer,household,,DE-53309 50%; DE-87656 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0192,HOME-0192,,Household François / Svendsen,household,,DK-96738 50%; FR-17109 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0193,HOME-0193,,Household Garnier / Šimek,household,,CZ-16777 50%; FR-11509 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0194,HOME-0194,,Household Godoy / Sepp,household,,EE-75096 50%; AR-73612 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0195,HOME-0195,,Household Alexiou / Nilsen,household,,NO-76382 50%; GR-53822 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0196,HOME-0196,,Household García / Raud,household,,ES-93327 50%; EE-46159 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0197,HOME-0197,,Household Lo / Van Dijk,household,,TW-33411 50%; NL-65739 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0198,HOME-0198,,Household Jacobsen / Martin,household,,FR-68153 50%; DK-81954 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0199,HOME-0199,,Household Grgić / Michel,household,,HR-19230 50%; FR-14190 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0200,HOME-0200,,Household Bošnjak / Braun,household,,DE-72139 50%; HR-57956 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0201,HOME-0201,,Household Amar / Edwards,household,,IL-94875 50%; GB-73004 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0202,HOME-0202,,Household Biró / Faure,household,,FR-53057 50%; HU-62628 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0203,HOME-0203,,Household Hoekstra / Németh,household,,NL-90204 50%; HU-74669 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0204,HOME-0204,,Household Konstantinou / Perić,household,,GR-63234 50%; HR-50897 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0205,HOME-0205,,Household Cooper / Oh,household,,KR-43227 50%; GB-89667 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0206,HOME-0206,,Household Kiprotich / Valdez,household,,PH-56399 50%; KE-50847 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0207,HOME-0207,,Household McLoughlin / Silva,household,,IE-60515 50%; BR-90433 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0208,HOME-0208,,Household Hall / Zając,household,,GB-91944 50%; PL-50156 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0209,HOME-0209,,Household Can / Robinson,household,,AU-53836 50%; TR-86761 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0210,HOME-0210,,Household Pukk / Vaňková,household,,EE-74397 50%; CZ-62083 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0211,HOME-0211,,Household Dekker / Martín,household,,NL-17731 50%; ES-61217 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0212,HOME-0212,,Household Amponsah / Toh,household,,GH-26696 50%; SG-70635 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0213,HOME-0213,,Household Lukić / Martinez,household,,FR-59473 50%; HR-21491 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0214,HOME-0214,,Household Lewis / Wondimu,household,,ET-51218 50%; GB-93896 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0215,HOME-0215,,Household Davis / King,household,,GB-54134 50%; GB-18112 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0216,HOME-0216,,Household Desta / Luna,household,,ET-78790 50%; AR-81705 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0217,HOME-0217,,Household Castro / Serra,household,,ES-72389 50%; IT-87044 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0218,HOME-0218,,Household Barišić / Roberts,household,,GB-23546 50%; HR-19799 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0219,HOME-0219,,Household Berg / Pillay,household,,ZA-98835 50%; SE-43487 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0220,HOME-0220,,Household Benešová / Cissé,household,,SN-23478 50%; CZ-12382 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0221,HOME-0221,,Household Neumann / Olofsson,household,,DE-54788 50%; SE-45151 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0222,HOME-0222,,Household Jabłońska / Shalom,household,,IL-20007 50%; PL-79474 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0223,HOME-0223,,Household Mukeba / Seah,household,,CD-62414 50%; SG-58398 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0224,HOME-0224,,Household Peters / Tiwari,household,,NL-85031 50%; IN-82827 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0225,HOME-0225,,Household Henriksson / Lim,household,,KR-56517 50%; SE-16953 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0226,HOME-0226,,Household Antwi / Laan,household,,EE-96549 50%; GH-62203 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0227,HOME-0227,,Household Caruso / Meijer,household,,NL-36581 50%; IT-14983 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0228,HOME-0228,,Household Costa / Walczak,household,,PL-66287 50%; IT-28514 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0229,HOME-0229,,Household Král / Michailidou,household,,CZ-68764 50%; GR-32294 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0230,HOME-0230,,Household Christiansen / McCarthy,household,,DK-75865 50%; IE-75267 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0231,HOME-0231,,Household Magyar / Taylor,household,,CA-38690 50%; HU-49968 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0232,HOME-0232,,Household Galani / Olsson,household,,SE-38167 50%; GR-31356 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0233,HOME-0233,,Household Mitchell / Mortensen,household,,DK-50908 50%; GB-62673 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0234,HOME-0234,,Household Hegazy / Jonsson,household,,SE-92685 50%; EG-21274 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0235,HOME-0235,,Household Daly / Getachew,household,,IE-47473 50%; ET-45177 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0236,HOME-0236,,Household Lombardo / Álvarez,household,,IT-13758 50%; MX-35804 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0237,HOME-0237,,Household Bassène / Ikeda,household,,SN-70720 50%; JP-59675 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0238,HOME-0238,,Household Andrade / Rizzo,household,,BR-35779 50%; IT-81691 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0239,HOME-0239,,Household Ndao / Van Wyk,household,,ZA-89689 50%; SN-60193 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0240,HOME-0240,,Household Fredriksson / Pizarro,household,,SE-54823 50%; CL-74249 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0241,HOME-0241,,Household Andreasen / Lefebvre,household,,DK-54241 50%; FR-98823 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0242,HOME-0242,,Household Martin / Piotrowski,household,,PL-11561 50%; IE-50406 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0243,HOME-0243,,Household Oliveira / Papp,household,,BR-43920 50%; HU-98544 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0244,HOME-0244,,Household Ho / Larsson,household,,TW-39387 50%; SE-91462 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0245,HOME-0245,,Household Horváth / Staňková,household,,HU-10592 50%; CZ-32223 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-HOME-0246,HOME-0246,,Household Pérez / Rose,household,,ES-76592 50%; GB-50524 50% (udzialy.csv),STN-59798,istnieje,2085-09-02,,2085-09-02
-CORP-0017,CORP-0017,,Compact Charter Lines,corporation,,udzialy.csv,STN-59798,istnieje,2085-09-02,"The charter line of the Compact of Charters, with its office at Lagrange Yards. It runs four ships between Earth and Lassell Station, each in its own single-ship company.",2085-09-02
-CORP-0018,CORP-0018,,Hayabusa Belt Mining,corporation,,udzialy.csv,PLAN-0001,istnieje,2085-09-03,,before mission
-SOLE-0008,SOLE-0008,,Compact Charter Lines: Halyard (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the light freighter Halyard.,2085-09-02
+SOLE-0007,SOLE-0007,,Belyaeva Belt Mining,sole trader,,RU-45414 100%,STN-34912,istnieje,2085-08-31,"Daria Belyaeva's belt-mining firm, working from Ceres Port with the old refitted barge Yeboah.",2085-08-31
+HOME-0111,HOME-0111,,Household Srinivasan,household,,IN-97323 50%; Z-1413 50%,PLAN-0001,istnieje,2085-08-31,"The Srinivasan household, registered on Earth: Karan Srinivasan (mining foreman, driller) serves aboard Yeboah, married before the mission.",2085-08-31
+CORP-0016,CORP-0016,,Ruach Suitworks,corporation,,DK-91071 100%,STN-60846,istnieje,2085-09-01,"Line Christensen's suit workshop at Lassell Station, making suits that absorb radiation. It is named for Ruach Planitia on Triton, and its suits are sold through the station store.",2085-09-01
+HOME-0112,HOME-0112,,Household Kokkinos / Olsen,household,,GR-46783 50%; DK-50027 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0113,HOME-0113,,Household Brown / Křížová,household,,AU-94366 50%; CZ-93144 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0114,HOME-0114,,Household Gutiérrez / Pintér,household,,HU-61200 50%; CL-37564 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0115,HOME-0115,,Household Marjanović / Peralta,household,,HR-76177 50%; AR-23970 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0116,HOME-0116,,Household Doležal / Gagné,household,,CZ-48926 50%; CA-68204 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0117,HOME-0117,,Household Hernández / Radić,household,,HR-75391 50%; CO-97483 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0118,HOME-0118,,Household Mthembu / Zemanová,household,,ZA-94216 50%; CZ-40296 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0119,HOME-0119,,Household Lefèvre / Rodgers,household,,GB-35653 50%; FR-94906 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0120,HOME-0120,,Household Conti / Wright,household,,GB-41467 50%; IT-75145 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0121,HOME-0121,,Household Clarke / Hakim,household,,ID-33105 50%; IE-33823 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0122,HOME-0122,,Household Tarasova / Van der Linden,household,,NL-99084 50%; RU-43005 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0123,HOME-0123,,Household Lee / Lindberg,household,,AU-68891 50%; SE-76978 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0124,HOME-0124,,Household Dunne / Ramos,household,,ES-53184 50%; IE-24162 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0125,HOME-0125,,Household Kok / Møller,household,,DK-37425 50%; NL-28230 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0126,HOME-0126,,Household Flores / Morales,household,,PE-99721 50%; CL-66900 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0127,HOME-0127,,Household Bar / Chou,household,,TW-58284 50%; IL-98146 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0128,HOME-0128,,Household Araújo / Herrmann,household,,BR-63152 50%; DE-85534 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0129,HOME-0129,,Household Lai / Musilová,household,,TW-11923 50%; CZ-18225 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0130,HOME-0130,,Household Molnár / Rivera,household,,HU-83599 50%; MX-32107 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0131,HOME-0131,,Household Coetzee / Konečný,household,,CZ-84274 50%; ZA-23762 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0132,HOME-0132,,Household Adu / Engström,household,,GH-74736 50%; SE-21593 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0133,HOME-0133,,Household Moreno / Murphy,household,,AU-11750 50%; MX-55031 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0134,HOME-0134,,Household Sánchez / Wafula,household,,ES-70010 50%; KE-34915 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0135,HOME-0135,,Household O'Connor / Simon,household,,IE-35288 50%; FR-21219 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0136,HOME-0136,,Household Herrera / Kristensen,household,,DK-53798 50%; MX-61409 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0137,HOME-0137,,Household Bui / Gál,household,,VN-63556 50%; HU-35255 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0138,HOME-0138,,Household Brown / Nguyễn,household,,VN-71550 50%; IE-75302 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0139,HOME-0139,,Household Badawi / Maseko,household,,ZA-72568 50%; EG-39428 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0140,HOME-0140,,Household Forsberg / Olesen,household,,SE-15377 50%; DK-24891 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0141,HOME-0141,,Household Kébé / Sotiriou,household,,GR-79426 50%; SN-59873 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0142,HOME-0142,,Household Al-Dosari / Dimitriou,household,,GR-41592 50%; SA-73847 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0143,HOME-0143,,Household Mancini / Mavridou,household,,IT-64340 50%; GR-82964 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0144,HOME-0144,,Household Pan / Pelletier,household,,CA-96040 50%; TW-97548 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0145,HOME-0145,,Household Kalogeropoulou / Pillai,household,,SG-97279 50%; GR-28130 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0146,HOME-0146,,Household Kallas / Kuusk,household,,EE-42584 50%; EE-77921 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0147,HOME-0147,,Household Baran / Dias,household,,PL-52473 50%; BR-20709 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0148,HOME-0148,,Household Mazur / Nkulu,household,,PL-42886 50%; CD-39347 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0149,HOME-0149,,Household Onyeka / Pawlak,household,,NG-32344 50%; PL-17459 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0150,HOME-0150,,Household Ng / Saputra,household,,ID-66910 50%; MY-39195 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0151,HOME-0151,,Household Alonso / Díaz,household,,ES-74151 50%; ES-25151 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0152,HOME-0152,,Household Leroy / Orosz,household,,HU-49055 50%; FR-60440 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0153,HOME-0153,,Household Roussel / Růžička,household,,CZ-36060 50%; FR-83645 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0154,HOME-0154,,Household Ibrahim / Jansson,household,,SE-77659 50%; MY-75562 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0155,HOME-0155,,Household Török / Đoàn,household,,HU-14232 50%; VN-15220 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0156,HOME-0156,,Household Király / Lambrou,household,,GR-34126 50%; HU-19871 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0157,HOME-0157,,Household Papageorgiou / Simon,household,,GR-74339 50%; HU-66394 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0158,HOME-0158,,Household De Graaf / Lavoie,household,,NL-10109 50%; CA-89464 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0159,HOME-0159,,Household Eshetu / Ramos,household,,ET-40957 50%; PH-55363 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0160,HOME-0160,,Household Longo / Smits,household,,IT-60942 50%; NL-63656 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0161,HOME-0161,,Household Lund / Morales,household,,DK-78906 50%; ES-39623 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0162,HOME-0162,,Household Evans / Kozłowski,household,,PL-58534 50%; AU-36147 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0163,HOME-0163,,Household Phillips / Smit,household,,GB-39608 50%; NL-49925 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0164,HOME-0164,,Household Johnson / Mbuyi,household,,CD-89301 50%; GB-91203 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0165,HOME-0165,,Household Bautista / Das,household,,PH-89012 50%; IN-85228 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0166,HOME-0166,,Household Petit / Shawabkeh,household,,FR-64597 50%; JO-16691 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0167,HOME-0167,,Household Peng / Piir,household,,TW-14499 50%; EE-75280 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0168,HOME-0168,,Household Kipchoge / Sjöberg,household,,SE-19530 50%; KE-81722 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0169,HOME-0169,,Household Johansen / Liao,household,,TW-15470 50%; DK-28119 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0170,HOME-0170,,Household Polák / Zaitseva,household,,CZ-32835 50%; RU-63349 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0171,HOME-0171,,Household Mägi / Soares,household,,BR-56859 50%; EE-92634 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0172,HOME-0172,,Household Lehmann / Matsumoto,household,,JP-85188 50%; DE-66693 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0173,HOME-0173,,Household Amare / Sedláček,household,,CZ-90648 50%; ET-44168 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0174,HOME-0174,,Household Martinelli / Quintero,household,,CO-66194 50%; IT-83743 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0175,HOME-0175,,Household Fuentes / Henriksen,household,,CL-17350 50%; DK-20754 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0176,HOME-0176,,Household Ali / Romano,household,,MY-46257 50%; IT-39095 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0177,HOME-0177,,Household Mbayo / Persson,household,,SE-96154 50%; CD-78797 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0178,HOME-0178,,Household Nelson / Rand,household,,EE-45481 50%; US-12644 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0179,HOME-0179,,Household Dela Cruz / Moreno,household,,ES-89431 50%; PH-71049 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0180,HOME-0180,,Household Fouad / Suleiman,household,,NG-14496 50%; EG-54535 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0181,HOME-0181,,Household Castro / Pascual,household,,MX-78826 50%; PH-61762 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0182,HOME-0182,,Household Madsen / Robert,household,,DK-15911 50%; FR-12097 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0183,HOME-0183,,Household Al-Khaldi / De Bruin,household,,NL-67995 50%; SA-35824 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0184,HOME-0184,,Household Ibrahim / Mogensen,household,,NG-83737 50%; DK-43095 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0185,HOME-0185,,Household Clarke / Pospíšilová,household,,GB-17964 50%; CZ-37492 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0186,HOME-0186,,Household O'Connell / Valencia,household,,IE-50523 50%; CO-87477 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0187,HOME-0187,,Household Grabowska / Hunt,household,,EE-67106 50%; PL-17959 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0188,HOME-0188,,Household Jones / Yakubu,household,,NG-68568 50%; CA-41473 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0189,HOME-0189,,Household André / Lytvynenko,household,,FR-18526 50%; UA-12114 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0190,HOME-0190,,Household Jukić / López,household,,PE-92715 50%; HR-96266 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0191,HOME-0191,,Household Richter / Schäfer,household,,DE-53309 50%; DE-87656 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0192,HOME-0192,,Household François / Svendsen,household,,DK-96738 50%; FR-17109 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0193,HOME-0193,,Household Garnier / Šimek,household,,CZ-16777 50%; FR-11509 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0194,HOME-0194,,Household Godoy / Sepp,household,,EE-75096 50%; AR-73612 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0195,HOME-0195,,Household Alexiou / Nilsen,household,,NO-76382 50%; GR-53822 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0196,HOME-0196,,Household García / Raud,household,,ES-93327 50%; EE-46159 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0197,HOME-0197,,Household Lo / Van Dijk,household,,TW-33411 50%; NL-65739 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0198,HOME-0198,,Household Jacobsen / Martin,household,,FR-68153 50%; DK-81954 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0199,HOME-0199,,Household Grgić / Michel,household,,HR-19230 50%; FR-14190 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0200,HOME-0200,,Household Bošnjak / Braun,household,,DE-72139 50%; HR-57956 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0201,HOME-0201,,Household Amar / Edwards,household,,IL-94875 50%; GB-73004 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0202,HOME-0202,,Household Biró / Faure,household,,FR-53057 50%; HU-62628 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0203,HOME-0203,,Household Hoekstra / Németh,household,,NL-90204 50%; HU-74669 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0204,HOME-0204,,Household Konstantinou / Perić,household,,GR-63234 50%; HR-50897 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0205,HOME-0205,,Household Cooper / Oh,household,,KR-43227 50%; GB-89667 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0206,HOME-0206,,Household Kiprotich / Valdez,household,,PH-56399 50%; KE-50847 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0207,HOME-0207,,Household McLoughlin / Silva,household,,IE-60515 50%; BR-90433 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0208,HOME-0208,,Household Hall / Zając,household,,GB-91944 50%; PL-50156 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0209,HOME-0209,,Household Can / Robinson,household,,AU-53836 50%; TR-86761 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0210,HOME-0210,,Household Pukk / Vaňková,household,,EE-74397 50%; CZ-62083 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0211,HOME-0211,,Household Dekker / Martín,household,,NL-17731 50%; ES-61217 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0212,HOME-0212,,Household Amponsah / Toh,household,,GH-26696 50%; SG-70635 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0213,HOME-0213,,Household Lukić / Martinez,household,,FR-59473 50%; HR-21491 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0214,HOME-0214,,Household Lewis / Wondimu,household,,ET-51218 50%; GB-93896 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0215,HOME-0215,,Household Davis / King,household,,GB-54134 50%; GB-18112 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0216,HOME-0216,,Household Desta / Luna,household,,ET-78790 50%; AR-81705 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0217,HOME-0217,,Household Castro / Serra,household,,ES-72389 50%; IT-87044 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0218,HOME-0218,,Household Barišić / Roberts,household,,GB-23546 50%; HR-19799 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0219,HOME-0219,,Household Berg / Pillay,household,,ZA-98835 50%; SE-43487 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0220,HOME-0220,,Household Benešová / Cissé,household,,SN-23478 50%; CZ-12382 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0221,HOME-0221,,Household Neumann / Olofsson,household,,DE-54788 50%; SE-45151 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0222,HOME-0222,,Household Jabłońska / Shalom,household,,IL-20007 50%; PL-79474 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0223,HOME-0223,,Household Mukeba / Seah,household,,CD-62414 50%; SG-58398 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0224,HOME-0224,,Household Peters / Tiwari,household,,NL-85031 50%; IN-82827 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0225,HOME-0225,,Household Henriksson / Lim,household,,KR-56517 50%; SE-16953 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0226,HOME-0226,,Household Antwi / Laan,household,,EE-96549 50%; GH-62203 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0227,HOME-0227,,Household Caruso / Meijer,household,,NL-36581 50%; IT-14983 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0228,HOME-0228,,Household Costa / Walczak,household,,PL-66287 50%; IT-28514 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0229,HOME-0229,,Household Král / Michailidou,household,,CZ-68764 50%; GR-32294 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0230,HOME-0230,,Household Christiansen / McCarthy,household,,DK-75865 50%; IE-75267 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0231,HOME-0231,,Household Magyar / Taylor,household,,CA-38690 50%; HU-49968 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0232,HOME-0232,,Household Galani / Olsson,household,,SE-38167 50%; GR-31356 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0233,HOME-0233,,Household Mitchell / Mortensen,household,,DK-50908 50%; GB-62673 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0234,HOME-0234,,Household Hegazy / Jonsson,household,,SE-92685 50%; EG-21274 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0235,HOME-0235,,Household Daly / Getachew,household,,IE-47473 50%; ET-45177 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0236,HOME-0236,,Household Lombardo / Álvarez,household,,IT-13758 50%; MX-35804 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0237,HOME-0237,,Household Bassène / Ikeda,household,,SN-70720 50%; JP-59675 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0238,HOME-0238,,Household Andrade / Rizzo,household,,BR-35779 50%; IT-81691 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0239,HOME-0239,,Household Ndao / Van Wyk,household,,ZA-89689 50%; SN-60193 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0240,HOME-0240,,Household Fredriksson / Pizarro,household,,SE-54823 50%; CL-74249 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0241,HOME-0241,,Household Andreasen / Lefebvre,household,,DK-54241 50%; FR-98823 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0242,HOME-0242,,Household Martin / Piotrowski,household,,PL-11561 50%; IE-50406 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0243,HOME-0243,,Household Oliveira / Papp,household,,BR-43920 50%; HU-98544 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0244,HOME-0244,,Household Ho / Larsson,household,,TW-39387 50%; SE-91462 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0245,HOME-0245,,Household Horváth / Staňková,household,,HU-10592 50%; CZ-32223 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+HOME-0246,HOME-0246,,Household Pérez / Rose,household,,ES-76592 50%; GB-50524 50%,STN-59798,istnieje,2085-09-02,,2085-09-02
+CORP-0017,CORP-0017,,Compact Charter Lines,corporation,,Compact of Charters 100%,STN-59798,istnieje,2085-09-02,"The charter line of the Compact of Charters, with its office at Lagrange Yards. It runs four ships between Earth and Lassell Station, each in its own single-ship company.",2085-09-02
+CORP-0018,CORP-0018,,Hayabusa Belt Mining,corporation,,Japan 100%,PLAN-0001,istnieje,2085-09-03,,before mission
+SOLE-0008,SOLE-0008,,Compact Charter Lines: Halyard (single-ship company),sole trader,,CORP-0017 100%,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the light freighter Halyard.,2085-09-02
 SHIP-HALYARD,SHIP-0026,PSV-LF-3001,Halyard,ship,Light Freighter,SOLE-0008,PLAN-0001,w służbie,2085-09-02,"A new light freighter of Compact Charter Lines: three crew, three hundred tonnes of cargo, on charter between Earth and Lassell Station.",2085-09-02
-HOME-0247,HOME-0247,,Household Balázs / Mészáros,household,,HU-97411 50%; Z-1434 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0248,HOME-0248,,Household Doyle / Kennedy,household,,IE-68979 50%; Z-1492 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0249,HOME-0249,,Household Fotiadou / Petrou,household,,GR-68379 50%; Z-1519 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0250,HOME-0250,,Household Nicolas,household,,FR-18861 50%; Z-1536 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0251,HOME-0251,,Household De Bruijn,household,,NL-31072 50%; Z-1562 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0252,HOME-0252,,Household Król,household,,PL-98773 50%; Z-1568 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0253,HOME-0253,,Household Fourie / Tshabalala,household,,ZA-86591 50%; Z-1584 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0254,HOME-0254,,Household Jurić / Marić,household,,HR-56164 50%; Z-1614 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0255,HOME-0255,,Household Chege / Onyango,household,,KE-20296 50%; Z-1644 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0256,HOME-0256,,Household Cardoso,household,,BR-94229 50%; Z-1660 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0257,HOME-0257,,Household Axelsson,household,,SE-91569 50%; Z-1669 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0258,HOME-0258,,Household Tu,household,,TW-43354 50%; Z-1685 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0259,HOME-0259,,Household Molina / Serrano,household,,ES-26669 50%; Z-1688 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0260,HOME-0260,,Household Khan,household,,IN-25286 50%; Z-1692 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0261,HOME-0261,,Household Mazibuko,household,,ZA-32029 50%; Z-1731 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0262,HOME-0262,,Household Mwangi,household,,KE-43648 50%; Z-1780 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0263,HOME-0263,,Household Yoshida,household,,JP-66415 50%; Z-1818 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0264,HOME-0264,,Household Kyriakou / Papanikolaou,household,,GR-64158 50%; Z-1825 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0265,HOME-0265,,Household Rotich,household,,KE-65883 50%; Z-1832 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0266,HOME-0266,,Household Beye / Diatta,household,,SN-48592 50%; Z-1875 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0267,HOME-0267,,Household Blanc / Guerin,household,,FR-61849 50%; Z-1908 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0268,HOME-0268,,Household Flores,household,,PH-61674 50%; Z-1934 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0269,HOME-0269,,Household Sandberg,household,,SE-97507 50%; Z-1941 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0270,HOME-0270,,Household Fraser / Reid,household,,CA-85121 50%; Z-1954 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0271,HOME-0271,,Household Moore / Robinson,household,,GB-67541 50%; Z-1963 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0272,HOME-0272,,Household Du Plessis / Kruger,household,,ZA-20179 50%; Z-1968 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0273,HOME-0273,,Household Green / Wilson,household,,GB-20397 50%; Z-2004 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0274,HOME-0274,,Household Jankowska / Jankowski,household,,PL-27191 50%; Z-2036 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0275,HOME-0275,,Household Ndungu,household,,KE-63533 50%; Z-2060 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0276,HOME-0276,,Household Andreassen / Lund,household,,NO-15911 50%; Z-2080 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0277,HOME-0277,,Household Jaworski,household,,PL-97911 50%; Z-2083 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0278,HOME-0278,,Household Hsiao,household,,TW-31738 50%; Z-2102 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0279,HOME-0279,,Household Thomas,household,,FR-52672 50%; Z-2122 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0280,HOME-0280,,Household Mutombo / Ngoy,household,,CD-69347 50%; Z-2141 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0281,HOME-0281,,Household Johnston / Lynch,household,,IE-82005 50%; Z-2152 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0282,HOME-0282,,Household Leone / Marino,household,,IT-99700 50%; Z-2164 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0283,HOME-0283,,Household Panagiotou,household,,GR-49109 50%; Z-2211 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0284,HOME-0284,,Household Lind,household,,SE-97107 50%; Z-2239 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0285,HOME-0285,,Household Kovář / Němec,household,,CZ-32290 50%; Z-2269 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0286,HOME-0286,,Household Mason / Wood,household,,GB-99881 50%; Z-2295 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0287,HOME-0287,,Household Bakken / Johansen,household,,NO-21219 50%; Z-2312 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0288,HOME-0288,,Household Mansour / Nehme,household,,LB-49423 50%; Z-2340 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0289,HOME-0289,,Household O'Doherty / Quinn,household,,IE-49035 50%; Z-2351 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0290,HOME-0290,,Household Quaye,household,,GH-85536 50%; Z-2369 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0291,HOME-0291,,Household Cooper,household,,US-51980 50%; Z-2380 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0292,HOME-0292,,Household Durand,household,,FR-65946 50%; Z-2412 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0293,HOME-0293,,Household Dione / Ka,household,,SN-29632 50%; Z-2415 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0294,HOME-0294,,Household Koch / Schwarz,household,,DE-21758 50%; Z-2431 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0295,HOME-0295,,Household Suárez,household,,AR-67863 50%; Z-2444 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0296,HOME-0296,,Household Nasser,household,,EG-29258 50%; Z-2471 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0297,HOME-0297,,Household Poulsen,household,,DK-23692 50%; Z-2476 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0298,HOME-0298,,Household Parra,household,,CO-20237 50%; Z-2489 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0299,HOME-0299,,Household O'Brien / O'Reilly,household,,IE-36912 50%; Z-2499 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0300,HOME-0300,,Household Collins,household,,IE-14061 50%; Z-2506 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0301,HOME-0301,,Household Tamm,household,,EE-83481 50%; Z-2516 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0302,HOME-0302,,Household Van den Heuvel,household,,NL-79755 50%; Z-2542 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0303,HOME-0303,,Household Kumar,household,,SG-82266 50%; Z-2578 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0304,HOME-0304,,Household Clausen / Jørgensen,household,,DK-57617 50%; Z-2608 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0305,HOME-0305,,Household Dupont / Fournier,household,,FR-59643 50%; Z-2611 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0306,HOME-0306,,Household Bauer,household,,DE-64518 50%; Z-2620 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0307,HOME-0307,,Household Jeppesen,household,,DK-48716 50%; Z-2653 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0308,HOME-0308,,Household Bergström / Danielsson,household,,SE-68161 50%; Z-2671 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0309,HOME-0309,,Household Van der Veen,household,,NL-84039 50%; Z-2674 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0310,HOME-0310,,Household Castillo / Vargas,household,,MX-70994 50%; Z-2684 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0311,HOME-0311,,Household Khan / Williams,household,,GB-70880 50%; Z-2687 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0312,HOME-0312,,Household Araya,household,,CL-71744 50%; Z-2714 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0313,HOME-0313,,Household Soliman,household,,EG-34311 50%; Z-2724 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0314,HOME-0314,,Household Pavlović / Perković,household,,HR-89480 50%; Z-2746 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0315,HOME-0315,,Household Karu,household,,EE-69940 50%; Z-2751 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0316,HOME-0316,,Household Mitt,household,,EE-89910 50%; Z-2779 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0317,HOME-0317,,Household Sabry,household,,EG-18611 50%; Z-2786 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0318,HOME-0318,,Household Carrasco,household,,CL-52757 50%; Z-2809 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0319,HOME-0319,,Household Morris,household,,GB-23741 50%; Z-2842 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0320,HOME-0320,,Household Navrátilová / Vlček,household,,CZ-87361 50%; Z-2928 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0321,HOME-0321,,Household Pérez,household,,MX-79949 50%; Z-2936 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0322,HOME-0322,,Household Fodor / Kis,household,,HU-36510 50%; Z-2939 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0323,HOME-0323,,Household Corpuz / Gonzales,household,,PH-15507 50%; Z-2988 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0324,HOME-0324,,Household Ryan,household,,AU-19337 50%; Z-3012 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0325,HOME-0325,,Household Batubara,household,,ID-14231 50%; Z-3021 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-SOLE-0009,SOLE-0009,,Compact Charter Lines: Bowline (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the light freighter Bowline.,2085-09-02
+HOME-0247,HOME-0247,,Household Balázs / Mészáros,household,,HU-97411 50%; Z-1434 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0248,HOME-0248,,Household Doyle / Kennedy,household,,IE-68979 50%; Z-1492 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0249,HOME-0249,,Household Fotiadou / Petrou,household,,GR-68379 50%; Z-1519 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0250,HOME-0250,,Household Nicolas,household,,FR-18861 50%; Z-1536 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0251,HOME-0251,,Household De Bruijn,household,,NL-31072 50%; Z-1562 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0252,HOME-0252,,Household Król,household,,PL-98773 50%; Z-1568 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0253,HOME-0253,,Household Fourie / Tshabalala,household,,ZA-86591 50%; Z-1584 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0254,HOME-0254,,Household Jurić / Marić,household,,HR-56164 50%; Z-1614 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0255,HOME-0255,,Household Chege / Onyango,household,,KE-20296 50%; Z-1644 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0256,HOME-0256,,Household Cardoso,household,,BR-94229 50%; Z-1660 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0257,HOME-0257,,Household Axelsson,household,,SE-91569 50%; Z-1669 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0258,HOME-0258,,Household Tu,household,,TW-43354 50%; Z-1685 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0259,HOME-0259,,Household Molina / Serrano,household,,ES-26669 50%; Z-1688 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0260,HOME-0260,,Household Khan,household,,IN-25286 50%; Z-1692 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0261,HOME-0261,,Household Mazibuko,household,,ZA-32029 50%; Z-1731 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0262,HOME-0262,,Household Mwangi,household,,KE-43648 50%; Z-1780 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0263,HOME-0263,,Household Yoshida,household,,JP-66415 50%; Z-1818 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0264,HOME-0264,,Household Kyriakou / Papanikolaou,household,,GR-64158 50%; Z-1825 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0265,HOME-0265,,Household Rotich,household,,KE-65883 50%; Z-1832 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0266,HOME-0266,,Household Beye / Diatta,household,,SN-48592 50%; Z-1875 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0267,HOME-0267,,Household Blanc / Guerin,household,,FR-61849 50%; Z-1908 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0268,HOME-0268,,Household Flores,household,,PH-61674 50%; Z-1934 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0269,HOME-0269,,Household Sandberg,household,,SE-97507 50%; Z-1941 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0270,HOME-0270,,Household Fraser / Reid,household,,CA-85121 50%; Z-1954 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0271,HOME-0271,,Household Moore / Robinson,household,,GB-67541 50%; Z-1963 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0272,HOME-0272,,Household Du Plessis / Kruger,household,,ZA-20179 50%; Z-1968 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0273,HOME-0273,,Household Green / Wilson,household,,GB-20397 50%; Z-2004 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0274,HOME-0274,,Household Jankowska / Jankowski,household,,PL-27191 50%; Z-2036 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0275,HOME-0275,,Household Ndungu,household,,KE-63533 50%; Z-2060 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0276,HOME-0276,,Household Andreassen / Lund,household,,NO-15911 50%; Z-2080 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0277,HOME-0277,,Household Jaworski,household,,PL-97911 50%; Z-2083 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0278,HOME-0278,,Household Hsiao,household,,TW-31738 50%; Z-2102 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0279,HOME-0279,,Household Thomas,household,,FR-52672 50%; Z-2122 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0280,HOME-0280,,Household Mutombo / Ngoy,household,,CD-69347 50%; Z-2141 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0281,HOME-0281,,Household Johnston / Lynch,household,,IE-82005 50%; Z-2152 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0282,HOME-0282,,Household Leone / Marino,household,,IT-99700 50%; Z-2164 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0283,HOME-0283,,Household Panagiotou,household,,GR-49109 50%; Z-2211 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0284,HOME-0284,,Household Lind,household,,SE-97107 50%; Z-2239 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0285,HOME-0285,,Household Kovář / Němec,household,,CZ-32290 50%; Z-2269 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0286,HOME-0286,,Household Mason / Wood,household,,GB-99881 50%; Z-2295 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0287,HOME-0287,,Household Bakken / Johansen,household,,NO-21219 50%; Z-2312 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0288,HOME-0288,,Household Mansour / Nehme,household,,LB-49423 50%; Z-2340 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0289,HOME-0289,,Household O'Doherty / Quinn,household,,IE-49035 50%; Z-2351 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0290,HOME-0290,,Household Quaye,household,,GH-85536 50%; Z-2369 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0291,HOME-0291,,Household Cooper,household,,US-51980 50%; Z-2380 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0292,HOME-0292,,Household Durand,household,,FR-65946 50%; Z-2412 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0293,HOME-0293,,Household Dione / Ka,household,,SN-29632 50%; Z-2415 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0294,HOME-0294,,Household Koch / Schwarz,household,,DE-21758 50%; Z-2431 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0295,HOME-0295,,Household Suárez,household,,AR-67863 50%; Z-2444 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0296,HOME-0296,,Household Nasser,household,,EG-29258 50%; Z-2471 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0297,HOME-0297,,Household Poulsen,household,,DK-23692 50%; Z-2476 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0298,HOME-0298,,Household Parra,household,,CO-20237 50%; Z-2489 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0299,HOME-0299,,Household O'Brien / O'Reilly,household,,IE-36912 50%; Z-2499 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0300,HOME-0300,,Household Collins,household,,IE-14061 50%; Z-2506 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0301,HOME-0301,,Household Tamm,household,,EE-83481 50%; Z-2516 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0302,HOME-0302,,Household Van den Heuvel,household,,NL-79755 50%; Z-2542 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0303,HOME-0303,,Household Kumar,household,,SG-82266 50%; Z-2578 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0304,HOME-0304,,Household Clausen / Jørgensen,household,,DK-57617 50%; Z-2608 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0305,HOME-0305,,Household Dupont / Fournier,household,,FR-59643 50%; Z-2611 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0306,HOME-0306,,Household Bauer,household,,DE-64518 50%; Z-2620 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0307,HOME-0307,,Household Jeppesen,household,,DK-48716 50%; Z-2653 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0308,HOME-0308,,Household Bergström / Danielsson,household,,SE-68161 50%; Z-2671 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0309,HOME-0309,,Household Van der Veen,household,,NL-84039 50%; Z-2674 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0310,HOME-0310,,Household Castillo / Vargas,household,,MX-70994 50%; Z-2684 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0311,HOME-0311,,Household Khan / Williams,household,,GB-70880 50%; Z-2687 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0312,HOME-0312,,Household Araya,household,,CL-71744 50%; Z-2714 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0313,HOME-0313,,Household Soliman,household,,EG-34311 50%; Z-2724 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0314,HOME-0314,,Household Pavlović / Perković,household,,HR-89480 50%; Z-2746 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0315,HOME-0315,,Household Karu,household,,EE-69940 50%; Z-2751 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0316,HOME-0316,,Household Mitt,household,,EE-89910 50%; Z-2779 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0317,HOME-0317,,Household Sabry,household,,EG-18611 50%; Z-2786 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0318,HOME-0318,,Household Carrasco,household,,CL-52757 50%; Z-2809 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0319,HOME-0319,,Household Morris,household,,GB-23741 50%; Z-2842 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0320,HOME-0320,,Household Navrátilová / Vlček,household,,CZ-87361 50%; Z-2928 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0321,HOME-0321,,Household Pérez,household,,MX-79949 50%; Z-2936 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0322,HOME-0322,,Household Fodor / Kis,household,,HU-36510 50%; Z-2939 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0323,HOME-0323,,Household Corpuz / Gonzales,household,,PH-15507 50%; Z-2988 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0324,HOME-0324,,Household Ryan,household,,AU-19337 50%; Z-3012 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0325,HOME-0325,,Household Batubara,household,,ID-14231 50%; Z-3021 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+SOLE-0009,SOLE-0009,,Compact Charter Lines: Bowline (single-ship company),sole trader,,CORP-0017 100%,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the light freighter Bowline.,2085-09-02
 SHIP-BOWLINE,SHIP-0027,PSV-LF-1106,Bowline,ship,Light Freighter,SOLE-0009,PLAN-0001,w służbie,2085-09-02,"A new light freighter of Compact Charter Lines, sister of Halyard, chartered for freight between Earth and Lassell Station.",2085-09-02
-HOME-0326,HOME-0326,,Household Pinto / Ramos,household,,BR-98757 50%; Z-3077 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0327,HOME-0327,,Household Du / Zhou,household,,CN-97501 50%; Z-3080 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-SOLE-0010,SOLE-0010,,Compact Charter Lines: Mainstay (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the slow freighter Mainstay.,2085-09-02
+HOME-0326,HOME-0326,,Household Pinto / Ramos,household,,BR-98757 50%; Z-3077 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0327,HOME-0327,,Household Du / Zhou,household,,CN-97501 50%; Z-3080 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+SOLE-0010,SOLE-0010,,Compact Charter Lines: Mainstay (single-ship company),sole trader,,CORP-0017 100%,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the slow freighter Mainstay.,2085-09-02
 SHIP-MAINSTAY,SHIP-0028,PSV-FS-2093,Mainstay,ship,Slow Freighter,SOLE-0010,PLAN-0001,w służbie,2085-09-02,"A slow freighter of Compact Charter Lines, bought in mid-life: the heavy hauler of the line, with eight hundred tonnes of hold.",2085-09-02
-HOME-0328,HOME-0328,,Household Lu / Zhang,household,,CN-19551 50%; Z-3091 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0329,HOME-0329,,Household Ding,household,,CN-83012 50%; Z-3102 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-SOLE-0011,SOLE-0011,,Compact Charter Lines: Lantern (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the passenger packet Lantern.,2085-09-02
+HOME-0328,HOME-0328,,Household Lu / Zhang,household,,CN-19551 50%; Z-3091 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0329,HOME-0329,,Household Ding,household,,CN-83012 50%; Z-3102 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+SOLE-0011,SOLE-0011,,Compact Charter Lines: Lantern (single-ship company),sole trader,,CORP-0017 100%,STN-59798,istnieje,2085-09-02,The single-ship company of Compact Charter Lines that owns the passenger packet Lantern.,2085-09-02
 SHIP-LANTERN,SHIP-0029,PSV-PK-1629,Lantern,ship,Passenger Packet,SOLE-0011,PLAN-0001,w służbie,2085-09-02,"A new passenger packet of Compact Charter Lines: forty passengers, mail and personal freight between Earth and the Neptune system.",2085-09-02
-HOME-0330,HOME-0330,,Household Lopez,household,,US-74114 50%; Z-3115 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0331,HOME-0331,,Household Jain / Saxena,household,,IN-83394 50%; Z-3123 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0332,HOME-0332,,Household Verma,household,,IN-11335 50%; Z-3138 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0333,HOME-0333,,Household Zhang / Zhao,household,,CN-87584 50%; Z-3162 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-HOME-0334,HOME-0334,,Household Yuan / Zhu,household,,CN-82787 50%; Z-3170 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-02,,2085-09-02
-CORP-0019,CORP-0019,,Irtysh Salvage & Tow,corporation,,udzialy.csv,STN-59798,istnieje,2085-09-03,,2085-09-03
-SOLE-0012,SOLE-0012,,Irtysh Salvage & Tow: Torres (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-03,,2085-09-03
+HOME-0330,HOME-0330,,Household Lopez,household,,US-74114 50%; Z-3115 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0331,HOME-0331,,Household Jain / Saxena,household,,IN-83394 50%; Z-3123 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0332,HOME-0332,,Household Verma,household,,IN-11335 50%; Z-3138 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0333,HOME-0333,,Household Zhang / Zhao,household,,CN-87584 50%; Z-3162 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+HOME-0334,HOME-0334,,Household Yuan / Zhu,household,,CN-82787 50%; Z-3170 50%,PLAN-0001,istnieje,2085-09-02,,2085-09-02
+CORP-0019,CORP-0019,,Irtysh Salvage & Tow,corporation,,Irtysh Holding 100%,STN-59798,istnieje,2085-09-03,,2085-09-03
+SOLE-0012,SOLE-0012,,Irtysh Salvage & Tow: Torres (single-ship company),sole trader,,CORP-0019 100%,STN-59798,istnieje,2085-09-03,,2085-09-03
 SHIP-TORRES,SHIP-0030,PSV-OT-1099,Torres,ship,Orbital Tug,SOLE-0012,STN-59798,w służbie,2085-09-03,"An orbital tug of Irtysh Salvage & Tow, towing hulls and doing salvage work at Lagrange Yards.",2085-09-03
-SOLE-0013,SOLE-0013,,Irtysh Salvage & Tow: Kristoffersen (single-ship company),sole trader,,udzialy.csv,STN-59798,istnieje,2085-09-03,,2085-09-03
+SOLE-0013,SOLE-0013,,Irtysh Salvage & Tow: Kristoffersen (single-ship company),sole trader,,CORP-0019 100%,STN-59798,istnieje,2085-09-03,,2085-09-03
 SHIP-KRISTOFFERSEN,SHIP-0031,PSV-OT-8793,Kristoffersen,ship,Orbital Tug,SOLE-0013,STN-59798,w służbie,2085-09-03,"An orbital tug of Irtysh Salvage & Tow, towing hulls and doing salvage work at Lagrange Yards.",2085-09-03
-HOME-0335,HOME-0335,,Household Chan / Morin,household,,CA-88054 50%; Z-3204 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-03,,2085-09-03
-HOME-0336,HOME-0336,,Household Jacobs / Pretorius,household,,ZA-57386 50%; Z-3212 50% (udzialy.csv),PLAN-0001,istnieje,2085-09-03,,2085-09-03
+HOME-0335,HOME-0335,,Household Chan / Morin,household,,CA-88054 50%; Z-3204 50%,PLAN-0001,istnieje,2085-09-03,,2085-09-03
+HOME-0336,HOME-0336,,Household Jacobs / Pretorius,household,,ZA-57386 50%; Z-3212 50%,PLAN-0001,istnieje,2085-09-03,,2085-09-03
 BANK-0003,BANK-0003,,"Charter Bank, Lagrange branch",bank,,Charter Bank (headquarters on Earth),STN-59798,istnieje,2085-09-09,"The Lagrange Yards branch of Charter Bank, holding the accounts of the station's residents and of the companies around it. Its books are kept as Twin Books, with a copy held by the Order.",2085-09-09
+CORP-0020,CORP-0020,,Varnholt L1 Exchange Operations,corporation,,CORP-0006,STN-21713,istnieje,2085-09-09,"The operating company of the Varnholt L1 Exchange, wholly owned by the Varnholt Consortium. It runs the port, the air, the water and the power, and lives on docking, transfer and cargo fees and on the rent of its tenants.",2085-09-09
+HOME-0337,HOME-0337,,Household Balogun / Okeke,household,,NG-71240 50%; Z-3324 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0338,HOME-0338,,Household Gill / Miller,household,,CA-78950 50%; Z-3330 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0339,HOME-0339,,Household Peterson,household,,US-77311 50%; Z-3355 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0340,HOME-0340,,Household Domínguez,household,,MX-68825 50%; Z-3359 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0341,HOME-0341,,Household Ouellet,household,,CA-31398 50%; Z-3366 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0342,HOME-0342,,Household Murphy,household,,CA-35976 50%; Z-3381 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0343,HOME-0343,,Household Schulze,household,,DE-26220 50%; Z-3391 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0344,HOME-0344,,Household Johnson,household,,CA-18329 50%; Z-3400 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0345,HOME-0345,,Household Heo,household,,KR-25572 50%; Z-3422 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0346,HOME-0346,,Household Garcia,household,,PH-35033 50%; Z-3437 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0347,HOME-0347,,Household Guzmán / Rojas,household,,MX-89891 50%; Z-3444 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0348,HOME-0348,,Household Lubis,household,,ID-80399 50%; Z-3452 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0349,HOME-0349,,Household Díaz,household,,CL-12484 50%; Z-3456 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0350,HOME-0350,,Household Davis / Thompson,household,,GB-92461 50%; Z-3460 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0351,HOME-0351,,Household Robinson,household,,US-64614 50%; Z-3472 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0352,HOME-0352,,Household Castaño,household,,CO-91684 50%; Z-3488 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0353,HOME-0353,,Household Juárez / Reyes,household,,MX-79779 50%; Z-3491 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0354,HOME-0354,,Household Kiều / Trịnh,household,,VN-72922 50%; Z-3504 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0355,HOME-0355,,Household Fuchs,household,,DE-84035 50%; Z-3555 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0356,HOME-0356,,Household Gagnon,household,,CA-17541 50%; Z-3588 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0357,HOME-0357,,Household Carter,household,,US-37212 50%; Z-3592 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0358,HOME-0358,,Household Cruz,household,,US-57709 50%; Z-3598 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0359,HOME-0359,,Household Nguyen / Reyes,household,,US-35830 50%; Z-3604 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0360,HOME-0360,,Household Morales / Turner,household,,US-96509 50%; Z-3609 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0361,HOME-0361,,Household Mukherjee,household,,IN-81749 50%; Z-3660 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0362,HOME-0362,,Household Morales / Sánchez,household,,MX-47598 50%; Z-3669 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0363,HOME-0363,,Household Fortin / Williams,household,,CA-77836 50%; Z-3677 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0364,HOME-0364,,Household Joubert,household,,ZA-82803 50%; Z-3710 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0365,HOME-0365,,Household Garcia,household,,FR-91392 50%; Z-3728 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0366,HOME-0366,,Household Howard / Murphy,household,,US-39863 50%; Z-3735 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+CORP-0021,CORP-0021,,"Third Signature Assurance, L1 office",corporation,,CORP-0002,STN-21713,istnieje,2085-09-09,"The space office of Third Signature Assurance. It insures hulls and voyages at the port of the Varnholt L1 Exchange, surveys damage and settles claims for ships that never come down to Earth.",2085-09-09
+HOME-0367,HOME-0367,,Household Roy,household,,CA-34154 50%; Z-3764 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0368,HOME-0368,,Household Hoàng / Phạm,household,,VN-76147 50%; Z-3782 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+CORP-0022,CORP-0022,,Concord World News,corporation,,Concord Trust,PLAN-0001,istnieje,2085-09-09,"Concord World News, the news network of Geneva, founded in 2041 and owned by the Concord Trust. Home of The Evening Desk. Its reports carry no seal of the Order.",before mission
+CORP-0023,CORP-0023,,"Concord World News, L1 bureau",corporation,,CORP-0022,STN-21713,istnieje,2085-09-09,"The space newsroom of Concord World News, at the Varnholt L1 Exchange. Two field crews and a small studio cover the ports, the ships and the people between Earth and the Moon.",2085-09-09
+HOME-0369,HOME-0369,,Household Côté / Stewart,household,,CA-87319 50%; Z-3787 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0370,HOME-0370,,Household Châu / Lương,household,,VN-31150 50%; Z-3810 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0371,HOME-0371,,Household Stewart,household,,US-42823 50%; Z-3815 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+CORP-0024,CORP-0024,,"Solar Research Bureau, L1 branch",corporation,,FAC-0001,STN-21713,istnieje,2085-09-09,"The research branch of the Solar Research Bureau at the Varnholt L1 Exchange, separate from the work aboard UNS Halley. Two teams share its laboratory and its weightless workshop: one on life support that feeds itself, one on smelting metal in orbit.",2085-09-09
+HOME-0372,HOME-0372,,Household Clarke / Singh,household,,CA-28329 50%; Z-3823 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0373,HOME-0373,,Household Chu / Vũ,household,,VN-41523 50%; Z-3840 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0374,HOME-0374,,Household Parker / Perez,household,,US-71883 50%; Z-3846 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0375,HOME-0375,,Household Njenga,household,,KE-68017 50%; Z-3854 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0376,HOME-0376,,Household Ramos / Torres,household,,MX-54267 50%; Z-3867 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0377,HOME-0377,,Household Mason / Wilson,household,,GB-80230 50%; Z-3873 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0378,HOME-0378,,Household Dijkstra / Janssen,household,,NL-13011 50%; Z-3889 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0379,HOME-0379,,Household Baek,household,,KR-95679 50%; Z-3905 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0380,HOME-0380,,Household Gill,household,,CA-97210 50%; Z-3908 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0381,HOME-0381,,Household Rodríguez,household,,AR-64805 50%; Z-3914 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0382,HOME-0382,,Household Iglesias / Muñoz,household,,ES-45402 50%; Z-3937 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0383,HOME-0383,,Household Baker / Green,household,,US-89876 50%; Z-3942 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0384,HOME-0384,,Household Kwiatkowska / Kwiatkowski,household,,PL-18823 50%; Z-3947 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0385,HOME-0385,,Household Okonkwo / Yusuf,household,,NG-77708 50%; Z-3959 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0386,HOME-0386,,Household Murphy,household,,CA-97678 50%; Z-3965 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
+HOME-0387,HOME-0387,,Household Sánchez,household,,MX-94645 50%; Z-3980 50%,PLAN-0001,istnieje,2085-09-09,,2085-09-09
