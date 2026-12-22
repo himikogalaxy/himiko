@@ -36,7 +36,7 @@ FAC-0001,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0001,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0001,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,dna_repair_drugs,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0001,dna_storage,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -143,7 +143,7 @@ FAC-0001,unmanned_warships,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,vactrains,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0001,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0001,weather_engineering,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,zero_g_factories,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0002,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -290,7 +290,7 @@ FAC-0002,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,vactrains,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0002,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0002,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0002,weather_engineering,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0002,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,zero_g_factories,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -330,7 +330,7 @@ FAC-0003,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0003,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0003,direct_air_capture,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,dna_repair_drugs,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,dna_storage,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -366,7 +366,7 @@ FAC-0003,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,learning_chips,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,ledgers,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,lifeboats,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0003,local_terraforming,4,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0003,local_terraforming,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,lunar_bases,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,magsail_braking,3,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,mcp_suits,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -437,7 +437,7 @@ FAC-0003,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,vactrains,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0003,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0003,weather_engineering,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,zero_g_factories,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0004,cold_imprints,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -597,7 +597,7 @@ FAC-0006,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,vactrains,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0006,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0006,weather_engineering,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0006,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,zero_g_factories,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -744,7 +744,7 @@ FAC-0007,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,vactrains,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0007,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0007,weather_engineering,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0007,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,zero_g_factories,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -783,7 +783,7 @@ FAC-0008,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0008,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,dna_repair_drugs,5,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,dna_storage,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -889,7 +889,7 @@ FAC-0008,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,vactrains,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0008,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,weather_engineering,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,zero_g_factories,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -928,7 +928,7 @@ FAC-0009,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,direct_air_capture,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,dna_repair_drugs,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,dna_storage,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -964,7 +964,7 @@ FAC-0009,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,learning_chips,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,ledgers,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,lifeboats,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,local_terraforming,3,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,local_terraforming,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,lunar_bases,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,magsail_braking,2,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,mcp_suits,8,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1035,7 +1035,7 @@ FAC-0009,unmanned_warships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,vactrains,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,weather_engineering,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,zero_g_factories,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1074,7 +1074,7 @@ FAC-0010,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,dna_repair_drugs,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,dna_storage,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1180,7 +1180,7 @@ FAC-0010,unmanned_warships,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,vactrains,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,vertical_farms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,weather_engineering,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,zero_g_factories,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,advanced_eva,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1219,7 +1219,7 @@ FAC-0011,deep_probes,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,desalination,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,dhe3_drive,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,direct_air_capture,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,direct_air_capture,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,dna_repair_drugs,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,dna_storage,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1255,7 +1255,7 @@ FAC-0011,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,learning_chips,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,ledgers,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,lifeboats,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,local_terraforming,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,local_terraforming,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,lunar_bases,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,magsail_braking,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,mcp_suits,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1325,7 +1325,7 @@ FAC-0011,unmanned_warships,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,vactrains,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,vertical_farms,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,warm_archive,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,weather_engineering,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,weather_engineering,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,whipple_ice,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,zero_g_factories,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,advanced_eva,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1364,7 +1364,7 @@ FAC-0012,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,dna_repair_drugs,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,dna_storage,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1471,6 +1471,6 @@ FAC-0012,unmanned_warships,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,vactrains,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,vertical_farms,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,weather_engineering,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,weather_engineering,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,whipple_ice,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,zero_g_factories,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10

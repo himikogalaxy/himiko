@@ -94,7 +94,7 @@ printed_armor,Printed armor and adaptive vests,military,small,ENG,printing_3d,no
 osint,Satellite reconnaissance and OSINT,military,small,COM;INV,sat_internet,no,2030,,,,,,,,,,,2085-08-22
 nonlethal,Non-lethal incapacitating weapons,military,small,ENG;DOC,,no,2026,,,,,,,,,,,2085-09-10
 cold_ignition,Cold Ignition and self-destruct,military,small,ENG;ELE,,no,2072,,,,,,,,,,,2085-08-23
-weather_engineering,Weather engineering,climate,large,PHY;ENG,,no,2049,,,,,,,,,,,2085-08-22
+weather_engineering,Weather engineering,climate,large,PHY;ENG,,no,,,,,,,,,,,,2085-09-10
 local_terraforming,"Local terraforming (Mars, Moon)",climate,giant,BIO;ENG,lunar_bases;closed_loop,no,,,,,,,,,,,,2085-08-22
 flexible_screens,Flexible screens and e-paper,everyday,small,ELE,,no,2040,,,,,,,,,,,2085-08-22
 smart_homes,Smart homes,everyday,small,ELE,,no,2033,,,,,,,,,,,2085-08-22
