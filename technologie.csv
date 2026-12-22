@@ -83,7 +83,7 @@ precision_farming,Precision agriculture,food,small,ELE;BIO,transport_drones,no,2
 desalination,Large-scale desalination,food,medium,ENG,,no,2020,,,,,,,,,,,2085-09-10
 space_hydroponics,Space hydroponics,food,medium,BIO;LSU,vertical_farms,no,canon,,,,,,,,,,,2085-08-22
 electric_planes,Electric regional aircraft,transport,medium,ENG,sodium_ion_battery,no,2044,,,,,,,,,,,2085-08-22
-rotor_ships,Rotor-sail and hydrogen ships,transport,medium,ENG,,no,2041,,,,,,,,,,,2085-08-22
+rotor_ships,Rotor-sail and hydrogen ships,transport,medium,ENG,,no,2026,,,,,,,,,,,2085-09-10
 vactrains,Vacuum trains and short maglev,transport,large,ENG,hts_cables,no,2052,,,,,,,,,,,2085-08-22
 hypersonic,Hypersonic missiles,military,medium,ENG,,no,2038,,,,,,,,,,,2085-08-22
 unmanned_warships,Unmanned warships and underwater drones,military,large,ENG;ELE,autonomous_vehicles,no,2041,,,,,,,,,,,2085-08-22
