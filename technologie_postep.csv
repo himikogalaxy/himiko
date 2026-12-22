@@ -109,7 +109,7 @@ FAC-0001,printed_armor,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,pulsed_fusion,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,quantum_computers,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0001,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0001,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-23
@@ -121,7 +121,7 @@ FAC-0001,reusable_rockets,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,rift_detectors,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,rotor_ships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,rt_superconductors,3,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0001,sat_internet,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0001,sat_internet,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,seed_ship,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,self_healing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,senolytics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -403,7 +403,7 @@ FAC-0003,printed_armor,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,pulsed_fusion,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,quantum_computers,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0003,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0003,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-23
@@ -778,7 +778,7 @@ FAC-0008,de_extinction,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,debris_defence,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,debris_sweepers,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,deep_geothermal,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0008,deep_laser_comm,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,deep_laser_comm,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -848,7 +848,7 @@ FAC-0008,orbital_smelting,5,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,osint,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,perovskite_solar,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,persistent_vr,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0008,planetary_relays,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,planetary_relays,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,power_beaming,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,pq_crypto,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,precision_farming,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -856,7 +856,7 @@ FAC-0008,printed_armor,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,pulsed_fusion,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,quantum_computers,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0008,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-24
@@ -923,7 +923,7 @@ FAC-0009,de_extinction,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,debris_defence,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,debris_sweepers,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,deep_geothermal,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0009,deep_laser_comm,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,deep_laser_comm,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -993,7 +993,7 @@ FAC-0009,orbital_smelting,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,osint,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,perovskite_solar,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,persistent_vr,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,planetary_relays,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,planetary_relays,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,power_beaming,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,pq_crypto,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,precision_farming,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1001,7 +1001,7 @@ FAC-0009,printed_armor,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,pulsed_fusion,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,quantum_computers,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0009,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-24
@@ -1013,7 +1013,7 @@ FAC-0009,reusable_rockets,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,rift_detectors,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,rotor_ships,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,rt_superconductors,3,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0009,sat_internet,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,sat_internet,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,seed_ship,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,self_healing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,senolytics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1069,7 +1069,7 @@ FAC-0010,de_extinction,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,debris_defence,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,debris_sweepers,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,deep_geothermal,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0010,deep_laser_comm,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,deep_laser_comm,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1139,7 +1139,7 @@ FAC-0010,orbital_smelting,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,osint,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,perovskite_solar,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,persistent_vr,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,planetary_relays,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,planetary_relays,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,power_beaming,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,pq_crypto,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,precision_farming,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1147,7 +1147,7 @@ FAC-0010,printed_armor,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,pulsed_fusion,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,quantum_computers,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0010,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,quantum_links,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-09-02
@@ -1158,7 +1158,7 @@ FAC-0010,reusable_rockets,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,rift_detectors,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,rotor_ships,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,rt_superconductors,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0010,sat_internet,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,sat_internet,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,seed_ship,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,self_healing,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,senolytics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1214,7 +1214,7 @@ FAC-0011,de_extinction,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,debris_defence,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,debris_sweepers,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,deep_geothermal,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0011,deep_laser_comm,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,deep_laser_comm,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,deep_probes,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,desalination,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1251,7 +1251,7 @@ FAC-0011,hypersonic,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,ion_drives,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,lab_meat,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,large_printing,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,laser_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,laser_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,learning_chips,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,ledgers,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,lifeboats,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1260,7 +1260,7 @@ FAC-0011,lunar_bases,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,magsail_braking,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,mcp_suits,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,memory_market,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0011,mesh,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,mesh,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,metallic_hydrogen,1,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,metamaterials,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,microgrid,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1284,7 +1284,7 @@ FAC-0011,orbital_smelting,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,osint,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,perovskite_solar,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,persistent_vr,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,planetary_relays,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,planetary_relays,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,power_beaming,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,pq_crypto,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,precision_farming,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1292,7 +1292,7 @@ FAC-0011,printed_armor,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,pulsed_fusion,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,quantum_computers,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0011,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,quantum_links,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,quiet_cure,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,radiation_shielding,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,radiation_suit,8,full,,2085-08-23,0·308 ATR,tak,,2085-09-02
@@ -1303,7 +1303,7 @@ FAC-0011,reusable_rockets,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,rift_detectors,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,rotor_ships,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,rt_superconductors,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0011,sat_internet,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0011,sat_internet,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,seed_ship,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,self_healing,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,senolytics,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1359,7 +1359,7 @@ FAC-0012,de_extinction,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,debris_defence,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,debris_sweepers,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,deep_geothermal,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,deep_laser_comm,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,deep_laser_comm,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,deep_probes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1429,7 +1429,7 @@ FAC-0012,orbital_smelting,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,osint,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,perovskite_solar,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,persistent_vr,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,planetary_relays,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,planetary_relays,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,power_beaming,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,pq_crypto,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,precision_farming,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1437,7 +1437,7 @@ FAC-0012,printed_armor,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,printing_3d,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,pulsed_fusion,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,quantum_computers,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0012,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,quantum_links,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-09-02
@@ -1449,7 +1449,7 @@ FAC-0012,reusable_rockets,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,rift_detectors,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,rotor_ships,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,rt_superconductors,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
-FAC-0012,sat_internet,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,sat_internet,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,seed_ship,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,self_healing,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,senolytics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02

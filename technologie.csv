@@ -37,8 +37,8 @@ mirror_net,Mirror Net,information,medium,ELE;COM,deepfakes,no,2046,,,,,,,,,,,208
 named_net,Named Net (identity login),information,medium,ELE;CRY,biometrics;pq_crypto,no,canon,,,,,,,,,,,2085-08-22
 memory_market,Memory Market,information,medium,ELE;REC,dna_storage,no,2072,,,,,,,,,,,2085-08-23
 sat_internet,Satellite internet constellations,communications,medium,ELE;COM,reusable_rockets,no,2030,,,,,,,,,,,2085-08-22
-mesh,Mesh networks without operators,communications,small,COM,,no,2029,,,,,,,,,,,2085-08-22
-laser_links,Shortwave radio and laser links,communications,small,COM;ELE,,no,2029,,,,,,,,,,,2085-08-22
+mesh,Mesh networks without operators,communications,small,COM,,no,2026,,,,,,,,,,,2085-09-10
+laser_links,Shortwave radio and laser links,communications,small,COM;ELE,,no,2026,,,,,,,,,,,2085-09-10
 quantum_links,Quantum (cold) fibre links,communications,medium,PHY;COM,laser_links;quantum_computers,no,2054,,,,,,,,,,,2085-08-22
 planetary_relays,Planetary relay networks,communications,large,COM;ENG,sat_internet,no,2064,,,,,,,,,,,2085-08-22
 deep_laser_comm,Deep-space laser communication,communications,medium,COM;AST,laser_links;planetary_relays,no,canon,,,,,,,,,,,2085-08-22
@@ -140,7 +140,7 @@ bone_loss_therapy,Microgravity bone-loss therapy,medicine,medium,BIO;DOC,orbital
 dna_repair_drugs,Radiation DNA-repair drugs,medicine,medium,BIO;DOC,quiet_cure;radiation_shielding,no,2076,,,,,,,,,,,2085-08-24
 mini_magnetosphere,Mini-magnetosphere,space_shield,large,PHY;ELE,storm_coil,no,,,,,,,,,,,,2085-08-24
 magsail_braking,Magnetic sail braking,space_drive,large,PHY;ENG,storm_coil;ion_drives,no,,,,,,,,,,,,2085-08-24
-dtn,Delay-tolerant networking,communications,small,COM,deep_laser_comm,no,2040,,,,,,,,,,,2085-08-24
+dtn,Delay-tolerant networking,communications,small,COM,laser_links,no,2026,,,,,,,,,,,2085-09-10
 zero_g_factories,Zero-g fibre and crystal factories,production,medium,ENG;PHY,commercial_stations,no,2045,,,,,,,,,,,2085-08-24
 direct_air_capture,Direct air capture,climate,large,ENG,smr,no,2035,,,,,,,,,,,2085-08-24
 suborbital_p2p,Suborbital point-to-point rockets,transport,medium,ENG,reusable_rockets,no,2042,,,,,,,,,,,2085-08-24
