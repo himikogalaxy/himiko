@@ -610,7 +610,7 @@ async function teczka(q){
  h+=sec('Wykształcenie',my('ludzie_wyksztalcenie.csv').map(x=>'<p>'+esc(x.wyksztalcenie)+'</p>').join('')||'<p class="note">brak</p>');
  const lifeJ=Object.assign({},life);delete lifeJ.numer;const hid=lifeJ.reputacja_ukryta;
  h+=sec('Życie, zdrowie, morale',kv(lifeJ));
- h+=sec('Rodzina na Ziemi',tab(my('krewni_ziemia.csv','krewny_osoby'),['imie','nazwisko','relacja','rok_urodzenia','zyje','gdzie','uwaga']));
+ h+=sec('Rodzina na Ziemi',tab(my('krewni_ziemia.csv','krewny_osoby'),['imie','nazwisko','relacja','data_urodzenia','zyje','gdzie','uwaga']));
  const rod=my('rodzicielstwo.csv'); if(rod.length)h+=sec('Parenthood (blood ties)',kv(rod[0]),true);
  h+=sec('Relacje',tab(rel,['z_kim','typ','sila_1_5','jawne','od_kiedy','para'],x=>x.jawne==='nie'));
  const ci=my('ludzie_cialo.csv')[0];h+=sec('Ciało i ulepszenia',(ci?kv(ci,new Set(['numer'])):'')+tab(my('ludzie_ulepszenia.csv'),['ulepszenie','uwaga'],x=>/hidden|ukryt|illegal|nielegal/i.test(x.uwaga||'')));
