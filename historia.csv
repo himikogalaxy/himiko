@@ -1288,6 +1288,7 @@ CORP-0023,2085-09-09,0·325 ATR,arrival,1,Registered: corporation (Concord World
 CORP-0024,2085-09-09,0·325 ATR,arrival,1,Registered: corporation
 CORP-0025,2085-09-10,0·326 ATR,arrival,1,Registered: corporation
 CORP-0026,2085-09-10,0·326 ATR,arrival,1,Registered: corporation (Merchant Fleet Academy)
+CORP-0027,2085-09-11,0·327 ATR,arrival,1,Registered: corporation
 CZ-0001,2047-07-06,38·260 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
@@ -5859,17 +5860,17 @@ VEH-0003,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0004,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0005,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0006,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0006,2085-08-25,0·310 ATR,failure,1,"LS-LD-1: minor vehicle failure — FAILURE VEH-0006 Drive: minor (working), 10 working days: slower, higher energy use"
+VEH-0006,2085-08-25,0·310 ATR,failure,1,"LS-LD-1: minor failure of the drive. Slower, higher energy use. About 10 working days of repair."
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Failure: Drive
 VEH-0006,2085-08-29,0·314 ATR,failure,1,Repaired: Drive
 VEH-0006,2085-09-11,0·327 ATR,failure,2,Heavy vehicle failure
 VEH-0006,2085-09-11,0·327 ATR,failure,2,Failure: Life support
 VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0007,2085-08-26,0·311 ATR,failure,2,"LS-LD-2: heavy vehicle failure — FAILURE VEH-0007 Work tool: heavy (working), 30 working days: attachment out of action (bucket, drum, hook), machine grounded for repair; vehicle grounded for repair"
+VEH-0007,2085-08-26,0·311 ATR,failure,2,"LS-LD-2: heavy failure of the work tool. Attachment out of action (bucket, drum, hook), machine grounded for repair. About 30 working days of repair."
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool
 VEH-0007,2085-09-06,0·322 ATR,failure,1,Repaired: Work tool
 VEH-0008,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0008,2085-08-24,0·309 ATR,failure,1,"LS-TG-1: minor vehicle failure — FAILURE VEH-0008 Drive: minor (working), 10 working days: slower, higher energy use"
+VEH-0008,2085-08-24,0·309 ATR,failure,1,"LS-TG-1: minor failure of the drive. Slower, higher energy use. About 10 working days of repair."
 VEH-0008,2085-08-24,0·309 ATR,failure,1,Failure: Drive
 VEH-0008,2085-08-26,0·311 ATR,failure,1,Repaired: Drive
 VN-15220,2034-04-14,51·177 BTR,birth,1,Born (VN)
