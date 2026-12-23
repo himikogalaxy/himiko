@@ -1,28 +1,28 @@
 kod,nazwa,nazwa_pl,zasada
-CMD,Command,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-HLM,Ship helm,,"level 1–10, each +10% to a d100 roll; result at most 95%; icon: silver wings"
-SCR,Small craft and fighters,,"level 1–10, each +10% to a d100 roll; result at most 95%; plus experience in flight hours; icon: gold wings"
-CIV,Civil piloting,,"level 1–10, each +10% to a d100 roll; result at most 95%; icon: bronze wings"
-NAV,Navigation,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-ENG,Engineering,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-ELE,Electronics,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-EVA,Spacewalk,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-LSU,Life support,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-DOC,Medical doctor,,"level 1–10, each +10% to a d100 roll; result at most 95%; icon: green cross"
-CAR,Care,,"level 1–10, each +10% to a d100 roll; result at most 95%; icon: red cross"
-BIO,Biology,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-AST,Astronomy,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-PHY,Physics,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-RES,Research,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-COM,Communications,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-CRY,Ciphers,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-REC,Records,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-WRI,Writing,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-SEC,Security,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-CBT,Close combat,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-INV,Investigation,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-LOG,Logistics,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-COO,Cooking,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-SOC,People,,"level 1–10, each +10% to a d100 roll; result at most 95%"
-FIR,Firefighting,,"level 1–10, each +10% to a d100 roll; result at most 95%; icon: flame"
-DRV,Ground vehicles,,"level 1–10, each +10% to a d100 roll; result at most 95%; rovers and machines (excavator, loaders, tug); failure multiplier as for a pilot: 1.5 − 0.1 × level"
+CMD,Command,,
+HLM,Ship helm,,
+SCR,Small craft and fighters,,
+CIV,Civil piloting,,
+NAV,Navigation,,
+ENG,Engineering,,
+ELE,Electronics,,
+EVA,Spacewalk,,
+LSU,Life support,,
+DOC,Medical doctor,,
+CAR,Care,,
+BIO,Biology,,
+AST,Astronomy,,
+PHY,Physics,,
+RES,Research,,
+COM,Communications,,
+CRY,Ciphers,,
+REC,Records,,
+WRI,Writing,,
+SEC,Security,,
+CBT,Close combat,,
+INV,Investigation,,
+LOG,Logistics,,
+COO,Cooking,,
+SOC,People,,
+FIR,Firefighting,,
+DRV,Ground vehicles,,

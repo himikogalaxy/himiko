@@ -1,13 +1,10 @@
 klucz,wartosc
-czas,standardowy (uniwersalny); czasy lokalne planet to tylko przeliczenie
 dzien_zero,"2084-10-19, the whole day (Thursday); the Opening at 21:47 Port time"
 godzina_otwarcia,"21:47 Port time: the moment of the anniversary of the Opening (commemorations), not the day boundary"
 rachuba_zakonu,the Order counts the year from the day after the Opening (Year One of the Order from 20.10.2085); fleet: 1·000 ATR = 19.10.2085; the one-day difference is intentional
 zapis_daty,"Year·Day ATR, e.g. 0·300 ATR; before the Rift BTR"
 doba,"24 hours, midnight to midnight Port time (an ATR day = the whole calendar date)"
 tydzien,"7 days, Earth names, continuous with Earth"
-krok,dowolny (dni); bez tur
 rama_kroniki,10·027 ATR
 teraz_atr,0·327 ATR
 teraz_ziemia,2085-09-11
-teraz_dzien_tygodnia,wtorek

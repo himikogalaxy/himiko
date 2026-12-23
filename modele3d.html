@@ -1791,6 +1791,7 @@ function linkiOsob(root){if(!OS)return;var w=document.createTreeWalker(root||doc
     if(!ok)return;f.appendChild(document.createTextNode(s.slice(last)));n.parentNode.replaceChild(f,n)})}
 var czeka=null;function poprawki(){czeka=null;bezKroniki();tekst();kodyN(document.body);tabele();kolumny();skroty();linkiOsob();podp()}
 function obserwuj(){new MutationObserver(function(ms){if(KD)for(var i=0;i<ms.length;i++)for(var j=0;j<ms[i].addedNodes.length;j++)kodyN(ms[i].addedNodes[j]);   // kody zdejmowane od razu, zanim przeglądarka narysuje stronę
+  if(L!=='pl'&&/^(records|people|units)$/.test(D)){bezKroniki();for(i=0;i<ms.length;i++)for(j=0;j<ms[i].addedNodes.length;j++)if(ms[i].addedNodes[j].nodeType===1)tekst(ms[i].addedNodes[j])}   // teczka i rejestr mają w kodzie polskie podpisy: tłumaczone od razu, bo na wolniejszym telefonie migały po polsku (Himiko Przeglądarka 14, P766)
   if(!czeka)czeka=setTimeout(poprawki,60)}).observe(document.body,{childList:true,subtree:true,characterData:false})}
 // strona modeli: przycisk „Teczka” dla wybranej jednostki; teczka statku: przycisk „Model 3D”
 function modele(){var g=$('.gora');if(!g)return;var s=document.createElement('span');s.id='hk-model-akcje';g.appendChild(s);

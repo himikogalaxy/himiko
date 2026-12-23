@@ -391,26 +391,26 @@ DE-91590,"Vocational school, Munich"
 CN-49315,"Vocational school, Chengdu"
 CN-82517,"Vocational school, Chengdu"
 CN-98971,"Vocational school, Chengdu"
-JP-75976,"Lassell Station school, Sendai"
-JP-91047,"Lassell Station school, Kyoto"
-RU-90408,"Lassell Station school, Novosibirsk"
-RU-22987,"Lassell Station school, Novosibirsk"
-IE-98492,"Lassell Station school, Cork"
-IE-99993,"Lassell Station school, Dublin"
-IE-91781,"Lassell Station school, Cork"
-IE-82934,"Lassell Station school, Dublin"
-KR-84268,"Lassell Station school, Busan"
-KR-85118,"Lassell Station school, Busan"
-CN-23024,"Lassell Station school, Chengdu"
-CN-60257,"Lassell Station school, Chengdu"
-CN-30647,"Lassell Station school, Chengdu"
-CN-72931,"Lassell Station school, Chengdu"
-IT-39434,"Lassell Station school, Turin"
-IT-43341,"Lassell Station school, Turin"
-CN-82036,"Lassell Station school, Chengdu"
-CN-57963,"Lassell Station school, Chengdu"
-CN-31835,"Lassell Station school, Chengdu"
-CN-12921,"Lassell Station school, Chengdu"
+JP-75976,Lassell Station school
+JP-91047,Lassell Station school
+RU-90408,Lassell Station school
+RU-22987,Lassell Station school
+IE-98492,Lassell Station school
+IE-99993,Lassell Station school
+IE-91781,Lassell Station school
+IE-82934,Lassell Station school
+KR-84268,Lassell Station school
+KR-85118,Lassell Station school
+CN-23024,Lassell Station school
+CN-60257,Lassell Station school
+CN-30647,Lassell Station school
+CN-72931,Lassell Station school
+IT-39434,Lassell Station school
+IT-43341,Lassell Station school
+CN-82036,Lassell Station school
+CN-57963,Lassell Station school
+CN-31835,Lassell Station school
+CN-12921,Lassell Station school
 CN-35435,"Order school, China"
 CN-35547,"Order school, Chengdu"
 BD-24729,"Order school, Dhaka"
@@ -1275,163 +1275,163 @@ GB-61516,"Merchant fleet academy, Edinburgh"
 PH-64291,"Fleet technical school, Philippines"
 CN-27354,"Vocational school, Chengdu"
 CN-23546,"Medical school, China"
-AR-58089,"L1 Community School, Buenos Aires"
-AU-45447,"L1 Community School, Australia"
-BR-39765,"L1 Community School, São Paulo"
-BR-43923,"L1 Community School, São Paulo"
-BR-45568,"L1 Community School, São Paulo"
-BR-85298,"L1 Community School, São Paulo"
-CA-14134,"L1 Community School, Canada"
-CA-71938,"L1 Community School, Canada"
-CD-33662,"L1 Community School, DR Congo"
-CD-51596,"L1 Community School, DR Congo"
-CL-33589,"L1 Community School, Santiago"
-CL-37670,"L1 Community School, Santiago"
-CO-33685,"L1 Community School, Bogotá"
-CO-62853,"L1 Community School, Bogotá"
-CZ-37820,"L1 Community School, Brno"
-CZ-45789,"L1 Community School, Brno"
-CZ-49243,"L1 Community School, Brno"
-CZ-65955,"L1 Community School, Brno"
-CZ-69072,"L1 Community School, Brno"
-CZ-81202,"L1 Community School, Brno"
-CZ-87621,"L1 Community School, Brno"
-CZ-94939,"L1 Community School, Brno"
-CZ-98009,"L1 Community School, Brno"
-DE-17195,"L1 Community School, Hamburg"
-DE-23272,"L1 Community School, Munich"
-DE-31318,"L1 Community School, Munich"
-DE-90308,"L1 Community School, Munich"
-DE-90379,"L1 Community School, Hamburg"
-DE-94790,"L1 Community School, Hamburg"
-DK-26896,"L1 Community School, Copenhagen"
-DK-29239,"L1 Community School, Aarhus"
-DK-48306,"L1 Community School, Copenhagen"
-DK-72093,"L1 Community School, Aarhus"
-DK-89190,"L1 Community School, Copenhagen"
-DK-91738,"L1 Community School, Copenhagen"
-EE-36009,"L1 Community School, Tallinn"
-EE-72016,"L1 Community School, Tallinn"
-EE-79470,"L1 Community School, Tallinn"
-EG-84226,"L1 Community School, Cairo"
-EG-85876,"L1 Community School, Cairo"
-EG-98920,"L1 Community School, Cairo"
-ES-13756,"L1 Community School, Valencia"
-ES-41873,"L1 Community School, Madrid"
-ES-75889,"L1 Community School, Madrid"
-ES-99735,"L1 Community School, Valencia"
-ET-27273,"L1 Community School, Ethiopia"
-ET-59908,"L1 Community School, Ethiopia"
-FR-10695,"L1 Community School, France"
-FR-19999,"L1 Community School, France"
-FR-25610,"L1 Community School, France"
-FR-33391,"L1 Community School, France"
-FR-42246,"L1 Community School, France"
-FR-51531,"L1 Community School, France"
-FR-57034,"L1 Community School, France"
-FR-82941,"L1 Community School, France"
-FR-99946,"L1 Community School, France"
-GB-13279,"L1 Community School, Edinburgh"
-GB-31364,"L1 Community School, Edinburgh"
-GB-49737,"L1 Community School, Edinburgh"
-GB-56167,"L1 Community School, Edinburgh"
-GB-60533,"L1 Community School, Edinburgh"
-GB-66853,"L1 Community School, Bristol"
-GB-67298,"L1 Community School, Edinburgh"
-GB-71761,"L1 Community School, Edinburgh"
-GB-77580,"L1 Community School, Bristol"
-GB-80872,"L1 Community School, Bristol"
-GH-33023,"L1 Community School, Kumasi"
-GR-17606,"L1 Community School, Athens"
-GR-29035,"L1 Community School, Athens"
-GR-50517,"L1 Community School, Athens"
-GR-91922,"L1 Community School, Athens"
-GR-97786,"L1 Community School, Athens"
-GR-99082,"L1 Community School, Athens"
-HR-54674,"L1 Community School, Split"
-HR-56896,"L1 Community School, Split"
-HR-71777,"L1 Community School, Split"
-HR-77990,"L1 Community School, Split"
-HR-86426,"L1 Community School, Split"
-HR-92368,"L1 Community School, Split"
-HU-15408,"L1 Community School, Budapest"
-HU-28055,"L1 Community School, Budapest"
-HU-42120,"L1 Community School, Budapest"
-HU-66588,"L1 Community School, Budapest"
-HU-83686,"L1 Community School, Budapest"
-IE-23784,"L1 Community School, Ireland"
-IE-56444,"L1 Community School, Ireland"
-IE-60698,"L1 Community School, Ireland"
-IE-68485,"L1 Community School, Dublin"
-IE-69886,"L1 Community School, Ireland"
-IL-74090,"L1 Community School, Haifa"
-IN-20181,"L1 Community School, India"
-IN-81099,"L1 Community School, India"
-IT-27655,"L1 Community School, Italy"
-IT-28816,"L1 Community School, Turin"
-IT-29314,"L1 Community School, Italy"
-IT-59034,"L1 Community School, Italy"
-IT-79949,"L1 Community School, Turin"
-IT-81689,"L1 Community School, Turin"
-IT-86443,"L1 Community School, Italy"
-IT-93095,"L1 Community School, Turin"
-JO-20821,"L1 Community School, Irbid"
-KE-12701,"L1 Community School, Kenya"
-KE-13023,"L1 Community School, Kenya"
-KE-16539,"L1 Community School, Kenya"
-KE-23080,"L1 Community School, Kenya"
-KE-89780,"L1 Community School, Kenya"
-MX-25535,"L1 Community School, Mexico City"
-MX-42418,"L1 Community School, Mexico City"
-MX-49103,"L1 Community School, Mexico City"
-MX-53985,"L1 Community School, Mexico City"
-MX-71600,"L1 Community School, Mexico City"
-MX-79306,"L1 Community School, Monterrey"
-MX-92473,"L1 Community School, Mexico City"
-MY-61293,"L1 Community School, Malaysia"
-MY-64560,"L1 Community School, Malaysia"
-MY-68292,"L1 Community School, Malaysia"
-MY-91072,"L1 Community School, Malaysia"
-NL-16083,"L1 Community School, Rotterdam"
-NL-27553,"L1 Community School, Rotterdam"
-NL-82896,"L1 Community School, Delft"
-NL-85463,"L1 Community School, Rotterdam"
-PH-13716,"L1 Community School, Philippines"
-PH-21503,"L1 Community School, Philippines"
-PH-33039,"L1 Community School, Philippines"
-PH-42256,"L1 Community School, Philippines"
-PH-58799,"L1 Community School, Philippines"
-PH-91729,"L1 Community School, Philippines"
-PL-12277,"L1 Community School, Gdańsk"
-PL-38297,"L1 Community School, Kraków"
-PL-88931,"L1 Community School, Gdańsk"
-RU-29605,"L1 Community School, Novosibirsk"
-RU-38180,"L1 Community School, Novosibirsk"
-RU-54420,"L1 Community School, Novosibirsk"
-SA-73636,"L1 Community School, Saudi Arabia"
-SE-14219,"L1 Community School, Gothenburg"
-SE-27022,"L1 Community School, Gothenburg"
-SE-50965,"L1 Community School, Gothenburg"
-SE-53201,"L1 Community School, Gothenburg"
-SE-64638,"L1 Community School, Kiruna"
-SE-68476,"L1 Community School, Gothenburg"
-SG-34324,"L1 Community School, Singapore"
-SG-69574,"L1 Community School, Singapore"
-SG-76576,"L1 Community School, Singapore"
-SN-51206,"L1 Community School, Saint-Louis"
-SN-62554,"L1 Community School, Saint-Louis"
-SN-63369,"L1 Community School, Saint-Louis"
-TR-31765,"L1 Community School, Turkey"
-TW-69426,"L1 Community School, Hsinchu"
-TW-76853,"L1 Community School, Hsinchu"
-UA-72973,"L1 Community School, Ukraine"
-UA-90127,"L1 Community School, Ukraine"
-US-69570,"L1 Community School, United States"
-VN-74840,"L1 Community School, Vietnam"
-VN-87851,"L1 Community School, Vietnam"
-ZA-25623,"L1 Community School, Cape Town"
-ZA-91203,"L1 Community School, Cape Town"
-ZA-95235,"L1 Community School, Cape Town"
+AR-58089,L1 Community School
+AU-45447,L1 Community School
+BR-39765,L1 Community School
+BR-43923,L1 Community School
+BR-45568,L1 Community School
+BR-85298,L1 Community School
+CA-14134,L1 Community School
+CA-71938,L1 Community School
+CD-33662,L1 Community School
+CD-51596,L1 Community School
+CL-33589,L1 Community School
+CL-37670,L1 Community School
+CO-33685,L1 Community School
+CO-62853,L1 Community School
+CZ-37820,L1 Community School
+CZ-45789,L1 Community School
+CZ-49243,L1 Community School
+CZ-65955,L1 Community School
+CZ-69072,L1 Community School
+CZ-81202,L1 Community School
+CZ-87621,L1 Community School
+CZ-94939,L1 Community School
+CZ-98009,L1 Community School
+DE-17195,L1 Community School
+DE-23272,L1 Community School
+DE-31318,L1 Community School
+DE-90308,L1 Community School
+DE-90379,L1 Community School
+DE-94790,L1 Community School
+DK-26896,L1 Community School
+DK-29239,L1 Community School
+DK-48306,L1 Community School
+DK-72093,L1 Community School
+DK-89190,L1 Community School
+DK-91738,L1 Community School
+EE-36009,L1 Community School
+EE-72016,L1 Community School
+EE-79470,L1 Community School
+EG-84226,L1 Community School
+EG-85876,L1 Community School
+EG-98920,L1 Community School
+ES-13756,L1 Community School
+ES-41873,L1 Community School
+ES-75889,L1 Community School
+ES-99735,L1 Community School
+ET-27273,L1 Community School
+ET-59908,L1 Community School
+FR-10695,L1 Community School
+FR-19999,L1 Community School
+FR-25610,L1 Community School
+FR-33391,L1 Community School
+FR-42246,L1 Community School
+FR-51531,L1 Community School
+FR-57034,L1 Community School
+FR-82941,L1 Community School
+FR-99946,L1 Community School
+GB-13279,L1 Community School
+GB-31364,L1 Community School
+GB-49737,L1 Community School
+GB-56167,L1 Community School
+GB-60533,L1 Community School
+GB-66853,L1 Community School
+GB-67298,L1 Community School
+GB-71761,L1 Community School
+GB-77580,L1 Community School
+GB-80872,L1 Community School
+GH-33023,L1 Community School
+GR-17606,L1 Community School
+GR-29035,L1 Community School
+GR-50517,L1 Community School
+GR-91922,L1 Community School
+GR-97786,L1 Community School
+GR-99082,L1 Community School
+HR-54674,L1 Community School
+HR-56896,L1 Community School
+HR-71777,L1 Community School
+HR-77990,L1 Community School
+HR-86426,L1 Community School
+HR-92368,L1 Community School
+HU-15408,L1 Community School
+HU-28055,L1 Community School
+HU-42120,L1 Community School
+HU-66588,L1 Community School
+HU-83686,L1 Community School
+IE-23784,L1 Community School
+IE-56444,L1 Community School
+IE-60698,L1 Community School
+IE-68485,L1 Community School
+IE-69886,L1 Community School
+IL-74090,L1 Community School
+IN-20181,L1 Community School
+IN-81099,L1 Community School
+IT-27655,L1 Community School
+IT-28816,L1 Community School
+IT-29314,L1 Community School
+IT-59034,L1 Community School
+IT-79949,L1 Community School
+IT-81689,L1 Community School
+IT-86443,L1 Community School
+IT-93095,L1 Community School
+JO-20821,L1 Community School
+KE-12701,L1 Community School
+KE-13023,L1 Community School
+KE-16539,L1 Community School
+KE-23080,L1 Community School
+KE-89780,L1 Community School
+MX-25535,L1 Community School
+MX-42418,L1 Community School
+MX-49103,L1 Community School
+MX-53985,L1 Community School
+MX-71600,L1 Community School
+MX-79306,L1 Community School
+MX-92473,L1 Community School
+MY-61293,L1 Community School
+MY-64560,L1 Community School
+MY-68292,L1 Community School
+MY-91072,L1 Community School
+NL-16083,L1 Community School
+NL-27553,L1 Community School
+NL-82896,L1 Community School
+NL-85463,L1 Community School
+PH-13716,L1 Community School
+PH-21503,L1 Community School
+PH-33039,L1 Community School
+PH-42256,L1 Community School
+PH-58799,L1 Community School
+PH-91729,L1 Community School
+PL-12277,L1 Community School
+PL-38297,L1 Community School
+PL-88931,L1 Community School
+RU-29605,L1 Community School
+RU-38180,L1 Community School
+RU-54420,L1 Community School
+SA-73636,L1 Community School
+SE-14219,L1 Community School
+SE-27022,L1 Community School
+SE-50965,L1 Community School
+SE-53201,L1 Community School
+SE-64638,L1 Community School
+SE-68476,L1 Community School
+SG-34324,L1 Community School
+SG-69574,L1 Community School
+SG-76576,L1 Community School
+SN-51206,L1 Community School
+SN-62554,L1 Community School
+SN-63369,L1 Community School
+TR-31765,L1 Community School
+TW-69426,L1 Community School
+TW-76853,L1 Community School
+UA-72973,L1 Community School
+UA-90127,L1 Community School
+US-69570,L1 Community School
+VN-74840,L1 Community School
+VN-87851,L1 Community School
+ZA-25623,L1 Community School
+ZA-91203,L1 Community School
+ZA-95235,L1 Community School
 CN-29571,"Vocational school (childcare), China"
 CN-76917,"Vocational school (childcare), China"
 CL-72264,"Vocational school (childcare), Santiago"
