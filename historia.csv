@@ -763,7 +763,7 @@ CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 320 850 Kr, canteen m
 CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 284 947 Kr, goods at cost: canteen. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mei Huang (witness)."
 CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 31 761 562 Kr, parts and wear: fleet. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Alessandro Colombo (witness)."
 CN-35435,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
-CN-35435,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 × spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
+CN-35435,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 CN-35547,2060-03-03,25·136 BTR,birth,1,Born (CN)
 CN-35547,2081-03-21,4·153 BTR,relations,1,Became friends with Arif Ahmed
 CN-35547,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -794,7 +794,7 @@ CN-39576,2053-07-26,32·280 BTR,birth,1,Born (CN)
 CN-39576,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-39576,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-037
 CN-39576,2085-08-22,0·307 ATR,work,1,Post: Cook (Lassell Station)
-CN-39576,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 × spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
+CN-39576,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 CN-40659,2040-09-21,45·338 BTR,birth,1,Born (CN)
 CN-40659,2077-06-05,8·229 BTR,relations,1,Became friends with Darragh O’Connor
 CN-40659,2077-06-05,8·229 BTR,relations,1,Rivalry with Darragh O’Connor
@@ -1472,7 +1472,7 @@ CZ-98009,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-604
 DE-0001,2040-11-02,44·014 BTR,birth,1,Born (DE)
 DE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-015
 DE-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, spectra (Halley)"
-DE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 × water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
+DE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
 DE-0002,2031-11-04,53·016 BTR,birth,1,Born (DE)
 DE-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Inés Valdivia
 DE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-003
@@ -1955,7 +1955,7 @@ ES-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-018
 ES-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, calibration (Halley)"
 ES-0001,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take on an apprentice”. The answer: mentor them."
 ES-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Daniel Mercer
-ES-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
+ES-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
 ES-0002,2038-11-15,46·027 BTR,birth,1,Born (ES)
 ES-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-019
 ES-0002,2085-08-15,0·300 ATR,work,1,Post: Experimental physicist (Halley)
@@ -2286,7 +2286,7 @@ GB-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Inés Calderón
 GB-0002,2048-11-10,36·022 BTR,birth,1,Born (GB)
 GB-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-021
 GB-0002,2085-08-15,0·300 ATR,work,1,Post: Cold Machines programmer (Halley)
-GB-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 × water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
+GB-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
 GB-0003,2061-06-20,24·244 BTR,birth,1,Born (GB)
 GB-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Piotr Zalewski
 GB-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-022
@@ -2314,18 +2314,18 @@ GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, pattern li
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print-shop service: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 176 901 Kr, print shop power and hub rent: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mateo Rivas (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 137 172 Kr, sales: 3 × radiation suit. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 × rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 × fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 × water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 × spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 300 063 Kr, parts and wear: fleet. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Wen Zhao (witness)."
 GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 GB-0006,2085-09-04,0·320 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rasmus Holm (witness)."
-GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 × fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
-GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 × water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
-GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
-GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
+GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
+GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
+GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
 GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 GB-0006,2085-09-06,0·322 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
 GB-0006,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Noor Siddiqui (witness)."
@@ -2345,7 +2345,7 @@ GB-0011,2052-06-17,33·242 BTR,birth,1,Born (GB)
 GB-0011,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0011,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-021
 GB-0011,2085-08-15,0·300 ATR,work,1,Post: Hydroponics technician (Halley)
-GB-0011,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 × fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+GB-0011,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
 GB-0012,2043-02-12,42·116 BTR,birth,1,Born (GB)
 GB-0012,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0012,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043a
@@ -3231,7 +3231,7 @@ HR-98605,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
 HU-0001,2037-08-09,48·294 BTR,birth,1,Born (HU)
 HU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-024
 HU-0001,2085-08-15,0·300 ATR,work,1,Post: Chief scientist of the Halley (Halley)
-HU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 × fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
+HU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
 HU-0003,2051-12-01,33·043 BTR,birth,1,Born (HU)
 HU-0003,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 HU-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042b
@@ -3367,7 +3367,7 @@ ID-94515,2085-09-02,0·318 ATR,work,1,Post: Navigator (Lantern)
 IE-0001,2043-05-25,42·218 BTR,birth,1,Born (IE)
 IE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-024
 IE-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, coolant lines (Halley)"
-IE-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
+IE-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0001,2085-09-09,0·325 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0002,2034-10-15,51·361 BTR,birth,1,Born (IE)
 IE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-009
@@ -3383,18 +3383,18 @@ IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, pattern li
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print-shop service: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 176 901 Kr, print shop power and hub rent: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mateo Rivas (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 137 172 Kr, sales: 3 × radiation suit. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 × rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 × fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 × water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 × spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 300 063 Kr, parts and wear: fleet. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Wen Zhao (witness)."
 IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 IE-0002,2085-09-04,0·320 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rasmus Holm (witness)."
-IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 × fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
-IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 × water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
-IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
-IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
+IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
+IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
+IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
 IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 IE-0002,2085-09-06,0·322 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
 IE-0002,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Noor Siddiqui (witness)."
@@ -3562,7 +3562,7 @@ IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 320 850 Kr, canteen m
 IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 284 947 Kr, goods at cost: canteen. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mei Huang (witness)."
 IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 31 761 562 Kr, parts and wear: fleet. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Alessandro Colombo (witness)."
 IL-63162,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
-IL-63162,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 × spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
+IL-63162,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 IL-74090,2068-07-10,17·265 BTR,birth,1,Born (IL)
 IL-74090,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-599
 IL-94875,2034-12-17,50·059 BTR,birth,1,Born (IL)
@@ -4550,7 +4550,7 @@ NO-93905,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
 PE-0001,2042-05-30,43·223 BTR,birth,1,Born (PE)
 PE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-034
 PE-0001,2085-08-15,0·300 ATR,work,1,Post: Time metrology (Halley)
-PE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 × rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+PE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
 PE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest most."
 PE-18112,2038-12-17,46·059 BTR,birth,1,Born (PE)
 PE-18112,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -4762,7 +4762,7 @@ PL-0006,2085-08-15,0·300 ATR,work,1,"Post: Steward, living decks (Halley)"
 PL-0007,2057-03-11,28·143 BTR,birth,1,Born (PL)
 PL-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-031
 PL-0007,2085-08-15,0·300 ATR,work,1,Post: Assistant engineer (Halley)
-PL-0007,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 × hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
+PL-0007,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
 PL-0008,2042-04-23,43·186 BTR,birth,1,Born (PL)
 PL-0008,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-001
 PL-0008,2085-08-15,0·300 ATR,work,1,"Post: Captain, commander of the Defense detachment (Halley)"
@@ -5118,7 +5118,7 @@ SE-97507,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
 SG-0001,2045-12-17,39·059 BTR,birth,1,Born (SG)
 SG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-040
 SG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, telescopes (Halley)"
-SG-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 × spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
+SG-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 SG-11603,2034-10-12,51·358 BTR,birth,1,Born (SG)
 SG-11603,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 SG-11603,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-030
@@ -5213,7 +5213,7 @@ SHIP-HALLEY,2085-08-15,0·300 ATR,flight,2,Flight to the Rift
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,1,Registered: ship
 SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Evacuation drill, 90 people, 4 lifeboats"
 SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,"Rosa Delgado: large transaction, 148 000 Kr, investment: fund on Earth. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
-SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Explosion in the Medbay. Wounded: Anneke de Vries. Damage: Medbay (light).
+SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Explosion in the medbay. Wounded: Anneke de Vries. Damage: Medbay (light).
 SHIP-HALLEY,2085-09-02,0·318 ATR,failure,1,Failure: Medbay
 SHIP-HALLEY,2085-09-03,0·319 ATR,award,2,Decorated for wounds
 SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay

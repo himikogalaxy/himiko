@@ -593,7 +593,7 @@ function rys3(){
   napisyRysuj(LB,ZAJ);linijka(q=>pr3(v3(...q)),ZAJ)}
 function rys(){if(tryb==='3d')rys3();else rys2();napisy()}
 function napisy(){
-  $('data').innerHTML=D.atr[di]+' <small>· '+T('Ziemia','Earth')+' '+D.dni[di]+'</small>';
+  $('data').innerHTML=D.atr[di]+' <small>('+D.dni[di]+')</small>';
   const z=D.zdarzenia.filter(e=>e.d<=D.dni[di]).slice(-2).reverse();
   $('zd').innerHTML=z.length?z.map((e,i)=>`<span${i?' class="drugie"':''}>${i?' · ':''}<b>${e.a}</b> ${L==='pl'?e.pl:e.en}</span>`).join(''):T('Brak zdarzeń do tego dnia.','No events up to this day.');
   if(sel)karta(sel)}
@@ -802,6 +802,7 @@ function tabele(root){
     if(th.length<3)return; t.classList.add('hk-tab');
     [].forEach.call(t.querySelectorAll('tbody tr'),function(tr){
       if(tr.getAttribute('data-hk'))return; tr.setAttribute('data-hk','1');
+      var os=tr.getAttribute('data-os');if(os){var co=document.createElement('td');co.className='hk-akcje-td';co.innerHTML='<span class="hk-akcje"><a class="hk-glowny" href="#'+os+'">📁 '+(L==='pl'?'Teczka':'File')+'</a></span>';tr.appendChild(co);[].forEach.call(tr.children,function(td,i){if(!td.getAttribute('data-label'))td.setAttribute('data-label',th[i]||'')});return}   // rejestr People: przycisk otwiera teczkę człowieka, a nie jego statku (Himiko Przeglądarka 15)
       var id=null;[].forEach.call(tr.children,function(td,i){if(!td.getAttribute('data-label'))td.setAttribute('data-label',th[i]||'');var v=td.getAttribute('data-kod')||td.textContent.trim();if(!id&&M[v])id=v});
       if(id&&/^(records|people|units)$/.test(D)){var c=document.createElement('td');c.className='hk-akcje-td';c.innerHTML=window.HK_LINKI(id);tr.appendChild(c)}
     });
