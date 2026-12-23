@@ -7,21 +7,22 @@
 <title>Chronicles of Himiko</title>
 <meta name="claude:search" content="Chronicles of Himiko: a hard science fiction world kept by the Order of Archivists. Read the books, browse the registers of people, ships, places and institutions, and open the living engine that counts the world. Dark and gold, archive style, like an illuminated codex joined to a game engine.">
 <meta name="description" content="Chronicles of Himiko is a hard science fiction novel series and living simulation engine: humanity&#x27;s road through the Rift into the Himiko galaxy, where every person, ship and credit is counted.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/kroje.css">
 <style>
 :root{
   color-scheme:dark;
   --black:#060504; --coal:#0d0a07; --brown:#3a2817; --brown2:#241708;
-  --gold:#c9a45c; --gold-bright:#e8c987; --gold-dim:#8a6f3c;
+  --gold:#c9a45c; --gold-bright:#e8c987; --gold-dim:#8a6f3c; --gold-txt:#9a7d45;
   --parchment:#e9dcc0; --parchment2:#dfcfab; --ink:#2a1d0e; --ink-soft:#5c4630;
   --cream:#f2ead8; --muted-dark:#b8a888;
   --line-gold:rgba(201,164,92,.45); --line-ink:rgba(90,64,32,.35);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+/* klawiatura i czytnik ekranu: pierwszy Tab pokazuje „Skip to the content”, dalej już bez całego menu (Z1405) */
+.hk-skok{position:fixed;left:12px;top:-80px;z-index:9999;padding:12px 18px;background:#140d05;color:var(--gold-bright);border:2px solid var(--gold-bright);font-family:"IBM Plex Mono",monospace;font-size:.85rem;text-decoration:none}
+.hk-skok:focus{top:10px}[id$="-view"]:focus{outline:none}
 body{margin:0;background:var(--black);color:var(--cream);
   font-family:"EB Garamond",Georgia,serif;font-size:1.12rem;line-height:1.55;
   padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
@@ -255,7 +256,7 @@ footer{background:var(--black);padding:56px 0 calc(44px + max(env(safe-area-inse
 footer .seal{font-size:1.4rem;color:var(--gold)}
 footer .fname{font-family:"Cinzel",serif;letter-spacing:.3em;font-size:.95rem;color:var(--parchment);margin:12px 0 8px}
 footer p{margin:0 auto;max-width:46ch;font-size:1.05rem}
-footer .fmono{margin-top:20px;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.2em;color:#7d6c4f}
+footer .fmono{margin-top:20px;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.2em;color:#8a7859}
 
 /* register sheet */
 .overlay{position:fixed;inset:0;background:rgba(4,3,2,.72);z-index:50;display:none;align-items:flex-end;justify-content:center}
@@ -395,8 +396,8 @@ footer .fmono{margin-top:20px;font-family:"IBM Plex Mono",monospace;font-size:ma
 .door-bank{background:#fff;border:1px solid #b98a56;color:#12284c;box-shadow:0 10px 28px rgba(18,40,76,.18)}
 .door-bank:hover,.door-bank:focus-visible{border-color:#12284c}
 .door-bank img{width:150px;height:auto}
-.door-bank .id-tag{color:#a5763f}.door-bank strong{font-family:"Cinzel",serif;font-size:1.3rem;letter-spacing:.04em}
-.door-bank .id-sub{color:#4c5a70}.door-bank .id-go{color:#a5763f}
+.door-bank .id-tag{color:#8f6330}.door-bank strong{font-family:"Cinzel",serif;font-size:1.3rem;letter-spacing:.04em}
+.door-bank .id-sub{color:#4c5a70}.door-bank .id-go{color:#8f6330}
 .door-order{background:linear-gradient(135deg,#241708,#120b05);border:1px solid #8a6f3c;color:#f3e6c8;box-shadow:0 10px 28px rgba(20,12,4,.35)}
 .door-order:hover,.door-order:focus-visible{border-color:#e8c987}
 .door-order img{width:84px;height:84px}
@@ -604,7 +605,7 @@ img{max-width:100%}
 @media(min-width:820px){.compact-articles{grid-template-columns:1fr 1fr}}
 
 /* ---------- Charter Bank ---------- */
-.bank{--b-navy:#12284c;--b-navy2:#0b1c38;--b-copper:#b98a56;--b-copper2:#a5763f;--b-ink:#1d2a3d;
+.bank{--b-navy:#12284c;--b-navy2:#0b1c38;--b-copper:#b98a56;--b-copper2:#8f6330;--b-ink:#1d2a3d;
   --b-soft:#4c5a70;--b-line:rgba(18,40,76,.22);background:#f7f5f0;color:var(--b-ink);
   font-family:"IBM Plex Sans",system-ui,sans-serif}
 .bank .iv-top{background:rgba(255,255,255,.96);border-bottom:1px solid var(--b-line)}
@@ -875,7 +876,7 @@ img{max-width:100%}
   background:rgba(36,23,8,.38);border:1px solid rgba(201,164,92,.3);padding:14px 14px 12px;
   transition:border-color .15s,background .15s,color .15s}
 .sec-door:hover,.sec-door:focus-visible{border-color:var(--gold-bright);background:rgba(58,40,23,.55);color:var(--cream)}
-.sec-door .sd-tag{display:block;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.6rem);letter-spacing:.22em;color:var(--gold-dim)}
+.sec-door .sd-tag{display:block;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.6rem);letter-spacing:.22em;color:var(--gold-txt)}
 .sec-door strong{display:block;font-family:"Cinzel",serif;font-weight:600;font-size:1.02rem;letter-spacing:.04em;
   line-height:1.25;margin:5px 0 4px;color:var(--parchment);overflow-wrap:normal;word-break:normal}
 .sec-door .sd-desc{display:block;font-size:.94rem;line-height:1.35}
@@ -957,7 +958,7 @@ img{max-width:100%}
 .model-view canvas:active{cursor:grabbing}
 .model-view canvas:focus-visible{box-shadow:inset 0 0 0 2px var(--gold-bright)}
 .model-hint{position:absolute;left:12px;bottom:10px;pointer-events:none;
-  font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.62rem);letter-spacing:.2em;color:var(--gold-dim)}
+  font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.62rem);letter-spacing:.2em;color:var(--gold-txt)}
 .model-mark{position:absolute;right:12px;top:10px;pointer-events:none;
   font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.62rem);letter-spacing:.2em;color:var(--muted-dark)}
 .model-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
@@ -988,7 +989,7 @@ img{max-width:100%}
 .gnav-brand .seal{color:var(--gold);font-size:1rem}
 .gnav-brand .bname{font-family:"Cinzel",serif;font-weight:600;font-size:.92rem;letter-spacing:.16em;line-height:1.15}
 .gnav-brand .bname small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:400;
-  font-size:max(var(--hk-min,0px),.56rem);letter-spacing:.26em;color:var(--gold-dim);margin-top:2px}
+  font-size:max(var(--hk-min,0px),.56rem);letter-spacing:.26em;color:var(--gold-txt);margin-top:2px}
 .gnav-brand:hover .bname,.gnav-brand:focus-visible .bname{color:var(--gold-bright)}
 .gnav-links{display:none;align-items:stretch;margin-left:auto}
 .gnav-link{position:relative;cursor:pointer;background:none;border:0;color:var(--muted-dark);
@@ -1008,12 +1009,12 @@ img{max-width:100%}
 .gnav-inst.zwin .inst-menu{opacity:0;visibility:hidden;transform:translateY(-4px)}   /* po wyborze i po Esc (0·327 ATR): sam :focus-within trzymał menu otwarte, aż ktoś kliknął obok */
 .inst-menu button[aria-current]{color:var(--gold-bright);box-shadow:inset 3px 0 0 var(--gold)}
 .inst-menu .im-head{padding:8px 20px 6px;font-family:"IBM Plex Mono",monospace;
-  font-size:max(var(--hk-min,0px),.6rem);letter-spacing:.26em;color:var(--gold-dim)}
+  font-size:max(var(--hk-min,0px),.6rem);letter-spacing:.26em;color:var(--gold-txt)}
 .inst-menu button{display:block;width:100%;text-align:left;cursor:pointer;background:none;border:0;
   color:var(--parchment);font-family:"EB Garamond",serif;font-size:1.06rem;line-height:1.3;padding:7px 20px}
 .inst-menu button:hover,.inst-menu button:focus-visible{background:rgba(201,164,92,.12);color:var(--gold-bright)}
 .inst-menu button small{display:block;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.6rem);
-  letter-spacing:.18em;color:var(--gold-dim);margin-top:1px}
+  letter-spacing:.18em;color:var(--gold-txt);margin-top:1px}
 .gnav-burger{margin-left:auto;align-self:center;display:inline-flex;align-items:center;gap:10px;
   cursor:pointer;background:rgba(36,23,8,.55);border:1px solid var(--line-gold);color:var(--cream);
   padding:9px 14px;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.2em}
@@ -1049,7 +1050,7 @@ img{max-width:100%}
 .drawer-head .dname{font-family:"Cinzel",serif;font-weight:600;font-size:.95rem;
   letter-spacing:.14em;color:var(--parchment);line-height:1.25}
 .drawer-head .dname small{display:block;font-family:"IBM Plex Mono",monospace;font-weight:400;
-  font-size:max(var(--hk-min,0px),.58rem);letter-spacing:.24em;color:var(--gold-dim);margin-top:3px}
+  font-size:max(var(--hk-min,0px),.58rem);letter-spacing:.24em;color:var(--gold-txt);margin-top:3px}
 .drawer-close{margin-left:auto;flex:none;cursor:pointer;width:40px;height:40px;border-radius:50%;
   background:none;border:1px solid var(--line-gold);color:var(--cream);font-size:.95rem;line-height:1}
 .drawer-close:hover,.drawer-close:focus-visible{border-color:var(--gold-bright)}
@@ -1068,9 +1069,9 @@ img{max-width:100%}
 .drawer .d-inst{font-family:"EB Garamond",serif;font-weight:500;font-size:1.12rem;letter-spacing:.01em;
   padding-top:8px;padding-bottom:8px}
 .drawer .d-inst small{display:block;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.58rem);
-  letter-spacing:.18em;color:var(--gold-dim);margin-top:1px}
+  letter-spacing:.18em;color:var(--gold-txt);margin-top:1px}
 .drawer-foot{margin-top:auto;padding:18px 20px 22px;border-top:1px solid rgba(201,164,92,.28);
-  font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.64rem);letter-spacing:.2em;line-height:2;color:#7d6c4f}
+  font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.64rem);letter-spacing:.2em;line-height:2;color:#8a7859}
 @media(min-width:1100px){.drawer,.drawer-scrim{display:none}}
 
 /* ---------- Heroes, Devices, Tech Tree, Market, Glossary ----------
@@ -1402,9 +1403,10 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 <style id="hk-szukaj-css">.gnav-search{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:center;flex:none;margin-left:auto;min-height:38px;padding:8px 12px;cursor:pointer;text-decoration:none;font:600 max(var(--hk-min,0px),.72rem) "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;color:#efe3c8;background:rgba(36,23,8,.55);border:1px solid rgba(201,164,92,.35);border-radius:0;box-shadow:none}.gnav-search svg{color:#f0d48a;flex:none}.gnav-search:hover,.gnav-search:focus-visible{border-color:#f0d48a;color:#f0d48a}.gnav-search~.gnav-burger{margin-left:0}.gnav-links~.gnav-search{margin-left:auto}@media(min-width:1180px){.gnav-links~.gnav-search{margin-left:8px}}@media(max-width:760px){.gnav-search{padding:8px 10px;min-height:40px}.gnav-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}</style>
 <script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="icon" type="image/png" href="assets/zakon_ikona.png">
-<style id="hk-min">@media (pointer:coarse),(max-width:819px){:root{--hk-min:12px}:where(small,sub,sup){font-size:max(12px,.8333em)}}</style></head>
+<style id="hk-min">@media (pointer:coarse),(max-width:819px){:root{--hk-min:12px}:where(small,sub,sup){font-size:max(12px,.8333em)}}</style><style id="hk-wym">:where(img[data-wym]){width:auto;height:auto}</style></head>
 <body><div id="hk-budowa" role="note" aria-label="Under construction" style="display:flex;align-items:center;justify-content:center;gap:12px;padding:7px 14px;background:linear-gradient(180deg,#f4e7c9,#e4d0a6);color:#3b2412;border-bottom:3px solid #8f1d1d;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.82rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;line-height:1.2;position:relative;z-index:70"><img src="assets/zakon_lak_64.png" alt="" width="32" height="32" style="width:32px;height:32px;flex:none;filter:drop-shadow(0 1px 1.5px rgba(60,30,10,.5))"><span>Under construction</span><script>(function(){if(/(^|[#&])embed(&|$)/.test(location.hash)){document.getElementById("hk-budowa").remove();return}function g(){var e=document.getElementById("hk-budowa"),b=document.body;if(e&&b&&b.firstChild!==e)b.insertBefore(e,b.firstChild)}document.addEventListener("DOMContentLoaded",function(){g();setTimeout(g,0)});window.addEventListener("load",g)})()</script></div>
 
+<a class="hk-skok" id="hk-skok" href="#">Skip to the content</a>
 <header class="gnav">
   <nav class="way" aria-label="Back, home and category">
     <button class="way-btn" type="button" id="way-back" disabled aria-label="Back to the previous page"><span class="wic" aria-hidden="true">←</span>BACK</button>
@@ -1515,7 +1517,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
   <div class="hero-mid">
     <p class="kept">Kept by the Order of Archivists</p>
     <h1><span class="l1">CHRONICLES</span><span class="of">OF</span><span class="l2">HIMIKO</span></h1>
-    <div class="seam-sep"><img class="seam-img" fetchpriority="high" src="assets/b100da4f4d84.jpg" alt="The Rift: a thin bright line across a black, star-filled sky"></div>
+    <div class="seam-sep"><img class="seam-img" fetchpriority="high" src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Rift: a thin bright line across a black, star-filled sky"></div>
     <p class="hero-what">A hard science fiction story told in books, with a living world behind it: every person, ship and credit is counted, because here every life “counts”.</p>
     <p class="atr">0·327 ATR<small>11 SEPTEMBER 2085 · TODAY IN THE WORLD</small></p>
     <p class="hero-line">The <em>UNS Halley</em> is on her way to the Rift, braking at half a gravity. We record her days. Beyond it lies <em>Himiko</em> — one galaxy now, holding three ancient cores.</p>
@@ -1842,7 +1844,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </span>
       <span class="md-go">OPEN →</span>
       </button>
-    <style>.hk-pieczec{max-width:760px;margin:56px auto 32px;padding:22px 18px 8px;border-top:1px solid rgba(201,164,92,.35);display:flex;gap:18px;align-items:flex-start;font-family:"EB Garamond",Georgia,serif;color:inherit;line-height:1.5;font-size:15px}.hk-pieczec svg{width:92px;height:92px;flex:none}.hk-pieczec .hk-kto{font-family:Cinzel,Georgia,serif;letter-spacing:.06em;font-size:14px;margin:4px 0 8px}.hk-pieczec .hk-lg-t{font-family:Cinzel,Georgia,serif;letter-spacing:.06em;font-size:13px;margin:10px 0 4px;opacity:.85}.hk-pieczec p{margin:0 0 6px}@media(max-width:560px){.hk-pieczec{flex-direction:column;align-items:center;text-align:left}}.hk-pieczec img{width:92px;height:92px;flex:none}</style><div class="hk-pieczec" data-pieczec="zakon"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><div><p class="hk-kto">Sealed by the Order of Archivists · state as of 0·327 ATR</p><p class="hk-lg-t">Order seals</p><p><b>&#10003; Recorded</b> — The Warm Archive has already counted this day. It happened.</p><p><b>&#9875; Anchored</b> — Written in the Chronicles, but the Archive has not counted this day yet. The Chronicles are told by a narrator who lives later than today's Archive day, so some dates lie in the future. These events will happen.</p><p><b>&#9676; Unsealed</b> — Not sealed by the Order of Archivists: rumours, propaganda and news such as CWN. Nobody vouches that it is true.</p><p>The date on each card is the day the record belongs to. The seal below shows how far the Warm Archive has counted. The count goes on by itself.</p></div></div>
+    <style>.hk-pieczec{max-width:760px;margin:56px auto 32px;padding:22px 18px 8px;border-top:1px solid rgba(201,164,92,.35);display:flex;gap:18px;align-items:flex-start;font-family:"EB Garamond",Georgia,serif;color:inherit;line-height:1.5;font-size:15px}.hk-pieczec svg{width:92px;height:92px;flex:none}.hk-pieczec .hk-kto{font-family:Cinzel,Georgia,serif;letter-spacing:.06em;font-size:14px;margin:4px 0 8px}.hk-pieczec .hk-lg-t{font-family:Cinzel,Georgia,serif;letter-spacing:.06em;font-size:13px;margin:10px 0 4px;opacity:.85}.hk-pieczec p{margin:0 0 6px}@media(max-width:560px){.hk-pieczec{flex-direction:column;align-items:center;text-align:left}}.hk-pieczec img{width:92px;height:92px;flex:none}</style><div class="hk-pieczec" data-pieczec="zakon"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><div><p class="hk-kto">Sealed by the Order of Archivists · state as of 0·327 ATR</p><p class="hk-lg-t">Order seals</p><p><b>&#10003; Recorded</b> — The Warm Archive has already counted this day. It happened.</p><p><b>&#9875; Anchored</b> — Written in the Chronicles, but the Archive has not counted this day yet. The Chronicles are told by a narrator who lives later than today's Archive day, so some dates lie in the future. These events will happen.</p><p><b>&#9676; Unsealed</b> — Not sealed by the Order of Archivists: rumours, propaganda and news such as CWN. Nobody vouches that it is true.</p><p>The date on each card is the day the record belongs to. The seal below shows how far the Warm Archive has counted. The count goes on by itself.</p></div></div>
   </main>
   <div class="sub-foot">THE WARM ARCHIVE · COUNTED WITH REAL PHYSICS<br>0·327 ATR · 11 SEP 2085<br>
     <button class="sub-back" type="button" data-home>⌂ HOME</button></div>
@@ -1857,7 +1859,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <div class="meta" id="art-meta"></div>
     <h1 id="art-title"></h1>
     <div class="art-id" id="art-id"></div>
-    <figure class="art-img" id="art-fig" hidden><img id="art-img" alt=""><figcaption id="art-cap"></figcaption></figure>
+    <figure class="art-img" id="art-fig" hidden><img loading="lazy" id="art-img" alt=""><figcaption id="art-cap"></figcaption></figure>
     <p class="art-body" id="art-body"></p>
     <div class="kv" id="art-kv"></div>
     <div id="art-sections"></div>
@@ -1873,7 +1875,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="halley-view" class="story-view" hidden>
   <header class="story-hero">
-    <picture><source media="(max-aspect-ratio:9/10)" srcset="assets/halley_lot_telefon.jpg"><img class="bg ship" decoding="async" src="assets/halley_lot_szeroki.jpg" alt="The UNS Halley: her name on the white hull, the great ring, radiator wings glowing orange, a blue exhaust astern, against a black star field"></picture>
+    <picture><source media="(max-aspect-ratio:9/10)" srcset="assets/halley_lot_telefon.jpg" width="900" height="1950" data-wym><img loading="lazy" class="bg ship" decoding="async" src="assets/halley_lot_szeroki.jpg" width="1920" height="1080" data-wym alt="The UNS Halley: her name on the white hull, the great ring, radiator wings glowing orange, a blue exhaust astern, against a black star field"></picture>
     <div class="story-top">
       <span class="st-mark">✦ <b>CHRONICLES OF HIMIKO</b></span>
     </div>
@@ -1907,7 +1909,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     </div>
 
     <figure class="story-interlude">
-      <img loading="lazy" decoding="async" src="assets/b100da4f4d84.jpg" alt="The Rift: a thin bright line across a black, star-filled sky">
+      <img loading="lazy" decoding="async" src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Rift: a thin bright line across a black, star-filled sky">
       <figcaption>THE RIFT · SECTOR R-12 · 63 AU ABOVE THE ECLIPTIC</figcaption>
     </figure>
 
@@ -1918,7 +1920,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <h2>The record and the road</h2>
       <p class="sd-sub">Her register card holds the record: codes, dates and the count. This page holds the ship. Both are kept, and each leads to the other.</p>
       <button class="story-door" type="button" data-page="bureau" aria-label="Open the Solar Research Bureau page">
-        <img decoding="async" src="assets/4dea86e16b3e.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="">
         <span class="sd-text">
           <span class="sd-tag">THE INSTITUTION BEHIND THE MISSION</span>
           <strong>Solar Research Bureau</strong>
@@ -1960,17 +1962,17 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="bureau-view" class="bureau" hidden>
   <div class="b-top">
-    <img loading="lazy" decoding="async" class="b-logo" src="assets/4dea86e16b3e.jpg" alt="Research Bureau seal: a white globe and a gold star on navy">
+    <img loading="lazy" decoding="async" class="b-logo" src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="Research Bureau seal: a white globe and a gold star on navy">
     <div class="b-name"><strong>SOLAR RESEARCH BUREAU</strong><span>OBSERVARE · METIRI · SCIRE</span></div>
   </div>
   <header>
     <div class="b-cover">
-      <picture><source media="(max-width:560px)" srcset="assets/halley_lot_telefon.jpg"><img loading="lazy" decoding="async" src="assets/halley_lot_szeroki.jpg" alt="The UNS Halley: her name on the white hull, the great ring, radiator wings glowing orange, a blue exhaust astern, against a black star field"></picture>
+      <picture><source media="(max-width:560px)" srcset="assets/halley_lot_telefon.jpg" width="900" height="1950" data-wym><img loading="lazy" decoding="async" src="assets/halley_lot_szeroki.jpg" width="1920" height="1080" data-wym alt="The UNS Halley: her name on the white hull, the great ring, radiator wings glowing orange, a blue exhaust astern, against a black star field"></picture>
       <span class="cap">UNS HALLEY · UNDERWAY · BRAKING AT 0.5 g</span>
     </div>
     <div class="b-profile">
       <div class="b-profile-row">
-        <img loading="lazy" decoding="async" class="b-seal" src="assets/4dea86e16b3e.jpg" alt="Research Bureau seal: a white globe and a gold star on navy, motto Observare, Metiri, Scire">
+        <img loading="lazy" decoding="async" class="b-seal" src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="Research Bureau seal: a white globe and a gold star on navy, motto Observare, Metiri, Scire">
         <div class="b-id">
           <h1>Solar Research Bureau</h1>
           <p class="b-motto">OBSERVARE · METIRI · SCIRE</p>
@@ -2006,12 +2008,12 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <p class="b-kicker">FROM THE BUREAU</p>
       <h2>Releases</h2>
       <p class="sub">What the Bureau tells the world, the newest first.</p>
-      <article class="b-release hk-ma"><div class="hk-post" data-material="Mission Briefing No. 2"><div class="pg"><img src="assets/4dea86e16b3e.jpg" alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Mission Briefing No. 2 · 0·309 ATR (24 August 2085)</span></div></div><div class="pt"><h3>Who is aboard UNS Halley?</h3><p>Ninety people. One ship. One destination: the Rift.<br>🔬 42 scientists · 🧑‍🚀 34 crew · 🛡️ 7 Defense Bureau · 📜 7 Order of Archivists<br>🌍 Nearly forty countries, five continents.</p><details><summary>See more</summary><p>🔔 Follow this page for mission updates.<br>🌐 The full story: <a href="./">www.himiko.world</a></p><p>#HimikoWorld #UNSHalley #HardSciFi</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_mission_briefing_2.jpg" alt="Mission Briefing No. 2: title card"></div></article>
-      <article class="b-release hk-ma"><div class="hk-post" data-material="Mission Briefing No. 1"><div class="pg"><img src="assets/4dea86e16b3e.jpg" alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Mission Briefing No. 1 · 0·308 ATR (23 August 2085)</span></div></div><div class="pt"><h3>What is the Rift?</h3><p>A short briefing for everyone joining us now: where the Rift is, why UNS Halley is flying there, and who is aboard.</p><details><summary>See more</summary><p>🚀 Halley left Earth orbit on 0·300 ATR.<br>📻 Every message from her now takes about an hour to reach Earth.<br>📖 The full story: <a href="./">www.himiko.world</a><br>🔔 Follow this page for mission updates.</p><p>#UNSHalley #TheRift #SciFi</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><video class="pm" controls playsinline preload="none" poster="assets/post_mission_briefing_1.jpg" aria-label="Mission Briefing No. 1: film"><source src="assets/post_mission_briefing_1.mp4" type="video/mp4"></video></div></article>
-      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 3"><div class="pg"><img src="assets/4dea86e16b3e.jpg" alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 3 · 0·302 ATR (17 August 2085)</span></div></div><div class="pt"><h3>UNS Halley: the route to the Rift</h3><p>📣 UNS Halley is now in her third day of flight. This release explains where the ship is going and how she will get there.</p><details><summary>See more</summary><p>🗺️ The Rift lies 75 AU from the Sun, in the direction of the constellation Cygnus. It is not near the ecliptic but far above it. Halley&#x27;s route therefore leaves the planets behind almost at once and crosses open space in a straight line.</p><p>🧭 Flight profile<br>• 0·300 ATR: departure from Earth orbit<br>• Acceleration at 0.5 g for the first half of the route<br>• 0·317 ATR: turnover at mid-course. The ship turns end over end and begins to brake<br>• Top speed at turnover: about 7,400 km/s, a few percent of the speed of light<br>• Deceleration at 0.5 g for the second half<br>• 0·335 ATR: arrival on station, 100 km from the Rift</p><p>🎯 On station, Halley will observe the Rift and carry out the first measurements at close range.</p><p>📻 Signal delay grows every day of the flight. On station it will reach about ten hours one way.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_3.jpg" alt="Press Release No. 3: title card"></div></article>
-      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 2"><div class="pg"><img src="assets/4dea86e16b3e.jpg" alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 2 · 0·301 ATR (16 August 2085)</span></div></div><div class="pt"><h3>UNS Halley completes first day of flight</h3><p>📣 UNS Halley (UNS-SV-9153) has completed her first full day of flight to the Rift. The ship is now about 18 million kilometres (0.12 AU) from Earth and continues to accelerate.</p><details><summary>See more</summary><p>✅ Mission Control reports no anomalies during the first day of flight.</p><p>🛟 The crew carried out the mission&#x27;s first lifeboat drill. All 90 people aboard reported to their muster stations and boarded their assigned lifeboats. Halley carries ten lifeboats with 24 seats each.</p><p>🧭 Thrust remains at 0.5 g. Turnover and deceleration are planned at mid-course. Arrival on station is expected in approximately five weeks.</p><p>📻 Signal delay between Earth and Halley is now about one minute and will keep growing throughout the transit.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_2.jpg" alt="Press Release No. 2: title card"></div></article>
-      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 1"><div class="pg"><img src="assets/4dea86e16b3e.jpg" alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 1 · 0·300 ATR (15 August 2085)</span></div></div><div class="pt"><h3>UNS Halley departs Earth orbit for the Rift</h3><p>📣 UNS Halley, the Research Bureau&#x27;s crewed research vessel, has ignited her main drive and departed Earth orbit today, 0·300 ATR, on course for the Rift, 75 AU from the Sun.</p><details><summary>See more</summary><p>✅ Mission Control confirms a stable signal and nominal flight following the departure burn.</p><p>👥 90 people are aboard: 42 in the science team led by Dr Ilka Varga, 34 ship&#x27;s crew under Captain Marit Solheim, 7 Defense Bureau personnel and 7 members of the Order.</p><p>🧭 Halley will accelerate at 0.5 g, turn over at mid-course and decelerate to a planned station 100 km from the Rift. Transit time: approximately five weeks.</p><p>📻 As the distance grows, signal delay will increase, reaching about ten hours on station. Updates will state the time of transmission and the time of receipt.</p><p>🌐 The mission is funded by the governments of Earth through the United Nations and the Compact of Charters.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_1.jpg" alt="Press Release No. 1: title card"></div></article>
-      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 0"><div class="pg"><img src="assets/4dea86e16b3e.jpg" alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 0 · 0·299 ATR (14 August 2085)</span></div></div><div class="pt"><h3>UNS Halley ready for departure to the Rift</h3><p>📣 UNS Halley, the Research Bureau&#x27;s crewed research vessel, will depart Earth orbit tomorrow, 0·300 ATR, on course for the Rift, 75 AU from the Sun.</p><details><summary>See more</summary><p>🌌 The Rift appeared ten months ago, on the night of 0·000 ATR (19 October 2084), when seven stars in the constellation Cygnus went out and a thin pale line took their place. Observatories on four continents confirmed it independently.</p><p>🛠️ Since then, the Research Bureau has refitted Halley in Earth orbit for the mission. She carries probes, telescopes and a large reserve of recorders. All mission records will be kept on Cold Machines and on paper.</p><p>✅ Mission Control reports that final preparations are under way for tomorrow&#x27;s departure.</p><p>👥 90 people will be aboard: 42 in the science team led by Dr Ilka Varga, 34 ship&#x27;s crew under Captain Marit Solheim, 7 Defense Bureau personnel and 7 members of the Order of Archivists.</p><p>🎯 Mission objective: to reach the Rift, observe it and conduct the first measurements at close range.</p><p>🌐 The mission is funded by the governments of Earth through the United Nations and the Compact of Charters.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_0.jpg" alt="Press Release No. 0: title card"></div></article>
+      <article class="b-release hk-ma"><div class="hk-post" data-material="Mission Briefing No. 2"><div class="pg"><img src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Mission Briefing No. 2 · 0·309 ATR (24 August 2085)</span></div></div><div class="pt"><h3>Who is aboard UNS Halley?</h3><p>Ninety people. One ship. One destination: the Rift.<br>🔬 42 scientists · 🧑‍🚀 34 crew · 🛡️ 7 Defense Bureau · 📜 7 Order of Archivists<br>🌍 Nearly forty countries, five continents.</p><details><summary>See more</summary><p>🔔 Follow this page for mission updates.<br>🌐 The full story: <a href="./">www.himiko.world</a></p><p>#HimikoWorld #UNSHalley #HardSciFi</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_mission_briefing_2.jpg" width="1080" height="1920" data-wym alt="Mission Briefing No. 2: title card"></div></article>
+      <article class="b-release hk-ma"><div class="hk-post" data-material="Mission Briefing No. 1"><div class="pg"><img src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Mission Briefing No. 1 · 0·308 ATR (23 August 2085)</span></div></div><div class="pt"><h3>What is the Rift?</h3><p>A short briefing for everyone joining us now: where the Rift is, why UNS Halley is flying there, and who is aboard.</p><details><summary>See more</summary><p>🚀 Halley left Earth orbit on 0·300 ATR.<br>📻 Every message from her now takes about an hour to reach Earth.<br>📖 The full story: <a href="./">www.himiko.world</a><br>🔔 Follow this page for mission updates.</p><p>#UNSHalley #TheRift #SciFi</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><video class="pm" controls playsinline preload="none" data-poster="assets/post_mission_briefing_1.jpg" aria-label="Mission Briefing No. 1: film"><source src="assets/post_mission_briefing_1.mp4" type="video/mp4"></video></div></article>
+      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 3"><div class="pg"><img src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 3 · 0·302 ATR (17 August 2085)</span></div></div><div class="pt"><h3>UNS Halley: the route to the Rift</h3><p>📣 UNS Halley is now in her third day of flight. This release explains where the ship is going and how she will get there.</p><details><summary>See more</summary><p>🗺️ The Rift lies 75 AU from the Sun, in the direction of the constellation Cygnus. It is not near the ecliptic but far above it. Halley&#x27;s route therefore leaves the planets behind almost at once and crosses open space in a straight line.</p><p>🧭 Flight profile<br>• 0·300 ATR: departure from Earth orbit<br>• Acceleration at 0.5 g for the first half of the route<br>• 0·317 ATR: turnover at mid-course. The ship turns end over end and begins to brake<br>• Top speed at turnover: about 7,400 km/s, a few percent of the speed of light<br>• Deceleration at 0.5 g for the second half<br>• 0·335 ATR: arrival on station, 100 km from the Rift</p><p>🎯 On station, Halley will observe the Rift and carry out the first measurements at close range.</p><p>📻 Signal delay grows every day of the flight. On station it will reach about ten hours one way.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_3.jpg" width="1080" height="1920" data-wym alt="Press Release No. 3: title card"></div></article>
+      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 2"><div class="pg"><img src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 2 · 0·301 ATR (16 August 2085)</span></div></div><div class="pt"><h3>UNS Halley completes first day of flight</h3><p>📣 UNS Halley (UNS-SV-9153) has completed her first full day of flight to the Rift. The ship is now about 18 million kilometres (0.12 AU) from Earth and continues to accelerate.</p><details><summary>See more</summary><p>✅ Mission Control reports no anomalies during the first day of flight.</p><p>🛟 The crew carried out the mission&#x27;s first lifeboat drill. All 90 people aboard reported to their muster stations and boarded their assigned lifeboats. Halley carries ten lifeboats with 24 seats each.</p><p>🧭 Thrust remains at 0.5 g. Turnover and deceleration are planned at mid-course. Arrival on station is expected in approximately five weeks.</p><p>📻 Signal delay between Earth and Halley is now about one minute and will keep growing throughout the transit.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_2.jpg" width="1080" height="1920" data-wym alt="Press Release No. 2: title card"></div></article>
+      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 1"><div class="pg"><img src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 1 · 0·300 ATR (15 August 2085)</span></div></div><div class="pt"><h3>UNS Halley departs Earth orbit for the Rift</h3><p>📣 UNS Halley, the Research Bureau&#x27;s crewed research vessel, has ignited her main drive and departed Earth orbit today, 0·300 ATR, on course for the Rift, 75 AU from the Sun.</p><details><summary>See more</summary><p>✅ Mission Control confirms a stable signal and nominal flight following the departure burn.</p><p>👥 90 people are aboard: 42 in the science team led by Dr Ilka Varga, 34 ship&#x27;s crew under Captain Marit Solheim, 7 Defense Bureau personnel and 7 members of the Order.</p><p>🧭 Halley will accelerate at 0.5 g, turn over at mid-course and decelerate to a planned station 100 km from the Rift. Transit time: approximately five weeks.</p><p>📻 As the distance grows, signal delay will increase, reaching about ten hours on station. Updates will state the time of transmission and the time of receipt.</p><p>🌐 The mission is funded by the governments of Earth through the United Nations and the Compact of Charters.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_1.jpg" width="1080" height="1920" data-wym alt="Press Release No. 1: title card"></div></article>
+      <article class="b-release hk-ma"><div class="hk-post" data-material="Press Release No. 0"><div class="pg"><img src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="" loading="lazy"><div><b>Solar Research Bureau</b><span>Press Release No. 0 · 0·299 ATR (14 August 2085)</span></div></div><div class="pt"><h3>UNS Halley ready for departure to the Rift</h3><p>📣 UNS Halley, the Research Bureau&#x27;s crewed research vessel, will depart Earth orbit tomorrow, 0·300 ATR, on course for the Rift, 75 AU from the Sun.</p><details><summary>See more</summary><p>🌌 The Rift appeared ten months ago, on the night of 0·000 ATR (19 October 2084), when seven stars in the constellation Cygnus went out and a thin pale line took their place. Observatories on four continents confirmed it independently.</p><p>🛠️ Since then, the Research Bureau has refitted Halley in Earth orbit for the mission. She carries probes, telescopes and a large reserve of recorders. All mission records will be kept on Cold Machines and on paper.</p><p>✅ Mission Control reports that final preparations are under way for tomorrow&#x27;s departure.</p><p>👥 90 people will be aboard: 42 in the science team led by Dr Ilka Varga, 34 ship&#x27;s crew under Captain Marit Solheim, 7 Defense Bureau personnel and 7 members of the Order of Archivists.</p><p>🎯 Mission objective: to reach the Rift, observe it and conduct the first measurements at close range.</p><p>🌐 The mission is funded by the governments of Earth through the United Nations and the Compact of Charters.</p><p>🔔 Follow this page for mission updates.<br>🖋️ Confirmed with three signatures: Research Bureau, Order, witness.</p><p>🌐 <a href="./">www.himiko.world</a><br>🎭 Fiction · a game world · invented characters · made with AI<br>#HimikoWorld #TheRift #UNSHalley</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_press_release_0.jpg" width="1080" height="1920" data-wym alt="Press Release No. 0: title card"></div></article>
     </section>
     <section class="b-sec">
       <p class="b-kicker">THE PROGRAMME IN NUMBERS</p>
@@ -2024,12 +2026,12 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
         <div class="b-stat"><div class="v">148</div><div class="l">TECHNOLOGIES</div></div>
       </div>
       <figure class="b-ship" style="margin-top:26px">
-        <img loading="lazy" decoding="async" src="assets/halley_lot_kadr.jpg" alt="The UNS Halley: her name on the white hull, the great ring, radiator wings glowing orange, a blue exhaust astern, against a black star field">
+        <img loading="lazy" decoding="async" src="assets/halley_lot_kadr.jpg" width="1280" height="793" data-wym alt="The UNS Halley: her name on the white hull, the great ring, radiator wings glowing orange, a blue exhaust astern, against a black star field">
         <figcaption><strong>UNS HALLEY</strong><span>90 SOULS · UNDERWAY · BRAKING AT 0.5 g</span></figcaption>
       </figure>
     </section>
   </main>
-  <div class="b-foot"><img loading="lazy" decoding="async" src="assets/4dea86e16b3e.jpg" alt="">SOLAR RESEARCH BUREAU · OBSERVARE · METIRI · SCIRE<br>0·327 ATR · 11 SEP 2085<br>
+  <div class="b-foot"><img loading="lazy" decoding="async" src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="">SOLAR RESEARCH BUREAU · OBSERVARE · METIRI · SCIRE<br>0·327 ATR · 11 SEP 2085<br>
     <button class="b-back" type="button" data-page="institutions" style="margin:10px 0 0">↑ INSTITUTIONS</button>
     <button class="b-back" type="button" data-home style="margin:10px 0 0">⌂ HOME</button></div>
 </div>
@@ -2037,11 +2039,11 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="order-view" class="inst-view order" hidden>
   <div class="iv-top">
-    <img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="">
+    <img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="">
     <div class="iv-name"><strong>ORDER OF ARCHIVISTS</strong><span>THE CHRONICLES</span></div>
   </div>
   <header class="ord-hero">
-    <img decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists: a circle cut in two, pressed in red wax">
+    <img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists: a circle cut in two, pressed in red wax">
     <h1>Order of Archivists</h1>
     <p>Keepers of the Chronicles and the Registers</p>
   </header>
@@ -2049,7 +2051,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <section class="iv-sec" id="order-posts">
       <p class="iv-kicker">FROM THE REGISTERS</p>
       <h2>Chronicle of the Order</h2>
-      <div class="hk-post" data-material="Chronicle of the Order No. 1"><div class="pg"><img src="assets/zakon_pieczec_384.png" alt="" loading="lazy"><div><b>Order of Archivists</b><span>Register of UNS Halley · 0·307 ATR (22 August 2085)</span></div></div><div class="pt"><h3>The Road to the Seam</h3><p>In the autumn of the year before, a line was drawn across the sky in the tail of the Swan, and no hand had drawn it. The world looked up, and then the world argued, and the Order did what it has always done: it took out clean cards and began to write. From the fourth day the Order stood beside those who watched the Seam, and from that day no page about it has been kept without three signatures. (Seen.)</p><details><summary>See more</summary><p>For ten months a ship was made ready in the orbit of the Earth. She was paid for by many governments at once, which is to say by no one in particular, and she was given to the Research Bureau to sail. Her name is Halley. (Heard.)</p><p>On the three-hundredth day of the year she left. Fewer than a hundred went with her: scientists who wished to look, a crew to carry them, soldiers who were sent, and seven of the Order, who were asked. The Order carries aboard what it carries everywhere: a vault that opens only to three keys at once, and the patience to wait for all three. (Seen.)</p><p>Since then the days have been quiet. The ship burns at half a gravity, and the people aboard have learned to walk again in a weight that is not their own. The officers say she will turn at the middle of the road and come to the Seam braking, and that she will stop within sight of it. The Order has written down what the officers say, and marked it as heard. (Heard.)</p><p>Behind the ship the Earth grows smaller, and every word sent home travels a little longer than the one before. This does not trouble the Order. A word that crosses a great distance is only a copy that has been made slowly, and the Order has spent its whole life among copies. It knows where the errors enter. (Seen.)</p><p>What waits at the end of the road, the Order does not know, and it will not pretend to. It has no opinion of the Seam. It has cards, and ink, and three keys, and it is going there to write.</p><p class="pr"><b>Reservation of the Order.</b> This chronicle is written while nothing has yet happened. That is its purpose. When the door is reached, everyone will remember the door. The Order wishes it remembered that there was a road.</p><p>Chronicler of the Order: Tobias Wren<br>Sealkeeper of the Order: Ruth Abernathy<br>Witness: Réka Tóth, Senior Warden of the Order<br>Archivist of the Order: Hannah Hughes</p><p>Signed: Tobias Wren, Chronicler · Réka Tóth, witness · Hannah Hughes, Archivist<br>Sealed: Ruth Abernathy, Sealkeeper</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_chronicle_of_the_order_1.jpg" alt="Chronicle of the Order No. 1: title card"></div>
+      <div class="hk-post" data-material="Chronicle of the Order No. 1"><div class="pg"><img src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="" loading="lazy"><div><b>Order of Archivists</b><span>Register of UNS Halley · 0·307 ATR (22 August 2085)</span></div></div><div class="pt"><h3>The Road to the Seam</h3><p>In the autumn of the year before, a line was drawn across the sky in the tail of the Swan, and no hand had drawn it. The world looked up, and then the world argued, and the Order did what it has always done: it took out clean cards and began to write. From the fourth day the Order stood beside those who watched the Seam, and from that day no page about it has been kept without three signatures. (Seen.)</p><details><summary>See more</summary><p>For ten months a ship was made ready in the orbit of the Earth. She was paid for by many governments at once, which is to say by no one in particular, and she was given to the Research Bureau to sail. Her name is Halley. (Heard.)</p><p>On the three-hundredth day of the year she left. Fewer than a hundred went with her: scientists who wished to look, a crew to carry them, soldiers who were sent, and seven of the Order, who were asked. The Order carries aboard what it carries everywhere: a vault that opens only to three keys at once, and the patience to wait for all three. (Seen.)</p><p>Since then the days have been quiet. The ship burns at half a gravity, and the people aboard have learned to walk again in a weight that is not their own. The officers say she will turn at the middle of the road and come to the Seam braking, and that she will stop within sight of it. The Order has written down what the officers say, and marked it as heard. (Heard.)</p><p>Behind the ship the Earth grows smaller, and every word sent home travels a little longer than the one before. This does not trouble the Order. A word that crosses a great distance is only a copy that has been made slowly, and the Order has spent its whole life among copies. It knows where the errors enter. (Seen.)</p><p>What waits at the end of the road, the Order does not know, and it will not pretend to. It has no opinion of the Seam. It has cards, and ink, and three keys, and it is going there to write.</p><p class="pr"><b>Reservation of the Order.</b> This chronicle is written while nothing has yet happened. That is its purpose. When the door is reached, everyone will remember the door. The Order wishes it remembered that there was a road.</p><p>Chronicler of the Order: Tobias Wren<br>Sealkeeper of the Order: Ruth Abernathy<br>Witness: Réka Tóth, Senior Warden of the Order<br>Archivist of the Order: Hannah Hughes</p><p>Signed: Tobias Wren, Chronicler · Réka Tóth, witness · Hannah Hughes, Archivist<br>Sealed: Ruth Abernathy, Sealkeeper</p><button class="mn" type="button" onclick="var d=this.closest('details'),p=this.closest('.hk-post');d.open=false;if(p.getBoundingClientRect().top<0){p.style.scrollMarginTop='80px';p.scrollIntoView({block:'start',behavior:'instant'})}">See less</button></details></div><img class="pm" loading="lazy" decoding="async" src="assets/post_chronicle_of_the_order_1.jpg" width="540" height="960" data-wym alt="Chronicle of the Order No. 1: title card"></div>
     </section>
     <section class="iv-sec">
       <p class="iv-kicker">THE HANDS</p>
@@ -2070,7 +2072,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <div class="ord-row"><b>Kittiwake · Suiren · Vigil</b><span>a Sealkeeper aboard each</span></div>
       <p class="ord-now">Counted by the Warm Archive. When they travel, this list travels with them.</p>
     </section>
-    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt=""><p><b>Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew.</p></div>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt=""><p><b>Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew.</p></div>
   </main>
   <div class="iv-foot">ORDER OF ARCHIVISTS<br>0·327 ATR · 11 SEP 2085<br>
     <button class="iv-back foot" type="button" data-page="institutions">↑ INSTITUTIONS</button>
@@ -2080,7 +2082,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="cwn-view" class="inst-view cwn" hidden>
   <div class="iv-top">
-    <img loading="lazy" decoding="async" src="assets/bc01c24df703.png" alt="CWN Concord World News logo: a gold globe and CWN on navy, over a gold band">
+    <img loading="lazy" decoding="async" src="assets/bc01c24df703.png" width="574" height="315" data-wym alt="CWN Concord World News logo: a gold globe and CWN on navy, over a gold band">
     <div class="iv-name"><strong>CONCORD WORLD NEWS</strong><span>THE WORLD, AS IT HAPPENS</span></div>
     <span class="live"><i aria-hidden="true"></i>LIVE</span>
   </div>
@@ -2130,7 +2132,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </div>
     </section>
   </main>
-  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/bc01c24df703.png" alt="">CONCORD WORLD NEWS · LIVE FROM THE ROAD OUT<br>0·327 ATR · 11 SEP 2085<br>
+  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/bc01c24df703.png" width="574" height="315" data-wym alt="">CONCORD WORLD NEWS · LIVE FROM THE ROAD OUT<br>0·327 ATR · 11 SEP 2085<br>
     <button class="iv-back" type="button" data-page="institutions">↑ INSTITUTIONS</button>
     <button class="iv-back" type="button" data-home>⌂ HOME</button></div>
 </div>
@@ -2138,11 +2140,11 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="compact-view" class="inst-view compact" hidden>
   <div class="iv-top">
-    <img loading="lazy" decoding="async" src="assets/2fe254770328.png" alt="Seal of the Compact of Charters: a fountain-pen nib and laurel wreath">
+    <img loading="lazy" decoding="async" src="assets/2fe254770328.png" width="900" height="900" data-wym alt="Seal of the Compact of Charters: a fountain-pen nib and laurel wreath">
     <div class="iv-name"><strong>COMPACT OF CHARTERS</strong><span>BY CHARTER AND CONSENT</span></div>
   </div>
   <header class="compact-hero">
-    <img loading="lazy" decoding="async" class="seal" src="assets/2fe254770328.png" alt="Seal of the Compact of Charters: a fountain-pen nib between laurel branches, motto By Charter and Consent">
+    <img loading="lazy" decoding="async" class="seal" src="assets/2fe254770328.png" width="900" height="900" data-wym alt="Seal of the Compact of Charters: a fountain-pen nib between laurel branches, motto By Charter and Consent">
     <h1>Compact of Charters</h1>
     <p class="motto">BY CHARTER AND CONSENT</p>
     <p class="preamble">No one is bound who has not consented. <strong>Every charter</strong> — of a ship, a station, a mission, a people — is written, signed and kept here, so that what was promised can always be read again.</p>
@@ -2179,7 +2181,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </div>
     </section>
   </main>
-  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/2fe254770328.png" alt="">COMPACT OF CHARTERS · BY CHARTER AND CONSENT<br>0·327 ATR · 11 SEP 2085<br>
+  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/2fe254770328.png" width="900" height="900" data-wym alt="">COMPACT OF CHARTERS · BY CHARTER AND CONSENT<br>0·327 ATR · 11 SEP 2085<br>
     <button class="iv-back foot" type="button" data-page="institutions">↑ INSTITUTIONS</button>
     <button class="iv-back foot" type="button" data-home>⌂ HOME</button></div>
 </div>
@@ -2187,7 +2189,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="bank-view" class="inst-view bank" hidden>
   <div class="iv-top">
-    <img loading="lazy" decoding="async" src="assets/273a7d8adb74.png" alt="Charter Bank logo: a white temple inside a copper C on navy, beside the words Charter Bank">
+    <img loading="lazy" decoding="async" src="assets/273a7d8adb74.png" width="1200" height="389" data-wym alt="Charter Bank logo: a white temple inside a copper C on navy, beside the words Charter Bank">
   </div>
   <header class="bank-hero">
     <div class="wrap">
@@ -2226,7 +2228,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <p class="bank-note">Charter Bank is entered in the Registers among the institutions counted by the Warm Archive. Figures shown here are the mission's own, as the Bureau reports them; your charter states your terms in full.</p>
     </section>
   </main>
-  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/273a7d8adb74.png" alt="">CHARTER BANK · BY CHARTER AND CONSENT<br>0·327 ATR · 11 SEP 2085<br>
+  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/273a7d8adb74.png" width="1200" height="389" data-wym alt="">CHARTER BANK · BY CHARTER AND CONSENT<br>0·327 ATR · 11 SEP 2085<br>
     <button class="iv-back" type="button" data-page="institutions">↑ INSTITUTIONS</button>
     <button class="iv-back" type="button" data-home>⌂ HOME</button></div>
 </div>
@@ -2234,7 +2236,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="assurance-view" class="inst-view assurance" hidden>
   <div class="iv-top">
-    <img loading="lazy" decoding="async" src="assets/cfd218cd19c0.png" alt="Third Signature Assurance logo: a green shield bearing III, beside the words Third Signature Assurance">
+    <img loading="lazy" decoding="async" src="assets/cfd218cd19c0.png" width="1200" height="407" data-wym alt="Third Signature Assurance logo: a green shield bearing III, beside the words Third Signature Assurance">
   </div>
   <header class="assurance-hero">
     <div class="wrap">
@@ -2284,7 +2286,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </div>
     </section>
   </main>
-  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/cfd218cd19c0.png" alt="">THIRD SIGNATURE ASSURANCE · III<br>0·327 ATR · 11 SEP 2085<br>
+  <div class="iv-foot"><img loading="lazy" decoding="async" src="assets/cfd218cd19c0.png" width="1200" height="407" data-wym alt="">THIRD SIGNATURE ASSURANCE · III<br>0·327 ATR · 11 SEP 2085<br>
     <button class="iv-back" type="button" data-page="institutions">↑ INSTITUTIONS</button>
     <button class="iv-back" type="button" data-home>⌂ HOME</button></div>
 </div>
@@ -2301,7 +2303,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <p>Each institution keeps its own page, in its own voice. We keep the list, so that every door can be found. Every institution of the world is entered once in the Registers.</p>
     </div>
     <button class="bureau-card" type="button" data-bureau aria-label="Open the Solar Research Bureau page" style="margin-top:0">
-      <img decoding="async" src="assets/4dea86e16b3e.jpg" alt="">
+      <img loading="lazy" decoding="async" src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="">
       <span class="bc-text">
         <span class="bc-tag">SOLAR RESEARCH BUREAU · OFFICIAL BULLETIN</span>
         <strong>Solar Research Bureau</strong>
@@ -2310,7 +2312,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <span class="bc-go">OPEN →</span>
     </button>
     <button class="inst-door door-order" type="button" data-page="order" aria-label="Open the Order of Archivists page">
-      <img decoding="async" src="assets/zakon_pieczec_384.png" alt="">
+      <img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="">
       <span class="id-text">
         <span class="id-tag">CHRONICLES AND REGISTERS</span>
         <strong>Order of Archivists</strong>
@@ -2319,7 +2321,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <span class="id-go">OPEN →</span>
     </button>
     <button class="inst-door door-cwn" type="button" data-page="cwn" aria-label="Open the CWN Concord World News page">
-      <img decoding="async" src="assets/bc01c24df703.png" alt="">
+      <img loading="lazy" decoding="async" src="assets/bc01c24df703.png" width="574" height="315" data-wym alt="">
       <span class="id-text">
         <span class="id-tag">CWN · ON AIR NOW</span>
         <strong>Concord World News</strong>
@@ -2328,7 +2330,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <span class="id-go">WATCH →</span>
     </button>
     <button class="inst-door door-compact" type="button" data-page="compact" aria-label="Open the Compact of Charters page">
-      <img decoding="async" src="assets/2fe254770328.png" alt="">
+      <img loading="lazy" decoding="async" src="assets/2fe254770328.png" width="900" height="900" data-wym alt="">
       <span class="id-text">
         <span class="id-tag">BY CHARTER AND CONSENT</span>
         <strong>Compact of Charters</strong>
@@ -2337,7 +2339,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <span class="id-go">OPEN →</span>
     </button>
     <button class="inst-door door-bank" type="button" data-page="bank" aria-label="Open the Charter Bank page">
-      <img decoding="async" src="assets/273a7d8adb74.png" alt="">
+      <img loading="lazy" decoding="async" src="assets/273a7d8adb74.png" width="1200" height="389" data-wym alt="">
       <span class="id-text">
         <span class="id-tag">CHARTER BANK</span>
         <strong>Banking for the road out</strong>
@@ -2346,7 +2348,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <span class="id-go">OPEN →</span>
     </button>
     <button class="inst-door door-assurance" type="button" data-page="assurance" aria-label="Open the Third Signature Assurance page">
-      <img decoding="async" src="assets/cfd218cd19c0.png" alt="">
+      <img loading="lazy" decoding="async" src="assets/cfd218cd19c0.png" width="1200" height="407" data-wym alt="">
       <span class="id-text">
         <span class="id-tag">THIRD SIGNATURE ASSURANCE</span>
         <strong>Three signatures. One promise.</strong>
@@ -2432,7 +2434,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 <div class="ts">
 <div class="ts-tor" aria-hidden="true"><i></i></div>
 <nav class="ts-mapa" aria-label="Map of time"><button type="button" class="ts-gora" aria-label="Back to today">↑ TODAY</button><span class="ts-mt" aria-live="polite"><b></b><small></small></span><span class="ts-mb"><button type="button" data-do="0" style="--k:#93bdff;--lat:1" title="Year Zero · 0·000–0·327 ATR (19 OCT 2084 – 11 SEP 2085)"><i></i><span>Year Zero<small>0·000–0·327 ATR (19 OCT 2084 – 11 SEP 2085)</small></span></button><button type="button" data-do="1" style="--k:#f1ad66;--lat:10" title="The Last Race · 10–0 BTR (2075–2084)"><i></i><span>The Last Race<small>10–0 BTR (2075–2084)</small></span></button><button type="button" data-do="2" style="--k:#e08a78;--lat:16" title="The Hollow States · 25–9 BTR (2060–2075)"><i></i><span>The Hollow States<small>25–9 BTR (2060–2075)</small></span></button><button type="button" data-do="3" style="--k:#69c9ae;--lat:20" title="The Age of Charters · 45–25 BTR (2040–2059)"><i></i><span>The Age of Charters<small>45–25 BTR (2040–2059)</small></span></button><button type="button" data-do="4" style="--k:#9ad3de;--lat:10" title="The Cold Archives and the Named Net · 55–45 BTR (2030–2039)"><i></i><span>The Cold Archives and the Named Net<small>55–45 BTR (2030–2039)</small></span></button><button type="button" data-do="5" style="--k:#bda8de;--lat:1" title="The Week of Silence · 56–55 BTR (2029)"><i></i><span>The Week of Silence<small>56–55 BTR (2029)</small></span></button><button type="button" data-do="6" style="--k:#b9b3a6;--lat:2" title="The Fog · 58–56 BTR (2027–2028)"><i></i><span>The Fog<small>58–56 BTR (2027–2028)</small></span></button><em aria-hidden="true"></em></span></nav>
-<button class="ts-dzis" type="button" data-page="halley"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-dzis"/></svg></span><span class="ts-k"><img src="assets/halley_lot_szeroki.jpg" alt="" decoding="async"><span class="ts-tx"><span class="when">0·327 ATR<small>11 SEP 2085 · TODAY</small></span><strong class="ts-n">UNS Halley: underway · braking at 0.5 g</strong><span class="ts-o">Ninety aboard, one injured; braking at half a gravity, far above the ecliptic, sector R-12. Today in the world.</span></span></span></button>
+<button class="ts-dzis" type="button" data-page="halley"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-dzis"/></svg></span><span class="ts-k"><img loading="lazy" src="assets/halley_lot_szeroki.jpg" width="1920" height="1080" data-wym alt="" decoding="async"><span class="ts-tx"><span class="when">0·327 ATR<small>11 SEP 2085 · TODAY</small></span><strong class="ts-n">UNS Halley: underway · braking at 0.5 g</strong><span class="ts-o">Ninety aboard, one injured; braking at half a gravity, far above the ecliptic, sector R-12. Today in the world.</span></span></span></button>
 <section class="ts-e" id="ts-e0" data-e="0" style="--k:#93bdff"><header class="ts-eh"><svg class="ts-ry" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="currentColor"><circle cx="389" cy="39" r="1.3" opacity="0.25"/><circle cx="643" cy="95" r="0.6" opacity="0.56"/><circle cx="45" cy="113" r="0.6" opacity="0.26"/><circle cx="509" cy="215" r="0.6" opacity="0.36"/><circle cx="753" cy="246" r="1.2" opacity="0.48"/><circle cx="1172" cy="12" r="1.5" opacity="0.40"/><circle cx="173" cy="31" r="0.9" opacity="0.77"/><circle cx="217" cy="151" r="1.3" opacity="0.46"/><circle cx="657" cy="16" r="0.6" opacity="0.34"/><circle cx="816" cy="111" r="0.9" opacity="0.61"/><circle cx="544" cy="78" r="1.5" opacity="0.69"/><circle cx="293" cy="149" r="1.1" opacity="0.81"/><circle cx="875" cy="75" r="1.7" opacity="0.28"/><circle cx="502" cy="197" r="0.7" opacity="0.54"/><circle cx="47" cy="174" r="1.4" opacity="0.60"/><circle cx="1051" cy="82" r="1.3" opacity="0.62"/><circle cx="696" cy="119" r="1.5" opacity="0.86"/><circle cx="569" cy="173" r="0.6" opacity="0.69"/><circle cx="777" cy="258" r="1.5" opacity="0.40"/><circle cx="463" cy="174" r="0.5" opacity="0.52"/><circle cx="202" cy="30" r="0.6" opacity="0.74"/><circle cx="155" cy="64" r="1.0" opacity="0.81"/><circle cx="97" cy="117" r="1.2" opacity="0.82"/><circle cx="983" cy="225" r="0.8" opacity="0.49"/><circle cx="431" cy="230" r="1.6" opacity="0.31"/><circle cx="211" cy="60" r="0.8" opacity="0.54"/><circle cx="707" cy="68" r="0.5" opacity="0.49"/><circle cx="443" cy="147" r="1.6" opacity="0.68"/><circle cx="619" cy="161" r="1.3" opacity="0.24"/><circle cx="1079" cy="203" r="1.5" opacity="0.76"/><circle cx="471" cy="104" r="0.6" opacity="0.64"/><circle cx="75" cy="18" r="0.8" opacity="0.31"/><circle cx="408" cy="14" r="0.5" opacity="0.31"/><circle cx="122" cy="95" r="0.5" opacity="0.81"/><circle cx="737" cy="39" r="0.8" opacity="0.44"/><circle cx="437" cy="32" r="1.5" opacity="0.90"/><circle cx="559" cy="126" r="0.6" opacity="0.27"/><circle cx="411" cy="69" r="1.5" opacity="0.31"/><circle cx="28" cy="247" r="1.1" opacity="0.30"/><circle cx="652" cy="7" r="1.1" opacity="0.88"/><circle cx="1036" cy="181" r="0.8" opacity="0.46"/><circle cx="200" cy="201" r="1.1" opacity="0.75"/><circle cx="396" cy="58" r="1.5" opacity="0.89"/><circle cx="1023" cy="210" r="1.5" opacity="0.72"/><circle cx="272" cy="135" r="0.9" opacity="0.22"/><circle cx="34" cy="73" r="0.8" opacity="0.68"/><circle cx="1148" cy="116" r="1.6" opacity="0.89"/><circle cx="1146" cy="95" r="0.8" opacity="0.36"/><circle cx="236" cy="53" r="1.2" opacity="0.83"/><circle cx="1009" cy="125" r="1.3" opacity="0.76"/><circle cx="102" cy="172" r="1.6" opacity="0.75"/><circle cx="900" cy="124" r="0.7" opacity="0.75"/><circle cx="399" cy="208" r="1.7" opacity="0.48"/><circle cx="482" cy="246" r="1.4" opacity="0.32"/><circle cx="152" cy="39" r="1.6" opacity="0.76"/><circle cx="175" cy="215" r="1.7" opacity="0.66"/><circle cx="420" cy="143" r="0.7" opacity="0.21"/><circle cx="1165" cy="169" r="1.1" opacity="0.85"/><circle cx="521" cy="227" r="1.5" opacity="0.35"/><circle cx="302" cy="76" r="0.8" opacity="0.61"/><circle cx="311" cy="109" r="0.7" opacity="0.84"/><circle cx="425" cy="119" r="1.2" opacity="0.83"/><circle cx="505" cy="239" r="1.1" opacity="0.57"/><circle cx="628" cy="5" r="1.0" opacity="0.33"/><circle cx="5" cy="208" r="0.7" opacity="0.53"/><circle cx="870" cy="145" r="0.9" opacity="0.56"/><circle cx="667" cy="204" r="0.6" opacity="0.59"/><circle cx="298" cy="72" r="1.4" opacity="0.56"/><circle cx="674" cy="198" r="1.6" opacity="0.51"/><circle cx="735" cy="131" r="1.1" opacity="0.68"/><circle cx="543" cy="139" r="1.1" opacity="0.86"/><circle cx="839" cy="228" r="1.6" opacity="0.38"/><circle cx="671" cy="245" r="1.5" opacity="0.30"/><circle cx="146" cy="115" r="0.6" opacity="0.37"/><circle cx="88" cy="174" r="1.4" opacity="0.83"/><circle cx="185" cy="186" r="1.3" opacity="0.30"/><circle cx="1059" cy="252" r="0.8" opacity="0.87"/><circle cx="478" cy="127" r="1.7" opacity="0.78"/><circle cx="194" cy="112" r="1.1" opacity="0.44"/><circle cx="235" cy="83" r="1.4" opacity="0.21"/><circle cx="665" cy="115" r="0.5" opacity="0.43"/><circle cx="749" cy="133" r="0.6" opacity="0.89"/><circle cx="946" cy="253" r="0.6" opacity="0.39"/><circle cx="48" cy="203" r="0.8" opacity="0.29"/><circle cx="507" cy="237" r="1.5" opacity="0.38"/><circle cx="179" cy="239" r="1.2" opacity="0.69"/><circle cx="107" cy="15" r="1.3" opacity="0.50"/><circle cx="87" cy="244" r="1.3" opacity="0.76"/><circle cx="100" cy="223" r="0.6" opacity="0.80"/><circle cx="545" cy="88" r="1.2" opacity="0.85"/><circle cx="321" cy="34" r="1.1" opacity="0.37"/><circle cx="131" cy="42" r="0.6" opacity="0.34"/><circle cx="374" cy="79" r="1.4" opacity="0.40"/><circle cx="600" cy="46" r="0.9" opacity="0.21"/><circle cx="301" cy="4" r="1.4" opacity="0.59"/><circle cx="227" cy="123" r="1.6" opacity="0.27"/><circle cx="983" cy="112" r="1.1" opacity="0.78"/><circle cx="472" cy="132" r="1.3" opacity="0.89"/><circle cx="411" cy="216" r="1.3" opacity="0.65"/><circle cx="486" cy="90" r="0.6" opacity="0.29"/><circle cx="85" cy="193" r="0.8" opacity="0.31"/><circle cx="101" cy="219" r="1.5" opacity="0.67"/><circle cx="338" cy="63" r="0.9" opacity="0.52"/><circle cx="189" cy="116" r="0.8" opacity="0.87"/><circle cx="1167" cy="142" r="0.8" opacity="0.88"/><circle cx="371" cy="93" r="0.5" opacity="0.47"/><circle cx="570" cy="131" r="0.7" opacity="0.55"/><circle cx="6" cy="69" r="0.6" opacity="0.48"/><circle cx="50" cy="6" r="0.9" opacity="0.36"/><circle cx="703" cy="138" r="1.4" opacity="0.66"/><circle cx="859" cy="229" r="1.0" opacity="0.43"/><circle cx="1182" cy="39" r="1.4" opacity="0.65"/><circle cx="53" cy="217" r="1.6" opacity="0.64"/><circle cx="881" cy="211" r="0.7" opacity="0.57"/><circle cx="605" cy="217" r="1.5" opacity="0.78"/><circle cx="701" cy="232" r="1.3" opacity="0.69"/><circle cx="276" cy="8" r="0.7" opacity="0.45"/><circle cx="126" cy="217" r="1.2" opacity="0.64"/><circle cx="751" cy="177" r="1.1" opacity="0.20"/><circle cx="957" cy="195" r="1.1" opacity="0.57"/><circle cx="791" cy="17" r="1.4" opacity="0.38"/><circle cx="89" cy="69" r="1.4" opacity="0.34"/><circle cx="888" cy="254" r="1.1" opacity="0.47"/><circle cx="575" cy="178" r="1.4" opacity="0.63"/><circle cx="771" cy="20" r="0.7" opacity="0.38"/><circle cx="892" cy="79" r="1.2" opacity="0.21"/><circle cx="73" cy="70" r="1.3" opacity="0.68"/><circle cx="811" cy="76" r="1.1" opacity="0.53"/><circle cx="560" cy="31" r="1.6" opacity="0.34"/><circle cx="1174" cy="243" r="0.5" opacity="0.52"/><circle cx="984" cy="252" r="1.0" opacity="0.39"/><circle cx="252" cy="246" r="0.8" opacity="0.61"/><circle cx="170" cy="136" r="1.6" opacity="0.29"/><circle cx="984" cy="132" r="1.6" opacity="0.69"/><circle cx="278" cy="233" r="1.1" opacity="0.22"/><circle cx="4" cy="128" r="1.0" opacity="0.41"/><circle cx="169" cy="89" r="0.9" opacity="0.79"/><circle cx="2" cy="195" r="1.5" opacity="0.28"/><circle cx="1112" cy="185" r="1.6" opacity="0.40"/><circle cx="447" cy="102" r="1.7" opacity="0.61"/><circle cx="433" cy="111" r="0.8" opacity="0.23"/><circle cx="122" cy="217" r="0.8" opacity="0.85"/><circle cx="299" cy="69" r="1.1" opacity="0.33"/><circle cx="448" cy="249" r="1.6" opacity="0.77"/><circle cx="757" cy="237" r="1.6" opacity="0.58"/><circle cx="863" cy="13" r="1.4" opacity="0.52"/><circle cx="903" cy="168" r="0.8" opacity="0.23"/><circle cx="1112" cy="33" r="1.1" opacity="0.44"/><circle cx="357" cy="192" r="1.7" opacity="0.38"/><circle cx="787" cy="78" r="1.2" opacity="0.48"/></g><g fill="none" stroke="currentColor"><ellipse cx="830" cy="330" rx="180" ry="76" opacity="0.50"/><ellipse cx="830" cy="330" rx="300" ry="126" opacity="0.42"/><ellipse cx="830" cy="330" rx="440" ry="185" opacity="0.34"/><ellipse cx="830" cy="330" rx="600" ry="252" opacity="0.26"/><ellipse cx="830" cy="330" rx="780" ry="328" opacity="0.18"/></g></svg><div class="ts-et"><span class="when">0·000–0·327 ATR<small>19 OCT 2084 – 11 SEP 2085</small></span><h3>Year Zero</h3><p>The engine counts the world from 0·300 ATR on. The days before it are told in Book One.</p></div></header>
 <div class="ts-l">
 <button class="ts-w ts-w2" type="button" data-t="awaria lot ludzie" data-open="day-0327"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-awaria"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·327 ATR<small>11 SEP 2085</small></span><strong class="ts-n">Life support fails on a loader at Lassell Station</strong><span class="ts-o">New ships in the registers: UNS Grace Darling, UNS Henry Blogg, PSV Saiga and PSV Tulpar.</span><span class="ts-o">33 new people enter the registers.</span><span class="ts-c">2 birthday parties · 1 large transaction · 3 health notes</span></span></span></button>
@@ -2451,20 +2453,20 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 <button class="ts-w ts-w2" type="button" data-t="awaria" data-open="day-0311"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-awaria"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·311 ATR<small>26 AUG 2085</small></span><strong class="ts-n">Work tool fails on a loader at Lassell Station</strong><span class="ts-o">Drive repaired on a lander tug at Lassell Station.</span><span class="ts-c">2 large transactions</span></span></span></button>
 <button class="ts-w ts-w2" type="button" data-t="awaria" data-open="day-0310"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-awaria"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·310 ATR<small>25 AUG 2085</small></span><strong class="ts-n">PSV Voyager takes a hit on the shield</strong><span class="ts-o">Drive fails on a loader at Lassell Station.</span><span class="ts-c">1 decision at a crossroads · 2 health notes</span></span></span></button>
 <button class="ts-w ts-w2" type="button" data-t="awaria" data-open="day-0309"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-awaria"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·309 ATR<small>24 AUG 2085</small></span><strong class="ts-n">Drive fails on a lander tug at Lassell Station</strong></span></span></button>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Mission Briefing No. 2"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_mission_briefing_2.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·309 ATR<small>24 AUG 2085</small></span><strong class="ts-n">Who is aboard UNS Halley?</strong><span class="ts-c">Solar Research Bureau · Mission Briefing No. 2</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Mission Briefing No. 2"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_mission_briefing_2_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·309 ATR<small>24 AUG 2085</small></span><strong class="ts-n">Who is aboard UNS Halley?</strong><span class="ts-c">Solar Research Bureau · Mission Briefing No. 2</span></span></span></button>
 <button class="ts-w ts-w2" type="button" data-t="lot ludzie" data-open="day-0308"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-lot"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·308 ATR<small>23 AUG 2085</small></span><strong class="ts-n">PSV Suiren sets out for Earth</strong><span class="ts-o">PSV Vigil sets out for Lassell Station.</span><span class="ts-o">New ship in the registers: PSV Voyager.</span><span class="ts-o">1 new person enters the registers.</span><span class="ts-c">2 birthday parties</span></span></span></button>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Mission Briefing No. 1"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_mission_briefing_1.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·308 ATR<small>23 AUG 2085</small></span><strong class="ts-n">What is the Rift?</strong><span class="ts-c">Solar Research Bureau · Mission Briefing No. 1</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Mission Briefing No. 1"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_mission_briefing_1_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·308 ATR<small>23 AUG 2085</small></span><strong class="ts-n">What is the Rift?</strong><span class="ts-c">Solar Research Bureau · Mission Briefing No. 1</span></span></span></button>
 <button class="ts-w ts-w1" type="button" data-t="lot ludzie" data-open="day-0307"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-lot"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·307 ATR<small>22 AUG 2085</small></span><strong class="ts-n">New ship in the registers: PSV Merlin</strong><span class="ts-o">276 new people enter the registers.</span><span class="ts-c">10 new friendships and rivalries</span></span></span></button>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="order" data-post="Chronicle of the Order No. 1"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_chronicle_of_the_order_1.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·307 ATR<small>22 AUG 2085</small></span><strong class="ts-n">The Road to the Seam</strong><span class="ts-c">Order of Archivists · Chronicle of the Order No. 1</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="order" data-post="Chronicle of the Order No. 1"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_chronicle_of_the_order_1_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·307 ATR<small>22 AUG 2085</small></span><strong class="ts-n">The Road to the Seam</strong><span class="ts-c">Order of Archivists · Chronicle of the Order No. 1</span></span></span></button>
 <div class="ts-w ts-cisza" data-t="cisza"><span class="ts-kr" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="ts-cx">0·303–0·306 ATR · 4 quiet days</span></div>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 3"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_3.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·302 ATR<small>17 AUG 2085</small></span><strong class="ts-n">UNS Halley: the route to the Rift</strong><span class="ts-c">Solar Research Bureau · Press Release No. 3</span></span></span></button>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 2"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_2.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·301 ATR<small>16 AUG 2085</small></span><strong class="ts-n">UNS Halley completes first day of flight</strong><span class="ts-c">Solar Research Bureau · Press Release No. 2</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 3"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_3_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·302 ATR<small>17 AUG 2085</small></span><strong class="ts-n">UNS Halley: the route to the Rift</strong><span class="ts-c">Solar Research Bureau · Press Release No. 3</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 2"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_2_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·301 ATR<small>16 AUG 2085</small></span><strong class="ts-n">UNS Halley completes first day of flight</strong><span class="ts-c">Solar Research Bureau · Press Release No. 2</span></span></span></button>
 <button class="ts-w ts-w3" type="button" data-t="lot ludzie" data-open="day-0300"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-lot"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">0·300 ATR<small>15 AUG 2085</small></span><strong class="ts-n">The UNS Halley sets out for the Rift</strong><span class="ts-o">25 new people enter the registers.</span><span class="ts-c">3 new friendships and rivalries</span></span></span></button>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 1"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_1.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·300 ATR<small>15 AUG 2085</small></span><strong class="ts-n">UNS Halley departs Earth orbit for the Rift</strong><span class="ts-c">Solar Research Bureau · Press Release No. 1</span></span></span></button>
-<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 0"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_0.jpg" alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·299 ATR<small>14 AUG 2085</small></span><strong class="ts-n">UNS Halley ready for departure to the Rift</strong><span class="ts-c">Solar Research Bureau · Press Release No. 0</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 1"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_1_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·300 ATR<small>15 AUG 2085</small></span><strong class="ts-n">UNS Halley departs Earth orbit for the Rift</strong><span class="ts-c">Solar Research Bureau · Press Release No. 1</span></span></span></button>
+<button class="ts-w ts-w2 ts-foto" type="button" data-t="komunikat" data-page="bureau" data-post="Press Release No. 0"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-komunikat"/></svg></span><span class="ts-k"><img src="assets/post_press_release_0_mini.jpg" width="396" height="704" data-wym alt="" loading="lazy" decoding="async"><span class="ts-tx"><span class="when">0·299 ATR<small>14 AUG 2085</small></span><strong class="ts-n">UNS Halley ready for departure to the Rift</strong><span class="ts-c">Solar Research Bureau · Press Release No. 0</span></span></span></button>
 </div>
 </section>
-<section class="ts-prog" id="ts-prog"><img src="assets/b100da4f4d84.jpg" alt="The Rift: a thin bright line across a black, star-filled sky" loading="lazy" decoding="async"><div class="ts-px"><p class="ts-ab">↑ ATR · after the Rift opened</p><span class="when">0·000 ATR<small>19 OCT 2084</small></span><h3>The Opening</h3><p>On an October night seven stars in the tail of the Swan go out, and a line of light stands in their place: the Rift, which the Order calls the Seam. The calendar of this world begins with it.</p><button type="button" class="ts-cz" data-book="book-one" data-chapter="Year Zero">READ YEAR ZERO →</button><p class="ts-ab">↓ BTR · before the Rift opened</p></div></section>
+<section class="ts-prog" id="ts-prog"><img src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Rift: a thin bright line across a black, star-filled sky" loading="lazy" decoding="async"><div class="ts-px"><p class="ts-ab">↑ ATR · after the Rift opened</p><span class="when">0·000 ATR<small>19 OCT 2084</small></span><h3>The Opening</h3><p>On an October night seven stars in the tail of the Swan go out, and a line of light stands in their place: the Rift, which the Order calls the Seam. The calendar of this world begins with it.</p><button type="button" class="ts-cz" data-book="book-one" data-chapter="Year Zero">READ YEAR ZERO →</button><p class="ts-ab">↓ BTR · before the Rift opened</p></div></section>
 <section class="ts-e" id="ts-e1" data-e="1" style="--k:#f1ad66"><header class="ts-eh"><svg class="ts-ry" viewBox="0 0 1200 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.3"><path d="M-40 268Q600 150 1240 268" stroke-width="2.4" opacity=".7"/><path d="M90 227Q130 133 258 93" opacity="0.27"/><circle cx="258" cy="93" r="3.1" fill="currentColor" stroke="none"/><path d="M212 214Q252 77 350 37" opacity="0.60"/><circle cx="350" cy="37" r="2.2" fill="currentColor" stroke="none"/><path d="M334 203Q374 94 589 54" opacity="0.39"/><circle cx="589" cy="54" r="2.7" fill="currentColor" stroke="none"/><path d="M456 195Q496 123 616 83" opacity="0.25"/><circle cx="616" cy="83" r="2.2" fill="currentColor" stroke="none"/><path d="M578 192Q618 79 702 39" opacity="0.37"/><circle cx="702" cy="39" r="3.4" fill="currentColor" stroke="none"/><path d="M700 194Q740 67 900 27" opacity="0.32"/><circle cx="900" cy="27" r="3.6" fill="currentColor" stroke="none"/><path d="M822 200Q862 106 955 66" opacity="0.36"/><circle cx="955" cy="66" r="3.0" fill="currentColor" stroke="none"/><path d="M944 209Q984 112 1135 72" opacity="0.41"/><circle cx="1135" cy="72" r="3.0" fill="currentColor" stroke="none"/><path d="M1066 222Q1106 103 1375 63" opacity="0.27"/><circle cx="1375" cy="63" r="1.9" fill="currentColor" stroke="none"/></g></svg><div class="ts-et"><span class="when">10–0 BTR<small>2075–2084</small></span><h3>The Last Race</h3><p>By the end of the seventies the sky above Earth had become a place of business. Stations multiplied, and with them the traffic of tugs, tankers and repair crews.</p><button type="button" class="ts-cz" data-book="prologue" data-chapter="The Last Race (2075–2084)">READ IT IN THE PROLOGUE →</button></div></header>
 <div class="ts-l">
 <button class="ts-w ts-w3" type="button" data-t="ksiega" data-ks="prologue" data-r="7" data-p="31"><span class="ts-z" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ts-i-ksiega"/></svg></span><span class="ts-k"><span class="ts-tx"><span class="when">1–0 BTR<small>2084</small></span><strong class="ts-n">A map of the hollowed world</strong><span class="ts-o">Before I describe the night the sky opened, I must describe the land above which it opened, because the Earth of 2084 was not one world but ten, and a person from one would barely have understood a person from the next.</span></span></span></button>
@@ -2610,7 +2612,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <h3>Institutions</h3>
       <p>Bureaus, orders and powers live here, in the Registers — each with its own people, its own voice, and, for the great ones, a page of its own.</p>
       <button class="bureau-card" type="button" data-bureau aria-label="Open the Solar Research Bureau page">
-        <img decoding="async" src="assets/4dea86e16b3e.jpg" alt="">
+        <img loading="lazy" decoding="async" src="assets/4dea86e16b3e.jpg" width="2000" height="2000" data-wym alt="">
         <span class="bc-text">
           <span class="bc-tag">SOLAR RESEARCH BUREAU · OFFICIAL BULLETIN</span>
           <strong>Solar Research Bureau</strong>
@@ -2619,7 +2621,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
         <span class="bc-go">OPEN →</span>
       </button>
       <button class="inst-door door-order" type="button" data-page="order" aria-label="Open the Order of Archivists page">
-        <img decoding="async" src="assets/zakon_pieczec_384.png" alt="">
+        <img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="">
         <span class="id-text">
           <span class="id-tag">CHRONICLES AND REGISTERS</span>
           <strong>Order of Archivists</strong>
@@ -2628,7 +2630,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
         <span class="id-go">OPEN →</span>
       </button>
       <button class="inst-door door-cwn" type="button" data-page="cwn" aria-label="Open the CWN Concord World News page">
-        <img decoding="async" src="assets/bc01c24df703.png" alt="">
+        <img loading="lazy" decoding="async" src="assets/bc01c24df703.png" width="574" height="315" data-wym alt="">
         <span class="id-text">
           <span class="id-tag">CWN · ON AIR NOW</span>
           <strong>Concord World News</strong>
@@ -2637,7 +2639,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
         <span class="id-go">WATCH →</span>
       </button>
       <button class="inst-door door-compact" type="button" data-page="compact" aria-label="Open the Compact of Charters page">
-        <img decoding="async" src="assets/2fe254770328.png" alt="">
+        <img loading="lazy" decoding="async" src="assets/2fe254770328.png" width="900" height="900" data-wym alt="">
         <span class="id-text">
           <span class="id-tag">BY CHARTER AND CONSENT</span>
           <strong>Compact of Charters</strong>
@@ -2646,7 +2648,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
         <span class="id-go">OPEN →</span>
       </button>
       <button class="inst-door door-bank" type="button" data-page="bank" aria-label="Open the Charter Bank page">
-        <img decoding="async" src="assets/273a7d8adb74.png" alt="">
+        <img loading="lazy" decoding="async" src="assets/273a7d8adb74.png" width="1200" height="389" data-wym alt="">
         <span class="id-text">
           <span class="id-tag">CHARTER BANK</span>
           <strong>Banking for the road out</strong>
@@ -2655,7 +2657,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
         <span class="id-go">OPEN →</span>
       </button>
       <button class="inst-door door-assurance" type="button" data-page="assurance" aria-label="Open the Third Signature Assurance page">
-        <img decoding="async" src="assets/cfd218cd19c0.png" alt="">
+        <img loading="lazy" decoding="async" src="assets/cfd218cd19c0.png" width="1200" height="407" data-wym alt="">
         <span class="id-text">
           <span class="id-tag">THIRD SIGNATURE ASSURANCE</span>
           <strong>Three signatures. One promise.</strong>
@@ -2812,7 +2814,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <p style="color:var(--muted-dark)">The <em>UNS Halley</em> is on her way to the Rift, braking at half a gravity, ninety souls aboard. Beyond it lies <em>Himiko</em> — one galaxy now, holding three ancient cores.</p>
     </div>
     <div class="st-film">
-      <video controls playsinline preload="none" poster="assets/how_to_start_plakat.jpg" aria-label="How to start: a short film about Chronicles of Himiko and where to begin">
+      <video controls playsinline preload="none" data-poster="assets/how_to_start_plakat.jpg" aria-label="How to start: a short film about Chronicles of Himiko and where to begin">
         <source src="assets/how_to_start_1920x1080.mp4" type="video/mp4">
       </video>
     </div>
@@ -2876,7 +2878,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       <h2>Himiko and the Rift</h2>
       <p style="color:var(--muted-dark)">Himiko is a galaxy. The Rift is the road that leads there. This page tells in plain words what both of them are.</p>
     </div>
-    <div class="gx-foto"><img loading="lazy" src="assets/b100da4f4d84.jpg" alt="The Rift: a bright line of light across a black sky full of stars"></div>
+    <div class="gx-foto"><img loading="lazy" src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Rift: a bright line of light across a black sky full of stars"></div>
 
     <section>
       <h3>What the Rift is</h3>
@@ -3126,7 +3128,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="road-view" class="story-view" data-voice="order" hidden>
   <header class="story-hero">
-    <img class="bg" style="object-position:50% 40%" decoding="async" src="assets/b100da4f4d84.jpg" alt="The Seam: a thin bright line across a black, star-filled sky">
+    <img loading="lazy" class="bg" style="object-position:50% 40%" decoding="async" src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Seam: a thin bright line across a black, star-filled sky">
     <div class="story-top">
       <span class="st-mark">APOCRYPHA · <b>THE ROAD TO THE SEAM</b></span>
     </div>
@@ -3163,7 +3165,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <p><strong>0·336 ATR (2085-09-20).</strong> The mouth has been measured. At its widest it is two hundred and twelve metres. The bet was won by a student who wrote “two hundred.” Dr Varga lost ten credits. (From her journal.) As promised, I enter both.</p>
     <p><strong>The Chronicler’s caveat.</strong> My place on this ship is in the archive. Of what stands here I saw the smaller part. The rest comes from Dr Varga’s journal, from lists and from registers. To what anyone felt I do not testify, because I did not ask. From today everyone will be looking at the Seam. There was also a road to it, and so the road has a register of its own.</p>
     <p class="story-sign"><strong>Tobias Wren</strong><br>Chronicler of the Order of Archivists<br>aboard the UNS Halley<br>0·336 ATR (2085-09-20)</p>
-    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
   </div>
   <div class="story-doors">
     <p class="sd-head">DOORS ONWARD</p>
@@ -3204,7 +3206,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <div class="hero-grid">
       <article class="hero-card">
         <div class="hc-img">
-          <img decoding="async" src="assets/elias_marden.jpg" alt="Elias Marden">
+          <img loading="lazy" decoding="async" src="assets/elias_marden.jpg" width="1024" height="1024" data-wym alt="Elias Marden">
           <span class="hc-mark">THE EARLY BOOKS · 10·027 ATR</span>
         </div>
         <div class="hc-body">
@@ -3222,7 +3224,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </article>
       <article class="hero-card">
         <div class="hc-img">
-          <img decoding="async" src="portrety/NO-0002.jpg" alt="Captain Marit Solheim">
+          <img loading="lazy" decoding="async" src="portrety/NO-0002.jpg" width="512" height="512" data-wym alt="Captain Marit Solheim">
           <span class="hc-mark">UNS HALLEY · COMMAND</span>
         </div>
         <div class="hc-body">
@@ -3238,7 +3240,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </article>
       <article class="hero-card">
         <div class="hc-img">
-          <img decoding="async" src="portrety/HU-0001.jpg" alt="Dr Ilka Varga">
+          <img loading="lazy" decoding="async" src="portrety/HU-0001.jpg" width="512" height="512" data-wym alt="Dr Ilka Varga">
           <span class="hc-mark">UNS HALLEY · SCIENCE</span>
         </div>
         <div class="hc-body">
@@ -3254,7 +3256,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
       </article>
       <article class="hero-card">
         <div class="hc-img">
-          <img decoding="async" src="portrety/GB-0005.jpg" alt="Tobias Wren">
+          <img loading="lazy" decoding="async" src="portrety/GB-0005.jpg" width="512" height="512" data-wym alt="Tobias Wren">
           <span class="hc-mark">ORDER OF ARCHIVISTS · CHRONICLER</span>
         </div>
         <div class="hc-body">
@@ -3286,7 +3288,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="elias-view" class="story-view" data-voice="order" hidden>
   <header class="story-hero">
-    <img class="bg portrait" decoding="async" src="assets/elias_marden.jpg" style="--chin:.625" alt="Elias Marden">
+    <img loading="lazy" class="bg portrait" decoding="async" src="assets/elias_marden.jpg" width="1024" height="1024" data-wym style="--chin:.625" alt="Elias Marden">
     <div class="story-top">
       <span class="st-mark">HEROES · <b>ELIAS MARDEN</b></span>
     </div>
@@ -3314,7 +3316,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <p>I am writing this aboard the Aquitania, eleven days after crossing the Seam. The crossing itself I cannot describe. I sat under the glass dome with the list of crates, counting the seals on it, and when it was over the number was right again. In the fourth crate lies my family’s card. My father gave it to me sealed and told me to open it when I was ready. I am not ready.</p>
     <p><strong>The Chronicler’s caveat.</strong> This is the only page on the shelf at which I was present from beginning to end, and that is why you should check it the most carefully. My own birth I know only from hearsay, and the crossing took two days from my journal. For the rest I vouch as far as a man can vouch for himself, which is to say, with caution.</p>
     <p class="story-sign"><strong>Elias Marden</strong><br>Chronicler of the Order of Archivists<br>aboard the Aquitania<br>10·027 ATR (2094-11-15)</p>
-    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
   </div>
   <div class="story-doors">
     <p class="sd-head">DOORS ONWARD</p>
@@ -3349,7 +3351,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="ilka-view" class="story-view" data-voice="order" hidden>
   <header class="story-hero">
-    <img class="bg portrait high" decoding="async" src="portrety/HU-0001.jpg" style="--chin:.598;--more:24px" alt="Ilka Varga">
+    <img loading="lazy" class="bg portrait high" decoding="async" src="portrety/HU-0001.jpg" width="512" height="512" data-wym style="--chin:.598;--more:24px" alt="Ilka Varga">
     <div class="story-top">
       <span class="st-mark">HEROES · <b>ILKA VARGA</b></span>
     </div>
@@ -3374,7 +3376,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <p>I first saw her with my own eyes only in November of Year Two, when the Council heard her and I stood at the back of the hall, carrying the House’s bag behind our Chronicler. The hall was full of people who wanted to hear a plan. They asked what she recommended, and she answered: “Count.” The copyists of three different Houses later wrote it down in three slightly different ways, so I give the word that sounds most like her.</p>
     <p><strong>The Chronicler’s caveat.</strong> Of what stands here I saw only my own roof and that hall. The rest I copied from her journal and from other people’s notes, and the hand errs, mine too. If you must choose whom to believe, believe her.</p>
     <p class="story-sign"><strong>Elias Marden</strong><br>Chronicler of the Order of Archivists<br>aboard the Aquitania<br>10·027 ATR (2094-11-15)</p>
-    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
   </div>
   <div class="story-doors">
     <p class="sd-head">DOORS ONWARD</p>
@@ -3409,7 +3411,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="marit-view" class="story-view" data-voice="order" hidden>
   <header class="story-hero">
-    <img class="bg portrait high" decoding="async" src="portrety/NO-0002.jpg" alt="Marit Solheim">
+    <img loading="lazy" class="bg portrait high" decoding="async" src="portrety/NO-0002.jpg" width="512" height="512" data-wym alt="Marit Solheim">
     <div class="story-top">
       <span class="st-mark">HEROES · <b>MARIT SOLHEIM</b></span>
     </div>
@@ -3436,7 +3438,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <p>0·318 ATR (2085-09-02). An explosion in the medbay. The ship’s doctor, Anneke de Vries, was gravely hurt. No one died, and by the next day the medbay was repaired. (From the record.) The register for those two days says what happened, whom it touched and what was mended. The captain does not have a single sentence in it. I do not count that as missing.</p>
     <p><strong>The Chronicler’s caveat.</strong> I serve on her ship, so I do not look on from outside. My place is in the archive, not on the bridge, and what she says on the bridge I have not heard. Whoever wants to know more should ask her. She will answer briefly.</p>
     <p class="story-sign"><strong>Tobias Wren</strong><br>Chronicler of the Order of Archivists<br>aboard the UNS Halley<br>0·326 ATR (2085-09-10)</p>
-    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>✓ Recorded · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Recorded: the Warm Archive has already counted this day. It happened.</p></div>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><p><b>✓ Recorded · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Recorded: the Warm Archive has already counted this day. It happened.</p></div>
   </div>
   <div class="story-doors">
     <p class="sd-head">DOORS ONWARD</p>
@@ -3466,7 +3468,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 
 <div id="tobias-view" class="story-view" data-voice="order" hidden>
   <header class="story-hero">
-    <img class="bg portrait high close" decoding="async" src="portrety/GB-0005.jpg" alt="Tobias Wren">
+    <img loading="lazy" class="bg portrait high close" decoding="async" src="portrety/GB-0005.jpg" width="512" height="512" data-wym alt="Tobias Wren">
     <div class="story-top">
       <span class="st-mark">HEROES · <b>TOBIAS WREN</b></span>
     </div>
@@ -3493,7 +3495,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
     <p>I did not reach the Station myself until Year Six, on a supply ship with a cargo of paper. The register he had begun with a single cover took up three rooms by then.</p>
     <p><strong>The Chronicler’s caveat.</strong> Of all this I saw only the three rooms. The rest comes from Varga’s journal, from the Order’s cards and from a later letter of Wren’s, and the wrench is hearsay. He records and does not judge. I have tried to do him the same courtesy.</p>
     <p class="story-sign"><strong>Elias Marden</strong><br>Chronicler of the Order of Archivists<br>aboard the Aquitania<br>10·027 ATR (2094-11-15)</p>
-    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
   </div>
   <div class="story-doors">
     <p class="sd-head">DOORS ONWARD</p>
@@ -4575,6 +4577,10 @@ function showView(name,opts){
   if(opts.under) currentUnder=opts.under;
   for(var k in VIEWS) VIEWS[k].hidden = (k!==name);
   
+  Array.prototype.forEach.call(VIEWS[name].querySelectorAll("video[data-poster]"),function(m){
+    m.poster=m.getAttribute("data-poster"); m.removeAttribute("data-poster");
+  });
+  
   Array.prototype.forEach.call(document.querySelectorAll("video,audio"),function(m){
     if(!VIEWS[name].contains(m) && !m.paused){ try{m.pause();}catch(e){} }
   });
@@ -4602,6 +4608,9 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-page]"),function(e
   el.addEventListener("click",function(){showView(el.getAttribute("data-page"));});});
 Array.prototype.forEach.call(document.querySelectorAll("[data-home]"),function(el){
   el.addEventListener("click",showHome);});
+document.getElementById("hk-skok").addEventListener("click",function(e){
+  e.preventDefault(); var v=VIEWS[currentView]; if(!v) return; v.tabIndex=-1; v.focus();
+});
 document.getElementById("way-back").addEventListener("click",goBack);
 document.getElementById("way-home").addEventListener("click",showHome);
 document.getElementById("way-cat").addEventListener("click",function(){
@@ -5053,7 +5062,7 @@ uloz();gdzie();new MutationObserver(function(){if(!V.hidden)requestAnimationFram
     <div class="hk-toc" id="hk-book-toc"></div>
     
     <p class="hk-podpis"><strong>Elias Marden</strong><br>Chronicler of the Order of Archivists<br>aboard the Aquitania<br>10·027 ATR (2094-11-15)</p>
-    <div class="ord-seal" id="hk-pieczec"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+    <div class="ord-seal" id="hk-pieczec"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" width="384" height="384" data-wym alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
   </div></section>
   <div class="sub-foot">THE BOOKS · VOLUME AFTER VOLUME<br><button class="sub-back" type="button" data-page="books">↑ THE BOOKS</button>
     <button class="sub-back" type="button" data-home>⌂ HOME</button></div>
@@ -5335,7 +5344,7 @@ uloz();gdzie();new MutationObserver(function(){if(!V.hidden)requestAnimationFram
   zHasha();
 })();
 </script>
-<script>(function(){var V="4b2cc67d2cdfb81b",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
+<script>(function(){var V="ae05cda36c60498a",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
 function rob(){if(!T)return;var h=decodeURIComponent(location.hash.slice(1)),n=h.replace(/^p-/i,'').split('&')[0].toUpperCase(),g=/^p-/i.test(h)?document.getElementById('art-links'):document.getElementById('tw');
  [].forEach.call(document.querySelectorAll('.hk-secrets'),function(x){if(x.getAttribute('data-n')!==n||!g||!g.contains(x))x.remove()});if(!g||T.indexOf(n)<0||g.querySelector('.hk-secrets')||!g.textContent.trim()&&g.id==='tw')return;var a=b(n);a.setAttribute('data-n',n);g.appendChild(a)}
 fetch('sekrety_kto.json').then(function(r){return r.ok?r.json():null}).then(function(j){T=j;rob();setInterval(rob,700)}).catch(function(){})})();</script><script>(function(){function r(){if(document.querySelector('.hk-report-error'))return;var p=document.createElement('p'),a=document.createElement('a');function h(){a.href='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href)}h();['pointerdown','focus','click'].forEach(function(z){a.addEventListener(z,h)});p.style.cssText='margin:18px 0 0;text-align:center';a.className='hk-report-error';a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='display:inline-block;padding:11px 12px;white-space:nowrap;color:#d4af37;font:.85rem/1.5 monospace!important;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);(document.getElementById('hk-konta')||document.body).appendChild(p)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',r);else r()})()</script></body>
