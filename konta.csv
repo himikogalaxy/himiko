@@ -348,7 +348,7 @@ KR-30029,Suiren (Zhao Helium Corporation),10650,20,300,22494,17149,0,Cabin on Su
 CN-57340,Suiren (Zhao Helium Corporation),10650,20,750,14294,35259,0,Cabin on Suiren; rented flat on Earth (CN),0,savings,0,0,BANK-0002
 GR-71486,Suiren (Zhao Helium Corporation),8630,20,300,12027,12371,0,Cabin on Suiren; house on Earth (GR),235000,savings,0,0,BANK-0002
 SE-83034,Suiren (Zhao Helium Corporation),9330,20,300,18031,4708,0,Cabin on Suiren; house on Earth (SE),294000,savings,0,0,BANK-0002
-GH-80912,Suiren (Zhao Helium Corporation),9950,20,200,10143,14003,0,Cabin on Suiren; flat on Earth (GH),141000,savings,0,0,BANK-0002
+GH-80912,Suiren (Zhao Helium Corporation),9950,20,450,10143,14003,0,Cabin on Suiren; flat on Earth (GH),141000,savings,0,0,BANK-0002
 ZA-32736,Suiren (Zhao Helium Corporation),9680,20,800,0,45816,0,Cabin on Suiren; house on Earth (ZA),328000,savings,0,0,BANK-0002
 CN-53178,Suiren (Zhao Helium Corporation),6040,20,1050,10965,30361,0,Cabin on Suiren; house on Earth (CN),340000,savings,0,0,BANK-0002
 CN-92076,Suiren (Zhao Helium Corporation),5520,20,1050,12704,12521,0,Cabin on Suiren; rented house on Earth (CN),0,savings,0,0,BANK-0002
@@ -438,7 +438,7 @@ KR-10226,Lagrange Yards (CORP-0014),10610,20,1050,27590,7670,0,Quarters at Lagra
 EE-74397,Lagrange Yards (CORP-0014),10720,20,1000,32030,0,0,Quarters at Lagrange Yards; rented flat on Earth (EE),0,savings,0,0,BANK-0003
 FR-21219,Lagrange Yards (CORP-0014),12560,20,500,29950,5680,0,Quarters at Lagrange Yards; rented flat on Earth (FR),0,savings,0,0,BANK-0003
 GR-68379,Lagrange Yards (CORP-0014),12130,20,200,16080,4690,0,Quarters at Lagrange Yards; flat on Earth (GR),120000,savings,0,0,BANK-0003
-DK-28119,Lagrange Yards (CORP-0014),12320,20,200,9600,14010,0,Quarters at Lagrange Yards; flat on Earth (DK),136000,savings,0,0,BANK-0003
+DK-28119,Lagrange Yards (CORP-0014),12320,20,450,9600,14010,0,Quarters at Lagrange Yards; flat on Earth (DK),136000,savings,0,0,BANK-0003
 JP-59675,Lagrange Yards (CORP-0014),12790,20,800,9030,52040,0,Quarters at Lagrange Yards; rented house on Earth (JP),0,savings,0,0,BANK-0003
 IE-75302,Lagrange Yards (CORP-0014),7770,20,750,8980,0,0,Quarters at Lagrange Yards; rented flat on Earth (IE),0,savings,0,0,BANK-0003
 HU-91702,Lagrange Yards (CORP-0014),6290,20,450,13380,5620,0,Quarters at Lagrange Yards; flat on Earth (HU),194000,savings,0,0,BANK-0003
@@ -547,7 +547,7 @@ ID-66910,Lagrange Yards (CORP-0014),10200,20,450,26930,0,0,Quarters at Lagrange 
 ES-25151,Lagrange Yards (CORP-0014),10010,20,450,6150,0,0,Quarters at Lagrange Yards; flat on Earth (ES),224000,savings,0,0,BANK-0003
 TW-58284,Lagrange Yards (CORP-0014),9130,20,800,26330,15960,0,Quarters at Lagrange Yards; house on Earth (TW),357000,savings,0,0,BANK-0003
 SN-48592,Lagrange Yards (CORP-0014),9720,20,800,10970,61700,0,Quarters at Lagrange Yards; house on Earth (SN),407000,savings,0,0,BANK-0003
-FR-53057,Lagrange Yards (CORP-0014),8740,20,300,19490,34140,0,Quarters at Lagrange Yards; house on Earth (FR),225000,savings,0,0,BANK-0003
+FR-53057,Lagrange Yards (CORP-0014),9330,20,300,19490,34140,0,Quarters at Lagrange Yards; house on Earth (FR),225000,savings,0,0,BANK-0003
 DK-50908,Lagrange Yards (CORP-0014),8840,20,550,16410,95950,0,Quarters at Lagrange Yards; house on Earth (DK),181000,savings,0,0,BANK-0003
 GR-12976,Lagrange Yards (CORP-0014),10110,20,700,27630,3440,0,Quarters at Lagrange Yards; flat on Earth (GR),91000,savings,0,0,BANK-0003
 HR-75391,Lagrange Yards (CORP-0014),9330,20,200,13480,9530,0,Quarters at Lagrange Yards; flat on Earth (HR),164000,savings,0,0,BANK-0003
@@ -568,7 +568,7 @@ BR-59802,Lagrange Yards (CORP-0014),8940,20,750,15830,2620,0,Quarters at Lagrang
 SE-97507,Lagrange Yards (CORP-0014),8840,20,200,13390,2070,0,Quarters at Lagrange Yards; flat on Earth (SE),181000,savings,0,0,BANK-0003
 IE-47473,Lagrange Yards (CORP-0014),9620,20,500,23390,42730,0,Quarters at Lagrange Yards; rented flat on Earth (IE),0,savings,0,0,BANK-0003
 CD-95275,Lagrange Yards (CORP-0014),8060,20,750,6880,6660,0,Quarters at Lagrange Yards; rented flat on Earth (CD),0,savings,0,0,BANK-0003
-HU-49055,Lagrange Yards (CORP-0014),8160,20,1550,17690,125720,0,Quarters at Lagrange Yards; rented house on Earth (HU),0,savings,0,0,BANK-0003
+HU-49055,Lagrange Yards (CORP-0014),8450,20,1550,17690,125720,0,Quarters at Lagrange Yards; rented house on Earth (HU),0,savings,0,0,BANK-0003
 CA-85121,Lagrange Yards (CORP-0014),8350,20,750,8790,197270,0,Quarters at Lagrange Yards; rented flat on Earth (CA),0,savings,0,0,BANK-0003
 AR-81705,Lagrange Yards (CORP-0014),7700,20,300,9810,5380,0,Quarters at Lagrange Yards; house on Earth (AR),359000,savings,0,0,BANK-0003
 GB-67541,Lagrange Yards (CORP-0014),7310,20,450,8120,8410,0,Quarters at Lagrange Yards; flat on Earth (GB),188000,savings,0,0,BANK-0003
@@ -589,7 +589,7 @@ PE-92715,Lagrange Yards (CORP-0014),7620,20,700,4670,5460,0,Quarters at Lagrange
 CZ-46661,Lagrange Yards (CORP-0014),6290,20,300,9150,0,0,Quarters at Lagrange Yards; house on Earth (CZ),359000,savings,0,0,BANK-0003
 CA-68204,Lagrange Yards (CORP-0014),6760,20,450,14600,87370,0,Quarters at Lagrange Yards; flat on Earth (CA),210000,savings,0,0,BANK-0003
 GB-27706,Lagrange Yards (CORP-0014),7150,20,800,14390,22970,0,Quarters at Lagrange Yards; rented house on Earth (GB),0,savings,0,0,BANK-0003
-GB-93896,Lagrange Yards (CORP-0014),8090,20,500,17240,0,0,Quarters at Lagrange Yards; rented flat on Earth (GB),0,savings,0,0,BANK-0003
+GB-93896,Lagrange Yards (CORP-0014),8090,20,750,17240,0,0,Quarters at Lagrange Yards; rented flat on Earth (GB),0,savings,0,0,BANK-0003
 HR-73906,Lagrange Yards (CORP-0014),6140,20,700,15180,215030,0,Quarters at Lagrange Yards; flat on Earth (HR),234000,savings,0,0,BANK-0003
 PL-27191,Lagrange Yards (CORP-0014),5980,20,800,17120,45110,0,Quarters at Lagrange Yards; house on Earth (PL),385000,savings,0,0,BANK-0003
 IL-50852,Lagrange Yards (CORP-0014),7150,20,450,10170,0,0,Quarters at Lagrange Yards; flat on Earth (IL),143000,savings,0,0,BANK-0003
@@ -624,7 +624,7 @@ PE-48516,Lagrange Yards (CORP-0014),10010,20,300,7480,21230,0,Quarters at Lagran
 SN-70720,Lagrange Yards (CORP-0014),10460,20,750,23390,0,0,Quarters at Lagrange Yards; rented flat on Earth (SN),0,savings,0,0,BANK-0003
 ES-89431,Lagrange Yards (CORP-0014),9330,20,450,26450,337320,0,Quarters at Lagrange Yards; flat on Earth (ES),144000,savings,0,0,BANK-0003
 SE-19530,Lagrange Yards (CORP-0014),8840,20,550,26310,146700,0,Quarters at Lagrange Yards; house on Earth (SE),342000,savings,0,0,BANK-0003
-CD-69347,Lagrange Yards (CORP-0014),10860,20,800,28070,69140,0,Quarters at Lagrange Yards; rented house on Earth (CD),0,savings,0,0,BANK-0003
+CD-69347,Lagrange Yards (CORP-0014),10860,20,1050,28070,69140,0,Quarters at Lagrange Yards; rented house on Earth (CD),0,savings,0,0,BANK-0003
 IT-87044,Lagrange Yards (CORP-0014),10860,20,450,7970,21520,0,Quarters at Lagrange Yards; flat on Earth (IT),230000,savings,0,0,BANK-0003
 GR-54457,Lagrange Yards (CORP-0014),9910,20,500,21770,46070,0,Quarters at Lagrange Yards; rented flat on Earth (GR),0,savings,0,0,BANK-0003
 IE-82005,Lagrange Yards (CORP-0014),9520,20,300,12260,0,0,Quarters at Lagrange Yards; house on Earth (IE),300000,savings,0,0,BANK-0003
@@ -694,7 +694,7 @@ HR-76177,Lagrange Yards (CORP-0014),9040,20,300,4840,0,0,Quarters at Lagrange Ya
 GR-14758,Lagrange Yards (CORP-0014),10270,20,800,12800,0,0,Quarters at Lagrange Yards; house on Earth (GR),198000,savings,0,0,BANK-0003
 ZA-72568,Lagrange Yards (CORP-0014),10460,20,300,14560,163130,0,Quarters at Lagrange Yards; house on Earth (ZA),276000,savings,0,0,BANK-0003
 GH-85536,Lagrange Yards (CORP-0014),10660,20,450,12490,9480,0,Quarters at Lagrange Yards; flat on Earth (GH),167000,savings,0,0,BANK-0003
-ZA-23762,Lagrange Yards (CORP-0014),10660,20,500,16360,35820,0,Quarters at Lagrange Yards; rented flat on Earth (ZA),0,savings,0,0,BANK-0003
+ZA-23762,Lagrange Yards (CORP-0014),10400,20,500,16360,35820,0,Quarters at Lagrange Yards; rented flat on Earth (ZA),0,savings,0,0,BANK-0003
 GB-62673,Lagrange Yards (CORP-0014),8160,20,550,20120,75300,0,Quarters at Lagrange Yards; house on Earth (GB),212000,savings,0,0,BANK-0003
 US-51980,Lagrange Yards (CORP-0014),9620,20,550,16930,5060,0,Quarters at Lagrange Yards; house on Earth (US),226000,savings,0,0,BANK-0003
 CZ-12382,Lagrange Yards (CORP-0014),10270,20,300,23130,48850,0,Quarters at Lagrange Yards; house on Earth (CZ),315000,savings,0,0,BANK-0003
@@ -753,7 +753,7 @@ CD-62414,Lagrange Yards (CORP-0014),6370,20,500,18760,24990,0,Quarters at Lagran
 EG-39428,Lagrange Yards (CORP-0014),8220,20,300,14310,0,0,Quarters at Lagrange Yards; house on Earth (EG),195000,savings,0,0,BANK-0003
 IE-24162,Lagrange Yards (CORP-0014),7310,20,800,11370,352940,0,Quarters at Lagrange Yards; house on Earth (IE),268000,savings,0,0,BANK-0003
 UA-12114,Lagrange Yards (CORP-0014),6920,20,1250,11890,5130,0,Quarters at Lagrange Yards; rented flat on Earth (UA),0,savings,0,0,BANK-0003
-DK-53798,Lagrange Yards (CORP-0014),6060,20,1250,3700,286690,0,Quarters at Lagrange Yards; rented flat on Earth (DK),0,savings,0,0,BANK-0003
+DK-53798,Lagrange Yards (CORP-0014),6600,20,1250,3700,286690,0,Quarters at Lagrange Yards; rented flat on Earth (DK),0,savings,0,0,BANK-0003
 PH-56399,Lagrange Yards (CORP-0014),7070,20,300,11190,87950,0,Quarters at Lagrange Yards; house on Earth (PH),218000,savings,0,0,BANK-0003
 DK-64084,Lagrange Yards (CORP-0014),6140,20,800,17540,7960,0,Quarters at Lagrange Yards; rented house on Earth (DK),0,savings,0,0,BANK-0003
 SG-82266,Lagrange Yards (CORP-0014),6140,20,1050,13640,62680,0,Quarters at Lagrange Yards; house on Earth (SG),258000,savings,0,0,BANK-0003
@@ -815,7 +815,7 @@ IT-14983,Lagrange Yards (CORP-0014),6530,20,550,9890,358510,0,Quarters at Lagran
 EE-67106,Lagrange Yards (CORP-0014),8370,20,750,9710,364770,0,Quarters at Lagrange Yards; rented flat on Earth (EE),0,savings,0,0,BANK-0003
 EE-89910,Lagrange Yards (CORP-0014),7850,20,500,13810,4890,0,Quarters at Lagrange Yards; rented flat on Earth (EE),0,savings,0,0,BANK-0003
 JO-90334,Lagrange Yards (CORP-0014),7850,20,300,14990,6410,0,Quarters at Lagrange Yards; house on Earth (JO),393000,savings,0,0,BANK-0003
-IT-60942,Lagrange Yards (CORP-0014),5980,20,200,17640,5650,0,Quarters at Lagrange Yards; flat on Earth (IT),96000,savings,0,0,BANK-0003
+IT-60942,Lagrange Yards (CORP-0014),6210,20,200,17640,5650,0,Quarters at Lagrange Yards; flat on Earth (IT),96000,savings,0,0,BANK-0003
 EG-18611,Lagrange Yards (CORP-0014),6680,20,1050,5210,83560,0,Quarters at Lagrange Yards; rented house on Earth (EG),0,savings,0,0,BANK-0003
 FR-85262,Lagrange Yards (CORP-0014),8320,20,300,19950,2820,0,Quarters at Lagrange Yards; house on Earth (FR),365000,savings,0,0,BANK-0003
 PL-17959,Lagrange Yards (CORP-0014),8370,20,200,7690,12710,0,Quarters at Lagrange Yards; flat on Earth (PL),214000,savings,0,0,BANK-0003
@@ -864,7 +864,7 @@ NL-99084,Lagrange Yards (CORP-0014),7620,20,200,4640,18480,0,Quarters at Lagrang
 AR-23970,Lagrange Yards (CORP-0014),6760,20,800,4160,235320,0,Quarters at Lagrange Yards; rented house on Earth (AR),0,savings,0,0,BANK-0003
 MX-79949,Lagrange Yards (CORP-0014),8370,20,200,8960,14630,0,Quarters at Lagrange Yards; flat on Earth (MX),133000,savings,0,0,BANK-0003
 HU-36510,Lagrange Yards (CORP-0014),7770,20,200,8310,251150,0,Quarters at Lagrange Yards; flat on Earth (HU),106000,savings,0,0,BANK-0003
-TW-33411,Lagrange Yards (CORP-0014),8160,20,700,18790,57210,0,Quarters at Lagrange Yards; flat on Earth (TW),94000,savings,0,0,BANK-0003
+TW-33411,Lagrange Yards (CORP-0014),8550,20,700,18790,57210,0,Quarters at Lagrange Yards; flat on Earth (TW),94000,savings,0,0,BANK-0003
 NO-76382,Lagrange Yards (CORP-0014),9130,20,450,16920,99090,0,Quarters at Lagrange Yards; flat on Earth (NO),167000,savings,0,0,BANK-0003
 AU-11750,Lagrange Yards (CORP-0014),8260,20,800,6160,169700,0,Quarters at Lagrange Yards; house on Earth (AU),347000,savings,0,0,BANK-0003
 TW-98385,Lagrange Yards (CORP-0014),10460,20,800,21120,233960,0,Quarters at Lagrange Yards; rented house on Earth (TW),0,savings,0,0,BANK-0003
@@ -1115,7 +1115,7 @@ CN-31900,"Charter Bank, Lagrange branch (BANK-0003)",6370,20,1050,17340,4810,0,Q
 US-58376,"Charter Bank, Lagrange branch (BANK-0003)",6530,20,750,15840,32800,0,Quarters at Lagrange Yards; rented flat on Earth (US),0,savings,0,0,BANK-0003
 IN-88602,Order,13260,20,800,25710,18260,0,Quarters at Lagrange Yards; rented house on Earth (IN),0,savings,0,0,BANK-0003
 CA-96574,Order,13030,20,800,37380,343230,0,Quarters at Lagrange Yards; rented house on Earth (CA),0,savings,0,0,BANK-0003
-AU-72507,Order,13030,20,200,13360,9300,0,Quarters at Lagrange Yards; flat on Earth (AU),231000,savings,0,0,BANK-0003
+AU-72507,Order,13030,20,450,13360,9300,0,Quarters at Lagrange Yards; flat on Earth (AU),231000,savings,0,0,BANK-0003
 EG-94648,Order,13260,20,300,19610,14020,0,Quarters at Lagrange Yards; house on Earth (EG),410000,savings,0,0,BANK-0003
 RU-35036,Order,12480,20,450,30860,96280,0,Quarters at Lagrange Yards; flat on Earth (RU),133000,savings,0,0,BANK-0003
 ZA-51967,Order,12250,20,800,30180,0,0,Quarters at Lagrange Yards; house on Earth (ZA),360000,savings,0,0,BANK-0003
@@ -1139,7 +1139,7 @@ EG-53347,Order,14200,20,200,21810,12020,0,Quarters at Lassell Station; flat on E
 GB-69092,Order,12360,20,1300,19940,121690,0,Quarters at Lagrange Yards; rented house on Earth (GB),0,savings,0,0,BANK-0003
 IN-45913,Order,11900,20,550,20590,0,0,Quarters at Lagrange Yards; house on Earth (IN),381000,savings,0,0,BANK-0003
 NL-12014,Varnholt L1 Exchange (CORP-0020),21380,20,550,44800,68920,0,Quarters at Varnholt L1 Exchange; house on Earth (NL),188000,savings,0,0,BANK-0003
-NG-71240,Varnholt L1 Exchange (CORP-0020),17370,20,450,27650,2160,0,Quarters at Varnholt L1 Exchange; flat on Earth (NG),184000,savings,0,0,BANK-0003
+NG-71240,Varnholt L1 Exchange (CORP-0020),17370,20,700,27650,2160,0,Quarters at Varnholt L1 Exchange; flat on Earth (NG),184000,savings,0,0,BANK-0003
 CA-78950,Varnholt L1 Exchange (CORP-0020),17060,20,450,31480,5530,0,Quarters at Varnholt L1 Exchange; flat on Earth (CA),209000,savings,0,0,BANK-0003
 GH-74604,Varnholt L1 Exchange (CORP-0020),8060,20,200,19950,59520,0,Quarters at Varnholt L1 Exchange; flat on Earth (GH),227000,savings,0,0,BANK-0003
 PE-65505,Varnholt L1 Exchange (CORP-0020),9130,20,750,18750,133320,0,Quarters at Varnholt L1 Exchange; rented flat on Earth (PE),0,savings,0,0,BANK-0003
@@ -1342,7 +1342,7 @@ CN-63589,Henry Blogg (UN Rescue Bureau),11660,20,750,8540,113030,0,Cabin on Henr
 CN-42112,Henry Blogg (UN Rescue Bureau),7340,20,800,6560,12970,0,Cabin on Henry Blogg; rented house on Earth (CN),0,savings,0,0,BANK-0001
 EG-34541,Henry Blogg (UN Rescue Bureau),5010,20,1300,9910,4650,0,Cabin on Henry Blogg; rented house on Earth (EG),0,savings,0,0,BANK-0001
 US-33409,Henry Blogg (UN Rescue Bureau),12790,20,300,16310,5730,0,Cabin on Henry Blogg; house on Earth (US),349000,savings,0,0,EARTH
-SN-66217,Grace Darling (UN Rescue Bureau),13600,20,750,16290,0,0,Cabin on Grace Darling; rented flat on Earth (SN),0,savings,0,0,BANK-0001
+SN-66217,Grace Darling (UN Rescue Bureau),13600,20,1000,16290,0,0,Cabin on Grace Darling; rented flat on Earth (SN),0,savings,0,0,BANK-0001
 GB-61516,Grace Darling (UN Rescue Bureau),12130,20,550,35630,21290,0,Cabin on Grace Darling; house on Earth (GB),294000,savings,0,0,BANK-0001
 PH-64291,Grace Darling (UN Rescue Bureau),7780,20,550,9220,4570,0,Cabin on Grace Darling; house on Earth (PH),276000,savings,0,0,BANK-0001
 CN-27354,Grace Darling (UN Rescue Bureau),4840,20,550,6820,8330,0,Cabin on Grace Darling; house on Earth (CN),286000,savings,0,0,BANK-0001

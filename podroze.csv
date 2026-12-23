@@ -1,4 +1,4 @@
-numer,skad,dokad,kurier,data_przylotu,przydzial_dzienny,stanowisko_bojowe,miejsce,status,uwaga
-DE-62260,PLAN-0001,STN-60846,SHIP-SUIREN,,,,,czeka,
-IN-35098,PLAN-0001,STN-60846,SHIP-SUIREN,,,,,czeka,
-TR-60497,PLAN-0001,STN-60846,SHIP-SUIREN,,,,,czeka,
+numer,skad,dokad,kurier,odlot,data_przylotu,przydzial_dzienny,stanowisko_bojowe,miejsce,status,uwaga
+DE-62260,PLAN-0001,STN-60846,SHIP-SUIREN,,,,,,czeka,
+IN-35098,PLAN-0001,STN-60846,SHIP-SUIREN,,,,,,czeka,
+TR-60497,PLAN-0001,STN-60846,SHIP-SUIREN,,,,,,czeka,

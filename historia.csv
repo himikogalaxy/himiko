@@ -225,6 +225,7 @@ BR-52358,2033-03-11,52·143 BTR,birth,1,Born (BR)
 BR-52358,2085-08-31,0·316 ATR,arrival,2,Entered service
 BR-52358,2085-08-31,0·316 ATR,home,1,Quarters assigned: Sokolov D3-002
 BR-52358,2085-08-31,0·316 ATR,work,1,"Post: Mining foreman, driller (Sokolov)"
+BR-52358,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 BR-56859,2042-07-12,43·266 BTR,birth,1,Born (BR)
 BR-56859,2085-09-02,0·318 ATR,arrival,2,Arrived
 BR-56859,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-559
@@ -584,6 +585,7 @@ CN-13099,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-002
 CN-13099,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN (masses and exhaust velocity from the Light Freighter template); (Hongyun)"
 CN-13099,2085-08-22,0·307 ATR,work,1,Post: Cargo hand (Hongyun)
 CN-13099,2085-08-22,0·307 ATR,relations,1,Became friends with Hsin-yi Li
+CN-13099,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-14044,2038-03-15,47·147 BTR,birth,1,Born (CN)
 CN-14044,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-14044,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-020
@@ -594,6 +596,7 @@ CN-14524,2085-08-15,0·300 ATR,home,1,Quarters assigned: Stonechat D4-002
 CN-14524,2085-08-22,0·307 ATR,arrival,2,"Mei Liu (CN-14524), Usman Butt (PK-80144), Ling Zhang (CN-16857): new unit — variant: Old hull, refitted (35 years old, built 2050), builder: Sagan Dock Cooperative, refit: Ceres Salvage & Refit; new ship SHIP-STONECHAT (masses and exhaust velocity from the Prospector template);… (Tsai)"
 CN-14524,2085-08-22,0·307 ATR,work,1,"Post: Prospector, geologist (Stonechat)"
 CN-14524,2085-08-22,0·307 ATR,relations,1,Became friends with Ling Zhang
+CN-14524,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-14646,2031-05-14,54·207 BTR,birth,1,Born (CN)
 CN-14646,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-14646,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-021
@@ -971,6 +974,7 @@ CN-62927,2059-12-21,25·063 BTR,birth,1,Born (CN)
 CN-62927,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 CN-62927,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-004
 CN-62927,2085-08-22,0·307 ATR,work,1,"Post: Cargo handler, EVA (Zhinü)"
+CN-62927,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-63274,2038-10-17,47·363 BTR,birth,1,Born (CN)
 CN-63274,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-63274,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-086
@@ -992,6 +996,7 @@ CN-67133,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-001
 CN-67133,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN (masses and exhaust velocity from the Passenger Packet template); (Chowdhury)"
 CN-67133,2085-08-22,0·307 ATR,record,2,"Ling Chen (CN-67133): Living world: newcomer at PLAN-0001: Ling Chen — Ling Chen (CN-67133), carrier, 46, company SOLE-0002; aim: carries people and mail; ship: SHIP-MERIDIAN (Passenger Packet, crew of 8 with the newcomer); stays for good (Chowdhury)"
 CN-67133,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Meridian (Meridian)
+CN-67133,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-67949,2058-11-29,26·041 BTR,birth,1,Born (CN)
 CN-67949,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-67949,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-047
@@ -1078,6 +1083,7 @@ CN-78668,2036-05-01,49·195 BTR,birth,1,Born (CN)
 CN-78668,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 CN-78668,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-001
 CN-78668,2085-08-22,0·307 ATR,work,1,Post: Captain of the Suiren (Suiren)
+CN-78668,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-78736,2039-11-11,45·023 BTR,birth,1,Born (CN)
 CN-78736,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 CN-78736,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-074
@@ -1239,6 +1245,7 @@ CO-26207,2036-07-11,49·266 BTR,birth,1,Born (CO)
 CO-26207,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-009
 CO-26207,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL (masses and exhaust velocity from the Patrol Cutter template); number… (Chen)"
 CO-26207,2085-08-22,0·307 ATR,work,1,"Post: Engineer, drive (Vigil)"
+CO-26207,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CO-28220,2029-11-09,55·021 BTR,birth,1,Born (CO)
 CO-28220,2085-09-02,0·318 ATR,arrival,2,Arrived
 CO-28220,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-004
@@ -1288,6 +1295,7 @@ CO-86875,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-001
 CO-86875,2085-08-22,0·307 ATR,arrival,2,"Paula Gómez (CO-86875), Hui Min Goh (SG-59067), Iker Fernández (ES-19335) and 1 other: new unit — variant: New build (2 years old, built 2083), builder: Meridian Yards; new ship SHIP-MERLIN (masses and exhaust velocity from the Fast Courier template); hull number:… (Zhao)"
 CO-86875,2085-08-22,0·307 ATR,record,2,"Paula Gómez (CO-86875): Living world: newcomer at STN-60846: Paula Gómez — Paula Gómez (CO-86875), corporation, 56; aim: representative of a large company, oversight of shares, an office; ship: SHIP-MERLIN (Fast Courier, crew of 4 with the newcomer); stays until 2085-12-20 (1·062 ATR) (Zhao)"
 CO-86875,2085-08-22,0·307 ATR,work,1,Post: Captain of the Merlin (Merlin)
+CO-86875,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CO-87477,2054-07-01,31·255 BTR,birth,1,Born (CO)
 CO-87477,2085-09-02,0·318 ATR,arrival,2,Arrived
 CO-87477,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-595
@@ -1345,6 +1353,7 @@ CZ-15711,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-010
 CZ-15711,2085-08-22,0·307 ATR,arrival,2,"Zoltán Kovács (HU-60163), Ye-jin Kim (KR-93650), Qian Deng (CN-78036) and 7 others: new unit — variant: New build (age 2 years, built 2083), builder: Okada–Reyes Shipbuilding; new ship SHIP-VIGIL (masses and exhaust velocity from the Patrol Cutter template); number… (Chen)"
 CZ-15711,2085-08-22,0·307 ATR,work,1,Post: Security guard (Vigil)
 CZ-15711,2085-08-22,0·307 ATR,relations,1,Rivalry with Ye-jin Kim
+CZ-15711,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CZ-16261,2061-05-27,24·220 BTR,birth,1,Born (CZ)
 CZ-16261,2079-05-27,6·220 BTR,relations,1,Mentor and student: Wei Yang
 CZ-16261,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
@@ -1570,6 +1579,7 @@ DE-85475,2030-10-23,54·004 BTR,birth,1,Born (DE)
 DE-85475,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
 DE-85475,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-001
 DE-85475,2085-08-22,0·307 ATR,work,1,Post: Captain of the Zhinü (Zhinü)
+DE-85475,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 DE-85534,2052-12-13,32·055 BTR,birth,1,Born (DE)
 DE-85534,2085-09-02,0·318 ATR,arrival,2,Arrived
 DE-85534,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-562
@@ -1654,7 +1664,7 @@ DK-45329,2038-12-18,46·060 BTR,birth,1,Born (DK)
 DK-45329,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 DK-45329,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-081
 DK-45329,2085-08-22,0·307 ATR,work,1,Post: Head of station security (Lassell Station)
-DK-48306,2072-08-28,13·314 BTR,birth,1,Born (DK)
+DK-48306,2072-02-18,13·122 BTR,birth,1,Born (DK)
 DK-48306,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-652
 DK-48716,2048-07-10,37·265 BTR,birth,1,Born (DK)
 DK-48716,2085-09-02,0·318 ATR,arrival,2,Arrived
@@ -1668,7 +1678,7 @@ DK-50908,2053-08-10,32·295 BTR,birth,1,Born (DK)
 DK-50908,2085-09-02,0·318 ATR,arrival,2,Arrived
 DK-50908,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-655
 DK-50908,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
-DK-53798,2059-09-09,26·325 BTR,birth,1,Born (DK)
+DK-53798,2053-09-09,32·325 BTR,birth,1,Born (DK)
 DK-53798,2085-09-02,0·318 ATR,arrival,2,Arrived
 DK-53798,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-658
 DK-53798,2085-09-02,0·318 ATR,work,1,Post: Storekeeper (Lagrange Yards)
@@ -2074,7 +2084,7 @@ ES-95832,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-064
 ES-95832,2085-09-09,0·325 ATR,work,1,Post: Port traffic controller (Varnholt L1 Exchange)
 ES-99735,2072-08-21,13·307 BTR,birth,1,Born (ES)
 ES-99735,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-685
-ET-27273,2078-05-28,7·221 BTR,birth,1,Born (ET)
+ET-27273,2078-04-24,7·187 BTR,birth,1,Born (ET)
 ET-27273,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-631
 ET-40957,2034-07-06,51·260 BTR,birth,1,Born (ET)
 ET-40957,2085-09-02,0·318 ATR,arrival,2,Arrived
@@ -2179,7 +2189,7 @@ FR-52672,2048-08-21,37·307 BTR,birth,1,Born (FR)
 FR-52672,2085-09-02,0·318 ATR,arrival,2,Arrived
 FR-52672,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-271
 FR-52672,2085-09-02,0·318 ATR,work,1,Post: Hull engineer (Lagrange Yards)
-FR-53057,2053-12-21,31·063 BTR,birth,1,Born (FR)
+FR-53057,2047-12-21,37·063 BTR,birth,1,Born (FR)
 FR-53057,2085-09-02,0·318 ATR,arrival,2,Arrived
 FR-53057,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-709
 FR-53057,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
@@ -3263,7 +3273,7 @@ HU-36510,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-089
 HU-36510,2085-09-02,0·318 ATR,work,1,Post: Cook (Lagrange Yards)
 HU-42120,2080-07-01,5·256 BTR,birth,1,Born (HU)
 HU-42120,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-709
-HU-49055,2060-07-04,25·259 BTR,birth,1,Born (HU)
+HU-49055,2057-07-04,28·258 BTR,birth,1,Born (HU)
 HU-49055,2085-09-02,0·318 ATR,arrival,2,Arrived
 HU-49055,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-706
 HU-49055,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
@@ -3683,6 +3693,7 @@ IN-74615,2035-04-04,50·167 BTR,birth,1,Born (IN)
 IN-74615,2085-08-31,0·316 ATR,arrival,2,Entered service
 IN-74615,2085-08-31,0·316 ATR,home,1,Quarters assigned: Ryugu D3-001
 IN-74615,2085-08-31,0·316 ATR,work,1,Post: Captain of the Ryugu (Ryugu)
+IN-74615,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 IN-81099,2076-02-04,9·108 BTR,birth,1,Born (IN)
 IN-81099,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-602
 IN-81749,2050-02-23,35·127 BTR,birth,1,Born (IN)
@@ -3784,7 +3795,7 @@ IT-58397,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-025
 IT-58397,2085-09-02,0·318 ATR,work,1,Post: Fleet director (Lagrange Yards)
 IT-59034,2073-03-26,12·158 BTR,birth,1,Born (IT)
 IT-59034,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-550
-IT-60942,2061-06-05,24·229 BTR,birth,1,Born (IT)
+IT-60942,2058-06-05,27·229 BTR,birth,1,Born (IT)
 IT-60942,2085-09-02,0·318 ATR,arrival,2,Arrived
 IT-60942,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-617
 IT-60942,2085-09-02,0·318 ATR,work,1,Post: Security officer (Lagrange Yards)
@@ -3968,7 +3979,7 @@ KE-20296,2039-03-07,46·139 BTR,birth,1,Born (KE)
 KE-20296,2085-09-02,0·318 ATR,arrival,2,Arrived
 KE-20296,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-173
 KE-20296,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
-KE-23080,2073-05-20,12·213 BTR,birth,1,Born (KE)
+KE-23080,2072-12-28,12·070 BTR,birth,1,Born (KE)
 KE-23080,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-694
 KE-34915,2035-01-25,50·098 BTR,birth,1,Born (KE)
 KE-34915,2085-09-02,0·318 ATR,arrival,2,Arrived
@@ -4634,7 +4645,7 @@ PH-40381,2040-05-10,45·204 BTR,birth,1,Born (PH)
 PH-40381,2085-09-09,0·325 ATR,arrival,2,Arrived
 PH-40381,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-112
 PH-40381,2085-09-09,0·325 ATR,work,1,Post: Customs and transfer officer (Varnholt L1 Exchange)
-PH-42256,2070-01-27,15·100 BTR,birth,1,Born (PH)
+PH-42256,2070-09-03,15·319 BTR,birth,1,Born (PH)
 PH-42256,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-697
 PH-45716,2067-03-18,18·150 BTR,birth,1,Born (PH)
 PH-45716,2085-09-02,0·318 ATR,arrival,2,Arrived
@@ -4648,7 +4659,7 @@ PH-56399,2051-05-31,34·224 BTR,birth,1,Born (PH)
 PH-56399,2085-09-02,0·318 ATR,arrival,2,Arrived
 PH-56399,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-620
 PH-56399,2085-09-02,0·318 ATR,work,1,Post: Storekeeper (Lagrange Yards)
-PH-58799,2074-08-13,11·298 BTR,birth,1,Born (PH)
+PH-58799,2073-11-11,11·023 BTR,birth,1,Born (PH)
 PH-58799,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-626
 PH-61674,2053-12-19,31·061 BTR,birth,1,Born (PH)
 PH-61674,2085-09-02,0·318 ATR,arrival,2,Arrived
@@ -4870,6 +4881,7 @@ PL-81752,2035-01-03,50·076 BTR,birth,1,Born (PL)
 PL-81752,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-007
 PL-81752,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN (masses and exhaust velocity from the Passenger Packet template); (Chowdhury)"
 PL-81752,2085-08-22,0·307 ATR,work,1,Post: Cook (Meridian)
+PL-81752,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 PL-84279,2051-06-27,34·251 BTR,birth,1,Born (PL)
 PL-84279,2085-09-02,0·318 ATR,arrival,2,Arrived
 PL-84279,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-293
@@ -4929,6 +4941,7 @@ RU-27487,2044-04-02,41·166 BTR,birth,1,Born (RU)
 RU-27487,2085-08-31,0·316 ATR,arrival,2,Entered service
 RU-27487,2085-08-31,0·316 ATR,home,1,Quarters assigned: Sokolov D3-004
 RU-27487,2085-08-31,0·316 ATR,work,1,"Post: Engineer, reactor and thrusters (Sokolov)"
+RU-27487,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 RU-29605,2072-10-14,13·361 BTR,birth,1,Born (RU)
 RU-29605,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-610
 RU-32155,2048-04-13,37·177 BTR,birth,1,Born (RU)
@@ -4955,6 +4968,7 @@ RU-45414,2085-08-31,0·316 ATR,arrival,2,Entered service
 RU-45414,2085-08-31,0·316 ATR,home,1,Quarters assigned: Yeboah D3-001
 RU-45414,2085-08-31,0·316 ATR,work,1,Post: Captain and owner of the Yeboah (Yeboah)
 RU-45414,2085-09-01,0·317 ATR,decision,1,Decision: Join a group or club → join
+RU-45414,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 RU-51047,2055-07-14,30·268 BTR,birth,1,Born (RU)
 RU-51047,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 RU-51047,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-028
@@ -5157,6 +5171,7 @@ SG-59067,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-004
 SG-59067,2085-08-22,0·307 ATR,arrival,2,"Paula Gómez (CO-86875), Hui Min Goh (SG-59067), Iker Fernández (ES-19335) and 1 other: new unit — variant: New build (2 years old, built 2083), builder: Meridian Yards; new ship SHIP-MERLIN (masses and exhaust velocity from the Fast Courier template); hull number:… (Zhao)"
 SG-59067,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Merlin)"
 SG-59067,2085-08-22,0·307 ATR,relations,1,Became friends with Iker Fernández
+SG-59067,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 SG-63453,2037-02-06,48·110 BTR,birth,1,Born (SG)
 SG-63453,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 SG-63453,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-073
@@ -5620,6 +5635,7 @@ TW-25079,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-003
 TW-25079,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN (masses and exhaust velocity from the Light Freighter template); (Hongyun)"
 TW-25079,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Hongyun)"
 TW-25079,2085-08-22,0·307 ATR,relations,1,Became friends with Hao Shen
+TW-25079,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 TW-25154,2039-09-10,46·326 BTR,birth,1,Born (TW)
 TW-25154,2085-09-10,0·326 ATR,arrival,2,Arrived
 TW-25154,2085-09-10,0·326 ATR,arrival,2,Arrived
@@ -5633,7 +5649,7 @@ TW-32760,2033-05-19,52·212 BTR,birth,1,Born (TW)
 TW-32760,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-32760,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-101
 TW-32760,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Station)
-TW-33411,2058-08-24,27·309 BTR,birth,1,Born (TW)
+TW-33411,2054-08-24,31·309 BTR,birth,1,Born (TW)
 TW-33411,2085-09-02,0·318 ATR,arrival,2,Arrived
 TW-33411,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-635
 TW-33411,2085-09-02,0·318 ATR,work,1,"Post: HR, finance and procurement specialist (Lagrange Yards)"
@@ -5676,7 +5692,7 @@ TW-64225,2046-04-24,39·187 BTR,birth,1,Born (TW)
 TW-64225,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-64225,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-041
 TW-64225,2085-08-22,0·307 ATR,work,1,Post: Storekeeper (Lassell Station)
-TW-69426,2076-07-10,9·265 BTR,birth,1,Born (TW)
+TW-69426,2076-03-04,9·137 BTR,birth,1,Born (TW)
 TW-69426,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-574
 TW-75337,2038-05-14,47·207 BTR,birth,1,Born (TW)
 TW-75337,2085-09-09,0·325 ATR,arrival,2,Arrived
@@ -6035,7 +6051,7 @@ ZA-20179,2058-12-24,26·066 BTR,birth,1,Born (ZA)
 ZA-20179,2085-09-02,0·318 ATR,arrival,2,Arrived
 ZA-20179,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y3-L1-063
 ZA-20179,2085-09-02,0·318 ATR,work,1,Post: Workshop fitter and welder (Lagrange Yards)
-ZA-23762,2032-10-28,52·009 BTR,birth,1,Born (ZA)
+ZA-23762,2036-10-28,48·009 BTR,birth,1,Born (ZA)
 ZA-23762,2085-09-02,0·318 ATR,arrival,2,Arrived
 ZA-23762,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-628
 ZA-23762,2085-09-02,0·318 ATR,work,1,Post: Quality and NDT inspector (Lagrange Yards)
@@ -6049,6 +6065,7 @@ ZA-32736,2046-03-20,39·152 BTR,birth,1,Born (ZA)
 ZA-32736,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 ZA-32736,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-004
 ZA-32736,2085-08-22,0·307 ATR,work,1,Post: Loadmaster (Suiren)
+ZA-32736,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 ZA-37344,2054-07-03,31·257 BTR,birth,1,Born (ZA)
 ZA-37344,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 ZA-37344,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-046
