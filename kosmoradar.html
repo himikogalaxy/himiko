@@ -361,7 +361,8 @@ const L=window.HIMIKO_LANG||(D&&D.pub?'en':'pl'), T=(pl,en)=>L==='pl'?pl:en;
 const $=i=>document.getElementById(i), cv=$('c'), g=cv.getContext('2d');
 const N=D.dni.length; let di=N-1;                       // indeks dnia (suwak czasu: tylko wstecz do dziś gry)
 let sc=8, cx=0, cy=0, logm=false, follow=null, sel=null, ruler=false, rp=[], play=null, dpr=1;
-let tryb=!window.THREE?'2d':'3d', realna=false;   
+const GL3=(()=>{try{const c=document.createElement('canvas');return !!(window.THREE&&(c.getContext('webgl2')||c.getContext('webgl')))}catch(e){return false}})();   // przeglądarka bez grafiki 3D (WebGL wyłączony albo go nie ma) dostaje mapę 2D, nie pusty ekran (0·327 ATR)
+let tryb=!GL3?'2d':'3d', realna=false;   
 const UKR=new Set();                                     // właściciele ukryci w legendzie
 const NAZ={'PLAN-0001':T('Ziemia','Earth'),'PLAN-78405':T('Neptun','Neptune'),'PLAN-41418':'Mars','PLAN-68226':T('Jowisz','Jupiter'),'SEAM':T('Szczelina','the Rift'),'SUN':T('Słońce','Sun')};
 for(const n in D.planety)if(!NAZ[D.planety[n].id])NAZ[D.planety[n].id]=T(D.planety[n].pl,n);for(const k in D.naz||{})if(!NAZ[k])NAZ[k]=D.naz[k];   // każde miejsce trasy ma nazwę, nigdy kod (0·327 ATR: „PLAN-50776 → Earth”)
@@ -736,7 +737,7 @@ function lec(x,y,z,rAU){const ms=matchMedia('(prefers-reduced-motion:reduce)').m
 function widok(rAU){follow=null;cx=0;cy=0;
   if(tryb==='2d')ustawZ(Math.min(cv.clientWidth,cv.clientHeight)/2/(logm?LOGK*Math.log10(1+rAU/0.5):rAU)*0.92);
   else{tgt.set(0,0,0);ustawZ(rAU*2.4)}}
-function ustawTryb(t){if(t==='3d'&&!window.THREE)t='2d';tryb=t;$('tryb').textContent=t==='3d'?'🧭 2D':'🌐 3D';$('g3').style.display=t==='3d'?'block':'none';$('log').hidden=t==='3d';$('real').hidden=t!=='3d';
+function ustawTryb(t){if(t==='3d'&&!GL3)t='2d';$('tryb').hidden=!GL3;tryb=t;$('tryb').textContent=t==='3d'?'🧭 2D':'🌐 3D';$('g3').style.display=t==='3d'?'block':'none';$('log').hidden=t==='3d';$('real').hidden=t!=='3d';
   rp=[];if(t==='3d'&&!R3){init3();rozmiar3()}widok(32)}
 $('idz').innerHTML=cele().map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join('');$('idz').onchange=e=>{const k=e.target.value;e.target.value='';if(k)idzDo(k)};
 $('tryb').onclick=()=>ustawTryb(tryb==='3d'?'2d':'3d');
