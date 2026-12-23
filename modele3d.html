@@ -88,7 +88,7 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 .hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
   background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
 .hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
-td.hk-akcje-td{white-space:nowrap}
+td.hk-akcje-td{white-space:nowrap}@media (min-width:641px){td.hk-akcje-td .hk-akcje{flex-wrap:nowrap}}   /* na komputerze wiersz rejestru jest niski: przyciski stoją obok siebie */
 abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
 a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-acc);text-underline-offset:2px}
 .hk-os0{white-space:nowrap}
