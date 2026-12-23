@@ -512,7 +512,7 @@ const KOC=(()=>{const r=LCG(77),T=[];for(let n=0;n<4;n++){const mk=()=>{const c=
   const p=b.createRadialGradient(32,32,2,32,32,45);p.addColorStop(0,'#c8c8c8');p.addColorStop(0.7,'#9a9a9a');p.addColorStop(1,'#505050');b.fillStyle=p;b.fillRect(0,0,64,64);
   for(let i=0;i<7;i++){const x=r()*64,y=r()*64,a=r()*6.28,l=8+r()*24;for(const[g,c]of[[k,`rgba(${r()<0.5?'255,255,255':'120,120,124'},0.16)`],[b,`rgba(${r()<0.5?'255,255,255':'0,0,0'},0.16)`]]){g.strokeStyle=c;g.lineWidth=1.5;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(a)*l,y+Math.sin(a)*l);g.stroke()}}
   T.push([k.canvas,b.canvas])}return T})();
-function malujSekcje(m,sek,kaf,ziarno,wiek,ko=1,cisza=[]){   // ko = kontrast płyt (duży statek 1, mały i lakierowany spokojniej), cisza = miejsca pod napisami
+function malujSekcje(m,sek,kaf,ziarno,wiek,ko=1){   
   const jas=v=>Math.round(226+(v-226)*ko);
   const{K,B,P,rect,obraz,kolo,C,L}=m,r=LCG(ziarno),px=1/m.sx,sz=Math.max(px*1.1,kaf*0.012);
   for(const s of sek){const dl=s.b-s.a;if(dl<=0)continue;
@@ -540,7 +540,6 @@ function malujSekcje(m,sek,kaf,ziarno,wiek,ko=1,cisza=[]){   // ko = kontrast p�
     for(const y of[s.a,s.b]){rect(K,`rgba(10,11,13,${0.20*ko})`,0,y-kaf*0.28,C,kaf*0.56);rect(K,`rgba(10,11,13,${0.22*ko})`,0,y-kaf*0.13,C,kaf*0.26)}}   // cień przy wręgach
   for(let i=0;i<260*wiek*ko;i++){const l=kaf*(0.5+r()*3.5);rect(K,`rgba(${r()<0.6?'52,50,48':'240,240,242'},${0.03+r()*0.07})`,r()*C,r()*L,sz*(1+r()*3),l)}   // smugi wzdłuż lotu
   for(let i=0;i<420*wiek*ko;i++){const s=r()*C,y=Math.pow(r(),1.6)*L,q=sz*(0.35+r()*0.8);kolo(K,'rgba(245,246,250,0.5)',s,y,q*1.9);kolo(K,'rgba(26,27,30,0.85)',s,y,q)}   // ślady po mikrometeorytach, gęściej przy dziobie
-  for(const[y0,y1,s0,s1]of cisza){for(let q=0;q<4;q++){const o=q*kaf*0.12;rect(K,'rgba(228,229,231,0.30)',s0+o,y0+o,s1-s0-2*o,y1-y0-2*o);rect(B,'rgba(128,128,128,0.34)',s0+o,y0+o,s1-s0-2*o,y1-y0-2*o)}}   // gładsza płyta pod nazwą i numerem
   const g=K.createLinearGradient(0,0,0,K.canvas.height*0.14);g.addColorStop(0,'rgba(28,24,22,0.62)');g.addColorStop(0.35,'rgba(44,38,34,0.30)');g.addColorStop(1,'rgba(44,38,34,0)');K.fillStyle=g;K.fillRect(0,0,K.canvas.width,K.canvas.height*0.14)}
 function materialPoszycia(klucz,maluj,kolor,moc,extra={}){const[k,n,p]=farba(klucz,()=>{const m=maluj();return[m.tex(m.K,1),m.normalna(moc),m.tex(m.P)]});
   return naswietl(new THREE.MeshStandardMaterial(Object.assign({color:kol(kolor),map:k,normalMap:n,roughnessMap:p,metalnessMap:p,metalness:1,roughness:1.25,envMapIntensity:1.15},extra)))}
@@ -560,13 +559,17 @@ function Klej(){const P=[],N=[],C=[],G={};const Q=new THREE.Quaternion(),X=new T
     mesh(M){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('normal',new THREE.Float32BufferAttribute(N,3));g.setAttribute('color',new THREE.Float32BufferAttribute(C,3));return new THREE.Mesh(g,M)},get ile(){return P.length/9}}}
 const naKadlubie=(phi)=>{const o=pos(0,1,phi).setY(0).normalize(),s=pos(0,1,phi+90).setY(0).normalize();return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(s,new THREE.Vector3(0,1,0),s.clone().cross(new THREE.Vector3(0,1,0))))};   // x = po obwodzie, y = wzdłuż, z = na zewnątrz
 
+const sekcje=(u,lak,L=u.L,pr=(u.wnetrze&&u.wnetrze.przedzialy)||[])=>pr.length?pr.map(p=>({a:p.od,b:p.do,typ:p.tank&&!lak?'koc':'blacha'})):Array.from({length:Math.max(3,Math.round(L/14))},(_,i,n=Math.max(3,Math.round(L/14)))=>({a:i*L/n,b:(i+1)*L/n,typ:'blacha'}));
+const wregi=u=>{const gr=Math.max(0.07,Math.max(...u.prof.map(p=>p[1]))*0.011);return u.forma==='scoop'?[]:sekcje(u).slice(1).map(s=>s.a).filter(x=>x>=u.L*0.03&&x<=u.L*0.985).map(x=>({x,gr,R:halfU(u,x)}))};   // obręcze na granicach przedziałów
+
+function powloka(u,e,th,hk,seg){const eps=Math.max(0.02,u.L*0.0002),r0=e.r+eps*2,xm=(e.x0+e.x1)/2,len=e.x1-e.x0,P=[],d=(x,r)=>P.push(new THREE.Vector2(r,x-xm));d(e.x0,r0);
+  for(const w of wregi(u)){const a=w.x-w.gr*1.25,b=w.x+w.gr*1.25,r=Math.max(r0,w.R+w.gr*1.12+eps);if(a<=e.x0||b>=e.x1)continue;d(a,r0);d(a,r0);d(a,r);d(a,r);d(b,r);d(b,r);d(b,r0);d(b,r0)}
+  d(e.x1,r0);const g=new THREE.LatheGeometry(P,seg,th-hk,2*hk),uv=g.attributes.uv,p=g.attributes.position;for(let i=0;i<uv.count;i++)uv.setY(i,p.getY(i)/len+0.5);return g}
 function kadlubStatku(u,g,lak){
   const L=u.L,HK=Math.max(...u.prof.map(p=>p[1])),C=2*Math.PI*HK,KK=W('kolor_kadluba')||'#b9bec6',kaf=Math.max(0.9,Math.min(5.2,HK*0.24)),wiek=u.wariant==='New build'?0.4:u.wariant==='Old hull, refitted'?2.4:1;
-  const pr=(u.wnetrze&&u.wnetrze.przedzialy)||[];
-  let sek=pr.length?pr.map(p=>({a:p.od,b:p.do,typ:p.tank&&!lak?'koc':'blacha'})):Array.from({length:Math.max(3,Math.round(L/14))},(_,i,n=Math.max(3,Math.round(L/14)))=>({a:i*L/n,b:(i+1)*L/n,typ:'blacha'}));
-  const ko=lak?0.16:u.forma==='scoop'?0.22:HK>=20?1:Math.max(0.3,HK/26),cisza=[];
-  (u.elementy||[]).forEach(e=>{if(e.typ==='napis'||e.typ==='naklejki')for(const p of[e.phi||90,360-(e.phi||90)]){const k=e.kat*(e.typ==='napis'?0.8:1);cisza.push([e.x0,e.x1,(p-90-k)/360*C,(p-90+k)/360*C])}});
-  const maluj=()=>{const m=malarz(DUZY?2048:1024,DUZY?4096:2048,C,L);malujSekcje(m,sek,kaf,2085+Math.round(L*10),wiek,ko,cisza);return m};
+  const sek=sekcje(u,lak);
+  const ko=lak?0.16:u.forma==='scoop'?0.22:HK>=20?1:Math.max(0.3,HK/26);
+  const maluj=()=>{const m=malarz(DUZY?2048:1024,DUZY?4096:2048,C,L);malujSekcje(m,sek,kaf,2085+Math.round(L*10),wiek,ko);return m};
   // profil zagęszczony (światło skrzydeł liczone w wierzchołkach) i otwarta rufa: dysza wchodzi w głąb
   const xs=new Set(u.prof.map(p=>p[0]));for(let i=0;i<=150;i++)xs.add(L*i/150);const X=[...xs].sort((a,b)=>a-b).filter((x,i,a)=>!i||x-a[i-1]>1e-4||x===L);
   const pts=[new THREE.Vector2(0,X[0])];X.forEach(x=>pts.push(new THREE.Vector2(halfU(u,x),x)));pts.push(new THREE.Vector2(u.dysza_r,L));
@@ -663,16 +666,16 @@ function wydechStatku(u,g,gard){const L=u.L,rd=u.dysza_r,len=L*1.6,ko=new THREE.
   g.add(grp);if(gard)Object.defineProperty(grp,'visible',{get(){return this._w!==false},set(v){this._w=v;gard.visible=v;zarU.w.value.copy(kol(W('kolor_wydechu')||'#bcd8ff')).multiplyScalar(v?2.6:0)}});
   return grp}
 
-/* drobne rzeczy na kadłubie: wręgi, wiązki przewodów z obejmami, skrzynki, poręcze; omijają napisy, wrota, radiatory i włazy z danych */
+/* drobne rzeczy na kadłubie: wręgi, wiązki przewodów z obejmami, skrzynki, poręcze; omijają wrota, radiatory i włazy z danych, a napisy omija wszystko oprócz wręg */
 function drobiazgi(u,g,I){const{HK,kaf,sek,KK}=I,L=u.L,gladki=u.forma==='scoop',odc=(c,k)=>'#'+new THREE.Color(c).lerp(new THREE.Color(KK),k).getHexString(),kd=HK>=20?0:0.55,Z=Klej(),r=LCG(8500+Math.round(L)),zaj=[];
   const wezZ=(x0,x1,p,d)=>zaj.push([x0,x1,((p%360)+360)%360,d]);
-  for(const e of(u.elementy||[])){if(e.typ==='napis'||e.typ==='naklejki')for(const p of[e.phi||90,360-(e.phi||90)])wezZ(e.x0-1,e.x1+1,p,e.kat+3);else if(e.typ==='wrota'||e.typ==='obrys')wezZ(e.x0-3,e.x1+3,e.phi,e.pol+7);
+  for(const e of(u.elementy||[])){if(e.typ==='napis'||e.typ==='naklejki')for(const p of[e.phi||90,360-(e.phi||90)])zaj.push([e.x0-1,e.x1+1,p,e.kat+3,1]);else if(e.typ==='wrota'||e.typ==='obrys')wezZ(e.x0-3,e.x1+3,e.phi,e.pol+7);
     else if(e.typ==='wlaz')wezZ(e.x-e.d,e.x+e.d,e.phi,e.d*0.9/HK*57.3+3);else if(e.typ==='rcs')wezZ(e.x-e.a*1.3,e.x+e.a*1.3,e.phi,e.a*1.2/halfU(u,e.x)*57.3);else if(e.x0!=null&&e.phi!=null&&e.typ!=='kapsula')wezZ(e.x0-0.5,e.x1+0.5,e.phi,(e.kat||(e.szer_m?e.szer_m/HK*57.3:14))/2+4);else if(e.phis&&e.x0!=null)e.phis.forEach(p=>wezZ(e.x0-1,e.x1+1,p,8));else if(e.x!=null&&e.phi!=null&&e.typ!=='swiatlo'&&e.typ!=='kapsula'&&!e.rad)wezZ(e.x-3,e.x+3,e.phi,14)}
   if(u.radiatory)u.radiatory.forEach(q=>{const a=q.x0!=null?q.x0:Math.max(0,u.rad.b-q.dl);wezZ(a-3,a+q.dl+3,q.phi,17)});else if(u.rad){const n=+W('radiatory_liczba')||0;for(let k=0;k<n;k++)wezZ(u.rad.a-1,u.rad.b+1,k*360/n,12)}
   if(u.ring)zaj.push([u.ring.x-4.2,u.ring.x+4.2,0,360]);
-  const wolne=(x,p,d=0,dx=0)=>!zaj.some(q=>x+dx>q[0]&&x-dx<q[1]&&Math.abs(((p-q[2]+540)%360)-180)<q[3]+d);
-  // wręgi na granicach przedziałów (w łukach: przerwane pod napisami i wrotami)
-  const gr=Math.max(0.07,HK*0.011);if(!gladki)sek.slice(1).forEach(s=>{const x=s.a,R=halfU(u,x);if(x<L*0.03||x>L*0.985)return;const N=72,st=360/N;for(let i=0;i<N;i++)if(wolne(x,i*st+st/2,st/2)){const a=pos(x,R+gr*0.35,i*st),b=pos(x,R+gr*0.35,(i+1)*st),q=naKadlubie(i*st+st/2);Z.kszt('b',a.clone().add(b).multiplyScalar(0.5),q,a.distanceTo(b)*1.03,gr*2.4,gr*1.5,odc('#9aa0a8',kd))}});
+  const wolne=(x,p,d=0,dx=0,wrega=0)=>!zaj.some(q=>!(wrega&&q[4])&&x+dx>q[0]&&x-dx<q[1]&&Math.abs(((p-q[2]+540)%360)-180)<q[3]+d);
+  // wręgi na granicach przedziałów: pod napisami biegną dalej (napis idzie po ich wierzchu: powloka), przerywają je tylko wrota i inne rzeczy na kadłubie
+  wregi(u).forEach(({x,R,gr})=>{const N=72,st=360/N;for(let i=0;i<N;i++)if(wolne(x,i*st+st/2,st/2,0,1)){const a=pos(x,R+gr*0.35,i*st),b=pos(x,R+gr*0.35,(i+1)*st),q=naKadlubie(i*st+st/2);Z.kszt('b',a.clone().add(b).multiplyScalar(0.5),q,a.distanceTo(b)*1.03,gr*2.4,gr*1.5,odc('#9aa0a8',kd))}});
   // wiązki przewodów
   const pocz=L*0.09,kon=L*0.93,kr=kaf*0.9;
   if(!gladki)for(const phi of[31,149,211,329]){const ile=3,d=Math.max(0.05,HK*0.012);
@@ -1865,13 +1868,13 @@ function detale(g,u){
         if(pre&&fn<Wc*0.3){txt=nm;fn=Math.min(Wc*0.42,MW/(nm.length*0.52));fp=fn*0.4}
         const fr=e.nazwa?Math.min(fn*0.42,MW/(e.numer.length*0.55)):Math.min(Wc*0.42,MW/(e.numer.length*0.55));
         const tot=(fp?fp+fn*0.12:0)+fn+(fn?fr*0.3:0)+fr; let y=-tot/2;
-        const pisz=(t,s,wg)=>{c.font=`${wg} ${s}px "Barlow Condensed","Arial Narrow",sans-serif`;c.lineWidth=s*0.05;c.strokeText(t,0,y+s/2,MW);c.fillText(t,0,y+s/2,MW);y+=s};
+        const pisz=(t,s,wg)=>{c.font=`${wg} ${s}px "Barlow Condensed","Arial Narrow",sans-serif`;c.lineWidth=Math.max(s,fn)*0.05;c.strokeText(t,0,y+s/2,MW);c.fillText(t,0,y+s/2,MW);y+=s};
         if(fp){pisz(pre,fp,600);y+=fn*0.12}
         if(fn){pisz(txt,fn,600);y+=fr*0.3}
         pisz(e.numer,fr,500);
         const tx=new THREE.CanvasTexture(cv); tx.encoding=THREE.sRGBEncoding; tx.anisotropy=8;
         const th=(strona-90)*D2R;
-        const m=new THREE.Mesh(new THREE.CylinderGeometry(e.r+eps*2,e.r+eps*2,len,48,1,true,th-hk,2*hk),
+        const m=new THREE.Mesh(powloka(u,e,th,hk,48),
           new THREE.MeshStandardMaterial({map:tx,transparent:true,metalness:0.1,roughness:0.8,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2}));
         m.position.y=(e.x0+e.x1)/2; m.visible=napisOn; g.add(m); napisy.push(m);
       }
@@ -1884,7 +1887,7 @@ function detale(g,u){
         obrazy.then(ims=>{const c=cv.getContext('2d'), s=Hc/len; c.translate(Wc/2,Hc/2); c.rotate(strona<180?-Math.PI/2:Math.PI/2); c.translate(-Hc/2,-Wc/2);
           ims.forEach((im,i)=>{if(!im)return;const n=e.el[i];c.drawImage(im,n.x*s,n.y*s,n.w*s,n.h*s)}); tx.needsUpdate=true});
         const th=(strona-90)*D2R;
-        const m=new THREE.Mesh(new THREE.CylinderGeometry(e.r+eps*2,e.r+eps*2,len,64,1,true,th-hk,2*hk),
+        const m=new THREE.Mesh(powloka(u,e,th,hk,64),
           new THREE.MeshStandardMaterial({map:tx,transparent:true,metalness:0.1,roughness:0.75,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2}));
         m.position.y=(e.x0+e.x1)/2; m.visible=napisOn; g.add(m); napisy.push(m);
       }
