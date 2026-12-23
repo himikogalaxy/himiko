@@ -19,6 +19,7 @@ AR-21521,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-164
 AR-21521,2085-09-09,0·325 ATR,work,1,Post: Food and nutrition scientist (Varnholt L1 Exchange)
 AR-21957,2040-01-25,45·098 BTR,birth,1,Born (AR)
 AR-21957,2085-09-10,0·326 ATR,arrival,2,Arrived
+AR-21957,2085-09-10,0·326 ATR,arrival,2,Arrived
 AR-21957,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-174
 AR-21957,2085-09-10,0·326 ATR,work,1,Post: Engineering instructor (Lagrange Yards)
 AR-23970,2054-10-21,30·002 BTR,birth,1,Born (AR)
@@ -1324,6 +1325,7 @@ CZ-37492,2041-11-13,43·025 BTR,birth,1,Born (CZ)
 CZ-37492,2085-09-02,0·318 ATR,arrival,2,Arrived
 CZ-37492,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-616
 CZ-37492,2085-09-02,0·318 ATR,work,1,Post: Life support engineer (Lagrange Yards)
+CZ-37492,2085-09-11,0·327 ATR,health,1,Illness
 CZ-37820,2069-08-23,16·308 BTR,birth,1,Born (CZ)
 CZ-37820,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-604
 CZ-37840,2035-01-11,50·084 BTR,birth,1,Born (CZ)
@@ -1495,6 +1497,7 @@ DE-72139,2085-09-02,0·318 ATR,arrival,2,Arrived
 DE-72139,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-640
 DE-72139,2085-09-02,0·318 ATR,work,1,Post: Habitat services worker (Lagrange Yards)
 DE-74642,2046-07-27,39·281 BTR,birth,1,Born (DE)
+DE-74642,2085-09-10,0·326 ATR,arrival,2,Arrived
 DE-74642,2085-09-10,0·326 ATR,arrival,2,Arrived
 DE-74642,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-177
 DE-74642,2085-09-10,0·326 ATR,work,1,Post: Shipboard skills instructor (Lagrange Yards)
@@ -2020,6 +2023,7 @@ ET-45177,2051-07-11,34·265 BTR,birth,1,Born (ET)
 ET-45177,2085-09-02,0·318 ATR,arrival,2,Arrived
 ET-45177,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-433
 ET-45177,2085-09-02,0·318 ATR,work,1,Post: EVA safety officer (Lagrange Yards)
+ET-45177,2085-09-11,0·327 ATR,health,1,Illness
 ET-51218,2038-03-03,47·135 BTR,birth,1,Born (ET)
 ET-51218,2085-09-02,0·318 ATR,arrival,2,Arrived
 ET-51218,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-700
@@ -2165,6 +2169,7 @@ FR-81367,2048-06-25,37·250 BTR,birth,1,Born (FR)
 FR-81367,2085-09-02,0·318 ATR,arrival,2,Arrived
 FR-81367,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-289
 FR-81367,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
+FR-81367,2085-09-11,0·327 ATR,money,2,Large transaction
 FR-82941,2083-08-15,2·300 BTR,birth,1,Born (FR)
 FR-82941,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-643
 FR-83645,2037-07-19,48·273 BTR,birth,1,Born (FR)
@@ -2387,6 +2392,7 @@ GB-69092,2036-06-07,49·232 BTR,birth,1,Born (GB)
 GB-69092,2085-09-09,0·325 ATR,arrival,2,Arrived
 GB-69092,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-012
 GB-69092,2085-09-10,0·326 ATR,money,2,Large transaction
+GB-69092,2085-09-11,0·327 ATR,money,2,Large transaction
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Arrived
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -3779,6 +3785,7 @@ JP-45530,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-079
 JP-45530,2085-09-09,0·325 ATR,work,1,Post: Guest rooms attendant (Varnholt L1 Exchange)
 JP-55168,2047-04-03,38·166 BTR,birth,1,Born (JP)
 JP-55168,2085-09-10,0·326 ATR,arrival,2,Arrived
+JP-55168,2085-09-10,0·326 ATR,arrival,2,Arrived
 JP-55168,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-180
 JP-55168,2085-09-10,0·326 ATR,work,1,Post: Spacewalk and rescue instructor (Lagrange Yards)
 JP-59675,2031-06-07,54·231 BTR,birth,1,Born (JP)
@@ -4588,6 +4595,7 @@ PK-72231,2040-09-11,45·328 BTR,birth,1,Born (PK)
 PK-72231,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PK-72231,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-023
 PK-72231,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
+PK-72231,2085-09-11,0·327 ATR,family,1,Birthday
 PK-73413,2031-09-09,54·325 BTR,birth,1,Born (PK)
 PK-73413,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 PK-73413,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-082
@@ -5404,6 +5412,12 @@ STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
 STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
 STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
 STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-10,0·326 ATR,arrival,2,Arrived
+STN-59798,2085-09-11,0·327 ATR,money,2,Large transaction
 STN-60846,2074-01-01,11·074 BTR,arrival,1,Registered: base
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"Kenta Kobayashi (JP-75976), Orla Kelly (IE-99993), Eoin O’Brien (IE-82934) and 17 others: new people —"
@@ -5470,6 +5484,7 @@ TW-25079,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Hongyu
 TW-25079,2085-08-22,0·307 ATR,relations,1,Became friends with Hao Shen
 TW-25154,2039-09-10,46·326 BTR,birth,1,Born (TW)
 TW-25154,2085-09-10,0·326 ATR,arrival,2,Arrived
+TW-25154,2085-09-10,0·326 ATR,arrival,2,Arrived
 TW-25154,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-183
 TW-25154,2085-09-10,0·326 ATR,work,1,Post: Principal of the Academy branch (Lagrange Yards)
 TW-31738,2048-04-03,37·167 BTR,birth,1,Born (TW)
@@ -5509,6 +5524,7 @@ TW-48426,2048-01-01,37·074 BTR,birth,1,Born (TW)
 TW-48426,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-48426,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-106
 TW-48426,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
+TW-48426,2085-09-11,0·327 ATR,health,1,Injury
 TW-58284,2048-03-31,37·164 BTR,birth,1,Born (TW)
 TW-58284,2085-09-02,0·318 ATR,arrival,2,Arrived
 TW-58284,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-599
@@ -5517,6 +5533,7 @@ TW-59297,2040-09-11,45·328 BTR,birth,1,Born (TW)
 TW-59297,2085-09-02,0·318 ATR,arrival,2,Entered service
 TW-59297,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lantern D3-007
 TW-59297,2085-09-02,0·318 ATR,work,1,"Post: Engineer, drive (Lantern)"
+TW-59297,2085-09-11,0·327 ATR,family,1,Birthday
 TW-64225,2046-04-24,39·187 BTR,birth,1,Born (TW)
 TW-64225,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505), Piotr Wiśniewski (PL-44189) and 199 others: new people — supplies: 10 items from the template; countries from the seed: CN 78, KR 9, BD 8, TW 7, PK 7, DK 7, SG 6, US 5, ZA 5, GB 5, IE 4, GR 4, SN 4, PL 3, RU 3, HR 3, IT 3, JO 3, EG 3, SE 3, CZ 3, IL 3, PE 2, GH 2, JP 2, CO 2, LB 2, PY 2,…"
 TW-64225,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-041
@@ -5575,6 +5592,7 @@ US-16923,2085-08-22,0·307 ATR,arrival,2,"Bo Zhao (CN-25739), Lan Zhao (CN-49505
 US-16923,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-083
 US-16923,2085-08-22,0·307 ATR,work,1,Post: Head of gas plant (Lassell Station)
 US-19666,2045-12-01,39·043 BTR,birth,1,Born (US)
+US-19666,2085-09-10,0·326 ATR,arrival,2,Arrived
 US-19666,2085-09-10,0·326 ATR,arrival,2,Arrived
 US-19666,2085-09-10,0·326 ATR,home,1,Quarters assigned: Lagrange Y3-L1-186
 US-19666,2085-09-10,0·326 ATR,work,1,Post: Helm and flight instructor (Lagrange Yards)
@@ -5761,6 +5779,7 @@ US-93869,2085-09-09,0·325 ATR,arrival,2,Arrived
 US-93869,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-132
 US-93869,2085-09-09,0·325 ATR,work,1,"Post: Branch manager, Charter Bank (Lagrange Yards)"
 US-93869,2085-09-10,0·326 ATR,money,2,Large transaction
+US-93869,2085-09-11,0·327 ATR,money,2,Large transaction
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,"Emily Wright (US-29674), Emily Young (US-72505), David Garcia (US-32972) and 11 others: new unit — sections: 11 with a d100 hit table; supplies: 10 items from the template; crew: 14 people; US-29674 Emily Wright (Captain, Captain of the Kittiwake); US-72505 Emily Young (First officer, First officer); US-32972 David…"
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
@@ -5797,6 +5816,8 @@ VEH-0006,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0006,2085-08-25,0·310 ATR,failure,1,"LS-LD-1: minor vehicle failure — FAILURE VEH-0006 Drive: minor (working), 10 working days: slower, higher energy use"
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Failure: Drive
 VEH-0006,2085-08-29,0·314 ATR,failure,1,Repaired: Drive
+VEH-0006,2085-09-11,0·327 ATR,failure,2,Heavy vehicle failure
+VEH-0006,2085-09-11,0·327 ATR,failure,2,Failure: Life support
 VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
 VEH-0007,2085-08-26,0·311 ATR,failure,2,"LS-LD-2: heavy vehicle failure — FAILURE VEH-0007 Work tool: heavy (working), 30 working days: attachment out of action (bucket, drum, hook), machine grounded for repair; vehicle grounded for repair"
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool
