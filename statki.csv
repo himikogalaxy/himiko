@@ -10,8 +10,8 @@ SHIP-JINGWEI,Jingwei,Atmospheric mining aerospacecraft,Zhao Helium Corporation,0
 SHIP-FENGHUANG,Fenghuang,Atmospheric mining aerospacecraft,Zhao Helium Corporation,0,Neptune atmosphere / low Neptune orbit,Harvesting helium-3 and deuterium in Neptune's atmosphere,before 0·300 ATR,,,w służbie,2085-08-16,30.893,421.79,1309.65,17.65
 SHIP-NIULANG,Niulang,Orbital tug,Zhao Helium Corporation,4,Triton orbit,Shuttle runs: low Neptune orbit ↔ Triton orbit,before 0·300 ATR,,,w służbie,2085-08-16,30.893,355,357,20000
 SHIP-ZHINU,Zhinü,Orbital tug,Zhao Helium Corporation,4,Triton orbit,Shuttle runs: low Neptune orbit ↔ Triton orbit,before 0·300 ATR,,,w służbie,2085-08-16,30.893,355,357,20000
-SHIP-HOUTU,Houtu,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before 0·300 ATR,,,zadokowany,2085-08-16,30.893,91.42,184.55,4.41
-SHIP-TUDI,Tudi,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of the Lassell Station,before 0·300 ATR,,,zadokowany,2085-08-16,30.893,91.42,184.55,4.41
+SHIP-HOUTU,Houtu,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of Lassell Station,before 0·300 ATR,,,zadokowany,2085-08-16,30.893,91.42,184.55,4.41
+SHIP-TUDI,Tudi,Surface lander,Zhao Helium Corporation,0,Lassell Station (docked),docked craft of Lassell Station,before 0·300 ATR,,,zadokowany,2085-08-16,30.893,91.42,184.55,4.41
 SHIP-SUIREN,Suiren,Helium tanker,Zhao Helium Corporation,13,in flight to Earth,"Base courier: Triton ↔ Earth, 0.1 g up to 600 km/s, 94 days one way, cycle 209 days (94 flight + 7 unloading + 94 return + 14 loading); to Triton base supplies about 150 t, to Earth helium-3 and deuterium about 1,130 t; refuels at both ends",before 0·300 ATR,2085-11-24 (1·036 ATR),,w drodze na Ziemię,2085-09-11,25.539,1761,2001,20000
 SHIP-HONGYUN,Hongyun,Light freighter,SOLE-0001,3,Lassell Station,"Sells luxuries and parts from Earth, buys helium-3 and services (Earth ↔ Lassell)",2085-08-22,,,w porcie,2085-08-22,30.893,359,634,10000
 SHIP-MERIDIAN,Meridian,Passenger packet,SOLE-0002,8,Earth,Carries people and mail,2085-08-22,,,w porcie,2085-08-22,0,1050,1458,10000

@@ -5195,7 +5195,7 @@ SG-99830,2085-08-22,0·307 ATR,work,1,Post: Medic (Meridian)
 SHIP-BIFANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Bowline (single-ship company))
-SHIP-BOWLINE,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
+SHIP-BOWLINE,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-FENGHUANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,Entered service
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,1 new person: Lan Ding
@@ -5207,90 +5207,91 @@ SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,1 new person: Réka Tóth
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"2 new people: Fernanda Ferreira, Shota Takahashi"
 SHIP-HALLEY,2085-08-15,0·300 ATR,flight,2,Flight to the Rift
 SHIP-HALLEY,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Evacuation drill, 90 people, 4 lifeboats"
+SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Evacuation drill, 90 people"
 SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,"Rosa Delgado: large transaction, 148 000 Kr, investment: fund on Earth. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
+SHIP-HALLEY,2085-09-01,0·317 ATR,flight,2,Turned round and began to brake
 SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Explosion in the medbay. Wounded: Anneke de Vries. Damage: Medbay (light).
 SHIP-HALLEY,2085-09-02,0·318 ATR,failure,1,Failure: Medbay
-SHIP-HALLEY,2085-09-03,0·319 ATR,award,2,Decorated for wounds
+SHIP-HALLEY,2085-09-03,0·319 ATR,award,2,Anneke de Vries: decorated for wounds
 SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Halyard (single-ship company))
-SHIP-HALYARD,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
+SHIP-HALYARD,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,Entered service
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,1 new person: Noah Kelly
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,1,Registered: ship
 SHIP-HONGYUN,2079-01-01,6·074 BTR,arrival,1,Registered: ship (Hongyun Trading)
 SHIP-HONGYUN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
-SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
+SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,"Large transaction: 3 715 471 Kr, loan instalment: ship loan. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ashley Johnson (witness)."
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 880 810 Kr, parts and wear: 1 042 kg × 1 805 Kr/kg, Hongyun. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lerato Khumalo (witness)."
 SHIP-HOUTU,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
 SHIP-ITOKAWA,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
-SHIP-ITOKAWA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
-SHIP-ITOKAWA,2085-09-02,0·318 ATR,flight,2,Flight to Earth L1 (Lagrange Yards)
+SHIP-ITOKAWA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
+SHIP-ITOKAWA,2085-09-02,0·318 ATR,flight,2,Flight to Lagrange Yards
 SHIP-JINGWEI,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
-SHIP-KAGUYA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-KAGUYA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Entered the registers
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,1 new person: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Evacuation drill, 15 people, 3 lifeboats"
+SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Evacuation drill, 15 people"
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
-SHIP-KRISTOFFERSEN,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-KRISTOFFERSEN,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,money,2,"Large transaction: 221 495 Kr, port supplies: food 2 160 kg for Kristoffersen. Signed on Earth."
 SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,money,2,"Large transaction: 453 471 Kr, port supplies: water (recycled) 4 762 kg for Kristoffersen. Signed on Earth."
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Lantern (single-ship company))
-SHIP-LANTERN,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 8 people, 6 lifeboats"
+SHIP-LANTERN,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 8 people"
 SHIP-MAINSTAY,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-MAINSTAY,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Mainstay (single-ship company))
-SHIP-MAINSTAY,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 6 people, 5 lifeboats"
+SHIP-MAINSTAY,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 6 people"
 SHIP-MERIDIAN,2079-08-22,6·307 BTR,arrival,1,Registered: ship (Meridian Passenger Line)
 SHIP-MERIDIAN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
-SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 8 people, 6 lifeboats"
+SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 8 people"
 SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,"Large transaction: 16 223 257 Kr, loan instalment: ship loan. Signed on Earth."
 SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,"Large transaction: 6 768 750 Kr, parts and wear: 3 750 kg × 1 805 Kr/kg, Meridian. Signed on Earth."
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,Entered service
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
-SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-NIULANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"4 new people: Sabbir Ahmed, Wei Li, Dana Zoubi, Hua Ding"
-SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-NIULANG,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Imran Uddin (witness)."
 SHIP-NIULANG,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mateo Martínez (witness)."
 SHIP-RYUGU,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-RYUGU,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
-SHIP-RYUGU,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-RYUGU,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-SAIGA,2085-09-11,0·327 ATR,arrival,2,Entered service
 SHIP-SAIGA,2085-09-11,0·327 ATR,arrival,1,"Registered: ship (Steppe Orbital Lines, L1 office)"
 SHIP-SOKOLOV,2071-05-14,14·207 BTR,arrival,1,Registered: ship (Niazi Family Mining)
 SHIP-SOKOLOV,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-SOKOLOV,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
-SHIP-SOKOLOV,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-SOKOLOV,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-STONECHAT,2050-01-01,35·074 BTR,arrival,1,Registered: ship (Stonechat Prospecting)
 SHIP-STONECHAT,2085-08-22,0·307 ATR,arrival,2,Entered the registers
-SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
+SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, fuel: prospector Stonechat: deuterium 1 253 kg × 1 754.90 Kr/kg. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Sipho Dlamini (witness)."
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts and wear: 500 kg × 4 433.75 Kr/kg, Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and James Lewis (witness)."
 SHIP-STONECHAT,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
 SHIP-SUIREN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"12 new people: Katharina Becker, Yan Huang, Dong-hyun Jang, Georgia Makri and 8 more"
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,1 new person: Marcin Woźniak
-SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth port
-SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 13 people, 4 lifeboats"
+SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth
+SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 13 people"
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Christina Zimmermann
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Harish Chatterjee
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Özlem Şen
 SHIP-TERN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
-SHIP-TORRES,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-TORRES,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-TORRES,2085-09-07,0·323 ATR,money,2,"Large transaction: 559 935 Kr, port supplies: water (recycled) 5 880 kg for Torres. Signed on Earth."
 SHIP-TUDI,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TULPAR,2085-09-11,0·327 ATR,arrival,2,Entered service
@@ -5299,15 +5300,16 @@ SHIP-VIGIL,2083-08-22,2·307 BTR,arrival,1,Registered: ship (Kovács Security)
 SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,1 new person: Luis Cruz
 SHIP-VIGIL,2085-08-23,0·308 ATR,flight,2,Flight to Lassell Station
-SHIP-VIGIL,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 11 people, 3 lifeboats"
+SHIP-VIGIL,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 11 people"
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,"Large transaction: 7 210 337 Kr, loan instalment: ship loan. Signed on Earth."
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,"Large transaction: 13 820 544 Kr, security contract. Signed on Earth."
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,"Large transaction: 3 008 935 Kr, parts and wear: 1 667 kg × 1 805 Kr/kg, Vigil. Signed on Earth."
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,"Zoltán Kovács: large transaction, 1 751 905 Kr, owner's draw. Signed on Earth."
+SHIP-VIGIL,2085-09-11,0·327 ATR,flight,2,Turned round and began to brake
 SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,2,Entered service
 SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,1,"Registered: ship (Andree Nomada, sole trader)"
-SHIP-VOYAGER,2085-08-24,0·309 ATR,work,1,"Evacuation drill, 1 person, 1 lifeboat"
-SHIP-VOYAGER,2085-08-25,0·310 ATR,failure,1,Shield hit
+SHIP-VOYAGER,2085-08-24,0·309 ATR,work,1,"Evacuation drill, 1 person"
+SHIP-VOYAGER,2085-08-25,0·310 ATR,failure,1,"Shield hit, 2 t of shield ice lost"
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 360 517 Kr, loan instalment: ship loan. Signed on Earth."
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 700 924 Kr, taxi fares. Signed on Earth."
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 138 825 Kr, service jobs. Signed on Earth."
@@ -5317,10 +5319,10 @@ SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Varnholt L1 Exchange: large transact
 SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship (Belyaeva Belt Mining)
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
-SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-ZHINU,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"4 new people: Anna Wagner, Lei Zhang, Jie Cai, Rahim Das"
-SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
+SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Hua Zhu (witness)."
 SHIP-ZHINU,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Li Tang (witness)."
 SHIP-ZHUQUE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
@@ -5458,7 +5460,7 @@ STN-21713,2085-09-09,0·325 ATR,arrival,2,"3 new people: Lucas Machado, Carter C
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Pedro Sánchez
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Mai Đỗ
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Liam Gonzalez
-STN-21713,2085-09-10,0·326 ATR,work,1,"Evacuation drill, 194 people, 6 lifeboats"
+STN-21713,2085-09-10,0·326 ATR,work,1,"Evacuation drill, 194 people"
 STN-21713,2085-09-11,0·327 ATR,arrival,2,1 new person: Daniel White
 STN-21713,2085-09-11,0·327 ATR,arrival,2,1 new person: Paola Ramírez
 STN-21713,2085-09-11,0·327 ATR,arrival,2,"2 new people: Jan Krawczyk, Mauricio López"
@@ -5513,7 +5515,7 @@ STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Amelia Morin
 STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Sachin Banerjee
 STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Busisiwe Jacobs
 STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Michaela Kolářová
-STN-59798,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 668 people, 36 lifeboats"
+STN-59798,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 668 people"
 STN-59798,2085-09-09,0·325 ATR,arrival,2,1 new person: Thomas Edwards
 STN-59798,2085-09-09,0·325 ATR,arrival,2,"4 new people: Helena Nascimento, Damien Vincent, Hao Cheng, Elizabeth Morgan"
 STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Sunita Ghosh, Ethan Campbell"
@@ -5539,7 +5541,7 @@ STN-60846,2085-08-22,0·307 ATR,arrival,2,"20 new people: Kenta Kobayashi, Orla 
 STN-60846,2085-08-22,0·307 ATR,arrival,2,1 new person: Bo Yang
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"2 new people: Wei Liu, Arif Ahmed"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,1 new person: Rachel Lee
-STN-60846,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 226 people, 6 lifeboats"
+STN-60846,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 226 people"
 STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, fuel: prospector Stonechat: deuterium 1 253 kg × 1 754.90 Kr/kg. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Sipho Dlamini (witness)."
 STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts and wear: 500 kg × 4 433.75 Kr/kg, Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and James Lewis (witness)."
 STN-60846,2085-09-01,0·317 ATR,arrival,2,1 new person: Christina Zimmermann
