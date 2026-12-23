@@ -718,7 +718,7 @@ var SK=null;function skrotyWczytaj(){return fetch('slowniczek.csv').then(functio
   a.slice(1).forEach(function(r){var k=r[i.skrot];if(!k)return;var t1=L==='pl'?(r[i.en]+(r[i.pl]&&r[i.pl]!==r[i.en]?' ['+r[i.pl]+']':'')+(r[i.opis_pl]?' · '+r[i.opis_pl]:'')):(r[i.en]+(r[i.opis_en]?' · '+r[i.opis_en]:''));SK[k]=SK[k]?SK[k]+' / '+t1:t1})}).catch(function(){SK={}})}
 function skroty(root){if(!SK||D==='glossary')return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,5}|Kr|mSv|k100)(?![A-Za-z0-9]|-\d)/g;
   var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,lst=[];
-  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip'))continue;re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip,svg'))continue;/* skrót w rysunku SVG zostaje tekstem: znacznik <abbr> w SVG nic nie rysuje, więc „0·317 ATR” traciło „ATR” (0·327 ATR) */re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
   lst.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
     while(m=re.exec(s)){var k=m[2],st=m.index+m[1].length;if(!SK[k])continue;f.appendChild(document.createTextNode(s.slice(last,st)));
       var a=document.createElement('abbr');a.className='hk-skr';a.title=SK[k];a.tabIndex=0;a.textContent=k;f.appendChild(a);last=st+k.length}

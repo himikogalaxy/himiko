@@ -61,6 +61,11 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 @media (max-width:640px){#zoomSuw{height:min(26vh,160px)}#zoomUI{right:6px}}
 /* telefon poziomo: plus nie chowa się pod paskiem strony; okno 3D w teczce na telefonie: suwak kończy się nad przyciskami widoków (Himiko Przeglądarka 10, P677) */
 @media (max-height:480px){#zoomUI{top:auto;bottom:8px;transform:none}#zoomSuw{height:clamp(44px,calc(100vh - 290px),160px)}}
+/* telefon w poziomie (0·327 ATR): przyciski mniejsze i w jednym ciągu, nic nie wchodzi pod + − ⌖ */
+@media (max-height:480px) and (min-width:560px){.dol{display:flex;flex-wrap:wrap;gap:5px;padding:18px 66px 6px 8px}.dol>.rzad:not(#ciecieRzad){display:contents}.rzad button{min-height:34px;padding:0 9px;font-size:13px}#ciecieRzad{flex:1 1 100%;flex-wrap:nowrap}#suwak{height:30px}#legenda,#wInfo{flex:1 1 100%}
+ #zoomUI{right:6px;padding:5px;gap:4px}#zoomSuw{display:none}}
+/* tablet, okno 3D w teczce, przekrój: „Knife” i legenda sięgają całej szerokości, więc przybliżenie stoi nad nimi */
+@media (min-width:641px) and (min-height:481px){html.okno:has(#ciecieRzad:not(.ukryj)) #zoomUI{top:10px;transform:none}html.okno:has(#ciecieRzad:not(.ukryj)) #zoomSuw{height:clamp(44px,calc(100vh - 480px),200px)}}
 @media (max-width:640px){html.okno #zoomUI{top:10px;bottom:auto;transform:none}html.okno #zoomSuw{height:clamp(44px,calc(100vh - 376px),160px)}
  html.okno:has(#ciecieRzad:not(.ukryj)) #zoomSuw{display:none}}   /* przy przekroju miejsce suwaka zajmuje „Knife” i legenda; zostają + i − */
 .etyk{font:500 15px 'Barlow Condensed',sans-serif;color:var(--dim);align-self:center;white-space:nowrap}
@@ -1673,7 +1678,7 @@ var SK=null;function skrotyWczytaj(){return fetch('slowniczek.csv').then(functio
   a.slice(1).forEach(function(r){var k=r[i.skrot];if(!k)return;var t1=L==='pl'?(r[i.en]+(r[i.pl]&&r[i.pl]!==r[i.en]?' ['+r[i.pl]+']':'')+(r[i.opis_pl]?' · '+r[i.opis_pl]:'')):(r[i.en]+(r[i.opis_en]?' · '+r[i.opis_en]:''));SK[k]=SK[k]?SK[k]+' / '+t1:t1})}).catch(function(){SK={}})}
 function skroty(root){if(!SK||D==='glossary')return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,5}|Kr|mSv|k100)(?![A-Za-z0-9]|-\d)/g;
   var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,lst=[];
-  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip'))continue;re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip,svg'))continue;/* skrót w rysunku SVG zostaje tekstem: znacznik <abbr> w SVG nic nie rysuje, więc „0·317 ATR” traciło „ATR” (0·327 ATR) */re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
   lst.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
     while(m=re.exec(s)){var k=m[2],st=m.index+m[1].length;if(!SK[k])continue;f.appendChild(document.createTextNode(s.slice(last,st)));
       var a=document.createElement('abbr');a.className='hk-skr';a.title=SK[k];a.tabIndex=0;a.textContent=k;f.appendChild(a);last=st+k.length}

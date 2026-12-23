@@ -19,20 +19,8 @@ en,pl
 8 crew + 40 passengers,8 załogi + 40 pasażerów
 8 crew + 6 Defense Bureau (squad: Sergeant + 5),8 załogi + 6 Defense Bureau (drużyna: Sergeant + 5)
 "80 (crew, scientists, Defense, the Order)","80 (załoga, naukowcy, Obrona, Zakon)"
-Adaeze Nwosu (NG-0003): illness — ill for 5 days (until 0·319 ATR) (Halley),Adaeze Nwosu (NG-0003): choroba — chory na 5 dni (do 0·319 ATR) (Halley)
 "Halley at the Seam: 75 AU, 0.1 g, 78 days one way, cycle 185 days (78 flight + 7 unloading + 78 return + 21 loading); cargo 150 t, returns empty","Halley przy Szwie: 75 AU, 0,1 g, 78 dni w jedną stronę, cykl 185 dni (78 lot + 7 rozładunek + 78 powrót + 21 załadunek); ładunek 150 t, wraca pusty"
-"Halley: evacuation drill — Evacuation drill: 90 present, 4 lifeboats","Halley: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 90, szalup 4"
-"Hongyun: evacuation drill — Evacuation drill: present 3, lifeboats 1","Hongyun: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 3, szalup 1"
-"Kittiwake: evacuation drill — Evacuation drill: 15 present, 3 lifeboats","Kittiwake: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 15, szalup 3"
-"Meridian: evacuation drill — Evacuation drill: present 8, lifeboats 6","Meridian: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 8, szalup 6"
-"Merlin: evacuation drill — Evacuation drill: present 4, lifeboats 2","Merlin: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 4, szalup 2"
-"Niulang: evacuation drill — Evacuation drill: present 4, lifeboats 2","Niulang: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 4, szalup 2"
-"Stonechat: evacuation drill — Evacuation drill: present 3, lifeboats 1","Stonechat: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 3, szalup 1"
-"Suiren: evacuation drill — Evacuation drill: present 13, lifeboats 4","Suiren: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 13, szalup 4"
-"Vigil: evacuation drill — Evacuation drill: present 11, lifeboats 3","Vigil: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 11, szalup 3"
-"Voyager: evacuation drill — Evacuation drill: present 1, lifeboats 1","Voyager: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 1, szalup 1"
 "Year·Day ATR, e.g. 0·300 ATR; before the Rift BTR","Rok·Dzień ATR, np. 0·300 ATR; przed Szczeliną BTR"
-"Zhinü: evacuation drill — Evacuation drill: present 4, lifeboats 2","Zhinü: ćwiczenia ewakuacyjne — Ćwiczenia ewakuacyjne: obecnych 4, szalup 2"
 "base courier: Triton ↔ Earth, 0.1 g up to 600 km/s, 94 days one way, cycle 209 days (94 flight + 7 unloading + 94 return + 14 loading); to Triton base supplies about 150 t, to Earth helium-3 and deuterium about 1,130 t; refuels at both ends","kurier bazy: Tryton ↔ Ziemia, 0,1 g do 600 km/s, 94 dni w jedną stronę, cykl 209 dni (94 lot + 7 rozładunek + 94 powrót + 14 załadunek); na Tryton zaopatrzenie bazy ok. 150 t, na Ziemię hel-3 i deuter ok. 1 130 t; tankuje na obu końcach"
 harvesting helium-3 and deuterium in Neptune's atmosphere,zbieranie helu-3 i deuteru w atmosferze Neptuna
 "level 1–10, each +10% to a d100 roll; result at most 95%","poziom 1–10, każdy +10% do rzutu k100; wynik maks. 95%"

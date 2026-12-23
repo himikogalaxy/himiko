@@ -5106,7 +5106,7 @@ SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,Arrived: Réka Tóth
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"Arrived: Fernanda Ferreira, Shota Takahashi"
 SHIP-HALLEY,2085-08-15,0·300 ATR,flight,2,Flight to the Rift
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,1,Registered: ship
-SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Halley: evacuation drill — Evacuation drill: 90 present, 4 lifeboats"
+SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Halley: evacuation drill, 90 people, 4 lifeboats"
 SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Story event
 SHIP-HALLEY,2085-09-02,0·318 ATR,failure,1,Failure: Medbay
@@ -5123,7 +5123,7 @@ SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,1,Registered: ship
 SHIP-HONGYUN,2079-01-01,6·074 BTR,arrival,1,Registered: ship (Hongyun Trading)
 SHIP-HONGYUN,2085-08-22,0·307 ATR,arrival,2,"Wei Wang (CN-49247), Hsin-yi Li (TW-25079), Hao Shen (CN-13099): new unit — variant: Mid-life (age 11 years, built 2074), builder: Tianshan Orbital Works; new ship SHIP-HONGYUN (masses and exhaust velocity from the Light Freighter template); (Hongyun)"
 SHIP-HONGYUN,2085-08-22,0·307 ATR,record,2,"Wei Wang (CN-49247): Living world: newcomer at STN-60846: Wei Wang — Wei Wang (CN-49247), trader, 59, company SOLE-0001; aim: sells luxuries and parts from Earth, buys helium-3 and services (Earth ↔ Lassell); ship: SHIP-HONGYUN (Light Freighter, crew of 3 with the newcomer); stays… (Hongyun)"
-SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Hongyun: evacuation drill — Evacuation drill: present 3, lifeboats 1"
+SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Hongyun: evacuation drill, 3 people, 1 lifeboat"
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-HOUTU,2085-08-16,0·301 ATR,arrival,1,Registered: craft
@@ -5140,7 +5140,7 @@ SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,"Emily Wright (US-29674), Emily Y
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Arrived: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,2,Mostafa Saleh (EG-0002): NO QUARTERS on SHIP-KITTIWAKE for EG-0002 (needed: officer) (Kittiwake)
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,1,Registered: ship
-SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Kittiwake: evacuation drill — Evacuation drill: 15 present, 3 lifeboats"
+SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Kittiwake: evacuation drill, 15 people, 3 lifeboats"
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
 SHIP-KRISTOFFERSEN,2085-09-04,0·320 ATR,work,1,Lifeboat drill
@@ -5155,16 +5155,16 @@ SHIP-MAINSTAY,2085-09-03,0·319 ATR,work,1,Lifeboat drill
 SHIP-MERIDIAN,2079-08-22,6·307 BTR,arrival,1,Registered: ship (Meridian Passenger Line)
 SHIP-MERIDIAN,2085-08-22,0·307 ATR,arrival,2,"Ling Chen (CN-67133), Mahmoud Ibrahim (EG-49452), Xin Pan (CN-45638) and 5 others: new unit — variant: Mid-life (age 6 years, built 2079), builder: Meridian Yards; new ship SHIP-MERIDIAN (masses and exhaust velocity from the Passenger Packet template); (Chowdhury)"
 SHIP-MERIDIAN,2085-08-22,0·307 ATR,record,2,"Ling Chen (CN-67133): Living world: newcomer at PLAN-0001: Ling Chen — Ling Chen (CN-67133), carrier, 46, company SOLE-0002; aim: carries people and mail; ship: SHIP-MERIDIAN (Passenger Packet, crew of 8 with the newcomer); stays for good (Chowdhury)"
-SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Meridian: evacuation drill — Evacuation drill: present 8, lifeboats 6"
+SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Meridian: evacuation drill, 8 people, 6 lifeboats"
 SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,"Paula Gómez (CO-86875), Hui Min Goh (SG-59067), Iker Fernández (ES-19335) and 1 other: new unit — variant: New build (2 years old, built 2083), builder: Meridian Yards; new ship SHIP-MERLIN (masses and exhaust velocity from the Fast Courier template); hull number:… (Zhao)"
 SHIP-MERLIN,2085-08-22,0·307 ATR,record,2,"Paula Gómez (CO-86875): Living world: newcomer at STN-60846: Paula Gómez — Paula Gómez (CO-86875), corporation, 56; aim: representative of a large company, oversight of shares, an office; ship: SHIP-MERLIN (Fast Courier, crew of 4 with the newcomer); stays until 2085-12-20 (1·062 ATR) (Zhao)"
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
-SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Merlin: evacuation drill — Evacuation drill: present 4, lifeboats 2"
+SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Merlin: evacuation drill, 4 people, 2 lifeboats"
 SHIP-NIULANG,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"Sabbir Ahmed (BD-42720), Wei Li (CN-17083), Dana Zoubi (JO-80662) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, BD 1, JO 1"
-SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Niulang: evacuation drill — Evacuation drill: present 4, lifeboats 2"
+SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Niulang: evacuation drill, 4 people, 2 lifeboats"
 SHIP-NIULANG,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Imran Uddin (witness)."
 SHIP-NIULANG,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mateo Martínez (witness)."
 SHIP-RYUGU,2085-08-31,0·316 ATR,arrival,2,Entered service
@@ -5177,7 +5177,7 @@ SHIP-SOKOLOV,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-STONECHAT,2050-01-01,35·074 BTR,arrival,1,Registered: ship (Stonechat Prospecting)
 SHIP-STONECHAT,2085-08-22,0·307 ATR,arrival,2,"Mei Liu (CN-14524), Usman Butt (PK-80144), Ling Zhang (CN-16857): new unit — variant: Old hull, refitted (35 years old, built 2050), builder: Sagan Dock Cooperative, refit: Ceres Salvage & Refit; new ship SHIP-STONECHAT (masses and exhaust velocity from the Prospector template);… (Tsai)"
 SHIP-STONECHAT,2085-08-22,0·307 ATR,record,2,"Ling Zhang (CN-16857): Living world: newcomer at PLAN-78365: Ling Zhang — Ling Zhang (CN-16857), prospector, 45, company SOLE-0003; aim: a claim on a nearby body (e.g. Nereid), a competitor of Zhao Helium; ship: SHIP-STONECHAT (Prospector, crew of 3 with the newcomer); stays for good (story… (Tsai)"
-SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Stonechat: evacuation drill — Evacuation drill: present 3, lifeboats 1"
+SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Stonechat: evacuation drill, 3 people, 1 lifeboat"
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-STONECHAT,2085-09-05,0·321 ATR,money,2,Large transaction
@@ -5185,7 +5185,7 @@ SHIP-SUIREN,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"Katharina Becker (DE-80616), Yan Huang (CN-42050), Dong-hyun Jang (KR-30029) and 9 others: new people — cargo capacity: 1500 t (from template); countries by seed: CN 5, DE 1, KR 1, GR 1, SE 1, GH 1, ZA 1, SG 1"
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,Arrived: Marcin Woźniak
 SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth port
-SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Suiren: evacuation drill — Evacuation drill: present 13, lifeboats 4"
+SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Suiren: evacuation drill, 13 people, 4 lifeboats"
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,Arrived
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,Arrived
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,Arrived
@@ -5201,7 +5201,7 @@ SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,Arrived: Luis Cruz
 SHIP-VIGIL,2085-08-22,0·307 ATR,record,2,"Zoltán Kovács (HU-60163): Living world: newcomer at PLAN-0001: Zoltán Kovács — Zoltán Kovács (HU-60163), mercenary, 37, company SOLE-0004; aim: security hired by a company, contract; ship: SHIP-VIGIL (Patrol Cutter, crew of 11 with the newcomer); stays for good (Chen)"
 SHIP-VIGIL,2085-08-22,0·307 ATR,record,2,after arrival status “in service” at…
 SHIP-VIGIL,2085-08-23,0·308 ATR,flight,2,Flight to Lassell Station
-SHIP-VIGIL,2085-08-23,0·308 ATR,work,1,"Vigil: evacuation drill — Evacuation drill: present 11, lifeboats 3"
+SHIP-VIGIL,2085-08-23,0·308 ATR,work,1,"Vigil: evacuation drill, 11 people, 3 lifeboats"
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,Large transaction
@@ -5210,7 +5210,7 @@ SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,2,"Andree Nomada (PL-42057): new unit
 SHIP-VOYAGER,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 SHIP-VOYAGER,2085-08-23,0·308 ATR,record,2,"Andree Nomada (PL-42057): Living world: newcomer at STN-21713: Andree Nomada — Andree Nomada (PL-42057), taxi and courier, age 42, company SOLE-0005; goal: taxi and courier between the bases of the System, occasional small servicing (e.g. satellites); ship: SHIP-VOYAGER (Orbital Taxi, crew of 1 from… (Voyager)"
 SHIP-VOYAGER,2085-08-23,0·308 ATR,arrival,1,"Registered: ship (Andree Nomada, sole trader)"
-SHIP-VOYAGER,2085-08-24,0·309 ATR,work,1,"Voyager: evacuation drill — Evacuation drill: present 1, lifeboats 1"
+SHIP-VOYAGER,2085-08-24,0·309 ATR,work,1,"Voyager: evacuation drill, 1 person, 1 lifeboat"
 SHIP-VOYAGER,2085-08-25,0·310 ATR,failure,1,Shield hit
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,Large transaction
@@ -5224,7 +5224,7 @@ SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,Large transaction
 SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,Lifeboat drill
 SHIP-ZHINU,2085-08-16,0·301 ATR,arrival,1,Registered: ship
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"Anna Wagner (DE-85475), Lei Zhang (CN-62927), Jie Cai (CN-83158) and 1 other: new people — cargo capacity: 70 t (from template); countries by seed: CN 2, DE 1, BD 1; crew: 4… (Zhinü)"
-SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Zhinü: evacuation drill — Evacuation drill: present 4, lifeboats 2"
+SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Zhinü: evacuation drill, 4 people, 2 lifeboats"
 SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Hua Zhu (witness)."
 SHIP-ZHINU,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Li Tang (witness)."
 SHIP-ZHUQUE,2085-08-16,0·301 ATR,arrival,1,Registered: craft
@@ -5449,7 +5449,7 @@ STN-60846,2085-08-22,0·307 ATR,record,2,"Wei Wang (CN-49247): Living world: new
 STN-60846,2085-08-22,0·307 ATR,record,2,"Paula Gómez (CO-86875): Living world: newcomer at STN-60846: Paula Gómez — Paula Gómez (CO-86875), corporation, 56; aim: representative of a large company, oversight of shares, an office; ship: SHIP-MERLIN (Fast Courier, crew of 4 with the newcomer); stays until 2085-12-20 (1·062 ATR) (Zhao)"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,Arrived: Rachel Lee
 STN-60846,2085-08-22,0·307 ATR,record,2,"Rachel Lee (SG-18342): Living world: newcomer at STN-60846: Rachel Lee — Rachel Lee (SG-18342), journalist, 38; aim: a story about the base, the Halley and the Rift; ship: none (passenger, or a class without approved staffing); stays for good"
-STN-60846,2085-08-23,0·308 ATR,work,1,"Lassell Station: evacuation drill — Evacuation drill: present 226, lifeboats 6"
+STN-60846,2085-08-23,0·308 ATR,work,1,"Lassell Station: evacuation drill, 226 people, 6 lifeboats"
 STN-60846,2085-09-01,0·317 ATR,money,2,Large transaction
 STN-60846,2085-09-01,0·317 ATR,money,2,Large transaction
 STN-60846,2085-09-01,0·317 ATR,arrival,2,Arrived

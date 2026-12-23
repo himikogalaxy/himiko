@@ -69,6 +69,7 @@ main{padding:8px max(2vw,12px) 40vh}
 .pas button:hover i{box-shadow:0 0 0 2px var(--pan),0 0 0 4px var(--mut)}.pas button:hover b{color:var(--ink)}
 .pas button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--pan),0 0 0 5px var(--acc)}.pas button[aria-pressed=true] b{color:var(--acc)}
 @media(max-width:560px){.pas{gap:2px;padding-top:8px}.pas button{gap:5px;padding:4px 0 2px}.pas b{font-size:12px}}
+@media(min-width:561px) and (max-width:1099px){#gchips.pas{grid-template-columns:repeat(auto-fit,minmax(64px,1fr))}}
 @media(min-width:1100px){.pas{grid-template-columns:repeat(auto-fit,minmax(88px,1fr))}.pas b{font-size:13.5px}.pas .kr{display:none}.pas .dl{display:inline}}
 
 #gchips{grid-template-columns:repeat(auto-fit,minmax(54px,1fr));gap:5px 4px;padding-top:8px;border-top:1px solid var(--lin);margin-top:6px}
@@ -496,7 +497,7 @@ var SK=null;function skrotyWczytaj(){return fetch('slowniczek.csv').then(functio
   a.slice(1).forEach(function(r){var k=r[i.skrot];if(!k)return;var t1=L==='pl'?(r[i.en]+(r[i.pl]&&r[i.pl]!==r[i.en]?' ['+r[i.pl]+']':'')+(r[i.opis_pl]?' · '+r[i.opis_pl]:'')):(r[i.en]+(r[i.opis_en]?' · '+r[i.opis_en]:''));SK[k]=SK[k]?SK[k]+' / '+t1:t1})}).catch(function(){SK={}})}
 function skroty(root){if(!SK||D==='glossary')return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,5}|Kr|mSv|k100)(?![A-Za-z0-9]|-\d)/g;
   var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,lst=[];
-  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip'))continue;re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip,svg'))continue;/* skrót w rysunku SVG zostaje tekstem: znacznik <abbr> w SVG nic nie rysuje, więc „0·317 ATR” traciło „ATR” (0·327 ATR) */re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
   lst.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
     while(m=re.exec(s)){var k=m[2],st=m.index+m[1].length;if(!SK[k])continue;f.appendChild(document.createTextNode(s.slice(last,st)));
       var a=document.createElement('abbr');a.className='hk-skr';a.title=SK[k];a.tabIndex=0;a.textContent=k;f.appendChild(a);last=st+k.length}

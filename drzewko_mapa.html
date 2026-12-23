@@ -306,6 +306,7 @@ wys();addEventListener('resize',wys);addEventListener('load',wys);
 .pas button:hover i{box-shadow:0 0 0 2px var(--pan),0 0 0 4px var(--mut)}.pas button:hover b{color:var(--ink)}
 .pas button[aria-pressed=true] i{box-shadow:0 0 0 2px var(--pan),0 0 0 5px var(--acc)}.pas button[aria-pressed=true] b{color:var(--acc)}
 @media(max-width:560px){.pas{gap:2px;padding-top:8px}.pas button{gap:5px;padding:4px 0 2px}.pas b{font-size:12px}}
+@media(min-width:561px) and (max-width:1099px){#gchips.pas{grid-template-columns:repeat(auto-fit,minmax(64px,1fr))}}
 @media(min-width:1100px){.pas{grid-template-columns:repeat(auto-fit,minmax(88px,1fr))}.pas b{font-size:13.5px}.pas .kr{display:none}.pas .dl{display:inline}}
 
 </style>
@@ -336,6 +337,9 @@ wys();addEventListener('resize',wys);addEventListener('load',wys);
 /* telefon i tablet w pionie: karta wysuwa się od dołu, jak w katalogu (0·327 ATR: otwierała się pod mapą, poza ekranem, a mapa gasła bez słowa) */
 @media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);height:auto}#st{height:62vh}
 #karta{position:fixed;left:0;right:0;bottom:0;z-index:45;max-height:52vh;border-left:0;border-top:1px solid var(--lin);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px #0004;padding-bottom:calc(18px + env(safe-area-inset-bottom));transform:translateY(105%);visibility:hidden;transition:transform .22s ease,visibility .22s}#karta.on{transform:none;visibility:visible}}
+/* telefon w poziomie: mapa na całą szerokość i wysokość ekranu, karta wysuwa się z prawej (0·327 ATR: pusta karta zabierała pół ekranu) */
+@media(max-height:480px) and (min-width:560px){.wrap{grid-template-columns:minmax(0,1fr);height:auto}#st{height:calc(100svh - 44px)}
+#karta{position:fixed;top:0;right:0;left:auto;bottom:0;z-index:45;width:min(380px,56vw);max-height:none;border-top:0;border-left:1px solid var(--lin);border-radius:18px 0 0 18px;box-shadow:-8px 0 30px #0004;transform:translateX(105%);visibility:hidden;transition:transform .22s ease,visibility .22s}#karta.on{transform:none;visibility:visible}}
 </style>
 <main class="wrap">
   <div id="st" aria-label="technology tree"><svg id="sv" xmlns="http://www.w3.org/2000/svg"><g id="vp"></g></svg>
@@ -400,8 +404,8 @@ let V={x:0,y:0,k:1};const vp=$('#vp'),st=$('#st');
 const ust=()=>{vp.setAttribute('transform',`translate(${V.x} ${V.y}) scale(${V.k})`);const x=Math.max(12,-V.x/V.k+12);vp.querySelectorAll('.gal').forEach(e=>e.setAttribute('x',x))};   // nazwa gałęzi idzie za oknem, więc zawsze widać, w której gałęzi się jest
 function fit(){const W=st.clientWidth,H=st.clientHeight;V.k=Math.max(.2,Math.min(W/SW,H/SH,1));V.x=(W-SW*V.k)/2;V.y=8;ust()}
 function zoom(f,cx,cy){cx??=st.clientWidth/2;cy??=st.clientHeight/2;const k=Math.min(2.5,Math.max(.15,V.k*f));V.x=cx-(cx-V.x)*k/V.k;V.y=cy-(cy-V.y)*k/V.k;V.k=k;ust()}
-function centruj(id){const p=POS[id];if(!p)return;if(V.k<.7)V.k=.9;V.x=st.clientWidth/2-(p.x+NW/2)*V.k;V.y=(MALY()&&sel?st.clientHeight*.32:st.clientHeight/2)-(p.y+NH/2)*V.k;ust()}
-const MALY=()=>matchMedia('(max-width:820px)').matches;
+function centruj(id){const p=POS[id];if(!p)return;if(V.k<.7)V.k=.9;const bok=POZIOM()&&sel;V.x=(bok?st.clientWidth*.22:st.clientWidth/2)-(p.x+NW/2)*V.k;V.y=(MALY()&&sel&&!bok?st.clientHeight*.32:st.clientHeight/2)-(p.y+NH/2)*V.k;ust()}
+const POZIOM=()=>matchMedia('(max-height:480px) and (min-width:560px)').matches,MALY=()=>POZIOM()||matchMedia('(max-width:820px)').matches;
 const pt=new Map();let ruch=0,pinch=null;
 st.addEventListener('pointerdown',e=>{if(e.target.closest('button,a,input,select'))return;st.setPointerCapture(e.pointerId);pt.set(e.pointerId,{x:e.clientX,y:e.clientY});ruch=0;
   if(pt.size===2){const[a,b]=[...pt.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),k:V.k}}});
@@ -537,7 +541,7 @@ var SK=null;function skrotyWczytaj(){return fetch('slowniczek.csv').then(functio
   a.slice(1).forEach(function(r){var k=r[i.skrot];if(!k)return;var t1=L==='pl'?(r[i.en]+(r[i.pl]&&r[i.pl]!==r[i.en]?' ['+r[i.pl]+']':'')+(r[i.opis_pl]?' · '+r[i.opis_pl]:'')):(r[i.en]+(r[i.opis_en]?' · '+r[i.opis_en]:''));SK[k]=SK[k]?SK[k]+' / '+t1:t1})}).catch(function(){SK={}})}
 function skroty(root){if(!SK||D==='glossary')return;var re=/(^|[^A-Za-z0-9-])([A-Z]{2,5}|Kr|mSv|k100)(?![A-Za-z0-9]|-\d)/g;
   var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null),n,lst=[];
-  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip'))continue;re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
+  while(n=w.nextNode()){var p=n.parentNode;if(!p||/^(SCRIPT|STYLE|TEXTAREA|OPTION|ABBR|BUTTON|SELECT|CANVAS)$/.test(p.nodeName)||p.closest('#hk-nav,abbr,input,.hk-tip,svg'))continue;/* skrót w rysunku SVG zostaje tekstem: znacznik <abbr> w SVG nic nie rysuje, więc „0·317 ATR” traciło „ATR” (0·327 ATR) */re.lastIndex=0;if(re.test(n.nodeValue))lst.push(n)}
   lst.forEach(function(n){var s=n.nodeValue,f=document.createDocumentFragment(),last=0,m;re.lastIndex=0;
     while(m=re.exec(s)){var k=m[2],st=m.index+m[1].length;if(!SK[k])continue;f.appendChild(document.createTextNode(s.slice(last,st)));
       var a=document.createElement('abbr');a.className='hk-skr';a.title=SK[k];a.tabIndex=0;a.textContent=k;f.appendChild(a);last=st+k.length}
