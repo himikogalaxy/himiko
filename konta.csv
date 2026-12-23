@@ -306,7 +306,7 @@ DE-91590,Lassell Station (Zhao Helium Corporation),9360,20,300,22620,10628,0,Qua
 CN-49315,Lassell Station (Zhao Helium Corporation),9360,20,500,31435,167429,0,Quarters at Lassell Station; rented flat on Earth (CN),0,savings,0,0,BANK-0002
 CN-82517,Lassell Station (Zhao Helium Corporation),8060,20,700,10607,36360,0,Quarters at Lassell Station; flat on Earth (CN),114000,savings,0,0,BANK-0002
 CN-98971,Lassell Station (Zhao Helium Corporation),9230,20,550,29650,0,0,Quarters at Lassell Station; house on Earth (CN),349000,savings,0,0,BANK-0002
-JP-75976,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
+JP-75976,Lassell Station (Zhao Helium Corporation),7280,20,0,0,0,0,,0,family,0,0,BANK-0002
 JP-91047,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
 RU-90408,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
 RU-22987,none,0,20,0,0,0,0,,0,family,0,0,BANK-0002
@@ -912,9 +912,9 @@ HR-92368,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 HR-54674,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 ET-27273,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 ET-59908,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
-GR-91922,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
+GR-91922,Lagrange Yards (CORP-0014),5980,20,0,0,0,0,,0,family,0,0,BANK-0003
 CD-51596,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
-HU-28055,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
+HU-28055,Lagrange Yards (CORP-0014),5980,20,0,0,0,0,,0,family,0,0,BANK-0003
 HU-42120,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 DK-72093,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 DK-29239,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
@@ -981,7 +981,7 @@ ES-41873,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 SE-50965,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 SE-14219,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 CZ-98009,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
-CZ-37820,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
+CZ-37820,Lagrange Yards (CORP-0014),5980,20,0,0,0,0,,0,family,0,0,BANK-0003
 CZ-87621,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 DE-90379,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
 MX-79306,none,0,20,0,0,0,0,,0,family,0,0,BANK-0003
@@ -1347,3 +1347,16 @@ GB-61516,Grace Darling (UN Rescue Bureau),12130,20,550,35630,21290,0,Cabin on Gr
 PH-64291,Grace Darling (UN Rescue Bureau),7780,20,550,9220,4570,0,Cabin on Grace Darling; house on Earth (PH),276000,savings,0,0,BANK-0001
 CN-27354,Grace Darling (UN Rescue Bureau),4840,20,550,6820,8330,0,Cabin on Grace Darling; house on Earth (CN),286000,savings,0,0,BANK-0001
 CN-23546,Grace Darling (UN Rescue Bureau),10370,20,500,15450,18780,0,Cabin on Grace Darling; rented flat on Earth (CN),0,savings,0,0,EARTH
+CN-29571,Lagrange Yards (CORP-0014),6920,20,500,12890,8430,0,Quarters at Lagrange Yards; rented flat on Earth (CN),0,savings,0,0,BANK-0003
+CN-76917,Lagrange Yards (CORP-0014),7380,20,800,11440,9440,0,Quarters at Lagrange Yards; rented house on Earth (CN),0,savings,0,0,BANK-0003
+CL-72264,Lagrange Yards (CORP-0014),6680,20,800,4990,208160,0,Quarters at Lagrange Yards; house on Earth (CL),371000,savings,0,0,BANK-0003
+IN-37920,Lagrange Yards (CORP-0014),7230,20,500,16040,32470,0,Quarters at Lagrange Yards; rented flat on Earth (IN),0,savings,0,0,BANK-0003
+IN-11904,Lagrange Yards (CORP-0014),8010,20,1050,14950,55960,0,Quarters at Lagrange Yards; rented house on Earth (IN),0,savings,0,0,BANK-0003
+PK-45676,Lagrange Yards (CORP-0014),6290,20,800,7970,141650,0,Quarters at Lagrange Yards; rented house on Earth (PK),0,savings,0,0,BANK-0003
+GB-41531,Lagrange Yards (CORP-0014),7620,20,450,20100,260680,0,Quarters at Lagrange Yards; flat on Earth (GB),93000,savings,0,0,BANK-0003
+JP-55555,Lagrange Yards (CORP-0014),8220,20,300,10350,13720,0,Quarters at Lagrange Yards; house on Earth (JP),298000,savings,0,0,BANK-0003
+CN-33999,Lagrange Yards (CORP-0014),6290,20,800,12040,3620,0,Quarters at Lagrange Yards; rented house on Earth (CN),0,savings,0,0,BANK-0003
+IN-28453,Lagrange Yards (CORP-0014),6920,20,1050,8040,169490,0,Quarters at Lagrange Yards; rented house on Earth (IN),0,savings,0,0,BANK-0003
+IN-31198,Lagrange Yards (CORP-0014),7070,20,200,7430,3460,0,Quarters at Lagrange Yards; flat on Earth (IN),163000,savings,0,0,BANK-0003
+IN-21182,Lassell Station (Zhao Helium Corporation),9670,15,500,20340,11710,0,Quarters at Lassell Station; rented flat on Earth (IN),0,savings,0,0,BANK-0002
+IN-51106,Lassell Station (Zhao Helium Corporation),7830,15,1550,21220,6490,0,Quarters at Lassell Station; rented house on Earth (IN),0,savings,0,0,BANK-0002

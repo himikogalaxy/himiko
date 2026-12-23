@@ -306,7 +306,7 @@ DE-91590,B2 Habitat South,Refuge shelter,
 CN-49315,B2 Habitat South,Refuge shelter,
 CN-82517,B2 Habitat South,Refuge shelter,
 CN-98971,B2 Habitat South,Refuge shelter,
-JP-75976,B3 Commons,Children to Refuge,
+JP-75976,B7 Life support and ISRU,Refuge shelter,
 JP-91047,B3 Commons,Children to Refuge,
 RU-90408,B3 Commons,Children to Refuge,
 RU-22987,B3 Commons,Children to Refuge,
@@ -912,9 +912,9 @@ HR-92368,Y4 Commons,Children to Refuge,
 HR-54674,Y4 Commons,Children to Refuge,
 ET-27273,Y4 Commons,Children to Refuge,
 ET-59908,Y4 Commons,Children to Refuge,
-GR-91922,Y4 Commons,Children to Refuge,
+GR-91922,Y7 Medium docks,Refuge shelter,Medium docks
 CD-51596,Y4 Commons,Children to Refuge,
-HU-28055,Y4 Commons,Children to Refuge,
+HU-28055,Y6 Grand dock,Refuge shelter,Grand dock
 HU-42120,Y4 Commons,Children to Refuge,
 DK-72093,Y4 Commons,Children to Refuge,
 DK-29239,Y4 Commons,Children to Refuge,
@@ -981,7 +981,7 @@ ES-41873,Y4 Commons,Children to Refuge,
 SE-50965,Y4 Commons,Children to Refuge,
 SE-14219,Y4 Commons,Children to Refuge,
 CZ-98009,Y4 Commons,Children to Refuge,
-CZ-37820,Y4 Commons,Children to Refuge,
+CZ-37820,Y6 Grand dock,Refuge shelter,Grand dock
 CZ-87621,Y4 Commons,Children to Refuge,
 DE-90379,Y4 Commons,Children to Refuge,
 MX-79306,Y4 Commons,Children to Refuge,
@@ -1347,3 +1347,16 @@ GB-61516,C1 Bridge and sensors,Helm,Bridge
 PH-64291,C7 Reactor,Damage control party,Corridors and airlocks
 CN-27354,C2 Crew quarters and galley,Supply and stretcher party,Galley and quarters
 CN-23546,C3 Medbay,Casualty station,Medbay
+CN-29571,Y4 Commons,Children to Refuge,Commons
+CN-76917,Y4 Commons,Children to Refuge,Commons
+CL-72264,Y4 Commons,Children to Refuge,Commons
+IN-37920,Y4 Commons,Children to Refuge,Commons
+IN-11904,Y4 Commons,Children to Refuge,Commons
+PK-45676,Y4 Commons,Children to Refuge,Commons
+GB-41531,Y4 Commons,Children to Refuge,Commons
+JP-55555,Y4 Commons,Children to Refuge,Commons
+CN-33999,Y4 Commons,Children to Refuge,Commons
+IN-28453,Y4 Commons,Children to Refuge,Commons
+IN-31198,Y4 Commons,Children to Refuge,Commons
+IN-21182,B3 Commons,Children to Refuge,Commons
+IN-51106,B3 Commons,Children to Refuge,Commons

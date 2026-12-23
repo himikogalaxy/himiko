@@ -297,3 +297,5 @@ ROLA-295,Civil Fleet,Crew,Command,Officer,"Second officer, helm",,,HLM,5-7,NAV:3
 ROLA-296,Civil Fleet,Crew,Supply,Crewman,Chief steward,,,SOC,3-5,COO:1-2;CAR:1-2,20-50,Vocational school,C2 Crew quarters and galley,Supply and stretcher party,Galley and quarters,1,,,,zwykły,zatwierdzona,,
 ROLA-297,Civil Fleet,Crew,Supply,Specialist,Chef,,,COO,4-6,LOG:2-3,28-58,Vocational school,C2 Crew quarters and galley,Supply and stretcher party,Galley and quarters,1,,,,zwykły,zatwierdzona,,
 ROLA-298,Civil Fleet,Crew,Security,Specialist,Master-at-arms,,,SEC,4-6,CBT:3-5;EVA:1-3;FIR:1-3,22-48,Security academy,C2 Crew quarters and galley,Damage control party,Corridors and airlocks,1,,,,zwykły,zatwierdzona,,
+ROLA-299,Lagrange Yards Operations,School,,Worker,Childcare worker,,,SOC,3-5,CAR:1-2,20-58,Vocational school (childcare),Y4 Commons,Children to Refuge,Commons,1,,,,zwykły,zatwierdzona,,
+ROLA-300,Zhao Helium,Commons,,Worker,Childcare worker,,,SOC,3-5,CAR:1-2,20-58,Vocational school (childcare),B3 Commons,Children to Refuge,Commons,1,,,,zwykły,zatwierdzona,,

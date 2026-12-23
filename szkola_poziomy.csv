@@ -1,0 +1,11 @@
+id,nazwa_en,nazwa_pl,rodzaj,wiek_od,wiek_do,dzieci_na_opiekuna,m2_na_dziecko,pokoj_en,uczy,zrodlo
+NUR,Nursery,,care,0,1,,,Nursery,,
+NU2,Nursery,,care,2,2,,,Nursery,,
+KIN,Kindergarten,,care,3,5,,,Kindergarten,,
+PRI,Primary school,,school,6,15,,,School,,
+HIG,High school,,school,16,17,,,School,,
+VOC,Vocational school,,school,16,17,,,School,,
+COL,College,,after,18,,,,School,,
+EAR,University on Earth,,after,18,,,,,,
+ACA,Merchant Fleet Academy,,after,18,,,,,,
+ELS,School on Earth,,away,6,17,,,,,
