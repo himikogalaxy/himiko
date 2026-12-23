@@ -448,3 +448,6 @@ SOLE-0006,numer_floty,NFM; large fleet number on both sides near the stern (orde
 SOLE-0007,kolor_kadluba,#e9ecef,
 SOLE-0007,pas,stripe along both sides; colour #c2185b,
 SOLE-0007,numer_floty,BBM; large fleet number on both sides near the stern (order of acquisition in the fleet) and the company name,
+CORP-0029,kolor_kadluba,#14233d,
+CORP-0029,pas,stripe along both sides; colour #3fbfa8,
+CORP-0029,numer_floty,SOLL; large fleet number on both sides near the stern (order of acquisition in the fleet) and the company name,

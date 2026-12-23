@@ -299,3 +299,6 @@ ROLA-297,Civil Fleet,Crew,Supply,Specialist,Chef,,,COO,4-6,LOG:2-3,28-58,Vocatio
 ROLA-298,Civil Fleet,Crew,Security,Specialist,Master-at-arms,,,SEC,4-6,CBT:3-5;EVA:1-3;FIR:1-3,22-48,Security academy,C2 Crew quarters and galley,Damage control party,Corridors and airlocks,1,,,,zwykły,zatwierdzona,,
 ROLA-299,Lagrange Yards Operations,School,,Worker,Childcare worker,,,SOC,3-5,CAR:1-2,20-58,Vocational school (childcare),Y4 Commons,Children to Refuge,Commons,1,,,,zwykły,zatwierdzona,,
 ROLA-300,Zhao Helium,Commons,,Worker,Childcare worker,,,SOC,3-5,CAR:1-2,20-58,Vocational school (childcare),B3 Commons,Children to Refuge,Commons,1,,,,zwykły,zatwierdzona,,
+ROLA-301,"Steppe Orbital Lines, L1 office",Administration,,Supervisor,Line manager,,,LOG,5-7,SOC:4-6;REC:3-5,36-60,University,R1 Offices,Refuge shelter,Offices,1,,,,zwykły,zatwierdzona,,
+ROLA-302,"Steppe Orbital Lines, L1 office",Administration,,Senior worker,Flight dispatcher,,,NAV,5-7,COM:3-5;LOG:3-5,30-58,Merchant fleet academy,R1 Offices,Refuge shelter,Offices,1,,,,zwykły,zatwierdzona,,
+ROLA-303,"Steppe Orbital Lines, L1 office",Administration,,Worker,Passenger and cargo agent,,,LOG,3-5,SOC:3-5;REC:2-4,22-56,Vocational school,R1 Offices,Refuge shelter,Offices,1,,,,zwykły,zatwierdzona,,

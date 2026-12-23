@@ -803,3 +803,47 @@ SHIP-GRACE-DARLING,C8,20,Deck 20,60.8,,0.3 (thrust; 0 coasting),0,"Fuel tank lev
 SHIP-GRACE-DARLING,C9,21,Deck 21,64,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
 SHIP-GRACE-DARLING,C9,22,Deck 22,67.2,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
 SHIP-GRACE-DARLING,C9,23,Deck 23,70.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-TULPAR,C1,1,Deck 1,0,,0.05 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-TULPAR,C1,2,Deck 2,3.2,,0.05 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-TULPAR,C2,3,Deck 3,6.4,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,5:Crew quarters; 6:Galley and mess
+SHIP-TULPAR,C2,4,Deck 4,9.6,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,19:Escape pods 1–4
+SHIP-TULPAR,C3,5,Deck 5,12.8,,0.05 (thrust; 0 coasting),193,Medbay,"7:Medbay, 2 beds"
+SHIP-TULPAR,C3,6,Deck 6,16,,0.05 (thrust; 0 coasting),193,Medbay,
+SHIP-TULPAR,C4,7,Deck 7,19.2,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,8:Airlock
+SHIP-TULPAR,C4,8,Deck 8,22.4,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,9:Docking collar
+SHIP-TULPAR,C5,9,Deck 9,25.6,,0.05 (thrust; 0 coasting),193,Cargo hold,10:Cargo
+SHIP-TULPAR,C5,10,Deck 10,28.8,,0.05 (thrust; 0 coasting),193,Cargo hold,11:Cargo crane
+SHIP-TULPAR,C6,11,Deck 11,32,,0.05 (thrust; 0 coasting),193,Life support,12:Air plant
+SHIP-TULPAR,C6,12,Deck 12,35.2,,0.05 (thrust; 0 coasting),193,Life support,13:Water recycler
+SHIP-TULPAR,C7,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-D, heavy neutron shield"
+SHIP-TULPAR,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-TULPAR,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
+SHIP-TULPAR,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
+SHIP-TULPAR,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-TULPAR,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-TULPAR,C8,19,Deck 19,57.6,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-TULPAR,C9,20,Deck 20,60.8,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
+SHIP-TULPAR,C9,21,Deck 21,64,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
+SHIP-TULPAR,C9,22,Deck 22,67.2,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-SAIGA,C1,1,Deck 1,0,,0.05 (thrust; 0 coasting),193,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-SAIGA,C1,2,Deck 2,3.2,,0.05 (thrust; 0 coasting),193,Bridge and sensors,3:Helm and navigation console; 4:Captain's chair
+SHIP-SAIGA,C2,3,Deck 3,6.4,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,5:Crew quarters; 6:Galley and mess
+SHIP-SAIGA,C2,4,Deck 4,9.6,,0.05 (thrust; 0 coasting),193,Crew quarters and galley,19:Escape pods 1–4
+SHIP-SAIGA,C3,5,Deck 5,12.8,,0.05 (thrust; 0 coasting),193,Medbay,"7:Medbay, 2 beds"
+SHIP-SAIGA,C3,6,Deck 6,16,,0.05 (thrust; 0 coasting),193,Medbay,
+SHIP-SAIGA,C4,7,Deck 7,19.2,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,8:Airlock
+SHIP-SAIGA,C4,8,Deck 8,22.4,,0.05 (thrust; 0 coasting),193,Airlock and docking collar,9:Docking collar
+SHIP-SAIGA,C5,9,Deck 9,25.6,,0.05 (thrust; 0 coasting),193,Cargo hold,10:Cargo
+SHIP-SAIGA,C5,10,Deck 10,28.8,,0.05 (thrust; 0 coasting),193,Cargo hold,11:Cargo crane
+SHIP-SAIGA,C6,11,Deck 11,32,,0.05 (thrust; 0 coasting),193,Life support,12:Air plant
+SHIP-SAIGA,C6,12,Deck 12,35.2,,0.05 (thrust; 0 coasting),193,Life support,13:Water recycler
+SHIP-SAIGA,C7,13,Deck 13,38.4,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-D, heavy neutron shield"
+SHIP-SAIGA,C7,14,Deck 14,41.6,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-SAIGA,C7,15,Deck 15,44.8,,0.05 (thrust; 0 coasting),193,"Reactor — machinery deck, full hull width",
+SHIP-SAIGA,C8,16,Deck 16,48,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
+SHIP-SAIGA,C8,17,Deck 17,51.2,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SAIGA,C8,18,Deck 18,54.4,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SAIGA,C8,19,Deck 19,57.6,,0.05 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-SAIGA,C9,20,Deck 20,60.8,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
+SHIP-SAIGA,C9,21,Deck 21,64,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
+SHIP-SAIGA,C9,22,Deck 22,67.2,,0.05 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",

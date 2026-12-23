@@ -493,3 +493,20 @@ HOME-0388,HOME-0388,,Household Moreno,household,,AR-21957 50%; Z-4000 50%,PLAN-0
 SHIP-HENRY-BLOGG,SHIP-0032,UNS-CY-4906,Henry Blogg,ship,Fast Courier,UN Rescue Bureau,PLAN-0001,w służbie,2085-09-11,"A fast ship of the UN Rescue Bureau. Her home port is Ceres Port; she carries a doctor, and when a distress beacon calls, she goes.",2085-09-11
 SHIP-GRACE-DARLING,SHIP-0033,UNS-CY-647,Grace Darling,ship,Fast Courier,UN Rescue Bureau,PLAN-0001,w służbie,2085-09-11,"A fast ship of the UN Rescue Bureau. Her home port is Lassell Station; she carries a doctor, and when a distress beacon calls, she goes.",2085-09-11
 CORP-0027,CORP-0027,,Arcadia Deuterium Works,corporation,,Compact of Charters (charter holders),CITY-22272,istnieje,2085-09-11,"The works at Patience that draws deuterium out of the ice under Arcadia Planitia. Water on Mars holds several times more of it than water on Earth, and the fuel is meant for the tanks of ships and for the fusion plants of Earth. Charter holders kept outposts on Mars for years without earning a Credit from them; this is the first thing they built there to pay for itself.",before mission
+CORP-0028,CORP-0028,,Steppe Orbital Lines,corporation,,not public,PLAN-0001,istnieje,2085-09-11,"A carrier from the Kazakh steppe. Its rockets climb from Baikonur to low orbit, where its own ships take over for the run to the Earth–Moon L1 point.",before mission
+CORP-0029,CORP-0029,,"Steppe Orbital Lines, L1 office",corporation,,CORP-0028,STN-21713,istnieje,2085-09-11,"The office that keeps the weekly run between Earth and the L1 stations. Two small freighters with a passenger cabin leave Earth orbit in turn, once a week, and call at the Varnholt L1 Exchange and the Lagrange Yards. New hands, letters, food and spare parts all come up this way.",2085-09-11
+HOME-0389,HOME-0389,,Household Sirisuk,household,,TH-32881 50%; Z-4007 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0390,HOME-0390,,Household Guo / Xiao,household,,CN-63589 50%; Z-4010 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0391,HOME-0391,,Household Aguilar / Manalo,household,,PH-64291 50%; Z-4032 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0392,HOME-0392,,Household He,household,,CN-76917 50%; Z-4044 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0393,HOME-0393,,Household Jara / Álvarez,household,,CL-72264 50%; Z-4047 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0394,HOME-0394,,Household Joshi / Yadav,household,,IN-11904 50%; Z-4054 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0395,HOME-0395,,Household Ali / Bugti,household,,PK-45676 50%; Z-4058 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0396,HOME-0396,,Household Clarke / White,household,,GB-41531 50%; Z-4061 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0397,HOME-0397,,Household Desai / Joshi,household,,IN-28453 50%; Z-4071 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0398,HOME-0398,,Household Ramírez,household,,CO-49365 50%; Z-4089 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0399,HOME-0399,,Household López,household,,CO-40728 50%; Z-4096 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+SHIP-TULPAR,SHIP-0034,PSV-LF-1543,Tulpar,ship,Light Freighter,CORP-0029,PLAN-0001,w służbie,2085-09-11,A small freighter of Steppe Orbital Lines with a passenger cabin bolted into its forward hold. It flies the weekly run from Earth orbit to the L1 stations and back.,2085-09-11
+SHIP-SAIGA,SHIP-0035,PSV-LF-352,Saiga,ship,Light Freighter,CORP-0029,PLAN-0001,w służbie,2085-09-11,A small freighter of Steppe Orbital Lines with a passenger cabin bolted into its forward hold. It flies the weekly run from Earth orbit to the L1 stations and back.,2085-09-11
+HOME-0400,HOME-0400,,Household Joshi,household,,IN-71138 50%; Z-4111 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11
+HOME-0401,HOME-0401,,Household Lestari / Simanjuntak,household,,ID-64824 50%; Z-4114 50%,PLAN-0001,istnieje,2085-09-11,,2085-09-11

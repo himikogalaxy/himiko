@@ -256,3 +256,21 @@ SHIP-GRACE-DARLING,C6,Life support,,35.2,41.6,spine,Life support,56-64,12:Air pl
 SHIP-GRACE-DARLING,C7,Reactor,,41.6,51.2,spine,Engine room,65-79,"14:Fusion reactor, D-He3; 15:Radiators",14:65-71; 15:72-79
 SHIP-GRACE-DARLING,C8,Fuel tanks,,51.2,64,spine,Engine room,80-91,16:Fuel tanks,16:80-91
 SHIP-GRACE-DARLING,C9,Main drive,,64,73.6,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-TULPAR,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-TULPAR,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pods 1–4,5:16-21; 6:22-26; 19:27-28
+SHIP-TULPAR,C3,Medbay,,12.8,19.2,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-TULPAR,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-TULPAR,C5,Cargo hold,,25.6,32,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-TULPAR,C6,Life support,,32,38.4,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-TULPAR,C7,Reactor,,38.4,48,spine,Engine room,65-79,"14:Fusion reactor, D-D, heavy neutron shield; 15:Radiators",14:65-71; 15:72-79
+SHIP-TULPAR,C8,Fuel tanks,,48,60.8,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-TULPAR,C9,Main drive,,60.8,70.4,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-SAIGA,C1,Bridge and sensors,,0,6.4,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-SAIGA,C2,Crew quarters and galley,,6.4,12.8,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pods 1–4,5:16-21; 6:22-26; 19:27-28
+SHIP-SAIGA,C3,Medbay,,12.8,19.2,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-SAIGA,C4,Airlock and docking collar,,19.2,25.6,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-SAIGA,C5,Cargo hold,,25.6,32,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-SAIGA,C6,Life support,,32,38.4,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-SAIGA,C7,Reactor,,38.4,48,spine,Engine room,65-79,"14:Fusion reactor, D-D, heavy neutron shield; 15:Radiators",14:65-71; 15:72-79
+SHIP-SAIGA,C8,Fuel tanks,,48,60.8,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-SAIGA,C9,Main drive,,60.8,70.4,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
