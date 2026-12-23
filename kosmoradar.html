@@ -599,9 +599,10 @@ function napisy(){
   if(sel)karta(sel)}
 
 // ikonki rysowane tymi samymi funkcjami co na mapie (ikona, romb), więc zawsze się zgadzają
+const dzisS=()=>Object.values(D.statki).filter(s=>s.xy[N-1]);   // statki, które są dziś: stracony zostaje na mapie tylko w dniach, w których latał, a w legendzie go nie ma (R3-24)
 function legKsz(){   // blok 1: rodzaje statków (przykłady = statki z mapy tego rodzaju)
-  const ks=['science','freighter','tanker','passenger','taxi','military','prospector','station','lander'];if(Object.values(D.statki).some(s=>!s.ik))ks.push('');
-  const prz=k=>{const n=Object.values(D.statki).filter(s=>s.ik===k&&wid2(s)).map(s=>s.nazwa.replace(/^[A-Z]{2,4} /,''));return k==='station'?Object.values(D.bazy).map(b=>b.nazwa).join(', '):n.slice(0,4).join(', ')+(n.length>4?' …':'')};
+  const ks=['science','freighter','tanker','passenger','taxi','military','prospector','station','lander'];if(dzisS().some(s=>!s.ik))ks.push('');
+  const prz=k=>{const n=dzisS().filter(s=>s.ik===k&&wid2(s)).map(s=>s.nazwa.replace(/^[A-Z]{2,4} /,''));return k==='station'?Object.values(D.bazy).map(b=>b.nazwa).join(', '):n.slice(0,4).join(', ')+(n.length>4?' …':'')};
   return '<section><h2>🚀 '+T('Rodzaje statków','Ship types')+'</h2><ul>'+ks.map(k=>`<li><canvas data-k="${k}" width="68" height="52"></canvas><span><b>${T(...(IKN[k]||IKN['']))}</b><small>${esc(prz(k)||T('dziś brak na mapie','none on the map today'))}</small></span></li>`).join('')+'</ul>'
     +'<p class="hint">'+T('Kształt = rodzaj statku, kolor konturu = właściciel. W locie ikonka patrzy w stronę celu.','Shape = ship type, outline colour = owner. In flight the icon points towards the destination.')+'</p></section>'}
 const wid2=s=>!UKR.has(s.wl);
@@ -652,7 +653,7 @@ function legObs(){let h='<section><h2>🖐️ '+T('Jak obsługiwać mapę','How 
   for(const [e,t,o] of OBS)h+=o?`<li><span class="em">${e}</span><span><b>${T(...t)}</b><small>${T(...o)}</small></span></li>`:`<li><span class="em">${e}</span><span><b style="color:var(--acc)">${T(...t)}</b></span></li>`;
   return h+'</ul></section>'}
 function legenda(){   // trzy bloki pod mapą: rodzaje statków, właściciele (klik = pokaż / ukryj), inne znaki
-  const m=new Map();for(const id in D.statki){const s=D.statki[id];if(!m.has(s.wl))m.set(s.wl,{k:s.kol,pl:s.wl_pl,n:[]});m.get(s.wl).n.push(s.nazwa.replace(/^[A-Z]{2,4} /,''))}
+  const m=new Map();for(const s of dzisS()){if(!m.has(s.wl))m.set(s.wl,{k:s.kol,pl:s.wl_pl,n:[]});m.get(s.wl).n.push(s.nazwa.replace(/^[A-Z]{2,4} /,''))}
   const lg=$('legenda');
   lg.innerHTML='<h2 class="lgh">🧭 '+T('Legenda','Legend')+' <small>'+T('co znaczą kształty, kolory i znaki na mapie','what the shapes, colours and marks on the map mean')+'</small></h2>'+legObs()+legKsz()
    +'<section><h2>🎨 '+T('Właściciele','Owners')+'</h2>'+[...m].map(([wl,v])=>`<button class="wl${UKR.has(wl)?' off':''}" data-w="${esc(wl)}" aria-pressed="${!UKR.has(wl)}"><i style="background:${v.k}"></i><span><b>${esc(L==='pl'?v.pl:wl)}</b><small>${esc(v.n.slice(0,4).join(', ')+(v.n.length>4?' …':''))}</small></span></button>`).join('')

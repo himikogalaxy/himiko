@@ -108,8 +108,8 @@ AU-94366,2033-04-13,52·176 BTR,birth,1,Born (AU)
 AU-94366,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 AU-94366,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-379
 AU-94366,2085-09-02,0·318 ATR,work,1,Post: Teacher (Lagrange Yards)
-BANK-0001,2085-08-15,0·300 ATR,arrival,1,Registered: bank
-BANK-0002,2085-08-22,0·307 ATR,arrival,1,Registered: bank
+BANK-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+BANK-0002,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 BANK-0003,2085-09-09,0·325 ATR,arrival,1,Registered: bank
 BD-0001,2051-06-22,34·246 BTR,birth,1,Born (BD)
 BD-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Rasmus Holm
@@ -172,7 +172,6 @@ BR-0001,2053-11-21,31·033 BTR,birth,1,Born (BR)
 BR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-012
 BR-0001,2085-08-15,0·300 ATR,work,1,Post: Orbital mechanics (Halley)
 BR-0002,2059-06-04,26·228 BTR,birth,1,Born (BR)
-BR-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Shota Takahashi
 BR-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Shota Takahashi
 BR-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 BR-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042a
@@ -479,8 +478,8 @@ CD-95275,2057-03-09,28·141 BTR,birth,1,Born (CD)
 CD-95275,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CD-95275,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-088
 CD-95275,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
-CITY-22272,2085-08-30,0·315 ATR,arrival,1,Registered: city
-CITY-73264,2085-08-30,0·315 ATR,arrival,1,Registered: city
+CITY-22272,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+CITY-73264,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CL-0001,2047-12-12,37·054 BTR,birth,1,Born (CL)
 CL-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Matthias Roth
 CL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-002
@@ -537,7 +536,7 @@ CL-80100,2026-07-25,59·279 BTR,birth,1,Born (CL)
 CL-80100,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CL-80100,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-097
 CL-80100,2085-09-02,0·318 ATR,work,1,Post: Design and configuration engineer (Lagrange Yards)
-CLR-0001,2085-08-15,0·300 ATR,arrival,1,Registered: clearing union
+CLR-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CN-0001,2041-10-20,43·001 BTR,birth,1,Born (CN)
 CN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-013
 CN-0001,2085-08-15,0·300 ATR,work,1,"Post: Cold Machines, data archive (Halley)"
@@ -797,7 +796,6 @@ CN-39576,2085-08-22,0·307 ATR,work,1,Post: Cook (Lassell Station)
 CN-39576,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 CN-40659,2040-09-21,45·338 BTR,birth,1,Born (CN)
 CN-40659,2077-06-05,8·229 BTR,relations,1,Became friends with Darragh O’Connor
-CN-40659,2077-06-05,8·229 BTR,relations,1,Rivalry with Darragh O’Connor
 CN-40659,2085-08-22,0·307 ATR,work,1,Post: Lander co-pilot (Lassell Station)
 CN-40659,2085-08-23,0·308 ATR,home,1,Quarters assigned: Lassell B2-L1-051
 CN-41489,2029-03-06,56·138 BTR,birth,1,Born (CN)
@@ -1303,34 +1301,34 @@ CO-97483,2048-09-25,37·342 BTR,birth,1,Born (CO)
 CO-97483,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CO-97483,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-598
 CO-97483,2085-09-02,0·318 ATR,work,1,Post: Power plant operator (Lagrange Yards)
-CORP-0001,2085-08-15,0·300 ATR,arrival,1,Registered: corporation
-CORP-0002,2085-08-15,0·300 ATR,arrival,1,Registered: corporation
+CORP-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+CORP-0002,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0003,2068-01-01,17·074 BTR,arrival,1,Registered: corporation
 CORP-0004,2074-01-01,11·074 BTR,arrival,1,Registered: corporation
 CORP-0005,2074-01-01,11·074 BTR,arrival,1,Registered: corporation
-CORP-0006,2085-08-22,0·307 ATR,arrival,1,Registered: corporation
-CORP-0007,2085-08-22,0·307 ATR,arrival,1,Registered: corporation
+CORP-0006,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+CORP-0007,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0008,2068-01-01,17·074 BTR,arrival,1,Registered: corporation
-CORP-0009,2085-08-23,0·308 ATR,arrival,1,Registered: corporation (Varnholt Consortium)
-CORP-0010,2085-08-23,0·308 ATR,arrival,1,Registered: corporation (Varnholt Consortium)
+CORP-0009,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+CORP-0010,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0011,2064-01-01,21·074 BTR,arrival,1,Registered: corporation
 CORP-0012,2071-01-01,14·074 BTR,arrival,1,Registered: corporation (Harlow Additive Works)
-CORP-0013,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
+CORP-0013,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0014,2085-08-31,0·316 ATR,arrival,1,Registered: corporation (Brandt-Mercier Orbital)
 CORP-0015,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
 CORP-0016,2085-09-01,0·317 ATR,arrival,1,Registered: corporation
 CORP-0017,2085-09-02,0·318 ATR,arrival,1,Registered: corporation
-CORP-0018,2085-09-03,0·319 ATR,arrival,1,Registered: corporation
+CORP-0018,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0019,2085-09-03,0·319 ATR,arrival,1,Registered: corporation
 CORP-0020,2085-09-09,0·325 ATR,arrival,1,Registered: corporation (Varnholt Consortium)
 CORP-0021,2085-09-09,0·325 ATR,arrival,1,Registered: corporation (Third Signature Assurance)
-CORP-0022,2085-09-09,0·325 ATR,arrival,1,Registered: corporation
+CORP-0022,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0023,2085-09-09,0·325 ATR,arrival,1,Registered: corporation (Concord World News)
 CORP-0024,2085-09-09,0·325 ATR,arrival,1,Registered: corporation
-CORP-0025,2085-09-10,0·326 ATR,arrival,1,Registered: corporation
+CORP-0025,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0026,2085-09-10,0·326 ATR,arrival,1,Registered: corporation (Merchant Fleet Academy)
-CORP-0027,2085-09-11,0·327 ATR,arrival,1,Registered: corporation
-CORP-0028,2085-09-11,0·327 ATR,arrival,1,Registered: corporation
+CORP-0027,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+CORP-0028,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0029,2085-09-11,0·327 ATR,arrival,1,Registered: corporation (Steppe Orbital Lines)
 CZ-0001,2047-07-06,38·260 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
@@ -3405,7 +3403,6 @@ IE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-038
 IE-0003,2085-08-15,0·300 ATR,work,1,Post: Guard (Halley)
 IE-10278,2051-07-09,34·263 BTR,birth,1,Born (IE)
 IE-10278,2077-06-05,8·229 BTR,relations,1,Became friends with Hao Huang
-IE-10278,2077-06-05,8·229 BTR,relations,1,Rivalry with Hao Huang
 IE-10278,2085-08-22,0·307 ATR,work,1,Post: Lander pilot of the Tudi (Lassell Station)
 IE-10278,2085-08-23,0·308 ATR,home,1,Quarters assigned: Lassell B1-L1-008
 IE-10648,2056-03-28,29·161 BTR,birth,1,Born (IE)
@@ -3884,7 +3881,6 @@ JP-0003,2050-02-10,35·114 BTR,birth,1,Born (JP)
 JP-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-010
 JP-0003,2085-08-15,0·300 ATR,work,1,Post: Helm pilot (Halley)
 JP-0005,2057-08-06,28·291 BTR,birth,1,Born (JP)
-JP-0005,2084-10-19,0·000 ATR,relations,1,Rivalry with Fernanda Ferreira
 JP-0005,2084-10-19,0·000 ATR,relations,1,Became friends with Fernanda Ferreira
 JP-0005,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 JP-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042c
@@ -4888,15 +4884,15 @@ PL-98773,2060-02-08,25·112 BTR,birth,1,Born (PL)
 PL-98773,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 PL-98773,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-299
 PL-98773,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
-PLAN-0001,2085-08-15,0·300 ATR,arrival,1,Registered: planet
-PLAN-14498,2085-08-16,0·301 ATR,arrival,1,Registered: moon
-PLAN-41418,2085-08-30,0·315 ATR,arrival,1,Registered: planet
-PLAN-41760,2085-08-16,0·301 ATR,arrival,1,Registered: moon
-PLAN-50776,2085-08-30,0·315 ATR,arrival,1,Registered: planet
-PLAN-52836,2085-08-30,0·315 ATR,arrival,1,Registered: moon
-PLAN-68226,2085-08-30,0·315 ATR,arrival,1,Registered: planet
-PLAN-78365,2085-08-22,0·307 ATR,arrival,1,Registered: moon
-PLAN-78405,2085-08-16,0·301 ATR,arrival,1,Registered: planet
+PLAN-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-14498,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-41418,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-41760,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-50776,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-52836,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-68226,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-78365,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-78405,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PY-0001,2049-06-10,36·234 BTR,birth,1,Born (PY)
 PY-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-032
 PY-0001,2085-08-15,0·300 ATR,work,1,Post: Onboard equipment technician (Halley)
@@ -5196,11 +5192,11 @@ SG-99830,2037-09-16,48·332 BTR,birth,1,Born (SG)
 SG-99830,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-008
 SG-99830,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
 SG-99830,2085-08-22,0·307 ATR,work,1,Post: Medic (Meridian)
-SHIP-BIFANG,2085-08-16,0·301 ATR,arrival,1,Registered: craft
+SHIP-BIFANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Bowline (single-ship company))
 SHIP-BOWLINE,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
-SHIP-FENGHUANG,2085-08-16,0·301 ATR,arrival,1,Registered: craft
+SHIP-FENGHUANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,Entered service
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,1 new person: Lan Ding
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,1,Registered: ship
@@ -5210,15 +5206,15 @@ SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,1 new person: Tatiana Kozlova
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,1 new person: Réka Tóth
 SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"2 new people: Fernanda Ferreira, Shota Takahashi"
 SHIP-HALLEY,2085-08-15,0·300 ATR,flight,2,Flight to the Rift
-SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,1,Registered: ship
+SHIP-HALLEY,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Evacuation drill, 90 people, 4 lifeboats"
 SHIP-HALLEY,2085-09-01,0·317 ATR,money,2,"Rosa Delgado: large transaction, 148 000 Kr, investment: fund on Earth. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Explosion in the medbay. Wounded: Anneke de Vries. Damage: Medbay (light).
 SHIP-HALLEY,2085-09-02,0·318 ATR,failure,1,Failure: Medbay
 SHIP-HALLEY,2085-09-03,0·319 ATR,award,2,Decorated for wounds
 SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
-SHIP-HALLEY-S1,2085-08-15,0·300 ATR,arrival,1,Registered: craft
-SHIP-HALLEY-S2,2085-08-15,0·300 ATR,arrival,1,Registered: craft
+SHIP-HALLEY-S1,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+SHIP-HALLEY-S2,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Halyard (single-ship company))
 SHIP-HALYARD,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
@@ -5230,19 +5226,19 @@ SHIP-HONGYUN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people, 1 lifeboat"
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,"Large transaction: 3 715 471 Kr, loan instalment: ship loan. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ashley Johnson (witness)."
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 880 810 Kr, parts and wear: 1 042 kg × 1 805 Kr/kg, Hongyun. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lerato Khumalo (witness)."
-SHIP-HOUTU,2085-08-16,0·301 ATR,arrival,1,Registered: craft
+SHIP-HOUTU,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-ITOKAWA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
 SHIP-ITOKAWA,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 SHIP-ITOKAWA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
 SHIP-ITOKAWA,2085-09-02,0·318 ATR,flight,2,Flight to Earth L1 (Lagrange Yards)
-SHIP-JINGWEI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
+SHIP-JINGWEI,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
 SHIP-KAGUYA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Entered the registers
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,1 new person: Mostafa Saleh
-SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,1,Registered: ship
+SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Evacuation drill, 15 people, 3 lifeboats"
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
@@ -5263,7 +5259,7 @@ SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,"Large transaction: 6 768 750 Kr, pa
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,Entered service
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
 SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
-SHIP-NIULANG,2085-08-16,0·301 ATR,arrival,1,Registered: ship
+SHIP-NIULANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"4 new people: Sabbir Ahmed, Wei Li, Dana Zoubi, Hua Ding"
 SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
 SHIP-NIULANG,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Imran Uddin (witness)."
@@ -5283,7 +5279,7 @@ SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people, 1 lifeb
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, fuel: prospector Stonechat: deuterium 1 253 kg × 1 754.90 Kr/kg. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Sipho Dlamini (witness)."
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts and wear: 500 kg × 4 433.75 Kr/kg, Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and James Lewis (witness)."
 SHIP-STONECHAT,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
-SHIP-SUIREN,2085-08-16,0·301 ATR,arrival,1,Registered: ship
+SHIP-SUIREN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"12 new people: Katharina Becker, Yan Huang, Dong-hyun Jang, Georgia Makri and 8 more"
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,1 new person: Marcin Woźniak
 SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth port
@@ -5291,12 +5287,12 @@ SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 13 people, 4 lifeboa
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Christina Zimmermann
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Harish Chatterjee
 SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Özlem Şen
-SHIP-TERN,2085-08-15,0·300 ATR,arrival,1,Registered: craft
+SHIP-TERN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
 SHIP-TORRES,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
 SHIP-TORRES,2085-09-07,0·323 ATR,money,2,"Large transaction: 559 935 Kr, port supplies: water (recycled) 5 880 kg for Torres. Signed on Earth."
-SHIP-TUDI,2085-08-16,0·301 ATR,arrival,1,Registered: craft
+SHIP-TUDI,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TULPAR,2085-09-11,0·327 ATR,arrival,2,Entered service
 SHIP-TULPAR,2085-09-11,0·327 ATR,arrival,1,"Registered: ship (Steppe Orbital Lines, L1 office)"
 SHIP-VIGIL,2083-08-22,2·307 BTR,arrival,1,Registered: ship (Kovács Security)
@@ -5322,12 +5318,12 @@ SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship (Belyaeva Belt Mini
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
-SHIP-ZHINU,2085-08-16,0·301 ATR,arrival,1,Registered: ship
+SHIP-ZHINU,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"4 new people: Anna Wagner, Lei Zhang, Jie Cai, Rahim Das"
 SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people, 2 lifeboats"
 SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Hua Zhu (witness)."
 SHIP-ZHINU,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Li Tang (witness)."
-SHIP-ZHUQUE,2085-08-16,0·301 ATR,arrival,1,Registered: craft
+SHIP-ZHUQUE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SN-0001,2048-10-05,37·352 BTR,birth,1,Born (SN)
 SN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-034
 SN-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, seals (Halley)"
@@ -5401,7 +5397,8 @@ SOLE-0010,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
 SOLE-0011,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
 SOLE-0012,2085-09-03,0·319 ATR,arrival,1,Registered: sole trader
 SOLE-0013,2085-09-03,0·319 ATR,arrival,1,Registered: sole trader
-STN-14191,2085-08-30,0·315 ATR,arrival,1,Registered: base
+STN-14191,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-21713,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 268 092 Kr, fuel: taxi Voyager: hydrogen 15 412 kg × 17.39 Kr/kg. Signed on Earth."
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 172 702 Kr, parts and wear: 83 kg × 2 080.75 Kr/kg, Voyager. Signed on Earth."
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Annemarie De Haan
@@ -5461,17 +5458,16 @@ STN-21713,2085-09-09,0·325 ATR,arrival,2,"3 new people: Lucas Machado, Carter C
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Pedro Sánchez
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Mai Đỗ
 STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Liam Gonzalez
-STN-21713,2085-09-09,0·325 ATR,arrival,1,Registered: base (Varnholt L1 Exchange Operations)
 STN-21713,2085-09-10,0·326 ATR,work,1,"Evacuation drill, 194 people, 6 lifeboats"
 STN-21713,2085-09-11,0·327 ATR,arrival,2,1 new person: Daniel White
 STN-21713,2085-09-11,0·327 ATR,arrival,2,1 new person: Paola Ramírez
 STN-21713,2085-09-11,0·327 ATR,arrival,2,"2 new people: Jan Krawczyk, Mauricio López"
-STN-34912,2085-08-30,0·315 ATR,arrival,1,Registered: base
+STN-34912,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
-STN-41015,2085-08-16,0·301 ATR,arrival,1,Registered: base
-STN-59798,2085-08-30,0·315 ATR,arrival,1,Registered: base (Lagrange Yards Operations)
+STN-41015,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-59798,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Sofia Xeni
 STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Johana Jiménez
 STN-59798,2085-09-02,0·318 ATR,arrival,2,"6 new people: Marloes Van den Broek, Attila Mészáros, Stanisław Olszewski, Anna Lindberg and 2 more"
@@ -5551,10 +5547,10 @@ STN-60846,2085-09-01,0·317 ATR,arrival,2,1 new person: Harish Chatterjee
 STN-60846,2085-09-01,0·317 ATR,arrival,2,1 new person: Özlem Şen
 STN-60846,2085-09-09,0·325 ATR,arrival,2,"2 new people: Fang Deng, Samir Gaber"
 STN-60846,2085-09-11,0·327 ATR,arrival,2,"2 new people: Sunita Mehta, Ankit Pillai"
-STN-78398,2085-08-30,0·315 ATR,arrival,1,Registered: base
-STN-86065,2085-08-30,0·315 ATR,arrival,1,Registered: base
-STN-95903,2085-08-30,0·315 ATR,arrival,1,Registered: base
-SYS-0001,2085-08-15,0·300 ATR,arrival,1,Registered: system
+STN-78398,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-86065,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-95903,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+SYS-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 TH-32881,2036-06-23,49·248 BTR,birth,1,Born (TH)
 TH-32881,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard the UNS Henry Blogg
 TH-32881,2085-09-11,0·327 ATR,home,1,Quarters assigned: Henry Blogg D4-001
@@ -5931,22 +5927,22 @@ US-99343,2035-10-27,49·008 BTR,birth,1,Born (US)
 US-99343,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-99343,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-134
 US-99343,2085-09-09,0·325 ATR,work,1,Post: Guest rooms attendant (Varnholt L1 Exchange)
-VEH-0001,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0002,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0003,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0004,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0005,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
-VEH-0006,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
+VEH-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+VEH-0002,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+VEH-0003,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+VEH-0004,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+VEH-0005,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+VEH-0006,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 VEH-0006,2085-08-25,0·310 ATR,failure,1,"Minor failure of the drive. Slower, higher energy use. About 10 working days of repair."
 VEH-0006,2085-08-25,0·310 ATR,failure,1,Failure: Drive
 VEH-0006,2085-08-29,0·314 ATR,failure,1,Repaired: Drive
 VEH-0006,2085-09-11,0·327 ATR,failure,2,Heavy failure of the life support. Suits on and straight back to base. Vehicle grounded for repair. About 12.5 working days of repair.
 VEH-0006,2085-09-11,0·327 ATR,failure,2,Failure: Life support
-VEH-0007,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
+VEH-0007,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 VEH-0007,2085-08-26,0·311 ATR,failure,2,"Heavy failure of the work tool. Attachment out of action, machine grounded for repair. About 30 working days of repair."
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool
 VEH-0007,2085-09-06,0·322 ATR,failure,1,Repaired: Work tool
-VEH-0008,2085-08-22,0·307 ATR,arrival,1,Registered: ground vehicle
+VEH-0008,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 VEH-0008,2085-08-24,0·309 ATR,failure,1,"Minor failure of the drive. Slower, higher energy use. About 10 working days of repair."
 VEH-0008,2085-08-24,0·309 ATR,failure,1,Failure: Drive
 VEH-0008,2085-08-26,0·311 ATR,failure,1,Repaired: Drive
