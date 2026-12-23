@@ -665,6 +665,8 @@ function about(){
   var n=$('#hk-nav');if(n&&n.parentNode)n.parentNode.insertBefore(d,n.nextSibling);else document.body.insertBefore(d,document.body.firstChild);
   var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{localStorage.setItem(k,'1')}catch(e){}try{d.querySelector('summary').focus()}catch(e){}});
   d.addEventListener('toggle',function(){try{dispatchEvent(new Event('resize'))}catch(e){}});
+  /* link prosto do osoby, statku albo technologii (0·327 ATR, Himiko Przeglądarka 11): panel zostaje otwarty, ale strona zaczyna się zaraz pod nim, na tym, co czytelnik wybrał (na telefonie teczka była 1 261 px niżej) */
+  if(d.open&&location.hash.length>1&&D!=='models')addEventListener('load',function(){setTimeout(function(){if(d.open&&scrollY<40)scrollTo({top:d.getBoundingClientRect().bottom+scrollY,behavior:'instant'})},350)});
   try{dispatchEvent(new Event('resize'))}catch(e){}
 }
 window.HK_LINKI=function(id,bez){var x=M[id];if(!x)return '';var s='';

@@ -35,7 +35,7 @@ table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:ta
 th,td{padding:5px 4px;border-top:1px solid var(--hk-line);text-align:left;vertical-align:top}th{color:var(--hk-dim);font-weight:500}
 td.r,th.r{text-align:right;white-space:nowrap}
 .plus{color:var(--hk-ok)}.minus{color:var(--hk-bad)}
-details.m{margin:4px 0}details.m>summary{cursor:pointer;min-height:32px;display:flex;align-items:center;color:var(--hk-dim);font-size:14px}
+details.m{margin:4px 0}details.m>summary{cursor:pointer;min-height:32px;display:flex;align-items:center;gap:0 .3em;color:var(--hk-dim);font-size:14px}
 .pusto{color:var(--hk-dim);font-size:14px;margin:4px 0}
 .tw{overflow-x:auto}tr.kapr td{border-top:0;color:var(--hk-dim);font-size:12px;padding-top:0;white-space:normal}
 .czl{margin:4px 0 8px;padding:0;list-style:none;display:grid;gap:6px}.czl li{font-size:14px}.czl li small{color:var(--hk-dim)}
@@ -421,6 +421,8 @@ function about(){
   var n=$('#hk-nav');if(n&&n.parentNode)n.parentNode.insertBefore(d,n.nextSibling);else document.body.insertBefore(d,document.body.firstChild);
   var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{localStorage.setItem(k,'1')}catch(e){}try{d.querySelector('summary').focus()}catch(e){}});
   d.addEventListener('toggle',function(){try{dispatchEvent(new Event('resize'))}catch(e){}});
+  /* link prosto do osoby, statku albo technologii (0·327 ATR, Himiko Przeglądarka 11): panel zostaje otwarty, ale strona zaczyna się zaraz pod nim, na tym, co czytelnik wybrał (na telefonie teczka była 1 261 px niżej) */
+  if(d.open&&location.hash.length>1&&D!=='models')addEventListener('load',function(){setTimeout(function(){if(d.open&&scrollY<40)scrollTo({top:d.getBoundingClientRect().bottom+scrollY,behavior:'instant'})},350)});
   try{dispatchEvent(new Event('resize'))}catch(e){}
 }
 window.HK_LINKI=function(id,bez){var x=M[id];if(!x)return '';var s='';

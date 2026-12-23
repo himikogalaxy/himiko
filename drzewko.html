@@ -39,7 +39,7 @@ main{padding:8px max(2vw,12px) 40vh}
 .k.taj{border-color:var(--red)!important}
 .k[aria-current=true]{outline:3px solid var(--acc);outline-offset:2px}
 .strz{text-align:center;color:var(--mut);font-size:13px;margin:2px 0 -6px}
-#panel{position:fixed;left:0;right:0;bottom:0;z-index:9;max-height:62vh;overflow-y:auto;background:var(--pan);border-top:1px solid var(--lin);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px #0004;padding:6px 16px calc(18px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .22s ease}
+#panel{position:fixed;left:0;right:0;bottom:0;z-index:45;/* nad panelem „About this page” (39), pod menu (60) */max-height:62vh;overflow-y:auto;background:var(--pan);border-top:1px solid var(--lin);border-radius:18px 18px 0 0;box-shadow:0 -8px 30px #0004;padding:6px 16px calc(18px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .22s ease}
 #panel.on{transform:none}
 .uchwyt{width:44px;height:5px;border-radius:3px;background:var(--lin);margin:4px auto 10px}
 #panel h2{font-size:22px;padding-right:44px}#zamknij{position:absolute;right:10px;top:10px}
@@ -446,6 +446,8 @@ function about(){
   var n=$('#hk-nav');if(n&&n.parentNode)n.parentNode.insertBefore(d,n.nextSibling);else document.body.insertBefore(d,document.body.firstChild);
   var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{localStorage.setItem(k,'1')}catch(e){}try{d.querySelector('summary').focus()}catch(e){}});
   d.addEventListener('toggle',function(){try{dispatchEvent(new Event('resize'))}catch(e){}});
+  /* link prosto do osoby, statku albo technologii (0·327 ATR, Himiko Przeglądarka 11): panel zostaje otwarty, ale strona zaczyna się zaraz pod nim, na tym, co czytelnik wybrał (na telefonie teczka była 1 261 px niżej) */
+  if(d.open&&location.hash.length>1&&D!=='models')addEventListener('load',function(){setTimeout(function(){if(d.open&&scrollY<40)scrollTo({top:d.getBoundingClientRect().bottom+scrollY,behavior:'instant'})},350)});
   try{dispatchEvent(new Event('resize'))}catch(e){}
 }
 window.HK_LINKI=function(id,bez){var x=M[id];if(!x)return '';var s='';
