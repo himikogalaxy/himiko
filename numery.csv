@@ -64,7 +64,7 @@ SA,0000,random
 SE,0002,random
 SEAL,0007,seq
 SG,0001,random
-SHIP,0031,seq
+SHIP,0033,seq
 SN,0001,random
 SOLE,0013,seq
 STN,0000,random

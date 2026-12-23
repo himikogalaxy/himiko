@@ -30,3 +30,5 @@ SHIP-MAINSTAY,Mainstay,Slow Freighter,SOLE-0010,6,Earth,newcomer carrier: carrie
 SHIP-LANTERN,Lantern,Passenger packet,SOLE-0011,8,Earth,newcomer carrier: carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,1050,1458,10000
 SHIP-TORRES,Torres,Orbital tug,SOLE-0012,4,Lagrange Yards,"newcomer tug operator: tows hulls and does salvage at the shipyard, under contract",2085-09-03,,,w porcie,2085-09-03,0,355,357,20000
 SHIP-KRISTOFFERSEN,Kristoffersen,Orbital tug,SOLE-0013,4,Lagrange Yards,"newcomer tug operator: tows hulls and does salvage at the shipyard, under contract",2085-09-03,,,w porcie,2085-09-03,0,355,357,20000
+SHIP-HENRY-BLOGG,Henry Blogg,Fast courier / yacht,UN Rescue Bureau,5,Earth,on her owner's business,2085-09-11,,,w porcie,2085-09-11,0,245,375,20000
+SHIP-GRACE-DARLING,Grace Darling,Fast courier / yacht,UN Rescue Bureau,5,Earth,on her owner's business,2085-09-11,,,w porcie,2085-09-11,0,245,375,20000

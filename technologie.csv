@@ -118,7 +118,7 @@ dhe3_drive,D-He3 fusion drive,space_drive,giant,PHY;ENG,compact_fusion;he3_suppl
 h2o2_craft,Hydrogen–oxygen small craft,space_drive,medium,ENG;SCR,reusable_rockets,no,canon,,,,,,,,,,,2085-08-22
 electrolysis,Water electrolysis for propellant,space_drive,small,LSU;ENG,hydrogen_economy,no,canon,,,,,,,,,,,2085-08-22
 closed_loop,Closed-loop life support,space_life,large,LSU;BIO,vertical_farms;desalination,no,2070,,,,,,,,,,,2085-08-22
-lifeboats,30-day lifeboats,space_life,medium,ENG;LSU,closed_loop,no,canon,,,,,,,,,,,2085-08-22
+lifeboats,40-day lifeboats,space_life,medium,ENG;LSU,closed_loop,no,canon,,,,,,,,,,,2085-08-22
 advanced_eva,Advanced EVA suits,space_life,medium,EVA;ENG,,no,2049,,,,,,,,,,,2085-09-10
 radiation_shielding,"Radiation shielding (water, magnetic)",space_shield,medium,PHY;LSU,hts_cables,no,2068,,,,,,,,,,,2085-08-22
 whipple_ice,Ice Whipple shields,space_shield,medium,ENG;PHY,radiation_shielding,no,canon,,,,,,,,,,,2085-08-22

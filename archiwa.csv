@@ -1,10 +1,12 @@
 jednostka,szczebel,ludzie,miejsce,klucznicy,nadzor_wartownikow,uwaga,zrodlo
 PLAN-0001,Central Archive,0,,,,,
 SHIP-BOWLINE,none,3,,,,,
+SHIP-GRACE-DARLING,none,4,,,,,
 SHIP-HALLEY,Vault,90,C5 Archive,GB-0005; GB-0012; GB-0006,GB-0006,,
 SHIP-HALLEY-S1,none,0,,,,,
 SHIP-HALLEY-S2,none,0,,,,,
 SHIP-HALYARD,none,3,,,,,
+SHIP-HENRY-BLOGG,none,4,,,,,
 SHIP-HONGYUN,none,3,,,,,
 SHIP-ITOKAWA,none,4,,,,,
 SHIP-KAGUYA,none,4,,,,,

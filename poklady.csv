@@ -757,3 +757,49 @@ STN-21713,D5,D5-L1,Harlow Print Works L1 level 1,,,0,,Harlow Print Works L1,9:Wo
 STN-21713,D6,D6-L1,Power and radiators level 1,,,0,,Power and radiators,10:Fusion reactor; 11:Radiators; 21:Air plant; 22:Water treatment
 STN-21713,D7,D7-L1,South docking hub level 1,,,0,,South docking hub,12:Docking collar; 13:Docking radar
 STN-21713,R1,R1-L1,Ring level 1,,,0.4,,"Ring: Varnholt L1 Canteen, guest rooms, offices",14:Galley and mess; 15:Quarters A; 23:Clinic; 24:Offices; 25:Guest rooms; 26:Hydroponics; 27:Refuges 5–6; 28:Archive vault; 29:Labs (Research Bureau)
+SHIP-HENRY-BLOGG,C1,1,Deck 1,0,,0.3 (thrust; 0 coasting),146,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-HENRY-BLOGG,C1,2,Deck 2,3.2,,0.3 (thrust; 0 coasting),146,Bridge and sensors,3:Helm and navigation console
+SHIP-HENRY-BLOGG,C1,3,Deck 3,6.4,,0.3 (thrust; 0 coasting),146,Bridge and sensors,4:Captain's chair
+SHIP-HENRY-BLOGG,C2,4,Deck 4,9.6,,0.3 (thrust; 0 coasting),146,Crew quarters and galley,5:Crew quarters; 6:Galley and mess
+SHIP-HENRY-BLOGG,C2,5,Deck 5,12.8,,0.3 (thrust; 0 coasting),146,Crew quarters and galley,19:Escape pod 1
+SHIP-HENRY-BLOGG,C3,6,Deck 6,16,,0.3 (thrust; 0 coasting),146,Medbay,"7:Medbay, 2 beds"
+SHIP-HENRY-BLOGG,C3,7,Deck 7,19.2,,0.3 (thrust; 0 coasting),146,Medbay,
+SHIP-HENRY-BLOGG,C4,8,Deck 8,22.4,,0.3 (thrust; 0 coasting),146,Airlock and docking collar,8:Airlock
+SHIP-HENRY-BLOGG,C4,9,Deck 9,25.6,,0.3 (thrust; 0 coasting),146,Airlock and docking collar,9:Docking collar
+SHIP-HENRY-BLOGG,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),146,Cargo hold,10:Cargo
+SHIP-HENRY-BLOGG,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),146,Cargo hold,11:Cargo crane
+SHIP-HENRY-BLOGG,C6,12,Deck 12,35.2,,0.3 (thrust; 0 coasting),146,Life support,12:Air plant
+SHIP-HENRY-BLOGG,C6,13,Deck 13,38.4,,0.3 (thrust; 0 coasting),146,Life support,13:Water recycler
+SHIP-HENRY-BLOGG,C7,14,Deck 14,41.6,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-He3"
+SHIP-HENRY-BLOGG,C7,15,Deck 15,44.8,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-HENRY-BLOGG,C7,16,Deck 16,48,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",
+SHIP-HENRY-BLOGG,C8,17,Deck 17,51.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
+SHIP-HENRY-BLOGG,C8,18,Deck 18,54.4,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-HENRY-BLOGG,C8,19,Deck 19,57.6,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-HENRY-BLOGG,C8,20,Deck 20,60.8,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-HENRY-BLOGG,C9,21,Deck 21,64,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
+SHIP-HENRY-BLOGG,C9,22,Deck 22,67.2,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
+SHIP-HENRY-BLOGG,C9,23,Deck 23,70.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",
+SHIP-GRACE-DARLING,C1,1,Deck 1,0,,0.3 (thrust; 0 coasting),146,Bridge and sensors,1:Antenna; 2:Laser link
+SHIP-GRACE-DARLING,C1,2,Deck 2,3.2,,0.3 (thrust; 0 coasting),146,Bridge and sensors,3:Helm and navigation console
+SHIP-GRACE-DARLING,C1,3,Deck 3,6.4,,0.3 (thrust; 0 coasting),146,Bridge and sensors,4:Captain's chair
+SHIP-GRACE-DARLING,C2,4,Deck 4,9.6,,0.3 (thrust; 0 coasting),146,Crew quarters and galley,5:Crew quarters; 6:Galley and mess
+SHIP-GRACE-DARLING,C2,5,Deck 5,12.8,,0.3 (thrust; 0 coasting),146,Crew quarters and galley,19:Escape pod 1
+SHIP-GRACE-DARLING,C3,6,Deck 6,16,,0.3 (thrust; 0 coasting),146,Medbay,"7:Medbay, 2 beds"
+SHIP-GRACE-DARLING,C3,7,Deck 7,19.2,,0.3 (thrust; 0 coasting),146,Medbay,
+SHIP-GRACE-DARLING,C4,8,Deck 8,22.4,,0.3 (thrust; 0 coasting),146,Airlock and docking collar,8:Airlock
+SHIP-GRACE-DARLING,C4,9,Deck 9,25.6,,0.3 (thrust; 0 coasting),146,Airlock and docking collar,9:Docking collar
+SHIP-GRACE-DARLING,C5,10,Deck 10,28.8,,0.3 (thrust; 0 coasting),146,Cargo hold,10:Cargo
+SHIP-GRACE-DARLING,C5,11,Deck 11,32,,0.3 (thrust; 0 coasting),146,Cargo hold,11:Cargo crane
+SHIP-GRACE-DARLING,C6,12,Deck 12,35.2,,0.3 (thrust; 0 coasting),146,Life support,12:Air plant
+SHIP-GRACE-DARLING,C6,13,Deck 13,38.4,,0.3 (thrust; 0 coasting),146,Life support,13:Water recycler
+SHIP-GRACE-DARLING,C7,14,Deck 14,41.6,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width","14:Fusion reactor, D-He3"
+SHIP-GRACE-DARLING,C7,15,Deck 15,44.8,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",15:Radiators
+SHIP-GRACE-DARLING,C7,16,Deck 16,48,,0.3 (thrust; 0 coasting),146,"Reactor — machinery deck, full hull width",
+SHIP-GRACE-DARLING,C8,17,Deck 17,51.2,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",16:Fuel tanks
+SHIP-GRACE-DARLING,C8,18,Deck 18,54.4,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-GRACE-DARLING,C8,19,Deck 19,57.6,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-GRACE-DARLING,C8,20,Deck 20,60.8,,0.3 (thrust; 0 coasting),0,"Fuel tank level, access ladder only",
+SHIP-GRACE-DARLING,C9,21,Deck 21,64,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck","17:Main drive, fusion"
+SHIP-GRACE-DARLING,C9,22,Deck 22,67.2,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",18:Thrusters
+SHIP-GRACE-DARLING,C9,23,Deck 23,70.4,,0.3 (thrust; 0 coasting),0,"Main drive — machinery, no crew deck",

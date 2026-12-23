@@ -238,3 +238,21 @@ STN-21713,D5,Harlow Print Works L1,,160,190,spine,Harlow Print Works L1,51-62,9:
 STN-21713,D6,Power and radiators,,190,224,spine,Power and radiators,63-75,10:Fusion reactor; 11:Radiators; 21:Air plant; 22:Water treatment,
 STN-21713,D7,South docking hub,,224,250,spine,South docking hub,76-87,12:Docking collar; 13:Docking radar,
 STN-21713,R1,"Ring: Varnholt L1 Canteen, guest rooms, offices",,ring,ring,ring,Ring,88-00,14:Galley and mess; 15:Quarters A; 23:Clinic; 24:Offices; 25:Guest rooms; 26:Hydroponics; 27:Refuges 5–6; 28:Archive vault; 29:Labs (Research Bureau),
+SHIP-HENRY-BLOGG,C1,Bridge and sensors,,0,9.6,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-HENRY-BLOGG,C2,Crew quarters and galley,,9.6,16,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pod 1,5:16-21; 6:22-26; 19:27-28
+SHIP-HENRY-BLOGG,C3,Medbay,,16,22.4,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-HENRY-BLOGG,C4,Airlock and docking collar,,22.4,28.8,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-HENRY-BLOGG,C5,Cargo hold,,28.8,35.2,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-HENRY-BLOGG,C6,Life support,,35.2,41.6,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-HENRY-BLOGG,C7,Reactor,,41.6,51.2,spine,Engine room,65-79,"14:Fusion reactor, D-He3; 15:Radiators",14:65-71; 15:72-79
+SHIP-HENRY-BLOGG,C8,Fuel tanks,,51.2,64,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-HENRY-BLOGG,C9,Main drive,,64,73.6,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
+SHIP-GRACE-DARLING,C1,Bridge and sensors,,0,9.6,spine,Bridge,01-15,1:Antenna; 2:Laser link; 3:Helm and navigation console; 4:Captain's chair,1:01-03; 2:04-07; 3:08-11; 4:12-15
+SHIP-GRACE-DARLING,C2,Crew quarters and galley,,9.6,16,spine,Galley and quarters,16-28,5:Crew quarters; 6:Galley and mess; 19:Escape pod 1,5:16-21; 6:22-26; 19:27-28
+SHIP-GRACE-DARLING,C3,Medbay,,16,22.4,spine,Medbay,29-33,"7:Medbay, 2 beds",7:29-33
+SHIP-GRACE-DARLING,C4,Airlock and docking collar,,22.4,28.8,spine,Corridors and airlocks,34-40,8:Airlock; 9:Docking collar,8:34-36; 9:37-40
+SHIP-GRACE-DARLING,C5,Cargo hold,,28.8,35.2,spine,Cargo hold,41-55,10:Cargo; 11:Cargo crane,10:41-47; 11:48-55
+SHIP-GRACE-DARLING,C6,Life support,,35.2,41.6,spine,Life support,56-64,12:Air plant; 13:Water recycler,12:56-59; 13:60-64
+SHIP-GRACE-DARLING,C7,Reactor,,41.6,51.2,spine,Engine room,65-79,"14:Fusion reactor, D-He3; 15:Radiators",14:65-71; 15:72-79
+SHIP-GRACE-DARLING,C8,Fuel tanks,,51.2,64,spine,Engine room,80-91,16:Fuel tanks,16:80-91
+SHIP-GRACE-DARLING,C9,Main drive,,64,73.6,spine,Engine room,92-100,"17:Main drive, fusion; 18:Thrusters",17:92-95; 18:96-100
