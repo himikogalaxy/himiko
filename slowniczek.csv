@@ -88,7 +88,7 @@ NL,Netherlands,Holandia,country code (people numbers),kod kraju (numery ludzi),c
 NO,Norway,Norwegia,country code (people numbers),kod kraju (numery ludzi),country
 NTR,nuclear thermal rocket,napęd jądrowo-cieplny,drive heating hydrogen in a reactor,napęd grzejący wodór w reaktorze,technology
 OT,Orbital tug,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-Opening,the Opening,Otwarcie,"the night the Rift appeared, 19 October 2084 (0·000 ATR); the count After the Rift starts the next day","noc, w której pojawiła się Szczelina, 19.10.2084 (0·000 ATR); rachuba po Szczelinie zaczyna się dnia następnego",world
+Opening,the Opening,Otwarcie,"the night the Rift appeared, 0·000 ATR (19 October 2084); the count After the Rift starts the next day","noc, w której pojawiła się Szczelina, 0·000 ATR (19.10.2084); rachuba po Szczelinie zaczyna się dnia następnego",world
 Opening of the Card,the Opening of the Card,Otwarcie Karty,"a habit of the Order: before writing, the Chronicler sits still until the card in his head is clean (not the night of the Rift)","zwyczaj Zakonu: przed pisaniem Kronikarz siedzi bez ruchu, aż karta w głowie będzie czysta (to nie noc Szczeliny)",world
 Order of Archivists,Order of Archivists,Zakon Archiwistów,the order that writes down what happened and seals it; also simply “the Order”,"zakon, który zapisuje, co się stało, i pieczętuje zapisy; krótko: Zakon",world
 PC,Patrol cutter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
@@ -108,7 +108,7 @@ ROB,Shipyard robot,robot stoczniowy,robot of the Lagrange Yards shipyard,robot s
 RU,Russia,Rosja,country code (people numbers),kod kraju (numery ludzi),country
 Recorded,Recorded,Zapisane,the Warm Archive has already counted this day: it happened,Archiwum doliczyło już ten dzień: to się stało,world
 Research Bureau,Solar Research Bureau,Research Bureau,the scientific institution that studies the Rift and seals the instruments on this site,"instytucja naukowa, która bada Szczelinę i pieczętuje instrumenty na tej stronie",world
-Rift,the Rift,Szczelina,"the crack in the sky, 75 AU from the Sun; the Order calls it the Seam (the same thing); it appeared on the night of the Opening, 19 October 2084 (0·000 ATR)","pęknięcie na niebie, 75 AU od Słońca; Zakon nazywa je Szwem (to samo); pojawiło się w noc Otwarcia, 19.10.2084 (0·000 ATR)",world
+Rift,the Rift,Szczelina,"the crack in the sky, 75 AU from the Sun; the Order calls it the Seam (the same thing); it appeared on the night of the Opening, 0·000 ATR (19 October 2084)","pęknięcie na niebie, 75 AU od Słońca; Zakon nazywa je Szwem (to samo); pojawiło się w noc Otwarcia, 0·000 ATR (19.10.2084)",world
 SA,Saudi Arabia,Arabia Saudyjska,country code (people numbers),kod kraju (numery ludzi),country
 SC,Atmospheric mining aerospacecraft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 SCR,Small craft and fighters,pilotaż małych jednostek i myśliwców,skill (level 1–10),umiejętność (poziom 1–10),skill

@@ -38,7 +38,7 @@ a{color:var(--accent)}
 .hk-akcje{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:6px}
 .hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
   background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
-.hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
+.hk-akcje a.hk-glowny{background:var(--hk-acc);color:var(--hk-na-acc,#fff)!important}
 td.hk-akcje-td{white-space:nowrap}@media (min-width:641px){td.hk-akcje-td .hk-akcje{flex-wrap:nowrap}}   /* na komputerze wiersz rejestru jest niski: przyciski stoją obok siebie */
 abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
 a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-acc);text-underline-offset:2px}
@@ -55,7 +55,7 @@ a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-a
 #hk-about .hk-abt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;min-width:0}#hk-about .hk-abt b{font-weight:600}
 #hk-about>summary small{color:var(--hk-dim);font:400 14px/1.3 Barlow,system-ui,sans-serif}
 #hk-about>summary:focus-visible{outline:2px solid var(--hk-acc);outline-offset:-2px}
-#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
+#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
 #hk-about section{background:#1b1f25;border:1px solid var(--hk-line);border-radius:12px;padding:10px 12px;display:block;margin:0}
 #hk-about h2{font:600 17px/1.2 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;margin:0 0 8px;padding:0;color:var(--hk-ink);letter-spacing:0;text-transform:none;border:0}
 #hk-about ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
@@ -66,7 +66,7 @@ a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-a
 #hk-about li .z i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px}
 #hk-about a{color:var(--hk-ink);text-decoration:underline;text-underline-offset:2px}
 #hk-about .hk-abz{grid-column:1/-1;display:flex;justify-content:flex-end}
-#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:#fff;font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
+#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:var(--hk-na-acc,#fff);font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
 body[data-hk=models] #hk-about{position:fixed;left:0;right:0;top:var(--hknav,56px);max-height:calc(100vh - var(--hknav,56px));max-height:calc(100dvh - var(--hknav,56px));overflow-y:auto}
 img,svg,video,canvas{max-width:100%}
 [data-hkp]{display:none!important}
@@ -275,7 +275,7 @@ main>.bar,main>.stats,main>.wrap,#note,#wiecej{display:none!important}
 .gnav-search{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:center;flex:none;margin-left:auto;min-height:38px;padding:8px 12px;cursor:pointer;text-decoration:none;font:600 max(var(--hk-min,0px),.72rem) "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;color:#efe3c8;background:rgba(36,23,8,.55);border:1px solid rgba(201,164,92,.35);border-radius:0;box-shadow:none}.gnav-search svg{color:#f0d48a;flex:none}.gnav-search:hover,.gnav-search:focus-visible{border-color:#f0d48a;color:#f0d48a}.gnav-search~.gnav-burger{margin-left:0}.gnav-links~.gnav-search{margin-left:auto}@media(min-width:1180px){.gnav-links~.gnav-search{margin-left:8px}}@media(max-width:760px){.gnav-search{padding:8px 10px;min-height:40px}.gnav-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}</style><style id="hk-motyw" data-motyw="zakon">
 :root{--bg:#0a0806!important;--panel:#14100a!important;--fg:#e9dcc0!important;--ink:#e9dcc0!important;--mute:#a8977a!important;--dim:#a8977a!important;
  --line:#3a2c18!important;--accent:#c9a45c!important;--acc:#c9a45c!important;color-scheme:dark!important;
- --hk-bg:#0a0806!important;--hk-panel:#14100a!important;--hk-ink:#e9dcc0!important;--hk-dim:#a8977a!important;--hk-line:#3a2c18!important;--hk-acc:#c9a45c!important}
+ --hk-bg:#0a0806!important;--hk-panel:#14100a!important;--hk-ink:#e9dcc0!important;--hk-dim:#a8977a!important;--hk-line:#3a2c18!important;--hk-acc:#c9a45c!important;--hk-na-acc:#140d05!important}   /* --hk-na-acc: napis na kolorowym przycisku; biały na złocie był nieczytelny (0·327 ATR) */
 html,body{background:#0a0806!important;color:#e9dcc0!important}
 body{background:radial-gradient(120% 60% at 50% 0%,#1a1209 0%,#0a0806 60%) fixed!important}
 body>:not(.gnav):not(.drawer):not(.drawer-scrim),body>:not(.gnav):not(.drawer):not(.drawer-scrim) *{font-family:"EB Garamond",Georgia,serif!important;font-variant-numeric:lining-nums tabular-nums}
@@ -312,9 +312,9 @@ if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez p
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
 var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
   glossary:'slowniczek.html',secrets:'secrets.html',kosmoradar:'kosmoradar.html',models:'modele3d.html',companies:'firmy.html',families:'rodziny.html',goals:'goals.html',printshops:'printshops.html',ships:'statek.html'};
-var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
+var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['ships','SHIP FILES'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
-  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
+  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','LIFE GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
 var TU={start:'archive',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',families:'families',goals:'goals',ships:'ships',glossary:'glossary',secrets:'secrets'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -343,7 +343,8 @@ var back=document.getElementById('way-back'), zSamej=false;
 try{zSamej=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
 if(!zSamej&&history.length<2)back.disabled=true;
 back.addEventListener('click',function(){if(zSamej||history.length>1)history.back();else location.href=SITE});
-if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
+if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();if(D==='ships'&&location.hash.length>1){location.href='statek.html';return}   /* z teczki statku nazwa działu wraca do listy */
+  try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
 var ob=document.getElementById('drawer-open');
 function zamknij(){dr.classList.remove('open');sc.classList.remove('open');dr.setAttribute('aria-hidden','true');ob.setAttribute('aria-expanded','false');b.style.overflow=''}
 ob.addEventListener('click',function(){dr.classList.add('open');sc.classList.add('open');dr.setAttribute('aria-hidden','false');ob.setAttribute('aria-expanded','true');b.style.overflow='hidden';try{document.getElementById('drawer-close').focus()}catch(e){}});
@@ -376,13 +377,16 @@ input{flex:1 1 220px}
 .stat b{display:block;font-size:1.15rem;color:var(--accent);font-variant-numeric:tabular-nums}
 .stat span{font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
 .wrap{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+/* KOMPUTER (0·327 ATR): szeroki rejestr ma własne okno przewijania, więc suwak w bok widać od razu (dawniej stał pod ostatnim wierszem, 2 500 px niżej), nazwy kolumn i nazwisko nie uciekają, a tabela bierze całą szerokość ekranu */
+@media(min-width:900px) and (min-height:481px){.wrap.szer{max-height:calc(100vh - 24px);overflow:auto;width:max(100%,min(100vw - 48px,1760px));margin-left:min(0px,calc(50% - min(50vw - 24px,880px)));overscroll-behavior-x:contain}
+.wrap.szer .stoi{position:sticky;left:var(--l,0);z-index:1;background:var(--panel)}.wrap.szer th.stoi{z-index:3}.wrap.szer .ost{box-shadow:9px 0 9px -8px rgba(0,0,0,.75)}.wrap.szer th{z-index:2}}
 table{border-collapse:collapse;width:100%;font-size:.85rem}
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
 td.long{white-space:normal;min-width:220px}
 th{position:sticky;top:0;background:var(--panel);font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.05em;text-transform:uppercase;color:var(--mute)}
 .note{color:var(--mute);font-size:.8rem;margin:0}
 .wst{display:inline-flex;width:54px;height:16px;border-radius:2px;overflow:hidden;vertical-align:middle;box-shadow:0 0 0 1px rgba(128,128,128,.4)}.wst i{display:block;height:100%}
-.ile{display:inline-block;margin-left:6px;padding:0 7px;border-radius:9px;font-size:.78rem;line-height:1.5;white-space:nowrap;border:1px solid var(--mute);color:var(--mute)}.ile.sr{color:inherit;border-color:currentColor}.ile.duzo{font-weight:700;color:#e0642f;border-color:#e0642f}.ile.pusto{opacity:.55;font-style:italic}
+.ile{display:inline-block;margin-left:6px;padding:0 7px;border-radius:9px;font-size:.78rem;line-height:1.5;white-space:nowrap;border:1px solid var(--mute);color:var(--mute)}.ile.sr{color:inherit;border-color:currentColor}.ile.duzo{font-weight:700;color:#e0642f;border-color:#e0642f}.ile.pusto{opacity:.8;font-style:italic}
 </style>
 <main>
 <div id="pasek" style="background:#2e7d32;color:#fff;font-weight:700;font-size:1.05rem;text-align:center;padding:10px;border-radius:10px;letter-spacing:.04em">🌐 PUBLIC: the players' view, no secrets</div>
@@ -470,13 +474,21 @@ function draw(dalej){const P=!!window.HK_PUB,q=$('q').value.trim().toLowerCase()
  const w=r=>'<tr'+(P&&plik==='ludzie.csv'?' data-os="'+esc(r[0])+'"':'')+'>'+r.map((x,i)=>{if(obok[i])return '';const z=zi[i]>=0?r[zi[i]]:'';return '<td'+(x.length>40?' class="long"':'')+'>'+(z?(x?esc(x)+' ':'')+zie(z):P&&head[i]==='kolory'?wstazka(x,r[head.indexOf('wstazka')]):P?osobyL(x):esc(x))+'</td>'}).join('')+'</tr>';
  const tb=$('t').tBodies[0];
  if(dalej&&tb)tb.insertAdjacentHTML('beforeend',f.slice(tb.rows.length,MAX).map(w).join(''));   // „Show more” dokłada same nowe wiersze: przy 350 ludziach telefon rysował wszystko od nowa
- else $('t').innerHTML='<thead><tr>'+head.map((x,i)=>obok[i]?'':'<th>'+esc(P&&REJ_KOL[plik+'|'+x]||x)+'</th>').join('')+'</tr></thead><tbody>'+f.slice(0,MAX).map(w).join('')+'</tbody>';
+ else $('t').innerHTML='<thead><tr>'+head.map((x,i)=>obok[i]?'':'<th data-k="'+x+'">'+esc(P&&REJ_KOL[plik+'|'+x]||x)+'</th>').join('')+'</tr></thead><tbody>'+f.slice(0,MAX).map(w).join('')+'</tbody>';
+ szeroko();
  const st=[['Wpisów',rows.length]];if(!P||q)st.push(['Pasuje',f.length]);const si=head.indexOf('status');
  if(si>=0&&(!P||rows.some(r=>r[si]))){const m={};rows.forEach(r=>{const s=P&&r[si]==='żyją'?'żyje':r[si];m[s]=(m[s]||0)+1});if(m['żyje'])for(const k of ['ranny','chory'])if(m[k]){m['żyje']+=m[k];m['w tym '+k]=m[k];delete m[k]}/* ranny i chory też żyją (S21) */Object.keys(m).forEach(k=>st.push([k||'bez statusu',m[k]]))}
  $('stats').innerHTML=st.map(s=>'<div class="stat"><b>'+(P?TYS(String(s[1])):s[1].toLocaleString('pl-PL'))+'</b><span>'+esc(s[0])+'</span></div>').join('');
  $('note').textContent=!rows.length?(P?'This register is still empty.':'Ten rejestr jest jeszcze pusty.'):!f.length&&P?'Nothing matches. Try a shorter word.':f.length>MAX?(P?'Showing the first '+MAX+' of '+f.length+'. Narrow the search.':'Pokazuję pierwsze '+MAX+' z '+f.length+'. Zawęź wyszukiwanie.'):'';   // po angielsku od razu: tłumaczenie po fakcie zostawiało polskie zdanie na ekranie, dopóki telefon rysował tabelę
  let wi=$('wiecej');if(!wi){wi=document.createElement('button');wi.id='wiecej';wi.type='button';wi.style.cssText='display:block;margin:12px auto;min-height:44px;padding:0 22px;cursor:pointer';wi.onclick=()=>{MAX+=PORCJA;draw(true)};const tb=$('t');(tb.closest('.wrap,.tab,div')||tb).after(wi)}
  wi.hidden=f.length<=MAX;const ile=Math.min(PORCJA,f.length-MAX);wi.textContent=P?'Show '+ile+' more':'Pokaż następne '+ile;}
+// szeroki rejestr na komputerze: stoją w miejscu kolumny aż do nazwiska albo nazwy (gdy są na początku), inaczej sama pierwsza
+function szeroko(){const t=$('t'),w=t.closest('.wrap'),H=t.tHead&&t.tHead.rows[0];if(!H)return;w.classList.remove('szer');w.classList.toggle('szer',t.scrollWidth>w.clientWidth+4);if(!w.classList.contains('szer'))return;
+ const N=['nazwisko','imie_nazwisko','nazwa','nazwa_en'],k=[...H.cells].map(c=>c.dataset.k);let ile=1;N.forEach(n=>{const i=k.indexOf(n);if(i>0&&i<3)ile=Math.max(ile,i+1)});
+ const L=[];let x=0;for(let i=0;i<ile;i++){L.push(x);x+=H.cells[i].offsetWidth}
+ if(x>w.clientWidth*.45){ile=1}
+ for(const r of t.rows)for(let i=0;i<ile&&i<r.cells.length;i++){r.cells[i].classList.add('stoi');r.cells[i].style.setProperty('--l',L[i]+'px');if(i===ile-1)r.cells[i].classList.add('ost')}}
+let szT=0,szB=0;const szZa=()=>{clearTimeout(szT);szT=setTimeout(szeroko,120)};addEventListener('resize',szZa);if(window.ResizeObserver)new ResizeObserver(()=>{const b=$('t').offsetWidth;if(Math.abs(b-szB)>1){szB=b;szZa()}}).observe($('t'));   // znaczki ⓘ i kroje dochodzą po narysowaniu i poszerzają kolumny
 // wstążka odznaczenia narysowana z danych: kolory po kolei od lewej, pasek szeroki (w) albo wąski (n)
 const wstazka=(v,sz)=>{const K=(v||'').split(/\s+/).filter(x=>/^#[0-9a-f]{3,6}$/i.test(x)),W=(sz||'').split(/\s+/);return K.length?'<span class="wst" role="img" aria-label="ribbon">'+K.map((c,i)=>`<i style="background:${c};flex:${W[i]==='n'?1:W[i]==='d'?.6:2}"></i>`).join('')+'</span>':''};
 let ktory=0;function load(){MAX=PORCJA;$('t').innerHTML='';$('note').textContent=window.HK_PUB?'Loading…':'Ładowanie…';const n=$('file').value,nr=++ktory;
@@ -742,9 +754,10 @@ function wez(n){return fetch(n).then(function(r){return r.ok?r.text():''}).then(
 var e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})};
 var G=[],STR={},OTW={};
 function wiek(p,teraz){var d=p.data_urodzenia;if(!/^\d{4}-\d\d-\d\d/.test(d)||!teraz)return p.wiek_karta||'';var a=+teraz.slice(0,4)-(+d.slice(0,4));if(teraz.slice(5,10)<d.slice(5,10))a--;return a}
-function karta(p){var st=[p.stopien,p.stanowisko].filter(Boolean).map(function(x){return '<i>'+e(x)+'</i>'}).join(' · ');   // osobno, żeby słownik przetłumaczył każdy termin
+function karta(p){var st=[p.stopien,p.stanowisko].filter(function(x,i){return x&&!(i===0&&(p.stanowisko||'').toLowerCase().indexOf(x.toLowerCase())===0)}).map(function(x){return '<i>'+e(x)+'</i>'}).join(' · ');   // osobno, żeby słownik przetłumaczył każdy termin
   var n=encodeURIComponent(p.numer);   // twarz na karcie: zdjęcie z portrety/, a gdy brak, awatar
-  return '<a class="karta" href="#'+n+'"><img class="tw" loading="lazy" alt="" src="portrety/'+n+'.jpg" onerror="if(!this.dataset.a){this.dataset.a=1;this.src=\'awatary/'+n+'.png\'}else this.remove()"><div><b'+(p.kolor_imienia?' class="'+e(p.kolor_imienia)+'"':'')+'>'+e(p.imie+' '+p.nazwisko)+'</b>'
+  var F=typeof FOTO!=='undefined'&&FOTO,src=F?(F[p.numer]?'portrety/'+n+'.'+F[p.numer]:'awatary/'+n+'.png'):'portrety/'+n+'.jpg';   
+  return '<a class="karta" href="#'+n+'"><img class="tw" loading="lazy" alt="" src="'+src+'" '+(F?'data-a="1" ':'')+'onerror="if(!this.dataset.a){this.dataset.a=1;this.src=\'awatary/'+n+'.png\'}else this.remove()"><div><b'+(p.kolor_imienia?' class="'+e(p.kolor_imienia)+'"':'')+'>'+e(p.imie+' '+p.nazwisko)+'</b>'
    +(st?'<span>'+st+'</span>':'')+'<span>'+(p._wiek!==''?e(p._wiek)+' '+T.lat+' · ':'')+'<span class="nr">'+e(p.numer)+'</span></span></div></a>'}
 function rysuj(){
   var q=($('kq').value||'').trim().toLowerCase(),so=+$('ksort').value,ile=0,pas=0,h='';

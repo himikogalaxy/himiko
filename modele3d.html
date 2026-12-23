@@ -39,7 +39,8 @@ html.bez3d .dol,html.bez3d #zoomUI,html.bez3d #skala,html.bez3d #wyborBtn,html.b
 #karta{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--panel);backdrop-filter:blur(8px);border-left:1px solid var(--line);overflow-y:auto;padding:16px 16px 40px;transform:translateX(105%);transition:transform .25s}
 #karta.otw{transform:none}
 
-#karta{z-index:30}body:has(#karta.otw) #skala,body:has(#karta.otw) #zoomUI{visibility:hidden}
+#karta{z-index:30}@media(max-width:899px){body:has(#karta.otw) #skala,body:has(#karta.otw) #zoomUI{visibility:hidden}}
+@media(min-width:900px){body:has(#karta.otw) #zoomUI{right:450px}body:has(#karta.otw) .dol{right:440px}}   /* duży ekran: panel stoi obok statku (0·327 ATR), dawniej zasłaniał płomień i przybliżanie */
 #karta h2{font:600 26px/1.1 'Barlow Condensed',sans-serif;margin:0 0 4px}
 #karta h3{font:600 17px 'Barlow Condensed',sans-serif;margin:18px 0 6px;color:var(--acc)}
 #karta table{width:100%;border-collapse:collapse;font-size:14px}
@@ -58,17 +59,18 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 #zoomUI{position:fixed;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;z-index:6;
   background:rgba(12,14,17,.72);border:1px solid var(--line);border-radius:999px;padding:8px 6px}
 #zoomUI button{width:40px;height:40px;min-height:40px;padding:0;border-radius:50%;font:700 22px/1 system-ui,sans-serif}
-#zoomSuw{writing-mode:vertical-lr;direction:rtl;width:32px;height:min(34vh,220px);accent-color:var(--acc);margin:0}
+
+#zoomSuw{--zs:min(34vh,220px);width:var(--zs);height:32px;transform:rotate(-90deg);margin:calc((var(--zs) - 32px)/2) calc((32px - var(--zs))/2);accent-color:var(--acc)}
 #zoomUI .pom{font:600 max(var(--hk-min,0px),11px) system-ui,sans-serif;color:var(--mute);text-align:center;max-width:44px;line-height:1.15}
-@media (max-width:640px){#zoomSuw{height:min(26vh,160px)}#zoomUI{right:6px}}
+@media (max-width:640px){#zoomSuw{--zs:min(26vh,160px)}#zoomUI{right:6px}}
 /* telefon poziomo: plus nie chowa się pod paskiem strony; okno 3D w teczce na telefonie: suwak kończy się nad przyciskami widoków (Himiko Przeglądarka 10, P677) */
-@media (max-height:480px){#zoomUI{top:auto;bottom:8px;transform:none}#zoomSuw{height:clamp(44px,calc(100vh - 290px),160px)}}
+@media (max-height:480px){#zoomUI{top:auto;bottom:8px;transform:none}#zoomSuw{--zs:clamp(44px,calc(100vh - 290px),160px)}}
 /* telefon w poziomie (0·327 ATR): przyciski mniejsze i w jednym ciągu, nic nie wchodzi pod + − ⌖ */
 @media (max-height:480px) and (min-width:560px){.dol{display:flex;flex-wrap:wrap;gap:5px;padding:18px 66px 6px 8px}.dol>.rzad:not(#ciecieRzad){display:contents}.rzad button{min-height:34px;padding:0 9px;font-size:13px}#ciecieRzad{flex:1 1 100%;flex-wrap:nowrap}#suwak{height:30px}#legenda,#wInfo{flex:1 1 100%}
  #zoomUI{right:6px;padding:5px;gap:4px}#zoomSuw{display:none}}
 /* tablet, okno 3D w teczce, przekrój: „Knife” i legenda sięgają całej szerokości, więc przybliżenie stoi nad nimi */
-@media (min-width:641px) and (min-height:481px){html.okno:has(#ciecieRzad:not(.ukryj)) #zoomUI{top:10px;transform:none}html.okno:has(#ciecieRzad:not(.ukryj)) #zoomSuw{height:clamp(44px,calc(100vh - 480px),200px)}}
-@media (max-width:640px){html.okno #zoomUI{top:10px;bottom:auto;transform:none}html.okno #zoomSuw{height:clamp(44px,calc(100vh - 376px),160px)}
+@media (min-width:641px) and (min-height:481px){html.okno:has(#ciecieRzad:not(.ukryj)) #zoomUI{top:10px;transform:none}html.okno:has(#ciecieRzad:not(.ukryj)) #zoomSuw{--zs:clamp(44px,calc(100vh - 480px),200px)}}
+@media (max-width:640px){html.okno #zoomUI{top:10px;bottom:auto;transform:none}html.okno #zoomSuw{--zs:clamp(44px,calc(100vh - 376px),160px)}
  html.okno:has(#ciecieRzad:not(.ukryj)) #zoomSuw{display:none}}   /* przy przekroju miejsce suwaka zajmuje „Knife” i legenda; zostają + i − */
 .etyk{font:500 15px 'Barlow Condensed',sans-serif;color:var(--dim);align-self:center;white-space:nowrap}
 #legenda{display:flex;flex-wrap:wrap;gap:4px 10px;font:500 13px 'Barlow Condensed',sans-serif;color:var(--dim)}
@@ -94,7 +96,7 @@ pre{white-space:pre-wrap;background:#14171b;border:1px solid var(--line);border-
 .hk-akcje{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:6px}
 .hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
   background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
-.hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
+.hk-akcje a.hk-glowny{background:var(--hk-acc);color:var(--hk-na-acc,#fff)!important}
 td.hk-akcje-td{white-space:nowrap}@media (min-width:641px){td.hk-akcje-td .hk-akcje{flex-wrap:nowrap}}   /* na komputerze wiersz rejestru jest niski: przyciski stoją obok siebie */
 abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
 a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-acc);text-underline-offset:2px}
@@ -111,7 +113,7 @@ a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-a
 #hk-about .hk-abt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;min-width:0}#hk-about .hk-abt b{font-weight:600}
 #hk-about>summary small{color:var(--hk-dim);font:400 14px/1.3 Barlow,system-ui,sans-serif}
 #hk-about>summary:focus-visible{outline:2px solid var(--hk-acc);outline-offset:-2px}
-#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
+#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
 #hk-about section{background:#1b1f25;border:1px solid var(--hk-line);border-radius:12px;padding:10px 12px;display:block;margin:0}
 #hk-about h2{font:600 17px/1.2 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;margin:0 0 8px;padding:0;color:var(--hk-ink);letter-spacing:0;text-transform:none;border:0}
 #hk-about ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
@@ -122,7 +124,7 @@ a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-a
 #hk-about li .z i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px}
 #hk-about a{color:var(--hk-ink);text-decoration:underline;text-underline-offset:2px}
 #hk-about .hk-abz{grid-column:1/-1;display:flex;justify-content:flex-end}
-#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:#fff;font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
+#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:var(--hk-na-acc,#fff);font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
 body[data-hk=models] #hk-about{position:fixed;left:0;right:0;top:var(--hknav,56px);max-height:calc(100vh - var(--hknav,56px));max-height:calc(100dvh - var(--hknav,56px));overflow-y:auto}
 img,svg,video,canvas{max-width:100%}
 [data-hkp]{display:none!important}
@@ -304,9 +306,9 @@ if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez p
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
 var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
   glossary:'slowniczek.html',secrets:'secrets.html',kosmoradar:'kosmoradar.html',models:'modele3d.html',companies:'firmy.html',families:'rodziny.html',goals:'goals.html',printshops:'printshops.html',ships:'statek.html'};
-var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
+var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['ships','SHIP FILES'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
-  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
+  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','LIFE GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
 var TU={start:'archive',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',families:'families',goals:'goals',ships:'ships',glossary:'glossary',secrets:'secrets'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -335,7 +337,8 @@ var back=document.getElementById('way-back'), zSamej=false;
 try{zSamej=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
 if(!zSamej&&history.length<2)back.disabled=true;
 back.addEventListener('click',function(){if(zSamej||history.length>1)history.back();else location.href=SITE});
-if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
+if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();if(D==='ships'&&location.hash.length>1){location.href='statek.html';return}   /* z teczki statku nazwa działu wraca do listy */
+  try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
 var ob=document.getElementById('drawer-open');
 function zamknij(){dr.classList.remove('open');sc.classList.remove('open');dr.setAttribute('aria-hidden','true');ob.setAttribute('aria-expanded','false');b.style.overflow=''}
 ob.addEventListener('click',function(){dr.classList.add('open');sc.classList.add('open');dr.setAttribute('aria-hidden','false');ob.setAttribute('aria-expanded','true');b.style.overflow='hidden';try{document.getElementById('drawer-close').focus()}catch(e){}});
@@ -1746,7 +1749,7 @@ $('katy').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)
   let a=k[1]; while(a-az>Math.PI)a-=2*Math.PI; while(az-a>Math.PI)a+=2*Math.PI;
   if(ruch)cel=[a,k[2]]; else{az=a;el=k[2]}});
 
-function rozmiarOkna(){const w=innerWidth,h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h}
+function rozmiarOkna(){const w=innerWidth,h=innerHeight,K=$('karta'),z=w>=900&&K.classList.contains('otw')?K.offsetWidth:0;R.setSize(w,h,false);cam.aspect=w/h;if(z)cam.setViewOffset(w,h,z/2,0,w,h);else cam.clearViewOffset()}   // otwarty panel z boku: środek widoku = środek wolnego miejsca
 addEventListener('resize',rozmiarOkna); rozmiarOkna();
 let celPan=null, celZoom=1;
 (function petla(t){
@@ -1896,9 +1899,11 @@ function kartaPub(u,klasa){
   <h3>📐 Dimensions</h3><table>${w.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>
   ${u.blok?'<h3>🚪 Rooms and chambers</h3><ul>'+u.elementy.filter(e=>e.typ==='pokoj'&&e.nazwa&&!e.cichy).map(e=>`<li><b>${esc(e.nazwa)}</b>${e.opis?': '+esc(e.opis):''}</li>`).join('')+'</ul>':''}
   <p class="dim">${u.blok?'Tap a room to see what it is. ':''}Shape from the Himiko engine data (shipyard plans). Drag to rotate, pinch or scroll to zoom, move with two fingers.</p>`;
-  $('zamknij').onclick=()=>$('karta').classList.remove('otw');
+  $('zamknij').onclick=()=>panelDanych(false);
 }
-$('infoBtn').onclick=()=>$('karta').classList.toggle('otw');
+const panelDanych=on=>{$('karta').classList.toggle('otw',on);rozmiarOkna()};
+$('infoBtn').onclick=()=>panelDanych();
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('karta').classList.contains('otw')){panelDanych(false);$('infoBtn').focus()}});
 
 /* ---------- tło, wydech ---------- */
 $('tlo').onclick=()=>{tlo={czarne:'szare',szare:'gwiazdy',gwiazdy:'czarne'}[tlo];scene.background.set(TLA[tlo]);gwiazdy.visible=tlo==='gwiazdy';$('tlo').textContent=T('Tło: '+tlo,'Background: '+TLA_EN[tlo])};
@@ -1910,7 +1915,7 @@ $('wydech').onclick=()=>{const b=$('wydech');b.classList.toggle('on');const on=b
 let pobieranie=null; (async()=>{try{pobieranie=window.claude?await window.claude.use('downloads'):null}catch(e){pobieranie=null}})();
 function zrzut(typ){
   const w0=innerWidth,h0=innerHeight, W2=2560, H2=Math.round(W2*h0/w0);
-  R.setPixelRatio(1); R.setSize(W2,H2,false); ustawKamere(); R.render(scene,cam);
+  R.setPixelRatio(1); R.setSize(W2,H2,false); cam.clearViewOffset(); ustawKamere(); R.render(scene,cam);
   return new Promise(res=>canvas.toBlob(b=>{R.setPixelRatio(Math.min(devicePixelRatio,2));rozmiarOkna();res(b)},typ,0.95));
 }
 function nakladka(blob){const r=new FileReader();r.onload=()=>{$('nakImg').src=r.result;$('nakladka').style.display='flex'};r.readAsDataURL(blob)}

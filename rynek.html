@@ -92,7 +92,7 @@ a.karta{color:inherit;text-decoration:none}a.karta:hover{background:#1a1e24}.kar
 .hk-akcje{display:inline-flex;gap:6px;flex-wrap:wrap;vertical-align:middle;margin-left:6px}
 .hk-akcje a{display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:0 10px;border-radius:999px;border:1px solid var(--hk-acc);color:var(--hk-ink)!important;
   background:transparent;text-decoration:none;font:600 14px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;white-space:nowrap}
-.hk-akcje a.hk-glowny{background:var(--hk-acc);color:#fff!important}
+.hk-akcje a.hk-glowny{background:var(--hk-acc);color:var(--hk-na-acc,#fff)!important}
 td.hk-akcje-td{white-space:nowrap}@media (min-width:641px){td.hk-akcje-td .hk-akcje{flex-wrap:nowrap}}   /* na komputerze wiersz rejestru jest niski: przyciski stoją obok siebie */
 abbr.hk-skr{text-decoration:underline dotted;text-underline-offset:2px;cursor:help}
 a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-acc);text-underline-offset:2px}
@@ -109,7 +109,7 @@ a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-a
 #hk-about .hk-abt{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;min-width:0}#hk-about .hk-abt b{font-weight:600}
 #hk-about>summary small{color:var(--hk-dim);font:400 14px/1.3 Barlow,system-ui,sans-serif}
 #hk-about>summary:focus-visible{outline:2px solid var(--hk-acc);outline-offset:-2px}
-#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
+#hk-about .hk-ab{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;padding:4px max(12px,env(safe-area-inset-left)) 14px;max-width:1400px;margin:0 auto}
 #hk-about section{background:#1b1f25;border:1px solid var(--hk-line);border-radius:12px;padding:10px 12px;display:block;margin:0}
 #hk-about h2{font:600 17px/1.2 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;margin:0 0 8px;padding:0;color:var(--hk-ink);letter-spacing:0;text-transform:none;border:0}
 #hk-about ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
@@ -120,7 +120,7 @@ a.hk-os{color:inherit;text-decoration:underline;text-decoration-color:var(--hk-a
 #hk-about li .z i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px}
 #hk-about a{color:var(--hk-ink);text-decoration:underline;text-underline-offset:2px}
 #hk-about .hk-abz{grid-column:1/-1;display:flex;justify-content:flex-end}
-#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:#fff;font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
+#hk-about .hk-abz button{min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--hk-acc);background:var(--hk-acc);color:var(--hk-na-acc,#fff);font:600 15px/1 'Barlow Condensed','Arial Narrow',system-ui,sans-serif;cursor:pointer}
 body[data-hk=models] #hk-about{position:fixed;left:0;right:0;top:var(--hknav,56px);max-height:calc(100vh - var(--hknav,56px));max-height:calc(100dvh - var(--hknav,56px));overflow-y:auto}
 img,svg,video,canvas{max-width:100%}
 [data-hkp]{display:none!important}
@@ -331,9 +331,9 @@ if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez p
 var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
 var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
   glossary:'slowniczek.html',secrets:'secrets.html',kosmoradar:'kosmoradar.html',models:'modele3d.html',companies:'firmy.html',families:'rodziny.html',goals:'goals.html',printshops:'printshops.html',ships:'statek.html'};
-var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['register','THE REGISTERS'],
+var NAZWA={start:['archive','THE WARM ARCHIVE'],people:['people','PEOPLE'],ships:['ships','SHIP FILES'],
   units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
-  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
+  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','LIFE GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
 var TU={start:'archive',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',families:'families',goals:'goals',ships:'ships',glossary:'glossary',secrets:'secrets'}[D]||'';
 function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -362,7 +362,8 @@ var back=document.getElementById('way-back'), zSamej=false;
 try{zSamej=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
 if(!zSamej&&history.length<2)back.disabled=true;
 back.addEventListener('click',function(){if(zSamej||history.length>1)history.back();else location.href=SITE});
-if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
+if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();if(D==='ships'&&location.hash.length>1){location.href='statek.html';return}   /* z teczki statku nazwa działu wraca do listy */
+  try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
 var ob=document.getElementById('drawer-open');
 function zamknij(){dr.classList.remove('open');sc.classList.remove('open');dr.setAttribute('aria-hidden','true');ob.setAttribute('aria-expanded','false');b.style.overflow=''}
 ob.addEventListener('click',function(){dr.classList.add('open');sc.classList.add('open');dr.setAttribute('aria-hidden','false');ob.setAttribute('aria-expanded','true');b.style.overflow='hidden';try{document.getElementById('drawer-close').focus()}catch(e){}});
