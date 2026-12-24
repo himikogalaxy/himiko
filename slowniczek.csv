@@ -23,15 +23,15 @@ COM,Communications,łączność,skill (level 1–10),umiejętność (poziom 1–
 COO,Cooking,gotowanie,skill (level 1–10),umiejętność (poziom 1–10),skill
 CRY,Ciphers,szyfry,skill (level 1–10),umiejętność (poziom 1–10),skill
 CWN,Concord World News,Concord World News,the news channel of this world; nobody seals its news,kanał wiadomości tego świata; jego wiadomości nikt nie pieczętuje,world
-CY,Fast courier / yacht,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+CY,Fast courier / yacht,,"ship class code, e.g. PSV-CY-9602 (Merlin)","kod klasy statku, np. PSV-CY-9602 (Merlin)",ship class
 CZ,Czechia,Czechy,country code (people numbers),kod kraju (numery ludzi),country
 DE,Germany,Niemcy,country code (people numbers),kod kraju (numery ludzi),country
 DK,Denmark,Dania,country code (people numbers),kod kraju (numery ludzi),country
-DNB,Deneb,Deneb,people born on Deneb,ludzie urodzeni na Deneb,unit code
+DNB,Deneb,Deneb,people born on the planet Deneb,ludzie urodzeni na planecie Deneb,unit code
 DOC,Medical doctor,lekarz,skill (level 1–10),umiejętność (poziom 1–10),skill
-DR,Scout drone,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+DR,Scout drone,,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 DRV,Ground vehicles,pojazdy naziemne,skill (level 1–10),umiejętność (poziom 1–10),skill
-EB,Electric barge,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+EB,Electric barge,,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 EE,Estonia,Estonia,country code (people numbers),kod kraju (numery ludzi),country
 EG,Egypt,Egipt,country code (people numbers),kod kraju (numery ludzi),country
 ELE,Electronics,elektronika,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -40,12 +40,12 @@ ES,Spain,Hiszpania,country code (people numbers),kod kraju (numery ludzi),countr
 ET,Ethiopia,Etiopia,country code (people numbers),kod kraju (numery ludzi),country
 EVA,extravehicular activity,wyjście w próżnię,work outside the ship (also a skill),praca poza statkiem (też umiejętność),technology
 EVA,Spacewalk,praca w próżni,skill (level 1–10),umiejętność (poziom 1–10),skill
-FC,Charter freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+FC,Charter freighter,,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 FIR,Firefighting,gaszenie pożarów (dodatkowa funkcja: strażak pokładowy),skill (level 1–10),umiejętność (poziom 1–10),skill
-FK,Colony freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+FK,Colony freighter,,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 FR,France,Francja,country code (people numbers),kod kraju (numery ludzi),country
-FS,Slow freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-FT,"Space fighter, interceptor",,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+FS,Slow freighter,,"ship class code, e.g. PSV-FS-2093 (Mainstay)","kod klasy statku, np. PSV-FS-2093 (Mainstay)",ship class
+FT,"Space fighter, interceptor",,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 Fog,the Fog (Time of the Fog),Mgła,"58–56 BTR (2027–2028), the years when people stopped trusting their screens; the Books begin there","58–56 BTR (2027–2028), lata, w których ludzie przestali ufać swoim ekranom; od nich zaczynają się Księgi",world
 GB,United Kingdom,Wielka Brytania,country code (people numbers),kod kraju (numery ludzi),country
 GCR,galactic cosmic rays,promieniowanie kosmiczne,the radiation of deep space,promieniowanie dalekiego kosmosu,technology
@@ -53,7 +53,7 @@ GH,Ghana,Ghana,country code (people numbers),kod kraju (numery ludzi),country
 GR,Greece,Grecja,country code (people numbers),kod kraju (numery ludzi),country
 HLM,Ship helm,sterowanie okrętem,skill (level 1–10),umiejętność (poziom 1–10),skill
 HR,Croatia,Chorwacja,country code (people numbers),kod kraju (numery ludzi),country
-HT,Helium tanker,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+HT,Helium tanker,,"ship class code, e.g. PSV-HT-9407 (Suiren)","kod klasy statku, np. PSV-HT-9407 (Suiren)",ship class
 HU,Hungary,Węgry,country code (people numbers),kod kraju (numery ludzi),country
 Himiko,Himiko,Himiko,the galaxy on the far side of the Rift: one galaxy with three old cores,galaktyka po drugiej stronie Szczeliny: jedna galaktyka z trzema starymi jądrami,world
 ID,Indonesia,Indonezja,country code (people numbers),kod kraju (numery ludzi),country
@@ -72,10 +72,10 @@ Kosmoradar,Kosmoradar,Kosmoradar,the live map of the Solar System with every kno
 Kr,Credit,Kredyt,the one currency of the world,jedyna waluta świata,measure
 L1,Lagrange point 1,punkt Lagrange'a L1,balance point between Earth and Moon,punkt równowagi między Ziemią a Księżycem,place
 LB,Lebanon,Liban,country code (people numbers),kod kraju (numery ludzi),country
-LD,Surface lander,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+LD,Surface lander,,"ship class code, e.g. PSV-LD-4344 (Houtu)","kod klasy statku, np. PSV-LD-4344 (Houtu)",ship class
 LEO,low Earth orbit,niska orbita okołoziemska,orbit inside Earth's magnetic shield,orbita pod osłoną pola magnetycznego Ziemi,place
-LF,Light freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-LN,Liner,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+LF,Light freighter,,"ship class code, e.g. PSV-LF-485 (Hongyun)","kod klasy statku, np. PSV-LF-485 (Hongyun)",ship class
+LN,Liner,,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 LOG,Logistics,logistyka,skill (level 1–10),umiejętność (poziom 1–10),skill
 LS-EX,Excavator,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-EX-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-EX-1)",vehicle
 LS-LD,Loader,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-LD-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-LD-1)",vehicle
@@ -84,7 +84,7 @@ LS-TG,Lander tug,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-TG-1
 LS-UR,Utility rover,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-UR-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-UR-1)",vehicle
 LSU,Life support,podtrzymanie życia,skill (level 1–10),umiejętność (poziom 1–10),skill
 Lapsed,Lapsed,Wygasła,transaction card not sealed within a year of its signature,karta transakcji bez pieczęci przez rok od podpisu,world
-MB,Mining barge,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+MB,Mining barge,,"ship class code, e.g. PSV-MB-5274 (Ryugu)","kod klasy statku, np. PSV-MB-5274 (Ryugu)",ship class
 MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pikowana folia na zbiornikach,technology
 MX,Mexico,Meksyk,country code (people numbers),kod kraju (numery ludzi),country
 MY,Malaysia,Malezja,country code (people numbers),kod kraju (numery ludzi),country
@@ -92,22 +92,22 @@ NAV,Navigation,nawigacja,skill (level 1–10),umiejętność (poziom 1–10),ski
 NDT,non-destructive testing,badania nieniszczące,checking a part for hidden cracks without cutting it open,szukanie ukrytych pęknięć w części bez jej rozcinania,technology
 NEP,nuclear electric propulsion,napęd jądrowo-elektryczny,reactor + plasma thrusters,reaktor i silniki plazmowe,technology
 NG,Nigeria,Nigeria,country code (people numbers),kod kraju (numery ludzi),country
-NH,Nuclear thermal hauler,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+NH,Nuclear thermal hauler,,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
 NL,Netherlands,Holandia,country code (people numbers),kod kraju (numery ludzi),country
 NO,Norway,Norwegia,country code (people numbers),kod kraju (numery ludzi),country
 NTR,nuclear thermal rocket,napęd jądrowo-cieplny,drive heating hydrogen in a reactor,napęd grzejący wodór w reaktorze,technology
-OT,Orbital tug,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+OT,Orbital tug,,"ship class code, e.g. PSV-OT-6330 (Niulang)","kod klasy statku, np. PSV-OT-6330 (Niulang)",ship class
 Opening,the Opening,Otwarcie,"the night the Rift appeared, 0·000 ATR (19 October 2084); the count After the Rift starts the next day","noc, w której pojawiła się Szczelina, 0·000 ATR (19.10.2084); rachuba po Szczelinie zaczyna się dnia następnego",world
 Opening of the Card,the Opening of the Card,Otwarcie Karty,"a habit of the Order: before writing, the Chronicler sits still until the card in his head is clean (not the night of the Rift)","zwyczaj Zakonu: przed pisaniem Kronikarz siedzi bez ruchu, aż karta w głowie będzie czysta (to nie noc Szczeliny)",world
 Order of Archivists,Order of Archivists,Zakon Archiwistów,the order that writes down what happened and seals it; also simply “the Order”,"zakon, który zapisuje, co się stało, i pieczętuje zapisy; krótko: Zakon",world
-PC,Patrol cutter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+PC,Patrol cutter,,"ship class code, e.g. PSV-PC-1958 (Vigil)","kod klasy statku, np. PSV-PC-1958 (Vigil)",ship class
 PE,Peru,Peru,country code (people numbers),kod kraju (numery ludzi),country
 PH,Philippines,Filipiny,country code (people numbers),kod kraju (numery ludzi),country
 PHY,Physics,fizyka,skill (level 1–10),umiejętność (poziom 1–10),skill
 PK,Pakistan,Pakistan,country code (people numbers),kod kraju (numery ludzi),country
-PK,Passenger packet,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+PK,Passenger packet,,"ship class code, e.g. PSV-PK-8876 (Meridian)","kod klasy statku, np. PSV-PK-8876 (Meridian)",ship class
 PL,Poland,Polska,country code (people numbers),kod kraju (numery ludzi),country
-PR,Prospecting vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+PR,Prospecting vessel,,"ship class code, e.g. PSV-PR-6395 (Stonechat)","kod klasy statku, np. PSV-PR-6395 (Stonechat)",ship class
 PSV,Private Space Vessel,prywatny statek kosmiczny,hull prefix of every private company,przedrostek burtowy wszystkich firm prywatnych,ship prefix
 PY,Paraguay,Paragwaj,country code (people numbers),kod kraju (numery ludzi),country
 RCS,reaction control system,silniczki manewrowe,small thrusters for turning and docking,małe silniczki do obracania i dokowania,technology
@@ -119,25 +119,25 @@ Recorded,Recorded,Zapisane,the Warm Archive has already counted this day: it hap
 Research Bureau,Solar Research Bureau,Research Bureau,the scientific institution that studies the Rift and seals the instruments on this site,"instytucja naukowa, która bada Szczelinę i pieczętuje instrumenty na tej stronie",world
 Rift,the Rift,Szczelina,"the crack in the sky, 75 AU from the Sun; the Order calls it the Seam (the same thing); it appeared on the night of the Opening, 0·000 ATR (19 October 2084)","pęknięcie na niebie, 75 AU od Słońca; Zakon nazywa je Szwem (to samo); pojawiło się w noc Otwarcia, 0·000 ATR (19.10.2084)",world
 SA,Saudi Arabia,Arabia Saudyjska,country code (people numbers),kod kraju (numery ludzi),country
-SC,Atmospheric mining aerospacecraft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+SC,Atmospheric mining aerospacecraft,,"ship class code, e.g. PSV-SC-1557 (Bifang)","kod klasy statku, np. PSV-SC-1557 (Bifang)",ship class
 SCR,Small craft and fighters,pilotaż małych jednostek i myśliwców,skill (level 1–10),umiejętność (poziom 1–10),skill
 SE,Sweden,Szwecja,country code (people numbers),kod kraju (numery ludzi),country
 SEC,Security,ochrona,skill (level 1–10),umiejętność (poziom 1–10),skill
 SG,Singapore,Singapur,country code (people numbers),kod kraju (numery ludzi),country
 SN,Senegal,Senegal,country code (people numbers),kod kraju (numery ludzi),country
 SOC,People,ludzie i rozmowa,skill (level 1–10),umiejętność (poziom 1–10),skill
-ST,Supply tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-SV,Long-range survey vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+ST,Supply tender,,"ship class code, e.g. USS-ST-2686 (Kittiwake)","kod klasy statku, np. USS-ST-2686 (Kittiwake)",ship class
+SV,Long-range survey vessel,,"ship class code, e.g. UNS-SV-9153 (Halley)","kod klasy statku, np. UNS-SV-9153 (Halley)",ship class
 Sealed,Sealed,Zapieczętowana,transaction card checked in person by a Sealkeeper,karta transakcji sprawdzona na miejscu przez Pieczętnika,world
 Sealkeeper,Sealkeeper,Pieczętnik,a member of the Order who checks a large transaction in person and seals its card,"człowiek Zakonu, który sprawdza dużą transakcję na miejscu i pieczętuje jej kartę",world
 Seam,the Seam,Szew,the Order's name for the Rift (the same thing),nazwa Szczeliny używana przez Zakon (to samo),world
 Signed only,Signed only,Tylko podpisana,"transaction card with signatures, still waiting for its Sealkeeper","karta transakcji z podpisami, która czeka na Pieczętnika",world
 TH,Thailand,Tajlandia,country code (people numbers),kod kraju (numery ludzi),country
-TN,Survey craft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+TN,Survey craft,,"ship class code, e.g. UNS-TN-8846 (Tern)","kod klasy statku, np. UNS-TN-8846 (Tern)",ship class
 TR,Turkey,Turcja,country code (people numbers),kod kraju (numery ludzi),country
 TRL,technology readiness level,poziom gotowości technologii,NASA scale from 1 (the principle is known) to 9 (proven in real use),skala NASA od 1 (znana zasada) do 9 (sprawdzone w użyciu),technology
 TW,Taiwan,Tajwan,country code (people numbers),kod kraju (numery ludzi),country
-TX,Orbital taxi and courier,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+TX,Orbital taxi and courier,,"ship class code, e.g. PSV-TX-293 (Voyager)","kod klasy statku, np. PSV-TX-293 (Voyager)",ship class
 Twin Books,Twin Books,Bliźniacze Księgi,"the money register, written twice: in the ledger of the Charter Bank and in the copy of the Order",rejestr pieniędzy pisany dwa razy: w księdze Charter Bank i w kopii Zakonu,world
 UA,Ukraine,Ukraina,country code (people numbers),kod kraju (numery ludzi),country
 UN,United Nations,Organizacja Narodów Zjednoczonych,the old union of the states of Earth; the governments paid for the UNS Halley through it,dawny związek państw Ziemi; przez niego rządy zapłaciły za UNS Halley,world

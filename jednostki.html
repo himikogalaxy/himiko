@@ -18,7 +18,7 @@ a{color:var(--accent)}
 .mini{border-collapse:collapse;font-size:.84rem;width:100%}
 .mini th,.mini td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:normal}
 .blad{color:#b3261e}
-.hist{list-style:none;margin:0;padding:0}details.dlugi>summary{cursor:pointer;padding:11px 0;min-height:44px;box-sizing:border-box}
+.hist{list-style:none;margin:0;padding:0}.hist:has(+details[open]){display:none}details.dlugi>summary{cursor:pointer;padding:11px 0;min-height:44px;box-sizing:border-box}
 .hist li{display:grid;grid-template-columns:minmax(5.6em,max-content) 1.6em 1fr;gap:6px;padding:5px 0;border-bottom:1px solid rgba(128,128,128,.18);align-items:start}
 .hist li.w2{font-weight:600}.hist li.w3{font-weight:700;background:rgba(224,100,47,.12);border-radius:6px}.hist .d{font-size:max(var(--hk-min,0px),.85em)}.hist .d small{display:block;opacity:.6;font-size:max(var(--hk-min,0px),.8em);font-weight:400;white-space:nowrap}
 .hist .pl{display:block;opacity:.7;font-weight:400;font-size:max(var(--hk-min,0px),.88em)}.hist details summary{cursor:pointer;padding:6px 0;opacity:.8}
@@ -541,7 +541,8 @@ async function histHtml(id,ludzka){const H=razAwaria((await csv('historia.csv'))
  const li=x=>`<li class="w${esc(x.waga)}${x.tajne==='tak'?' tajne':''}"><span class="d">${esc(x.data_atr)}<small>${zie(x.data)}</small></span><span>${HIK[x.rodzaj]||'•'}</span><span>${esc(krajN(x.tekst))}${x.tekst_pl&&x.tekst_pl!==x.tekst?'<span class="pl">'+esc(x.tekst_pl)+'</span>':''}${x.tajne==='tak'?'<span class="badge">TAJNE</span>':''}</span></li>`;
  const wazne=H.filter(x=>+x.waga>=2),drob=H.filter(x=>+x.waga<2);
  return sec(`${tyt} (${H.length})`,'<ul class="hist">'+(wazne.length?wazne.map(li).join(''):'')+'</ul>'+(drob.length?`<details${wazne.length?'':' open'}><summary>${wazne.length?'show all [pokaż wszystko]':'minor entries [drobne wpisy]'} (${(wazne.length?H:drob).length})</summary><ul class="hist">${(wazne.length?H:drob).map(li).join('')}</ul></details>`:''))}
-function sec(t,b,tajny){return `<div class="sec${tajny?' tajne-blok':''}"><h3>${t}${tajny?'<span class="badge">TAJNE</span>':''}</h3>${b}</div>`}
+const BRAK='<p class="note">brak</p>';
+function sec(t,b,tajny){return window.HK_PUB&&b===BRAK?'':`<div class="sec${tajny?' tajne-blok':''}"><h3>${t}${tajny?'<span class="badge">TAJNE</span>':''}</h3>${b}</div>`}
 const kr=n=>n.toLocaleString('pl-PL',{useGrouping:'always'})+' Kr';   // bez „always” polski zapis zostawia „5730 Kr” obok „16 310 Kr” (Z1489)
 const IKONA={SYS:'🌌',PLAN:'🪐',CITY:'🏙️',STN:'🛰️',SHIP:'🚀',CORP:'🏢',SOLE:'🏢',BANK:'🏢',CLR:'🏢',MOD:'⚙️',ITEM:'📦',ANIM:'🐾',VEH:'🚙'};
 const rodz=j=>j.rodzaj==='planet'&&/^(The|A) dwarf planet\b/.test(j.uwaga||'')?'dwarf planet':j.rodzaj;   
@@ -718,7 +719,7 @@ async function teczka(q){
   h+=sec('🕵️ Tajemnice',b,true)}
  {const kw=my('kwaterunek.csv','osoba').sort((a,b)=>(b.od_data||'').localeCompare(a.od_data||''));const MZ=Object.fromEntries(D['mieszkania.csv'].map(m=>[m.adres,m]));const teraz=kw.find(k=>!k.do_data&&k.adres);
   const wsp=teraz?D['kwaterunek.csv'].filter(k=>!k.do_data&&k.adres===teraz.adres&&k.osoba!==id):[];
-  let b=teraz?`<p>🏠 <b>${esc(teraz.adres)}</b> <span class="note">${esc((MZ[teraz.adres]||{}).typ||'')} · ${esc((MZ[teraz.adres]||{}).m2||'')} m² · od ${esc(teraz.od_atr)}</span></p>`+(wsp.length?`<p class="note">mieszka z: ${wsp.map(k=>lnk(k.osoba)).join(', ')}</p>`:''):'<p class="note">bez adresu</p>';
+  let b=teraz?`<p>🏠 <b>${esc(teraz.adres)}</b> <span class="note">${esc(((MZ[teraz.adres]||{}).typ||'').replace(/\b(cabin|flat|berth)s\b/i,'$1').replace(/, reserve$/,''))} · ${esc((MZ[teraz.adres]||{}).m2||'')} m² · od ${esc(teraz.od_atr)}</span></p>`+(wsp.length?`<p class="note">mieszka z: ${wsp.map(k=>lnk(k.osoba)).join(', ')}</p>`:''):'<p class="note">bez adresu</p>';
   b=`<p>🏠 <b>Adres stały</b>: ${teraz?esc(teraz.adres):'—'}</p><p>📍 <b>Miejsce przebywania</b>: ${gdzieTeraz(p,J)}</p>`+b;   
   if(kw.length>1)b+='<p><b>Historia adresów</b></p>'+tab(kw,['adres','od_atr','do_atr','zrodlo']);
   h+=sec('Adres [kwaterunek]',b)}
@@ -728,16 +729,17 @@ async function teczka(q){
  h+=sec('Umiejętności',tab(my('ludzie_umiejetnosci.csv').map(x=>Object.assign({},x,{nazwa:UM[x.kod]||''})),window.HK_PUB?['nazwa','poziom','premia','uwaga']:['kod','nazwa','poziom','premia','uwaga'],x=>x.uwaga==='hidden'));
  h+=sec('Wykształcenie',my('ludzie_wyksztalcenie.csv').map(x=>'<p>'+esc(x.wyksztalcenie)+'</p>').join('')||'<p class="note">brak</p>');
  const lifeJ=Object.assign({},life);delete lifeJ.numer;const hid=lifeJ.reputacja_ukryta;
- if(window.HK_PUB)delete lifeJ.wyznanie_id;h+=sec('Życie, zdrowie, morale',kv(lifeJ));
+ if(window.HK_PUB)delete lifeJ.wyznanie_id;if(window.HK_PUB&&/^(ranny|chory)$/.test(p.status)&&lifeJ.zdrowie==='Good')lifeJ.zdrowie='recovering';   // „injured” i „health: Good” w jednej teczce (Z1607)
+ h+=sec('Życie, zdrowie, morale',kv(lifeJ));
  h+=sec('Rodzina na Ziemi',tab(my('krewni_ziemia.csv','krewny_osoby'),['imie','nazwisko','relacja','data_urodzenia','zyje','gdzie','uwaga']));
  const rod=my(''); if(rod.length)h+=sec('Parenthood (blood ties)',kv(rod[0]),true);
  h+=sec('Relacje',tab(rel,['z_kim','typ','sila_1_5','jawne','od_kiedy','para'],x=>x.jawne==='nie'));
  const ci=window.HK_PUB?cialoEN(my('ludzie_cialo.csv')[0],my('ludzie_ulepszenia.csv').map(x=>D['ulepszenia.csv'].find(u=>u.id===x.ulepszenie)).filter(Boolean)):my('ludzie_cialo.csv')[0];h+=sec('Ciało i ulepszenia',(ci?kv(ci,new Set(['numer'])):'')+(window.HK_PUB&&ci?'':tab(my('ludzie_ulepszenia.csv'),['ulepszenie','uwaga'],x=>/hidden|ukryt|illegal|nielegal/i.test(x.uwaga||''))));
- {const dw=my('ludzie_dawka.csv')[0];if(dw){const pr=+dw.dawka_kariera_msv/6;h+=sec('Promieniowanie [radiation]',kv({dawka_kariera:(+dw.dawka_kariera_msv).toFixed(1)+' mSv ('+pr.toFixed(0)+' % limitu 600 mSv)',dawka_w_roku:(+dw.dawka_rok_msv).toFixed(1)+' mSv ('+dw.rok+')',dzis:window.HK_PUB&&!dw.miejsce?'not counted yet':(dw.dawka_dzis_msv||'–')+' mSv/dzień, '+(window.HK_PUB&&DAWKA_EN[dw.miejsce]||dw.miejsce||'–'),ryzyko_raka:'+'+(+dw.ryzyko_raka_proc).toFixed(2)+' %',[window.HK_PUB?'counted_since':'uwaga']:dw.uwaga}))}}   
+ {const dw=my('ludzie_dawka.csv')[0];if(dw){const pr=+dw.dawka_kariera_msv/6;h+=sec('Promieniowanie [radiation]',kv({dawka_kariera:(+dw.dawka_kariera_msv).toFixed(1)+' mSv ('+(pr<1?'<1':pr.toFixed(0))+' % limitu 600 mSv)',dawka_w_roku:(+dw.dawka_rok_msv).toFixed(1)+' mSv ('+dw.rok+')',dzis:window.HK_PUB&&!dw.miejsce?'not counted yet':(dw.dawka_dzis_msv?(+dw.dawka_dzis_msv).toFixed(2):'–')+' mSv/dzień, '+(window.HK_PUB&&DAWKA_EN[dw.miejsce]||dw.miejsce||'–'),ryzyko_raka:+dw.ryzyko_raka_proc<.005?'<0.01 %':'+'+(+dw.ryzyko_raka_proc).toFixed(2)+' %',[window.HK_PUB?'counted_since':'uwaga']:dw.uwaga}))}}   
  const za=my('ludzie_zaslugi.csv')[0];if(window.HK_PUB&&za&&za.odznaczenia)za.odznaczenia=za.odznaczenia.split(/\s+/).map(k=>(D['odznaczenia.csv'].find(o=>o.id===k)||{}).nazwa_en||k).join(', ');   // „Long Voyage Star”, nie „LVS”
- h+=sec('Zasługi',za?kv(za,new Set(['numer'])):'<p class="note">brak</p>');
+ h+=sec('Zasługi',za&&!(window.HK_PUB&&Object.entries(za).every(([k,v])=>k==='numer'||!v||v==='0'))?kv(za,new Set(['numer'])):BRAK);   // same zera (dziecko: „completed missions 0”) to pusta część (Z1607)
  h+=sec('Kufer (przedmioty)',tab(my('przedmioty.csv'),['przedmiot','ilosc','wartosc_kr','gdzie','jawne'],x=>x.jawne==='nie'));
- if(konto){h+=sec('Konto jawne',kv({pracodawca:konto.pracodawca,pensja_brutto:kr(+konto.pensja_brutto),podatek:konto.podatek_proc+(window.HK_PUB?'\u00a0%':'%'),koszty_zycia:kr(+konto.koszty_zycia),konto:kr(+konto.konto),oszczednosci:kr(+konto.oszczednosci),inwestycje:kr(+konto.inwestycje),nieruchomosc:konto.nieruchomosc,zamrozone:konto.zamrozone&&+konto.zamrozone?kr(+konto.zamrozone):''})+(dl.length?'<p><b>Długi</b></p>'+tab(window.HK_PUB?dl.map(q=>Object.assign({},q,{kwota:kr(+q.kwota),oprocentowanie_roczne:q.oprocentowanie_roczne+' %',rata_mies:kr(+q.rata_mies)})):dl,['rodzaj','kwota','oprocentowanie_roczne','rata_mies']):''))}
+ if(konto&&!(window.HK_PUB&&/^(none)?$/.test(konto.pracodawca)&&!konto.nieruchomosc&&!dl.length&&![konto.pensja_brutto,konto.koszty_zycia,konto.konto,konto.oszczednosci,konto.inwestycje,konto.zamrozone].some(x=>+x))){h+=sec('Konto jawne',kv({pracodawca:konto.pracodawca,pensja_brutto:kr(+konto.pensja_brutto),podatek:konto.podatek_proc+(window.HK_PUB?'\u00a0%':'%'),koszty_zycia:kr(+konto.koszty_zycia),konto:kr(+konto.konto),oszczednosci:kr(+konto.oszczednosci),inwestycje:kr(+konto.inwestycje),nieruchomosc:konto.nieruchomosc,zamrozone:konto.zamrozone&&+konto.zamrozone?kr(+konto.zamrozone):''})+(dl.length?'<p><b>Długi</b></p>'+tab(window.HK_PUB?dl.map(q=>Object.assign({},q,{kwota:kr(+q.kwota),oprocentowanie_roczne:q.oprocentowanie_roczne+' %',rata_mies:kr(+q.rata_mies)})):dl,['rodzaj','kwota','oprocentowanie_roczne','rata_mies']):''))}
  {const [TL,AK,SZ]=await Promise.all([csv('ludzie_talenty.csv'),csv(''),csv('szkolenia.csv')]);   
   const t=TL.filter(x=>x.numer===id),a=AK.filter(x=>x.numer===id),z=SZ.filter(x=>x.osoba===id),zr=t.some(x=>x.zrodlo);   // źródło talentu jest tylko prywatnie
   h+=sec('🎯 Talents [talenty]'+(t.length||!window.HK_PUB?` (${t.length})`:''),(t.length?'<table class="mini"><thead><tr><th></th><th>umiejętność</th>'+(zr?'<th>skąd</th>':'')+'<th>od</th><th>sufit</th></tr></thead><tbody>'+t.map(x=>{const u=x.jawne!=='tak',sf=x.rodzaj==='talent'?10:Math.max(2,4-(+x.poglebienia||0));
