@@ -1,6 +1,6 @@
 szablon,kod_klasy,wzor,rodzaj,typ,wielkosc,masa_sucha_t,masa_pelna_t,predkosc_spalin_kms,ludzie,ludzie_opis,ladunek_t,zapasy_dni,obsada,uwaga
 Survey Vessel,SV,Halley,ship,Long-range survey vessel,large,18000,38000,20000,80,"80 (crew, scientists, Defense, the Order)",,360,,
-Tender,TN,Tern,ship,Tender,craft,,,,2,2,,,,
+Survey craft,TN,Tern,ship,Survey craft,craft,,,,2,2,,,,
 Supply Tender,ST,Kittiwake,ship,Supply tender,small,600,1374,20000,14,8 crew + 6 Defense Bureau (squad: Sergeant + 5),150,200,,
 Slow Freighter,FS,Long Patience,ship,Slow freighter,medium,1200,1982,10000,6,6 crew + 28 in Slow Sleep Berths,800,250,,
 Charter Freighter,FC,Pelagia,ship,Charter freighter,medium,2000,3368,10000,14,14 crew + 17 passengers,1500,250,,

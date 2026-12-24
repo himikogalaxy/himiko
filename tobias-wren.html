@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en"><head><link rel="canonical" href="https://himiko.world/tobias-wren.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="dark"><title>Tobias Wren — Chronicles of Himiko</title><meta name="description" content="Elias Marden, Chronicler of the Order, writes about the man who kept the list. Tobias Wren came into my papers without a name. In the summer of Year One I…"><meta name="hk-osobna" content="heroes"><meta property="og:site_name" content="Chronicles of Himiko"><meta property="og:type" content="article"><meta property="og:url" content="https://himiko.world/tobias-wren.html"><meta property="og:title" content="Tobias Wren — Chronicles of Himiko"><meta property="og:description" content="Elias Marden, Chronicler of the Order, writes about the man who kept the list. Tobias Wren came into my papers without a name. In the summer of Year One I…"><meta name="twitter:title" content="Tobias Wren — Chronicles of Himiko"><meta name="twitter:description" content="Elias Marden, Chronicler of the Order, writes about the man who kept the list. Tobias Wren came into my papers without a name. In the summer of Year One I…"><meta property="og:image" content="https://himiko.world/portrety/GB-0005.jpg"><meta property="og:image:alt" content="Tobias Wren"><meta name="twitter:card" content="summary"><meta name="twitter:image" content="https://himiko.world/portrety/GB-0005.jpg"><link rel="stylesheet" href="assets/kroje.css"><link rel="stylesheet" href="assets/osobne-821010419c.css"><script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="icon" type="image/png" href="assets/zakon_ikona.png">
+<style id="hk-min">:root{--hk-min:12px}:where(small,sub,sup){font-size:max(12px,.8333em)}</style></head>
+<body class="hk-osobna" data-hk="heroes"><div id="hk-budowa" role="region" aria-label="Under construction" style="display:flex;align-items:center;justify-content:center;gap:12px;padding:7px 14px;background:linear-gradient(180deg,#f4e7c9,#e4d0a6);color:#3b2412;border-bottom:3px solid #8f1d1d;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.82rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;line-height:1.2;position:relative;z-index:70"><img src="assets/zakon_lak_64.png" alt="" width="32" height="32" style="width:32px;height:32px;flex:none;filter:drop-shadow(0 1px 1.5px rgba(60,30,10,.5))"><span>Under construction</span><script>(function(){if(/(^|[#&])embed(&|$)/.test(location.hash)){document.getElementById("hk-budowa").remove();return}function g(){var e=document.getElementById("hk-budowa"),b=document.body;if(e&&b&&b.firstChild!==e)b.insertBefore(e,b.firstChild)}document.addEventListener("DOMContentLoaded",function(){g();setTimeout(g,0)});window.addEventListener("load",g)})()</script></div><script>window.HK_SITE="index.html";window.HK_MENU=[["", [["start", "▶", "Start here"], ["home", "✦", "Home"]]], ["THE STORY", [["books", "I", "The Books"], ["apocrypha", "II", "Apocrypha"], ["heroes", "·", "Heroes"], ["timeline", "·", "Timeline"]]], ["THE WORLD", [["himiko", "·", "Himiko & the Rift"], ["register", "III", "The Registers"], ["people", "·", "People"], ["goals", "·", "Life goals"], ["ships", "·", "Ship files"], ["units", "·", "Units"], ["institutions", "·", "Institutions"], ["companies", "·", "Company files"], ["families", "·", "Family files"], ["secrets", "·", "Secrets"]]], ["LIVE FROM THE ENGINE", [["archive", "IV", "The Warm Archive"], ["kosmoradar", "·", "Kosmoradar"], ["models", "·", "3D Models"], ["tech", "·", "Tech Tree"], ["market", "·", "Market"], ["devices", "·", "Devices"]]], ["HELP", [["records", "·", "Records"], ["glossary", "·", "Glossary"], ["sitemap", "⌖", "Site map"]]]];
+(function(){
+if(/(^|[#&])embed(&|$)/.test(location.hash))return;   /* okno 3D w teczce: bez paska */
+var SITE=window.HK_SITE||'../index.html', D=document.body.getAttribute('data-hk')||'';
+var PLIK={people:'ludzie.html',units:'jednostki.html',tech:'drzewko.html',market:'rynek.html',records:'kartoteka.html',
+  glossary:'slowniczek.html',secrets:'secrets.html',kosmoradar:'kosmoradar.html',models:'modele3d.html',companies:'firmy.html',families:'rodziny.html',goals:'goals.html',printshops:'printshops.html',ships:'statek.html'};
+var NAZWA={start:['archive','THE WARM ARCHIVE'],books:['books','THE BOOKS'],heroes:['heroes','HEROES'],people:['people','PEOPLE'],ships:['ships','SHIP FILES'],
+  units:['units','UNITS'],records:['records','RECORDS'],models:['models','3D MODELS'],tree:['tech','TECH TREE'],
+  radar:['kosmoradar','KOSMORADAR'],market:['market','MARKET'],companies:['companies','COMPANY FILES'],families:['families','FAMILY FILES'],goals:['goals','LIFE GOALS'],printshops:['market','MARKET'],glossary:['glossary','GLOSSARY'],secrets:['secrets','SECRETS']};
+var TU={start:'archive',people:'people',tree:'tech',radar:'kosmoradar',units:'units',records:'records',models:'models',market:'market',companies:'companies',families:'families',goals:'goals',ships:'ships',glossary:'glossary',secrets:'secrets'}[D]||'';
+function url(v){return PLIK[v]||(v==='home'?SITE:SITE+'#'+v)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function link(v,rn,t,sm){var cur=(v===TU)?' aria-current="page"':'';
+  return '<a class="d-link'+(sm?' d-inst':'')+'" href="'+esc(url(v))+'"'+cur+'>'+(sm?'<span>'+t+'<small>'+sm+'<\/small><\/span>':'<span class="rn">'+rn+'<\/span>'+t)+'<\/a>'}
+var cat=NAZWA[D]||['archive','THE WARM ARCHIVE'];
+var catUrl=(cat[0]===TU)?'#top':url(cat[0]);
+var h=document.createElement('div');h.className='gnav';h.id='hk-gnav';h.setAttribute('role','banner');   
+h.innerHTML='<nav class="way" aria-label="Back, home and category">'
+ +'<button class="way-btn" type="button" id="way-back" aria-label="Back to the previous page"><span class="wic" aria-hidden="true">←<\/span>BACK<\/button>'
+ +'<a class="way-btn" id="way-home" href="'+esc(SITE)+'" aria-label="Home — the main page"><span class="wic" aria-hidden="true">⌂<\/span>HOME<\/a>'
+ +'<a class="way-btn way-cat" id="way-cat" href="'+esc(catUrl)+'"'+(cat[0]===TU?' aria-current="page"':'')+'><span id="way-cat-label">'+cat[1]+'<\/span><\/a><\/nav>'
+ +'<a class="gnav-search" href="'+esc(SITE)+'#search" aria-label="Search the whole site"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/><\/svg><span>SEARCH<\/span><\/a>'
+ +'<button class="gnav-burger" type="button" id="drawer-open" aria-expanded="false" aria-controls="drawer" aria-label="Open the menu"><span class="bars" aria-hidden="true"><i><\/i><i><\/i><i><\/i><\/span>MENU<\/button>';
+var dr=document.createElement('aside');dr.className='drawer';dr.id='drawer';dr.setAttribute('aria-label','Menu');dr.setAttribute('aria-hidden','true');
+dr.innerHTML='<div class="drawer-head"><span class="seal" aria-hidden="true">✦<\/span><span class="dname">CHRONICLES OF HIMIKO<small>ORDER OF ARCHIVISTS<\/small><\/span>'
+ +'<button class="drawer-close" type="button" id="drawer-close" aria-label="Close the menu">✕<\/button><\/div><nav aria-label="The whole road">'
+ +(window.HK_MENU||[]).map(function(g){return (g[0]?'<div class="d-head">'+esc(g[0])+'<\/div>':'')+g[1].map(function(p){return link(p[0],p[1],p[2])}).join('')}).join('')   
+ +'<\/nav><div class="drawer-foot">'+esc(window.HK_STOPKA||'WWW.HIMIKO.WORLD')+'<\/div>';
+var sc=document.createElement('div');sc.className='drawer-scrim';sc.id='drawer-scrim';
+var b=document.body;b.insertBefore(dr,b.firstChild);b.insertBefore(sc,b.firstChild);b.insertBefore(h,b.firstChild);
+var a0=document.createElement('a');a0.id='top';b.insertBefore(a0,b.firstChild);
+
+var st=document.createElement('div');st.id='hk-nav';st.hidden=true;h.parentNode.insertBefore(st,h.nextSibling);
+var back=document.getElementById('way-back'), zSamej=false;
+try{zSamej=!!document.referrer&&new URL(document.referrer).origin===location.origin}catch(e){}
+if(!zSamej&&history.length<2)back.disabled=true;
+back.addEventListener('click',function(){if(zSamej||history.length>1)history.back();else location.href=SITE});
+if(cat[0]===TU)document.getElementById('way-cat').addEventListener('click',function(e){e.preventDefault();if(D==='ships'&&location.hash.length>1){location.href='statek.html';return}   /* z teczki statku nazwa działu wraca do listy */
+  try{scrollTo({top:0,behavior:'smooth'})}catch(x){scrollTo(0,0)}});
+var ob=document.getElementById('drawer-open');
+function zamknij(){dr.classList.remove('open');sc.classList.remove('open');dr.setAttribute('aria-hidden','true');ob.setAttribute('aria-expanded','false');b.style.overflow=''}
+ob.addEventListener('click',function(){dr.classList.add('open');sc.classList.add('open');dr.setAttribute('aria-hidden','false');ob.setAttribute('aria-expanded','true');b.style.overflow='hidden';try{document.getElementById('drawer-close').focus()}catch(e){}});
+document.getElementById('drawer-close').addEventListener('click',zamknij);sc.addEventListener('click',zamknij);
+addEventListener('keydown',function(e){if(e.key==='Escape')zamknij()});
+/* wysokość paska: strony z warstwami „fixed” (modele 3D) liczą od niej */
+function wys(){var ab=document.querySelector('#hk-about>summary'),n=h.offsetHeight;
+  document.documentElement.style.setProperty('--hknav',n+'px');
+  document.documentElement.style.setProperty('--hkh',(D==='models'?n+(ab?ab.offsetHeight:0):0)+'px')}
+function ciasno(){var w=h.querySelector('.way'),l=document.getElementById('way-cat-label');w.classList.remove('ciasno','ciasniej');if(l.scrollWidth>l.clientWidth)w.classList.add('ciasno');if(l.scrollWidth>l.clientWidth)w.classList.add('ciasniej')}   /* nazwa działu zawsze cała (jak na stronie głównej) */
+ciasno();addEventListener('resize',ciasno);addEventListener('load',ciasno);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(ciasno);
+wys();addEventListener('resize',wys);addEventListener('load',wys);
+/* TYTUŁ KARTY = otwarta teczka: „Marit Solheim — Chronicles of Himiko” zamiast „Himiko · People” przy każdej z 1 450 osób; historia, zakładki i kilka kart naraz mówią, kto to jest (Z1405).
+   Nazwę bierze z nagłówka otwartej teczki, bez numerów, przycisków i znaków z przodu; zamknięta teczka = tytuł strony. Nowy dział z teczkami = jeden wpis w GDZIE. */
+var GDZIE={people:'#tw h2',units:'#tw h2',records:'#tw h2',companies:'.w>button[aria-expanded="true"] .nz',families:'.w>button[aria-expanded="true"] .nz',printshops:'#sklep-nag h2',tree:'#karta h2'}[D];
+if(GDZIE&&window.MutationObserver){var TP=null,wiersz=null,zeg=0,TW=/^#tw /.test(GDZIE)?document.getElementById('tw'):null;   /* People, Units, Records: tylko ramka teczki, bo obok stoi lista 1 450 osób */
+  var czysta=function(e){var k=e.cloneNode(true);[].forEach.call(k.querySelectorAll('.note,small,a,button,svg,img'),function(x){x.remove()});
+    return k.textContent.replace(/\s+/g,' ').replace(/^[^0-9A-Za-z\u00c0-\u024f]+/,'').replace(/[\s·,]+$/,'')};
+  var tytul=function(){zeg=0;if(TP===null)TP=document.title;var L=TW?[].slice.call(TW.querySelectorAll('h2'),0,1):[].filter.call(document.querySelectorAll(GDZIE),function(x){return x.offsetParent!==null}),e=L[0];
+    if(L.length>1&&wiersz&&L.indexOf(wiersz)>=0)e=wiersz;   /* kilka otwartych teczek firm albo rodzin: ta, którą otwarto ostatnio */
+    if(e&&(D==='printshops'||D==='tree')&&location.hash.length<2)e=null;   /* pierwsza drukarnia i pierwsza technologia otwierają się same: to jeszcze nie jest wybór czytelnika */
+    var n=e?czysta(e):'',nt=n?n+' — Chronicles of Himiko':TP;if(document.title!==nt)document.title=nt};   
+  addEventListener('load',function(){TP=document.title;tytul();
+    new MutationObserver(function(M){M.forEach(function(m){if(m.type==='attributes'&&m.target.getAttribute('aria-expanded')==='true')wiersz=m.target.querySelector('.nz')||wiersz});if(!zeg)zeg=setTimeout(tytul,60)})
+      .observe(TW||document.body,TW?{childList:true}:{childList:true,subtree:true,attributes:true,attributeFilter:['aria-expanded','hidden']});
+    addEventListener('hashchange',function(){if(!zeg)zeg=setTimeout(tytul,60)})})}
+})();
+</script>
+<div id="tobias-view" class="story-view" data-voice="order" role="main">
+  <header role="none" class="story-hero">
+    <img class="bg portrait high close" decoding="async" src="portrety/GB-0005.jpg" alt="Tobias Wren">
+    <div class="story-top">
+      <span class="st-mark">HEROES · <b>TOBIAS WREN</b></span>
+    </div>
+    <div class="story-hero-text">
+      <p class="story-kicker">CHRONICLER OF THE UNS HALLEY</p>
+      <h1>TOBIAS<br>WREN</h1>
+      <p class="standfirst">Elias Marden, Chronicler of the Order, writes about <em>the man who kept the list.</em></p>
+      <p class="story-cue">↓ &nbsp; HIS PAGE &nbsp; ↓</p>
+    </div>
+  </header>
+  <div class="mission-strip"><div class="ms-in">
+    <div class="ms-item"><span class="v">EDINBURGH</span><span class="l">HOME ON EARTH</span></div>
+    <div class="ms-item"><span class="v">THE ORDER</span><span class="l">HIS SERVICE</span></div>
+    <div class="ms-item"><span class="v">UNS HALLEY</span><span class="l">HIS SHIP</span></div>
+    <div class="ms-item"><span class="v">THE REGISTER</span><span class="l">HIS BOOK</span></div>
+  </div></div>
+  <div class="story-body">
+    <p class="lede">Tobias Wren came into my papers without a name. In the summer of Year One I was making the fair copy of Ilka Varga’s journal, and in it she calls him simply “the Chronicler.” When the students aboard the Halley laid bets on the width of the mouth, he declined, on principle. On the first day of Year One he asked her whether she wanted to celebrate. She said nothing had changed but the number, and he wrote that down. And when she came back from the far side of the Seam and someone in the control room began to clap, she noted: “The Chronicler did not clap, and I was grateful to him for it.” I have read whole biographies that told me less about a man.</p>
+    <p>Our own cards add little. He was born in Edinburgh and schooled by the Order, and when the Halley left he was fifty-five and held one of the three keys to the vault aboard. Seven days out he signed a chronicle in which nothing happens. The ship burns on, the Earth grows smaller, people learn to walk again. It was written, it says, “while nothing has yet happened,” and that is its purpose. The same day a coolant line burst in the Halley’s document cabinet, and of five days of Varga’s journal only the dates survived. The chronicle in which nothing happens has come down to us whole. I set the two facts side by side and draw no conclusion.</p>
+    <p>In Year Two he was told to open a new register at the Seam, with a page for every crossing: who, when, by which road, by which clock. On the cover, in his own hand, he wrote the first rule.</p>
+    <div class="story-quote">“No one crosses without a record.”<span>TOBIAS WREN · COVER OF THE REGISTER · YEAR TWO</span></div>
+    <p>Everything Threshold Station later became rests on that one sentence.</p>
+    <p>In Year Four three ships wanted the Line in the same week. I heard that it ended with a thrown wrench, and with a charter holder locked in a storeroom for his own safety. Two bureaus and two charter houses held four different views on who had come first. Wren settled it, because his was the only list on which no one paid for an entry. A year later officials were selling places in the queue, and one charter house sent forty men with swords to take a mooring by force. Two hundred people stood in a corridor with blades and batons, and no one died. Wren was there. He wrote that it was the politest riot he had ever seen. I should like to know how many he had to compare it with.</p>
+    <p>I did not reach the Station myself until Year Six, on a supply ship with a cargo of paper. The register he had begun with a single cover took up three rooms by then.</p>
+    <p><strong>The Chronicler’s caveat.</strong> Of all this I saw only the three rooms. The rest comes from Varga’s journal, from the Order’s cards and from a later letter of Wren’s, and the wrench is hearsay. He records and does not judge. I have tried to do him the same courtesy.</p>
+    <p class="story-sign"><strong>Elias Marden</strong><br>Chronicler of the Order of Archivists<br>aboard the Aquitania<br>10·027 ATR (2094-11-15)</p>
+    <div class="ord-seal"><img loading="lazy" decoding="async" src="assets/zakon_pieczec_384.png" alt="Seal of the Order of Archivists"><p><b>⚓ Anchored · Sealed by the Order of Archivists</b><br>Written by a human, changed by nobody; true as far as the writer knew. Anchored: written in the Chronicles, on a day the Warm Archive has not counted yet.</p></div>
+  </div>
+  <div class="story-doors">
+    <p class="sd-head">DOORS ONWARD</p>
+    <h2>From his page</h2>
+    <p class="sd-sub">The book he appears in, his register card, his ship, the pages he wrote himself, and the hand that wrote this one.</p>
+    <a class="story-door" href="index.html#books">
+      <span class="sd-text"><span class="sd-tag">I · THE VOLUMES</span><strong>Book One: The Rift</strong>
+      <span class="sd-desc">The years he kept the register.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </a>
+    <a class="story-door" href="index.html#p-gb-0005">
+      <span class="sd-text"><span class="sd-tag">THE REGISTERS</span><strong>His register card</strong>
+      <span class="sd-desc">The record as the Warm Archive keeps it.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </a>
+    <a class="story-door" href="index.html#halley">
+      <span class="sd-text"><span class="sd-tag">HIS SHIP</span><strong>UNS Halley</strong>
+      <span class="sd-desc">The ship and her road.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </a>
+    <a class="story-door" href="index.html#road">
+      <span class="sd-text"><span class="sd-tag">WRITTEN BY HIM</span><strong>The Road to the Seam</strong>
+      <span class="sd-desc">His register of the flight.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </a>
+    <a class="story-door" href="marit-solheim.html">
+      <span class="sd-text"><span class="sd-tag">WRITTEN BY HIM</span><strong>Marit Solheim</strong>
+      <span class="sd-desc">His page about the captain he sails with.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </a>
+    <a class="story-door" href="elias-marden.html">
+      <span class="sd-text"><span class="sd-tag">WHO WROTE THIS PAGE</span><strong>Elias Marden</strong>
+      <span class="sd-desc">The Chronicler of the early books.</span></span>
+      <span class="sd-go">OPEN →</span>
+    </a>
+  </div>
+  <div class="story-foot">TOBIAS WREN · KEPT BY THE ORDER OF ARCHIVISTS<br>0·328 ATR (2085-09-12)<br>
+    <a class="story-back" href="index.html#heroes">← HEROES</a>
+    <a class="story-back" href="index.html">⌂ HOME</a></div>
+</div>
+<script>(function(){var P=location.pathname;addEventListener("popstate",function(){if(location.pathname!==P)location.reload()});try{var s=history.state,y=s&&s.hk?s.y||0:0;history.scrollRestoration="auto";if(y)addEventListener("load",function(){setTimeout(function(){if(scrollY<40)scrollTo(0,y)},0)})}catch(e){}})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){function r(){if(document.querySelector('.hk-report-error'))return;var p=document.createElement('p'),a=document.createElement('a');function h(){a.href='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href)}h();['pointerdown','focus','click'].forEach(function(z){a.addEventListener(z,h)});p.style.cssText='margin:18px 0 0;text-align:center';a.className='hk-report-error';a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='display:inline-block;padding:11px 12px;white-space:nowrap;color:#d4af37;font:.85rem/1.5 monospace!important;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);(document.getElementById('hk-konta')||document.body).appendChild(p)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',r);else r()})()</script></body></html>

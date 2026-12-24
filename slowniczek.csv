@@ -133,7 +133,7 @@ Sealkeeper,Sealkeeper,Pieczętnik,a member of the Order who checks a large trans
 Seam,the Seam,Szew,the Order's name for the Rift (the same thing),nazwa Szczeliny używana przez Zakon (to samo),world
 Signed only,Signed only,Tylko podpisana,"transaction card with signatures, still waiting for its Sealkeeper","karta transakcji z podpisami, która czeka na Pieczętnika",world
 TH,Thailand,Tajlandia,country code (people numbers),kod kraju (numery ludzi),country
-TN,Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+TN,Survey craft,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 TR,Turkey,Turcja,country code (people numbers),kod kraju (numery ludzi),country
 TRL,technology readiness level,poziom gotowości technologii,NASA scale from 1 (the principle is known) to 9 (proven in real use),skala NASA od 1 (znana zasada) do 9 (sprawdzone w użyciu),technology
 TW,Taiwan,Tajwan,country code (people numbers),kod kraju (numery ludzi),country

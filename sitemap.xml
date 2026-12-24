@@ -1,19 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://himiko.world/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://himiko.world/book-one-a-note-before-the-years.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-eight.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-five.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-four.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-nine.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-one.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-seven.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-six.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-ten.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-three.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-two.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/book-one-year-zero.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://himiko.world/drzewko.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/drzewko_mapa.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://himiko.world/elias-marden.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://himiko.world/firmy.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/goals.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://himiko.world/ilka-varga.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://himiko.world/jednostki.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/kartoteka.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/kosmoradar.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/ludzie.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://himiko.world/marit-solheim.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://himiko.world/modele3d.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/printshops.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://himiko.world/prologue-the-age-of-charters-the-fifties.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-age-of-charters-the-forties.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-chroniclers-preface.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-cold-archives-and-the-named-net.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-fog.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-hollow-states.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-last-race.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://himiko.world/prologue-the-week-of-silence.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://himiko.world/rodziny.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/rynek.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/secrets.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/slowniczek.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://himiko.world/statek.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+  <url><loc>https://himiko.world/tobias-wren.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

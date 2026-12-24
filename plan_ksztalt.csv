@@ -3,6 +3,8 @@ SHIP-HALLEY,profil,0:5.62;2:7.85;4:10.06;6:12.19;8:14.26;10:16.21;12:18.04;14:19
 SHIP-HALLEY,pierscien,"R = 60 m, 2.7 rpm, 0.5 g, locked during thrust",
 SHIP-HALLEY,pierscien_r_m,60,
 SHIP-HALLEY,ciag,0.5 g,
+SHIP-HALLEY,tarcza_rufa_sucha,graphite and ceramic by the drive; no ice next to the exhaust,
+SHIP-HALLEY,kolo_przeciwbiezne,"counter-rotating wheel in the hub, inside the hull: the ring can spin up without turning the ship",
 SHIP-KITTIWAKE,ciag,0.1 g,
 SHIP-HALLEY,zbiorniki_uklad,Jacket,
 SHIP-HALLEY,zbiorniki_m3,360447,

@@ -1,6 +1,6 @@
 statek,element,nazwa_en,nazwa_pl,powierzchnia_m2,grubosc_lodu_m,lod_t,masa_t,moc_kw,erozja_t_na_dzien_lotu,uwaga,zrodlo
 SHIP-HALLEY,tarcza_dziob,"Bow shield, Whipple + ice",,5928,0.10,543.6,650.8,0,0.0766,,
-SHIP-HALLEY,tarcza_rufa,"Stern ring shield, Whipple + ice",,5727,0.10,525.2,628.7,0,0.0931,,
+SHIP-HALLEY,tarcza_rufa,"Stern shield: graphite and ceramic by the drive, Whipple + ice behind the ring",,5727,0.10,274.9,628.7,0,0.0487,,
 SHIP-HALLEY,radar,Forward radar,,,,,5,1000,,,
 SHIP-HALLEY,laser,Point-defence laser,,,,,20,1000,,,
 SHIP-HALLEY,cewka,"Storm coil M1, superconducting",,11731,,,337.8,469,,,
