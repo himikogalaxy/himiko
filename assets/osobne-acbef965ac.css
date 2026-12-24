@@ -1612,4 +1612,4 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 /* na stronach silnika pasek nie jest przyklejony: strony mają własne przyklejone zakładki (teczka statku) */
 .gnav{position:relative!important}
 
-.hk-osobna .story-door,.hk-osobna .story-back,.hk-osobna .sub-back,.hk-osobna .hk-pn a{text-decoration:none}.hk-osobna .story-back,.hk-osobna .sub-back{display:inline-block}.hk-read h1{font-family:"Cinzel",Georgia,serif;color:var(--cream);margin:.3em 0 1em;line-height:1.2;font-size:clamp(1.55rem,5.6vw,2.1rem);letter-spacing:.05em}.hk-read h2.hk-sr{color:var(--gold-bright);font-size:1.05rem;letter-spacing:normal;margin:1.8em 0 .6em}
+.hk-osobna .gnav{position:sticky!important;top:0}.hk-osobna .story-door,.hk-osobna .story-back,.hk-osobna .sub-back,.hk-osobna .hk-pn a{text-decoration:none}.hk-osobna .story-back,.hk-osobna .sub-back{display:inline-block}.hk-read h1{font-family:"Cinzel",Georgia,serif;color:var(--cream);margin:.3em 0 1em;line-height:1.2;font-size:clamp(1.55rem,5.6vw,2.1rem);letter-spacing:.05em}.hk-read h2.hk-sr{color:var(--gold-bright);font-size:1.05rem;letter-spacing:normal;margin:1.8em 0 .6em}
