@@ -1,5 +1,5 @@
 id,nazwa,typ,wlasciciel,zaloga_liczba,lokalizacja,cel,start_data,przylot_data,uszkodzenia,status,data_zmiany,odleglosc_od_ziemi_au,masa_sucha_t,masa_pelna_t,predkosc_spalin_kms
-SHIP-HALLEY,Halley,Long-range survey vessel,UN + Compact of Charters,90,in flight to the Rift,"The Rift: 75 AU from the Sun, 63 AU above the ecliptic; holding 100 km from the Rift",2085-08-15 (0·300 ATR),2085-09-19 (0·335 ATR),,w drodze do Szwu,2085-09-12,68.532,23409,49419,20000
+SHIP-HALLEY,Halley,Long-range survey vessel,UN + Compact of Charters,90,in flight to the Rift,"The Rift: 75 AU from the Sun, 63 AU above the ecliptic; to hold 100 km from it",2085-08-15 (0·300 ATR),2085-09-19 (0·335 ATR),,w drodze do Szwu,2085-09-12,68.532,23409,49419,20000
 SHIP-TERN,Tern,Survey craft,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,68.532,11.24,14.10,4.41
 SHIP-HALLEY-S1,Shuttle 1,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,68.532,25.57,40.23,4.41
 SHIP-HALLEY-S2,Shuttle 2,Shuttle,UN + Compact of Charters,0,Halley (docked),docked craft of the Halley,2085-08-15 (0·300 ATR),,,zadokowany,2085-08-15,68.532,25.57,40.23,4.41
@@ -19,18 +19,18 @@ SHIP-STONECHAT,Stonechat,Prospecting vessel,SOLE-0003,3,Nereid,"Works a claim of
 SHIP-MERLIN,Merlin,Fast courier / yacht,CORP-0007,4,Lassell Station,A travelling office that represents its owner and watches over its shares,2085-08-22,,,w porcie,2085-08-22,30.884,250,382,20000
 SHIP-VIGIL,Vigil,Patrol cutter,SOLE-0004,11,in flight to Lassell Station,"Security hired by a company, under contract",2085-08-22,2085-09-26 (0·342 ATR),,w drodze na Tryton,2085-09-12,20.047,529,723,20000
 SHIP-VOYAGER,Voyager,Orbital taxi and courier,SOLE-0005,1,Varnholt L1 Exchange,"Taxi and courier between the bases of the System, occasional small servicing (e.g. satellites)",2085-08-23,,,w porcie,2085-08-23,0,30,57,8.8
-SHIP-RYUGU,Ryugu,Mining barge,CORP-0015,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w porcie,2085-08-31,2.096,1229,3946,50
+SHIP-RYUGU,Ryugu,Mining barge,CORP-0015,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w pasie planetoid (wydobycie),2085-08-31,2.096,1229,3946,50
 SHIP-ITOKAWA,Itokawa,Mining barge,CORP-0015,4,in flight to Lagrange Yards,Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,2086-09-02 (1·318 ATR),,w drodze do L1 (ruda),2085-09-12,2.02,1229,3946,50
-SHIP-KAGUYA,Kaguya,Mining barge,CORP-0015,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w porcie,2085-08-31,2.096,1229,3946,50
-SHIP-SOKOLOV,Sokolov,Mining barge,SOLE-0006,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w porcie,2085-08-31,2.096,1329,4267,50
-SHIP-YEBOAH,Yeboah,Mining barge,SOLE-0007,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w porcie,2085-08-31,2.096,1329,4267,50
-SHIP-HALYARD,Halyard,Light freighter,SOLE-0008,3,Earth,Carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
-SHIP-BOWLINE,Bowline,Light freighter,SOLE-0009,3,Earth,Carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
-SHIP-MAINSTAY,Mainstay,Slow freighter,SOLE-0010,6,Earth,Carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,1345,2221,10000
+SHIP-KAGUYA,Kaguya,Mining barge,CORP-0015,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w pasie planetoid (wydobycie),2085-08-31,2.096,1229,3946,50
+SHIP-SOKOLOV,Sokolov,Mining barge,SOLE-0006,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w pasie planetoid (wydobycie),2085-08-31,2.096,1329,4267,50
+SHIP-YEBOAH,Yeboah,Mining barge,SOLE-0007,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w pasie planetoid (wydobycie),2085-08-31,2.096,1329,4267,50
+SHIP-HALYARD,Halyard,Light freighter,SOLE-0008,3,Earth,Carries freight under charter,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
+SHIP-BOWLINE,Bowline,Light freighter,SOLE-0009,3,Earth,Carries freight under charter,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
+SHIP-MAINSTAY,Mainstay,Slow freighter,SOLE-0010,6,Earth,Carries freight under charter,2085-09-02,,,w porcie,2085-09-02,0,1345,2221,10000
 SHIP-LANTERN,Lantern,Passenger packet,SOLE-0011,8,Earth,Carries people and mail,2085-09-02,,,w porcie,2085-09-02,0,1050,1458,10000
 SHIP-TORRES,Torres,Orbital tug,SOLE-0012,4,Lagrange Yards,"Tows hulls and does salvage at the shipyard, under contract",2085-09-03,,,w porcie,2085-09-03,0,355,357,20000
 SHIP-KRISTOFFERSEN,Kristoffersen,Orbital tug,SOLE-0013,4,Lagrange Yards,"Tows hulls and does salvage at the shipyard, under contract",2085-09-03,,,w porcie,2085-09-03,0,355,357,20000
-SHIP-HENRY-BLOGG,Henry Blogg,Fast courier / yacht,UN Rescue Bureau,5,in flight to Ceres Port,Waits docked at Ceres Port and answers every distress beacon,2085-09-11,2085-09-21 (0·337 ATR),,leci do bazy,2085-09-12,0,245,375,20000
-SHIP-GRACE-DARLING,Grace Darling,Fast courier / yacht,UN Rescue Bureau,5,in flight to Lassell Station,Waits docked at Lassell Station and answers every distress beacon,2085-09-11,2085-10-11 (0·357 ATR),,leci do bazy,2085-09-12,0,245,375,20000
+SHIP-HENRY-BLOGG,Henry Blogg,Fast courier / yacht,UN Rescue Bureau,5,in flight to Ceres Port,Stands by at Ceres Port and answers every distress beacon,2085-09-11,2085-09-21 (0·337 ATR),,leci do bazy,2085-09-12,0,245,375,20000
+SHIP-GRACE-DARLING,Grace Darling,Fast courier / yacht,UN Rescue Bureau,5,in flight to Lassell Station,Stands by at Lassell Station and answers every distress beacon,2085-09-11,2085-10-11 (0·357 ATR),,leci do bazy,2085-09-12,0,245,375,20000
 SHIP-TULPAR,Tulpar,Light freighter,CORP-0029,3,Earth orbit,Flies a regular line on a fixed timetable,2085-09-11,,,w porcie,2085-09-11,0,378,668,10000
 SHIP-SAIGA,Saiga,Light freighter,CORP-0029,3,Earth orbit,Flies a regular line on a fixed timetable,2085-09-11,,,w porcie,2085-09-11,0,378,668,10000

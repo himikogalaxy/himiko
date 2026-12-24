@@ -138,7 +138,7 @@ BD-29025,2085-08-22,0·307 ATR,work,1,Post: Head of logistics (Lassell Station)
 BD-42720,2030-06-17,55·241 BTR,birth,1,Born (BD)
 BD-42720,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Niulang
 BD-42720,2085-08-22,0·307 ATR,home,1,Quarters assigned: Niulang D3-001
-BD-42720,2085-08-22,0·307 ATR,work,1,Post: Captain of the Niulang (Niulang)
+BD-42720,2085-08-22,0·307 ATR,work,1,Post: Captain of the Niulang
 BD-44662,2057-08-02,28·287 BTR,birth,1,Born (BD)
 BD-44662,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 BD-44662,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-015
@@ -261,7 +261,7 @@ BR-94229,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
 BR-98757,2041-01-11,44·084 BTR,birth,1,Born (BR)
 BR-98757,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Bowline
 BR-98757,2085-09-02,0·318 ATR,home,1,Quarters assigned: Bowline D3-001
-BR-98757,2085-09-02,0·318 ATR,work,1,Post: Captain of the Bowline (Bowline)
+BR-98757,2085-09-02,0·318 ATR,work,1,Post: Captain of the Bowline
 BR-99060,2050-05-24,35·217 BTR,birth,1,Born (BR)
 BR-99060,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 BR-99060,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-031
@@ -327,7 +327,7 @@ CA-41896,2085-09-09,0·325 ATR,work,1,Post: Print operator (Varnholt L1 Exchange
 CA-44829,2026-08-07,59·292 BTR,birth,1,Born (CA)
 CA-44829,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard PSV Tulpar
 CA-44829,2085-09-11,0·327 ATR,home,1,Quarters assigned: Tulpar D3-001
-CA-44829,2085-09-11,0·327 ATR,work,1,Post: Captain of the Tulpar (Tulpar)
+CA-44829,2085-09-11,0·327 ATR,work,1,Post: Captain of the Tulpar
 CA-45176,2044-10-06,41·353 BTR,birth,1,Born (CA)
 CA-45176,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-45176,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-172
@@ -615,7 +615,7 @@ CN-16456,2085-08-22,0·307 ATR,work,1,Post: Electrician (Lassell Station)
 CN-16857,2040-05-03,45·197 BTR,birth,1,Born (CN)
 CN-16857,2085-08-15,0·300 ATR,home,1,Quarters assigned: Stonechat D4-001
 CN-16857,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Stonechat
-CN-16857,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Stonechat (Stonechat)
+CN-16857,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Stonechat
 CN-16857,2085-08-22,0·307 ATR,relations,1,Rivalry with Usman Butt
 CN-16857,2085-08-22,0·307 ATR,relations,1,Became friends with Mei Liu
 CN-17013,2035-03-24,50·156 BTR,birth,1,Born (CN)
@@ -867,7 +867,7 @@ CN-46067,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts�
 CN-49247,2025-11-07,59·019 BTR,birth,1,Born (CN)
 CN-49247,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-001
 CN-49247,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Hongyun
-CN-49247,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Hongyun (Hongyun)
+CN-49247,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Hongyun
 CN-49315,2028-07-13,57·268 BTR,birth,1,Born (CN)
 CN-49315,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-49315,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-043
@@ -883,7 +883,7 @@ CN-50287,2085-09-09,0·325 ATR,work,1,Post: Warden of the Order (Lagrange Yards)
 CN-52528,2034-05-22,51·215 BTR,birth,1,Born (CN)
 CN-52528,2085-09-03,0·319 ATR,arrival,2,Entered the registers aboard PSV Kristoffersen
 CN-52528,2085-09-03,0·319 ATR,home,1,Quarters assigned: Kristoffersen D3-001
-CN-52528,2085-09-03,0·319 ATR,work,1,Post: Captain of the Kristoffersen (Kristoffersen)
+CN-52528,2085-09-03,0·319 ATR,work,1,Post: Captain of the Kristoffersen
 CN-52690,2043-07-24,42·278 BTR,birth,1,Born (CN)
 CN-52690,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-52690,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-092
@@ -922,7 +922,7 @@ CN-56384,2085-08-22,0·307 ATR,work,1,Post: Medic (Vigil)
 CN-56611,2033-03-25,52·157 BTR,birth,1,Born (CN)
 CN-56611,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Halyard
 CN-56611,2085-09-02,0·318 ATR,home,1,Quarters assigned: Halyard D3-001
-CN-56611,2085-09-02,0·318 ATR,work,1,Post: Captain of the Halyard (Halyard)
+CN-56611,2085-09-02,0·318 ATR,work,1,Post: Captain of the Halyard
 CN-57340,2036-11-24,48·036 BTR,birth,1,Born (CN)
 CN-57340,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Suiren
 CN-57340,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D6-002
@@ -983,7 +983,7 @@ CN-63589,2085-09-11,0·327 ATR,work,1,Post: Helmsman (Henry Blogg)
 CN-63893,2044-01-18,41·091 BTR,birth,1,Born (CN)
 CN-63893,2085-09-03,0·319 ATR,arrival,2,Entered the registers aboard PSV Torres
 CN-63893,2085-09-03,0·319 ATR,home,1,Quarters assigned: Torres D3-001
-CN-63893,2085-09-03,0·319 ATR,work,1,Post: Captain of the Torres (Torres)
+CN-63893,2085-09-03,0·319 ATR,work,1,Post: Captain of the Torres
 CN-65703,2058-09-15,27·331 BTR,birth,1,Born (CN)
 CN-65703,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-65703,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-046
@@ -991,7 +991,7 @@ CN-65703,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Statio
 CN-67133,2039-06-17,46·241 BTR,birth,1,Born (CN)
 CN-67133,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-001
 CN-67133,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
-CN-67133,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Meridian (Meridian)
+CN-67133,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Meridian
 CN-67133,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-67949,2058-11-29,26·041 BTR,birth,1,Born (CN)
 CN-67949,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -1079,7 +1079,7 @@ CN-78243,2085-08-22,0·307 ATR,work,1,Post: Scoop operations supervisor (Lassell
 CN-78668,2036-05-01,49·195 BTR,birth,1,Born (CN)
 CN-78668,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Suiren
 CN-78668,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-001
-CN-78668,2085-08-22,0·307 ATR,work,1,Post: Captain of the Suiren (Suiren)
+CN-78668,2085-08-22,0·307 ATR,work,1,Post: Captain of the Suiren
 CN-78668,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CN-78736,2039-11-11,45·023 BTR,birth,1,Born (CN)
 CN-78736,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -1290,7 +1290,7 @@ CO-66194,2085-09-02,0·318 ATR,work,1,Post: Cook (Lagrange Yards)
 CO-86875,2028-10-28,56·009 BTR,birth,1,Born (CO)
 CO-86875,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-001
 CO-86875,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Merlin
-CO-86875,2085-08-22,0·307 ATR,work,1,Post: Captain of the Merlin (Merlin)
+CO-86875,2085-08-22,0·307 ATR,work,1,Post: Captain of the Merlin
 CO-86875,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 CO-87477,2054-07-01,31·255 BTR,birth,1,Born (CO)
 CO-87477,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
@@ -1306,16 +1306,16 @@ CO-97483,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-598
 CO-97483,2085-09-02,0·318 ATR,work,1,Post: Power plant operator (Lagrange Yards)
 CORP-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0002,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-CORP-0003,2068-01-01,17·074 BTR,arrival,1,Registered: corporation
-CORP-0004,2074-01-01,11·074 BTR,arrival,1,Registered: corporation (Zhao Helium Corporation)
-CORP-0005,2074-01-01,11·074 BTR,arrival,1,Registered: corporation (Zhao Helium Corporation)
+CORP-0003,2068,17–16 BTR,arrival,1,Registered: corporation
+CORP-0004,2074,11–10 BTR,arrival,1,Registered: corporation (Zhao Helium Corporation)
+CORP-0005,2074,11–10 BTR,arrival,1,Registered: corporation (Zhao Helium Corporation)
 CORP-0006,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0007,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-CORP-0008,2068-01-01,17·074 BTR,arrival,1,Registered: corporation
+CORP-0008,2068,17–16 BTR,arrival,1,Registered: corporation
 CORP-0009,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0010,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-CORP-0011,2064-01-01,21·074 BTR,arrival,1,Registered: corporation
-CORP-0012,2071-01-01,14·074 BTR,arrival,1,Registered: corporation (Harlow Additive Works)
+CORP-0011,2064,21–20 BTR,arrival,1,Registered: corporation
+CORP-0012,2071,14–13 BTR,arrival,1,Registered: corporation (Harlow Additive Works)
 CORP-0013,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 CORP-0014,2085-08-31,0·316 ATR,arrival,1,Registered: corporation (Brandt-Mercier Orbital)
 CORP-0015,2085-08-31,0·316 ATR,arrival,1,Registered: corporation
@@ -1541,7 +1541,7 @@ DE-55550,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-55550,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-151
 DE-55550,2085-09-02,0·318 ATR,work,1,Post: Power plant operator (Lagrange Yards)
 DE-62260,2053-09-18,32·334 BTR,birth,1,Born (DE)
-DE-62260,2085-09-01,0·317 ATR,arrival,2,Entered the registers aboard PSV Suiren
+DE-62260,2085-09-01,0·317 ATR,work,2,Hired for Lassell Station; waits on Earth for the Suiren
 DE-64518,2059-09-02,26·318 BTR,birth,1,Born (DE)
 DE-64518,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-64518,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-154
@@ -1573,7 +1573,7 @@ DE-84035,2085-09-09,0·325 ATR,work,1,Post: Nurse and medic (Varnholt L1 Exchang
 DE-85475,2030-10-23,54·004 BTR,birth,1,Born (DE)
 DE-85475,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Zhinü
 DE-85475,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-001
-DE-85475,2085-08-22,0·307 ATR,work,1,Post: Captain of the Zhinü (Zhinü)
+DE-85475,2085-08-22,0·307 ATR,work,1,Post: Captain of the Zhinü
 DE-85475,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 DE-85534,2052-12-13,32·055 BTR,birth,1,Born (DE)
 DE-85534,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
@@ -2026,7 +2026,7 @@ ES-61217,2085-09-02,0·318 ATR,work,1,Post: Workshop fitter and welder (Lagrange
 ES-64285,2036-03-14,49·147 BTR,birth,1,Born (ES)
 ES-64285,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard PSV Saiga
 ES-64285,2085-09-11,0·327 ATR,home,1,Quarters assigned: Saiga D3-001
-ES-64285,2085-09-11,0·327 ATR,work,1,Post: Captain of the Saiga (Saiga)
+ES-64285,2085-09-11,0·327 ATR,work,1,Post: Captain of the Saiga
 ES-70010,2040-08-27,45·313 BTR,birth,1,Born (ES)
 ES-70010,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 ES-70010,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-694
@@ -3236,7 +3236,7 @@ HR-98605,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-083
 HR-98605,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
 HU-0001,2037-08-09,48·294 BTR,birth,1,Born (HU)
 HU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-024
-HU-0001,2085-08-15,0·300 ATR,work,1,Post: Chief scientist of the Halley (Halley)
+HU-0001,2085-08-15,0·300 ATR,work,1,Post: Chief scientist of the Halley
 HU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
 HU-0003,2051-12-01,33·043 BTR,birth,1,Born (HU)
 HU-0003,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -3283,7 +3283,7 @@ HU-49968,2085-09-02,0·318 ATR,work,1,Post: Habitat and life support technician 
 HU-60163,2048-06-11,37·236 BTR,birth,1,Born (HU)
 HU-60163,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-001
 HU-60163,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Vigil
-HU-60163,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Vigil (Vigil)
+HU-60163,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Vigil
 HU-60163,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 751 905 Kr, owner's draw. Signed on Earth."
 HU-60502,2037-06-07,48·231 BTR,birth,1,Born (HU)
 HU-60502,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -3361,7 +3361,7 @@ ID-66910,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
 ID-68499,2050-01-02,35·075 BTR,birth,1,Born (ID)
 ID-68499,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Itokawa
 ID-68499,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-001
-ID-68499,2085-08-31,0·316 ATR,work,1,Post: Captain of the Itokawa (Itokawa)
+ID-68499,2085-08-31,0·316 ATR,work,1,Post: Captain of the Itokawa
 ID-68499,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Send money to family on Earth”. The answer: one-off transfer."
 ID-80399,2041-07-27,44·281 BTR,birth,1,Born (ID)
 ID-80399,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
@@ -3597,7 +3597,7 @@ IN-12583,2085-09-09,0·325 ATR,work,1,Post: Copyist of the Order (Lagrange Yards
 IN-13416,2028-04-19,57·183 BTR,birth,1,Born (IN)
 IN-13416,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Mainstay
 IN-13416,2085-09-02,0·318 ATR,home,1,Quarters assigned: Mainstay D3-001
-IN-13416,2085-09-02,0·318 ATR,work,1,Post: Captain of the Mainstay (Mainstay)
+IN-13416,2085-09-02,0·318 ATR,work,1,Post: Captain of the Mainstay
 IN-17406,2027-07-03,58·257 BTR,birth,1,Born (IN)
 IN-17406,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Itokawa
 IN-17406,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-002
@@ -3637,7 +3637,7 @@ IN-31198,2085-09-11,0·327 ATR,arrival,2,Entered the registers at Lagrange Yards
 IN-31198,2085-09-11,0·327 ATR,home,1,Quarters assigned: Lagrange Y3-L1-210
 IN-31198,2085-09-11,0·327 ATR,work,1,Post: Childcare worker (Lagrange Yards)
 IN-35098,2041-02-17,44·121 BTR,birth,1,Born (IN)
-IN-35098,2085-09-01,0·317 ATR,arrival,2,Entered the registers aboard PSV Suiren
+IN-35098,2085-09-01,0·317 ATR,work,2,Hired for Lassell Station; waits on Earth for the Suiren
 IN-35540,2034-10-10,51·356 BTR,birth,1,Born (IN)
 IN-35540,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Halyard
 IN-35540,2085-09-02,0·318 ATR,home,1,Quarters assigned: Halyard D3-003
@@ -3649,7 +3649,7 @@ IN-36068,2085-09-09,0·325 ATR,work,1,Post: Warden of the Order (Varnholt L1 Exc
 IN-37252,2031-08-05,54·290 BTR,birth,1,Born (IN)
 IN-37252,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Kaguya
 IN-37252,2085-08-31,0·316 ATR,home,1,Quarters assigned: Kaguya D3-001
-IN-37252,2085-08-31,0·316 ATR,work,1,Post: Captain of the Kaguya (Kaguya)
+IN-37252,2085-08-31,0·316 ATR,work,1,Post: Captain of the Kaguya
 IN-37920,2049-08-08,36·293 BTR,birth,1,Born (IN)
 IN-37920,2085-09-11,0·327 ATR,arrival,2,Entered the registers at Lagrange Yards
 IN-37920,2085-09-11,0·327 ATR,home,1,Quarters assigned: Lagrange Y3-L1-213
@@ -3692,7 +3692,7 @@ IN-71138,2085-09-11,0·327 ATR,work,1,"Post: Engineer, reactor and drive (Saiga)
 IN-74615,2035-04-04,50·167 BTR,birth,1,Born (IN)
 IN-74615,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Ryugu
 IN-74615,2085-08-31,0·316 ATR,home,1,Quarters assigned: Ryugu D3-001
-IN-74615,2085-08-31,0·316 ATR,work,1,Post: Captain of the Ryugu (Ryugu)
+IN-74615,2085-08-31,0·316 ATR,work,1,Post: Captain of the Ryugu
 IN-74615,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 IN-81099,2076-02-04,9·108 BTR,birth,1,Born (IN)
 IN-81099,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-602
@@ -3740,7 +3740,7 @@ IN-97323,2085-08-31,0·316 ATR,work,1,"Post: Mining foreman, driller (Yeboah)"
 IR-12455,2041-05-13,44·206 BTR,birth,1,Born (IR)
 IR-12455,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Lantern
 IR-12455,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lantern D3-001
-IR-12455,2085-09-02,0·318 ATR,work,1,Post: Captain of the Lantern (Lantern)
+IR-12455,2085-09-02,0·318 ATR,work,1,Post: Captain of the Lantern
 IT-0001,2039-12-30,45·072 BTR,birth,1,Born (IT)
 IT-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-026
 IT-0001,2085-08-15,0·300 ATR,work,1,Post: Optics (Halley)
@@ -4525,7 +4525,7 @@ NO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-008
 NO-0001,2085-08-15,0·300 ATR,work,1,Post: Probe communications (Halley)
 NO-0002,2031-06-04,54·228 BTR,birth,1,Born (NO)
 NO-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-001
-NO-0002,2085-08-15,0·300 ATR,work,1,Post: Captain of the Halley (Halley)
+NO-0002,2085-08-15,0·300 ATR,work,1,Post: Captain of the Halley
 NO-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 NO-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 486 382 Kr, printed parts: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 NO-0003,2040-07-19,45·274 BTR,birth,1,Born (NO)
@@ -4711,7 +4711,7 @@ PK-34229,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Sta
 PK-41946,2033-05-20,52·213 BTR,birth,1,Born (PK)
 PK-41946,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Sokolov
 PK-41946,2085-08-31,0·316 ATR,home,1,Quarters assigned: Sokolov D3-001
-PK-41946,2085-08-31,0·316 ATR,work,1,Post: Captain and owner of the Sokolov (Sokolov)
+PK-41946,2085-08-31,0·316 ATR,work,1,Post: Captain and owner of the Sokolov
 PK-42728,2056-09-17,29·334 BTR,birth,1,Born (PK)
 PK-42728,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PK-42728,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-022
@@ -4824,7 +4824,7 @@ PL-38297,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-632
 PL-42057,2043-01-10,42·083 BTR,birth,1,Born (PL)
 PL-42057,2085-08-23,0·308 ATR,arrival,2,Entered the registers aboard PSV Voyager
 PL-42057,2085-08-23,0·308 ATR,home,1,Quarters assigned: Voyager D3-001
-PL-42057,2085-08-23,0·308 ATR,work,1,Post: Captain and owner of the Voyager (Voyager)
+PL-42057,2085-08-23,0·308 ATR,work,1,Post: Captain and owner of the Voyager
 PL-42147,2063-08-09,22·294 BTR,birth,1,Born (PL)
 PL-42147,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 PL-42147,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-152
@@ -4963,7 +4963,7 @@ RU-43005,2085-09-02,0·318 ATR,work,1,Post: Quality and NDT inspector (Lagrange 
 RU-45414,2038-04-01,47·164 BTR,birth,1,Born (RU)
 RU-45414,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Yeboah
 RU-45414,2085-08-31,0·316 ATR,home,1,Quarters assigned: Yeboah D3-001
-RU-45414,2085-08-31,0·316 ATR,work,1,Post: Captain and owner of the Yeboah (Yeboah)
+RU-45414,2085-08-31,0·316 ATR,work,1,Post: Captain and owner of the Yeboah
 RU-45414,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Join a group or club”. The answer: join."
 RU-45414,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
 RU-51047,2055-07-14,30·268 BTR,birth,1,Born (RU)
@@ -5239,7 +5239,7 @@ SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,New aboard: Noah Kelly
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,1,Registered: ship
 SHIP-HENRY-BLOGG,2085-09-12,0·328 ATR,flight,2,Flight to Ceres Port
 SHIP-HENRY-BLOGG,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 5 people"
-SHIP-HONGYUN,2079-01-01,6·074 BTR,arrival,1,Registered: ship (Hongyun Trading)
+SHIP-HONGYUN,2079,6–5 BTR,arrival,1,Registered: ship (Hongyun Trading)
 SHIP-HONGYUN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-HONGYUN,2085-09-01,0·317 ATR,money,2,"Large transaction: 3 715 471 Kr, loan instalment: ship loan. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ashley Johnson (witness)."
@@ -5289,11 +5289,11 @@ SHIP-RYUGU,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-SAIGA,2085-09-11,0·327 ATR,arrival,2,Entered service
 SHIP-SAIGA,2085-09-11,0·327 ATR,arrival,1,"Registered: ship (Steppe Orbital Lines, L1 office)"
 SHIP-SAIGA,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 3 people"
-SHIP-SOKOLOV,2071-05-14,14·207 BTR,arrival,1,Registered: ship (Niazi Family Mining)
+SHIP-SOKOLOV,2071-05-14,14·207 BTR,arrival,1,Registered: ship
 SHIP-SOKOLOV,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-SOKOLOV,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 SHIP-SOKOLOV,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
-SHIP-STONECHAT,2050-01-01,35·074 BTR,arrival,1,Registered: ship (Stonechat Prospecting)
+SHIP-STONECHAT,2050,35–34 BTR,arrival,1,Registered: ship
 SHIP-STONECHAT,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-STONECHAT,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, fuel: prospector Stonechat: deuterium 1 253 kg × 1 754.90 Kr/kg. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Sipho Dlamini (witness)."
@@ -5304,9 +5304,9 @@ SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"New aboard: Katharina Becker, Yan H
 SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,New aboard: Marcin Woźniak
 SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth
 SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 13 people"
-SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,New aboard: Christina Zimmermann
-SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,New aboard: Harish Chatterjee
-SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,New aboard: Özlem Şen
+SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Christina Zimmermann"
+SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Harish Chatterjee"
+SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Özlem Şen"
 SHIP-TERN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
@@ -5336,7 +5336,7 @@ SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 138 825 Kr, servi
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 268 092 Kr, fuel surcharge: hydrogen 15 412 kg. Signed on Earth."
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Varnholt L1 Exchange: large transaction, 268 092 Kr, fuel: taxi Voyager: hydrogen 15 412 kg × 17.39 Kr/kg. Signed on Earth."
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Varnholt L1 Exchange: large transaction, 172 702 Kr, parts and wear: 83 kg × 2 080.75 Kr/kg, Voyager. Signed on Earth."
-SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship (Belyaeva Belt Mining)
+SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
@@ -5393,7 +5393,7 @@ SN-63369,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-647
 SN-66217,2033-07-02,52·256 BTR,birth,1,Born (SN)
 SN-66217,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard the UNS Grace Darling
 SN-66217,2085-09-11,0·327 ATR,home,1,Quarters assigned: Grace Darling D4-001
-SN-66217,2085-09-11,0·327 ATR,work,1,Post: Captain of the Grace Darling (Grace Darling)
+SN-66217,2085-09-11,0·327 ATR,work,1,Post: Captain of the Grace Darling
 SN-70720,2026-01-03,59·076 BTR,birth,1,Born (SN)
 SN-70720,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SN-70720,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-472
@@ -5407,19 +5407,19 @@ SN-93111,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Statio
 SN-93111,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-037
 SN-93111,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
 SN-93111,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest part."
-SOLE-0001,2079-01-01,6·074 BTR,arrival,1,Registered: sole trader
+SOLE-0001,2079,6–5 BTR,arrival,1,Registered: sole trader
 SOLE-0002,2079-08-22,6·307 BTR,arrival,1,Registered: sole trader
-SOLE-0003,2050-01-01,35·074 BTR,arrival,1,Registered: sole trader
+SOLE-0003,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SOLE-0004,2083-08-22,2·307 BTR,arrival,1,Registered: sole trader
 SOLE-0005,2085-08-23,0·308 ATR,arrival,1,Registered: sole trader
 SOLE-0006,2085-08-31,0·316 ATR,arrival,1,Registered: sole trader
 SOLE-0007,2085-08-31,0·316 ATR,arrival,1,Registered: sole trader
-SOLE-0008,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
-SOLE-0009,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
-SOLE-0010,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
-SOLE-0011,2085-09-02,0·318 ATR,arrival,1,Registered: sole trader
-SOLE-0012,2085-09-03,0·319 ATR,arrival,1,Registered: sole trader
-SOLE-0013,2085-09-03,0·319 ATR,arrival,1,Registered: sole trader
+SOLE-0008,2085-09-02,0·318 ATR,arrival,1,Registered: single-ship company
+SOLE-0009,2085-09-02,0·318 ATR,arrival,1,Registered: single-ship company
+SOLE-0010,2085-09-02,0·318 ATR,arrival,1,Registered: single-ship company
+SOLE-0011,2085-09-02,0·318 ATR,arrival,1,Registered: single-ship company
+SOLE-0012,2085-09-03,0·319 ATR,arrival,1,Registered: single-ship company
+SOLE-0013,2085-09-03,0·319 ATR,arrival,1,Registered: single-ship company
 STN-14191,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-21713,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 268 092 Kr, fuel: taxi Voyager: hydrogen 15 412 kg × 17.39 Kr/kg. Signed on Earth."
@@ -5558,7 +5558,7 @@ STN-59798,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel fr
 STN-59798,2085-09-11,0·327 ATR,arrival,2,"New here: Yong Wei, Lan He, Constanza Álvarez, Lucy Clarke and 7 more"
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
-STN-60846,2074-01-01,11·074 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
+STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,New here: Bo Yang
@@ -5567,9 +5567,9 @@ STN-60846,2085-08-22,0·307 ATR,arrival,2,New here: Rachel Lee
 STN-60846,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 226 people"
 STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, fuel: prospector Stonechat: deuterium 1 253 kg × 1 754.90 Kr/kg. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Sipho Dlamini (witness)."
 STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts and wear: 500 kg × 4 433.75 Kr/kg, Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and James Lewis (witness)."
-STN-60846,2085-09-01,0·317 ATR,arrival,2,New here: Christina Zimmermann
-STN-60846,2085-09-01,0·317 ATR,arrival,2,New here: Harish Chatterjee
-STN-60846,2085-09-01,0·317 ATR,arrival,2,New here: Özlem Şen
+STN-60846,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the Suiren: Christina Zimmermann"
+STN-60846,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the Suiren: Harish Chatterjee"
+STN-60846,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the Suiren: Özlem Şen"
 STN-60846,2085-09-09,0·325 ATR,arrival,2,"New here: Fang Deng, Samir Gaber"
 STN-60846,2085-09-11,0·327 ATR,arrival,2,"New here: Sunita Mehta, Ankit Pillai"
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
@@ -5581,7 +5581,7 @@ SYS-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were 
 TH-32881,2036-06-23,49·248 BTR,birth,1,Born (TH)
 TH-32881,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard the UNS Henry Blogg
 TH-32881,2085-09-11,0·327 ATR,home,1,Quarters assigned: Henry Blogg D4-001
-TH-32881,2085-09-11,0·327 ATR,work,1,Post: Captain of the Henry Blogg (Henry Blogg)
+TH-32881,2085-09-11,0·327 ATR,work,1,Post: Captain of the Henry Blogg
 TR-31765,2075-03-27,10·159 BTR,birth,1,Born (TR)
 TR-31765,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-541
 TR-55927,2030-08-25,55·310 BTR,birth,1,Born (TR)
@@ -5589,7 +5589,7 @@ TR-55927,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 TR-55927,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-344
 TR-55927,2085-09-02,0·318 ATR,work,1,Post: Foreman (Lagrange Yards)
 TR-60497,2030-02-06,55·110 BTR,birth,1,Born (TR)
-TR-60497,2085-09-01,0·317 ATR,arrival,2,Entered the registers aboard PSV Suiren
+TR-60497,2085-09-01,0·317 ATR,work,2,Hired for Lassell Station; waits on Earth for the Suiren
 TR-86761,2040-04-11,45·175 BTR,birth,1,Born (TR)
 TR-86761,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 TR-86761,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-541
@@ -5756,7 +5756,7 @@ US-27502,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Statio
 US-29674,2031-09-25,54·341 BTR,birth,1,Born (US)
 US-29674,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-29674,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D3-001
-US-29674,2085-08-15,0·300 ATR,work,1,Post: Captain of the Kittiwake (Kittiwake)
+US-29674,2085-08-15,0·300 ATR,work,1,Post: Captain of the Kittiwake
 US-31353,2049-11-11,35·023 BTR,birth,1,Born (US)
 US-31353,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-31353,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-119
