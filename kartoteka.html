@@ -458,7 +458,7 @@ function rejW(f,k,v,imie){if(!v)return v;const zK=(n,sep)=>v.split(sep).filter(B
  if(k==='ilosc')return ilosc(v);
  if(f==='lancuch_dowodzenia.csv'&&k==='kolejnosc'&&!+v)return v==='0'?'commands the Defense detachment, not the ship':'—';
  if(k==='kolory')return v;
- return TYS(imie&&(k==='numer'||k==='id')?v:nz(v)).replace(/;(?=\S)/g,'; ')}
+ return TYS(imie&&(k==='numer'||k==='id')?v:nz(v),k).replace(/;(?=\S)/g,'; ')}
 // numer człowieka, przy którym stoi jego imię („Ilka Varga (HU-0001)”), od razu jako link do teczki; krewni z Ziemi (Z-…) teczki nie mają
 function osobyL(v){return esc(v).replace(/(^|[^A-Za-z0-9-])((?!Z-)(?:[A-Z]{1,3}|DNB)-\d{4,5})(?![A-Za-z0-9-])/g,(m,p,k)=>p+(NM[k]?'\u0001'+k+'\u0002':k)).replace(/([^;,\u0001\u0002]*?)\u0001([^\u0002]+)\u0002(\)?)/g,(m,przed,k,po)=>{const n=esc(NM[k]);
   return po&&przed.endsWith(n+' (')?przed.slice(0,-n.length-2)+`<a class="hk-os" href="#${k}">${n} (${k})</a>`:przed+`<a class="hk-os" href="#${k}">${k}</a>`+po})}
@@ -516,14 +516,14 @@ function poNazwie(q,L,Z,J){const t=q.trim().toLowerCase().replace(/\s+/g,' ');if
  L.forEach(p=>K.push([p.numer,[p.imie+' '+p.nazwisko,p.nazwisko+' '+p.imie]]));Z.forEach(a=>K.push([a.numer,[a.imie]]));
  const rowne=K.filter(k=>k[1].some(n=>n&&n.toLowerCase()===t));if(rowne.length)return rowne[0][0];
  const pocz=K.filter(k=>k[1].some(n=>n&&n.toLowerCase().startsWith(t)));return pocz.length===1?pocz[0][0]:null}
-function kv(o,skip){return '<dl class="kv">'+Object.entries(o).filter(([k,v])=>v!==''&&!(skip||new Set()).has(k)&&!(k==='urodzony_atr'&&o.data_urodzenia)).map(([k,v])=>[k,window.HK_PUB&&k==='data_nabycia'?rokA(v):window.HK_PUB&&/^\d{5,}$/.test(v)?(+v).toLocaleString('en-US').replace(/,/g,'\u202f'):v]).map(([k,v])=>`<dt${TAJNE.has(k)?' class="tajne"':''}>${esc(PL[k]||k.replace(/_/g,' '))}</dt><dd${TAJNE.has(k)?' class="tajne"':''}>${esc(nz(v))}${TAJNE.has(k)?'<span class="badge">TAJNE</span>':''}</dd>`).join('')+'</dl>'}
+function kv(o,skip){return '<dl class="kv">'+Object.entries(o).filter(([k,v])=>v!==''&&!(skip||new Set()).has(k)&&!(k==='urodzony_atr'&&o.data_urodzenia)).map(([k,v])=>[k,window.HK_PUB&&k==='data_nabycia'?rokA(v):TYS(v,k)]).map(([k,v])=>`<dt${TAJNE.has(k)?' class="tajne"':''}>${esc(PL[k]||k.replace(/_/g,' '))}</dt><dd${TAJNE.has(k)?' class="tajne"':''}>${esc(nz(v))}${TAJNE.has(k)?'<span class="badge">TAJNE</span>':''}</dd>`).join('')+'</dl>'}
 // DŁUGA TABELA ZWINIĘTA (zasada 36; Himiko Przeglądarka 14, P766): teczka Lagrange Yards miała na telefonie 246 tysięcy pikseli wysokości, bo 714 osób i setki mieszkań stały jedno pod drugim
 const zwin=(n,h)=>window.HK_PUB&&n>40?`<details class="dlugi"><summary>show all [pokaż wszystko] (${n})</summary>${h}</details>`:h;
 const ilosc=v=>/^\d+\.\d{2,}$/.test(v)?String(+(+v).toFixed(1)):v;   
-const TYS=v=>window.HK_PUB&&/^\d{5,}$/.test(v)?(+v).toLocaleString('en-US').replace(/,/g,'\u202f'):v;   // 43899 → „43 899”, jak w polach teczki
+const TYS=(v,k)=>window.HK_PUB&&(k&&!/rok|data|numer|kod|^id$/.test(k)?/^\d{4,}$/:/^\d{5,}$/).test(v)?(+v).toLocaleString('en-US').replace(/,/g,'\u202f'):v;   // 43899 → „43 899”, jak w polach teczki; z nazwą kolumny także 5730 → „5 730” (rok zostaje rokiem; Z1489)
 function tab(rows,cols,secret){if(!rows.length)return '<p class="note">brak</p>';if(window.HK_PUB)cols=cols.filter(c=>c!=='jawne'&&c!=='para'&&rows.some(r=>(r[c]||'')!==''));   // publicznie: bez kolumn, w których nic nie ma, i bez „public: yes” (stoją tu same jawne wpisy); „para” to kod wiersza
  if(!cols.length)return '<p class="note">brak</p>';   // wiersz bez żadnej treści (np. dziecko bez stanowiska bojowego) dawał pustą ramkę
- return zwin(rows.length,'<table class="mini"><thead><tr>'+cols.map(c=>'<th>'+esc(c.replace(/_/g,' '))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{const t=secret&&secret(r);return '<tr'+(t?' class="tajne"':'')+'>'+cols.map(c=>'<td>'+esc(/^(numer|id|kod)$/.test(c)?r[c]||'':TYS(nz(r[c]||'')))+'</td>').join('')+(t?'<td><span class="badge">TAJNE</span></td>':'')+'</tr>'}).join('')+'</tbody></table>')}
+ return zwin(rows.length,'<table class="mini"><thead><tr>'+cols.map(c=>'<th>'+esc(c.replace(/_/g,' '))+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>{const t=secret&&secret(r);return '<tr'+(t?' class="tajne"':'')+'>'+cols.map(c=>'<td>'+esc(/^(numer|id|kod)$/.test(c)?r[c]||'':TYS(nz(r[c]||''),c))+'</td>').join('')+(t?'<td><span class="badge">TAJNE</span></td>':'')+'</tr>'}).join('')+'</tbody></table>')}
 
 // ważne (waga 2–3) zawsze widoczne, drobiazgi (waga 1) zwinięte pod „pokaż wszystko”; prywatnie z polskimi szczegółami i 🔒 TAJNE, publicznie tylko jawne EN
 const HIK={birth:'👶',work:'💼',home:'🏠',health:'🩺',relations:'💞',decision:'🧭',flight:'🚀',failure:'🔧',money:'💰',arrival:'🛬',award:'🎖️',faith:'🙏',family:'👪',death:'🕯️',seam:'🌀',record:'📜',secret:'🔒',school:'🎓',other:'•'};
@@ -535,7 +535,7 @@ async function histHtml(id,ludzka){const H=razAwaria((await csv('historia.csv'))
  const wazne=H.filter(x=>+x.waga>=2),drob=H.filter(x=>+x.waga<2);
  return sec(`${tyt} (${H.length})`,'<ul class="hist">'+(wazne.length?wazne.map(li).join(''):'')+'</ul>'+(drob.length?`<details${wazne.length?'':' open'}><summary>${wazne.length?'show all [pokaż wszystko]':'minor entries [drobne wpisy]'} (${(wazne.length?H:drob).length})</summary><ul class="hist">${(wazne.length?H:drob).map(li).join('')}</ul></details>`:''))}
 function sec(t,b,tajny){return `<div class="sec${tajny?' tajne-blok':''}"><h3>${t}${tajny?'<span class="badge">TAJNE</span>':''}</h3>${b}</div>`}
-const kr=n=>n.toLocaleString('pl-PL')+' Kr';
+const kr=n=>n.toLocaleString('pl-PL',{useGrouping:'always'})+' Kr';   // bez „always” polski zapis zostawia „5730 Kr” obok „16 310 Kr” (Z1489)
 const IKONA={SYS:'🌌',PLAN:'🪐',CITY:'🏙️',STN:'🛰️',SHIP:'🚀',CORP:'🏢',SOLE:'🏢',BANK:'🏢',CLR:'🏢',MOD:'⚙️',ITEM:'📦',ANIM:'🐾'};
 const ik=id=>IKONA[String(id).split('-')[0]]||'📁';
 const lnk=(id,t)=>`<a href="#${encodeURIComponent(id)}">${esc(t||(NM[id]?NM[id]+' ('+id+')':id))}</a>`;
@@ -720,7 +720,7 @@ async function teczka(q){
  const rod=my(''); if(rod.length)h+=sec('Parenthood (blood ties)',kv(rod[0]),true);
  h+=sec('Relacje',tab(rel,['z_kim','typ','sila_1_5','jawne','od_kiedy','para'],x=>x.jawne==='nie'));
  const ci=window.HK_PUB?cialoEN(my('ludzie_cialo.csv')[0],my('ludzie_ulepszenia.csv').map(x=>D['ulepszenia.csv'].find(u=>u.id===x.ulepszenie)).filter(Boolean)):my('ludzie_cialo.csv')[0];h+=sec('Ciało i ulepszenia',(ci?kv(ci,new Set(['numer'])):'')+(window.HK_PUB&&ci?'':tab(my('ludzie_ulepszenia.csv'),['ulepszenie','uwaga'],x=>/hidden|ukryt|illegal|nielegal/i.test(x.uwaga||''))));
- {const dw=my('ludzie_dawka.csv')[0];if(dw){const pr=+dw.dawka_kariera_msv/6;h+=sec('Promieniowanie [radiation]',kv({dawka_kariera:(+dw.dawka_kariera_msv).toFixed(1)+' mSv ('+pr.toFixed(0)+' % limitu 600 mSv)',dawka_w_roku:(+dw.dawka_rok_msv).toFixed(1)+' mSv ('+dw.rok+')',dzis:window.HK_PUB&&!dw.miejsce?'not counted yet':(dw.dawka_dzis_msv||'–')+' mSv/dzień, '+(window.HK_PUB&&DAWKA_EN[dw.miejsce]||dw.miejsce||'–'),ryzyko_raka:'+'+(+dw.ryzyko_raka_proc).toFixed(2)+' %',uwaga:dw.uwaga}))}}   
+ {const dw=my('ludzie_dawka.csv')[0];if(dw){const pr=+dw.dawka_kariera_msv/6;h+=sec('Promieniowanie [radiation]',kv({dawka_kariera:(+dw.dawka_kariera_msv).toFixed(1)+' mSv ('+pr.toFixed(0)+' % limitu 600 mSv)',dawka_w_roku:(+dw.dawka_rok_msv).toFixed(1)+' mSv ('+dw.rok+')',dzis:window.HK_PUB&&!dw.miejsce?'not counted yet':(dw.dawka_dzis_msv||'–')+' mSv/dzień, '+(window.HK_PUB&&DAWKA_EN[dw.miejsce]||dw.miejsce||'–'),ryzyko_raka:'+'+(+dw.ryzyko_raka_proc).toFixed(2)+' %',[window.HK_PUB?'counted_since':'uwaga']:dw.uwaga}))}}   
  const za=my('ludzie_zaslugi.csv')[0];if(window.HK_PUB&&za&&za.odznaczenia)za.odznaczenia=za.odznaczenia.split(/\s+/).map(k=>(D['odznaczenia.csv'].find(o=>o.id===k)||{}).nazwa_en||k).join(', ');   // „Long Voyage Star”, nie „LVS”
  h+=sec('Zasługi',za?kv(za,new Set(['numer'])):'<p class="note">brak</p>');
  h+=sec('Kufer (przedmioty)',tab(my('przedmioty.csv'),['przedmiot','ilosc','wartosc_kr','gdzie','jawne'],x=>x.jawne==='nie'));
