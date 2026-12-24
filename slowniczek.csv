@@ -74,6 +74,11 @@ LEO,low Earth orbit,niska orbita okołoziemska,orbit inside Earth's magnetic shi
 LF,Light freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 LN,Liner,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 LOG,Logistics,logistyka,skill (level 1–10),umiejętność (poziom 1–10),skill
+LS-EX,Excavator,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-EX-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-EX-1)",vehicle
+LS-LD,Loader,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-LD-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-LD-1)",vehicle
+LS-PR,Pressurized rover,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-PR-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-PR-1)",vehicle
+LS-TG,Lander tug,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-TG-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-TG-1)",vehicle
+LS-UR,Utility rover,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-UR-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-UR-1)",vehicle
 LSU,Life support,podtrzymanie życia,skill (level 1–10),umiejętność (poziom 1–10),skill
 Lapsed,Lapsed,Wygasła,transaction card not sealed within a year of its signature,karta transakcji bez pieczęci przez rok od podpisu,world
 MB,Mining barge,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class

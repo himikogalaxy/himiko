@@ -12,7 +12,7 @@ ANIM-0010,2085-08-15,0·300 ATR,arrival,1,In the registry: Bacterial cultures
 AR-0001,2046-06-13,39·237 BTR,birth,1,Born (AR)
 AR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-010
 AR-0001,2085-08-15,0·300 ATR,work,1,Post: Materials engineering (Halley)
-AR-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, pattern licence: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
+AR-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, licence for print patterns, 2 677 kg printed. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
 AR-21521,2033-05-24,52·217 BTR,birth,1,Born (AR)
 AR-21521,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 AR-21521,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-164
@@ -2308,8 +2308,8 @@ GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 000 000 Kr, energy, 
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 486 382 Kr, printed parts: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, pattern licence: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
-GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print-shop service: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, licence for print patterns, 2 677 kg printed. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
+GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print shop staff: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 176 901 Kr, print shop power and hub rent: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mateo Rivas (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 137 172 Kr, sales: 3 × radiation suit. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
@@ -3377,8 +3377,8 @@ IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 000 000 Kr, energy, 
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 486 382 Kr, printed parts: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, pattern licence: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
-IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print-shop service: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, licence for print patterns, 2 677 kg printed. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
+IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print shop staff: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 176 901 Kr, print shop power and hub rent: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mateo Rivas (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 137 172 Kr, sales: 3 × radiation suit. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
@@ -4907,7 +4907,7 @@ PY-71262,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
 RU-0001,2033-10-24,51·005 BTR,birth,1,Born (RU)
 RU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-038
 RU-0001,2085-08-15,0·300 ATR,work,1,Post: Reactor physics (Halley)
-RU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print-shop service: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
+RU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print shop staff: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
 RU-0002,2041-07-07,44·261 BTR,birth,1,Born (RU)
 RU-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-016
 RU-0002,2085-08-15,0·300 ATR,work,1,Post: Communications (Halley)

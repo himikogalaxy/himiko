@@ -337,10 +337,10 @@ DE-85475,Zhinü (Zhao Helium Corporation),14740,20,550,6062,199913,0,Cabin on Zh
 BD-18151,Zhinü (Zhao Helium Corporation),10560,20,1050,18967,8885,0,Cabin on Zhinü; rented house on Earth (BD),0,savings,0,0,BANK-0002
 CN-62927,Zhinü (Zhao Helium Corporation),8800,20,1300,0,68207,0,Cabin on Zhinü; rented house on Earth (CN),0,savings,0,0,BANK-0002
 CN-83158,Zhinü (Zhao Helium Corporation),6050,20,500,17508,0,0,Cabin on Zhinü; rented flat on Earth (CN),0,savings,0,0,BANK-0002
-BR-24423,Houtu (Zhao Helium Corporation),13840,20,300,28322,176233,0,Cabin on Houtu; house on Earth (BR),222000,savings,0,0,BANK-0002
-CN-10987,Houtu (Zhao Helium Corporation),10710,20,1050,31894,131178,0,Cabin on Houtu; rented house on Earth (CN),0,savings,0,0,BANK-0002
-IE-10278,Tudi (Zhao Helium Corporation),13030,20,300,39961,4347,0,Cabin on Tudi; house on Earth (IE),346000,savings,0,0,BANK-0002
-CN-40659,Tudi (Zhao Helium Corporation),10300,20,700,34852,2484,0,Cabin on Tudi; flat on Earth (CN),129000,savings,0,0,BANK-0002
+BR-24423,Houtu (Zhao Helium Corporation),13840,20,300,28322,176233,0,Quarters at Lassell Station; house on Earth (BR),222000,savings,0,0,BANK-0002
+CN-10987,Houtu (Zhao Helium Corporation),10710,20,1050,31894,131178,0,Quarters at Lassell Station; rented house on Earth (CN),0,savings,0,0,BANK-0002
+IE-10278,Tudi (Zhao Helium Corporation),13030,20,300,39961,4347,0,Quarters at Lassell Station; house on Earth (IE),346000,savings,0,0,BANK-0002
+CN-40659,Tudi (Zhao Helium Corporation),10300,20,700,34852,2484,0,Quarters at Lassell Station; flat on Earth (CN),129000,savings,0,0,BANK-0002
 CN-78668,Suiren (Zhao Helium Corporation),19710,20,300,26818,67262,0,Cabin on Suiren; house on Earth (CN),243000,savings,0,0,BANK-0002
 DE-80616,Suiren (Zhao Helium Corporation),17840,20,550,26404,0,0,Cabin on Suiren; house on Earth (DE),208000,savings,0,0,BANK-0002
 CN-42050,Suiren (Zhao Helium Corporation),14200,20,500,45964,4177,0,Cabin on Suiren; rented flat on Earth (CN),0,savings,0,0,BANK-0002
@@ -405,9 +405,9 @@ RU-45414,Yeboah (SOLE-0007),0,20,550,0,43096,0,Cabin on Yeboah; house on Earth (
 IN-64771,Yeboah (SOLE-0007),7600,20,500,11126,6571,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0003
 IN-97323,Yeboah (SOLE-0007),9590,20,1000,30572,30361,0,Cabin on Yeboah; rented flat on Earth (IN),0,savings,0,0,BANK-0003
 FR-92943,Yeboah (SOLE-0007),7520,20,800,18280,70847,23600,Cabin on Yeboah; rented house on Earth (FR),0,savings,0,0,BANK-0003
-DE-62260,Lassell Station (Zhao Helium Corporation),6680,20,500,13710,15890,0,Quarters at Lassell Station; rented flat on Earth (DE),0,savings,0,0,BANK-0002
-IN-35098,Lassell Station (Zhao Helium Corporation),7700,20,200,6410,0,0,Quarters at Lassell Station; flat on Earth (IN),199000,savings,0,0,BANK-0002
-TR-60497,Lassell Station (Zhao Helium Corporation),8060,20,300,23500,40510,0,Quarters at Lassell Station; house on Earth (TR),309000,savings,0,0,BANK-0002
+DE-62260,Lassell Station (Zhao Helium Corporation),6680,20,500,13710,15890,0,rented flat on Earth (DE),0,savings,0,0,BANK-0002
+IN-35098,Lassell Station (Zhao Helium Corporation),7700,20,200,6410,0,0,flat on Earth (IN),199000,savings,0,0,BANK-0002
+TR-60497,Lassell Station (Zhao Helium Corporation),8060,20,300,23500,40510,0,house on Earth (TR),309000,savings,0,0,BANK-0002
 GR-17694,Lagrange Yards (CORP-0014),21190,20,300,47260,4170,0,Quarters at Lagrange Yards; house on Earth (GR),232000,savings,0,0,BANK-0003
 CO-28220,Lagrange Yards (CORP-0014),17370,20,200,33380,13590,0,Quarters at Lagrange Yards; flat on Earth (CO),231000,savings,0,0,BANK-0003
 NL-61001,Lagrange Yards (CORP-0014),17060,20,200,21150,35970,0,Quarters at Lagrange Yards; flat on Earth (NL),100000,savings,0,0,BANK-0003
@@ -1132,8 +1132,8 @@ CN-34673,Order,7070,20,700,13830,0,0,Quarters at Lagrange Yards; flat on Earth (
 CN-43982,Order,7460,20,1050,5450,7010,0,Quarters at Lagrange Yards; rented house on Earth (CN),0,savings,0,0,BANK-0003
 CN-62148,Order,6140,20,500,6440,0,0,Quarters at Lagrange Yards; rented flat on Earth (CN),0,savings,0,0,BANK-0003
 CN-76504,Order,7310,20,800,7200,108460,0,Quarters at Lagrange Yards; house on Earth (CN),240000,savings,0,0,BANK-0003
-CN-22451,Order,12360,20,1250,7470,4070,0,Quarters at Lagrange Yards; rented flat on Earth (CN),0,savings,0,0,BANK-0003
-US-47447,Order,12360,20,450,27660,192990,0,Quarters at Lagrange Yards; flat on Earth (US),232000,savings,0,0,BANK-0003
+CN-22451,Order,12360,20,1250,7470,4070,0,Quarters at Ceres Port; rented flat on Earth (CN),0,savings,0,0,BANK-0003
+US-47447,Order,12360,20,450,27660,192990,0,Quarters at Ceres Port; flat on Earth (US),232000,savings,0,0,BANK-0003
 CN-32423,Order,14200,20,200,34240,27210,0,Quarters at Lassell Station; flat on Earth (CN),183000,savings,0,0,BANK-0002
 EG-53347,Order,14200,20,200,21810,12020,0,Quarters at Lassell Station; flat on Earth (EG),94000,savings,0,0,BANK-0002
 GB-69092,Order,12360,20,1300,19940,121690,0,Quarters at Lagrange Yards; rented house on Earth (GB),0,savings,0,0,BANK-0003
