@@ -782,7 +782,7 @@ CN-36891,2038-05-21,47·214 BTR,birth,1,Born (CN)
 CN-36891,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-36891,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-101
 CN-36891,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
-CN-36891,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes until the goal is reached."
+CN-36891,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes, until the goal is reached."
 CN-38065,2039-06-15,46·239 BTR,birth,1,Born (CN)
 CN-38065,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Mainstay
 CN-38065,2085-09-02,0·318 ATR,home,1,Quarters assigned: Mainstay D3-003
@@ -863,7 +863,7 @@ CN-46067,2052-05-04,33·198 BTR,birth,1,Born (CN)
 CN-46067,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-46067,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-042
 CN-46067,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
-CN-46067,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes until the goal is reached."
+CN-46067,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes, until the goal is reached."
 CN-49247,2025-11-07,59·019 BTR,birth,1,Born (CN)
 CN-49247,2085-08-15,0·300 ATR,home,1,Quarters assigned: Hongyun D3-001
 CN-49247,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Hongyun
@@ -946,7 +946,7 @@ CN-59729,2046-11-23,38·035 BTR,birth,1,Born (CN)
 CN-59729,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-59729,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-096
 CN-59729,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
-CN-59729,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes until the goal is reached."
+CN-59729,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes, until the goal is reached."
 CN-60257,2071-07-01,14·255 BTR,birth,1,Born (CN)
 CN-60257,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-60257,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-099
@@ -4728,7 +4728,7 @@ PK-70646,2040-06-29,45·254 BTR,birth,1,Born (PK)
 PK-70646,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PK-70646,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-078
 PK-70646,2085-08-22,0·307 ATR,work,1,Post: Life support technician (Lassell Station)
-PK-70646,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes for a month."
+PK-70646,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes, for a month."
 PK-72231,2040-09-11,45·328 BTR,birth,1,Born (PK)
 PK-72231,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PK-72231,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-023
@@ -4837,7 +4837,7 @@ PL-44189,2035-03-10,50·142 BTR,birth,1,Born (PL)
 PL-44189,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PL-44189,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-006
 PL-44189,2085-08-22,0·307 ATR,work,1,Post: Head of mining operations (Lassell Station)
-PL-44189,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes for a month."
+PL-44189,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take extra shifts”. The answer: yes, for a month."
 PL-50156,2043-07-31,42·285 BTR,birth,1,Born (PL)
 PL-50156,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 PL-50156,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-551
