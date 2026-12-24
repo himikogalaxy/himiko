@@ -639,12 +639,13 @@ function legKsz(){   // blok 1: rodzaje statków (przykłady = statki z mapy teg
     +'<p class="hint">'+T('Kształt = rodzaj statku, kolor konturu = właściciel. W locie ikonka patrzy w stronę celu.','Shape = ship type, outline colour = owner. In flight the icon points towards the destination.')+'</p></section>'}
 const wid2=s=>!UKR.has(s.wl);
 const esc=t=>String(t==null?'':t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const SZO=(()=>{const [x,y,z]=D.szew.xyz,q=Math.hypot(x,y),n=v=>Math.round(v);return {s:D.szew.sektor,r:n(Math.hypot(q,z)),z:n(z),q:n(q),a:n(Math.hypot(q-1,z)),b:n(Math.hypot(q+1,z))}})();   // liczby w legendzie z tych samych danych co mapa (P6-4, Z1516)
 const INNE=[['flip',['Punkt obrotu (flip)','Flip point'],['statek obraca się i zaczyna hamować; obok data','the ship turns round and starts braking; date next to it']],
   ['past',['Trasa przebyta','Track flown'],['pełna linia od startu do statku','solid line from departure to the ship']],
   ['ahead',['Trasa do celu','Track ahead'],['linia przerywana od statku do celu','dashed line from the ship to the destination']],
   ['planet',['Planeta','Planet'],['kolorowa kropka; księżyce i bazy pojawiają się po przybliżeniu','coloured dot; moons and bases appear when you zoom in']],
   ['orbit',['Orbita planety','Planet orbit'],['cienki okrąg','thin circle']],
-  ['seam',['Szczelina','the Rift'],['świecąca linia w sektorze R-12: 75 AU od Słońca, 63 AU nad ekliptyką (w rzucie na ekliptykę ok. 40 AU); od Ziemi 74–76 AU, zależnie od daty','glowing line in sector R-12: 75 AU from the Sun, 63 AU above the ecliptic (about 40 AU out along it); 74–76 AU from Earth, depending on the date']],
+  ['seam',['Szczelina','the Rift'],[`świecąca linia w sektorze ${SZO.s}: ${SZO.r} AU od Słońca, ${SZO.z} AU nad ekliptyką (w rzucie na ekliptykę ok. ${SZO.q} AU); od Ziemi ${SZO.a}–${SZO.b} AU, zależnie od daty`,`glowing line in sector ${SZO.s}: ${SZO.r} AU from the Sun, ${SZO.z} AU above the ecliptic (about ${SZO.q} AU out along it); ${SZO.a}–${SZO.b} AU from Earth, depending on the date`]],
   ['belts',['Pas planetoid i Pas Kuipera','Asteroid belt and Kuiper belt'],['mgiełka między orbitami','haze between the orbits']],
   ['grid',['Siatka i sektory','Grid and sectors'],['pierścienie (litery) × 12 wycinków: np. N-7 = pierścień Neptuna, wycinek 7; okręgi co 1–75 AU','rings (letters) × 12 slices: e.g. N-7 = Neptune ring, slice 7; circles every 1–75 AU']],
   ['sun',['Słońce','the Sun'],['środek mapy (0 AU)','centre of the map (0 AU)']],
