@@ -491,7 +491,9 @@ function wiersz(x,czart){var w=el('div','w'),b=el('button');b.type='button';b.se
     if(x.dr)d(T.drna,x.dr+' % · '+x.drn+' · '+kr(x.drc)+' '+jed(x.j));
     if(x.sp)d(T.sp,x.sp);if(x.st!=null)d(T.st,x.st>0?kr(x.st)+' '+(x.stj==='kg'?'kg':T.szt):T.pusta);if(x.wd)d(T.wd,kr(x.wd)+' '+(x.stj==='kg'?'kg':T.szt)+(x.wda?' · '+T.wda+' '+x.wda:' · '+T.wdk));if(x.ev)d(T.ev,x.ev);
     if(dl.children.length)sz.appendChild(dl);w.appendChild(sz);b.setAttribute('aria-expanded','true')};
+  w.id=kot(x.n);w.pokaz=function(){if(b.getAttribute('aria-expanded')!=='true')b.click();b.scrollIntoView({block:'center'});b.focus({preventScroll:true})};
   return w}
+function kot(n){return n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}   /* ta sama nazwa adresu co kotwica() w Pythonie */
 $('tyt').textContent=T.tyt;document.title=T.tyt+' — Chronicles of Himiko';$('pod').textContent=T.pod(D.atr,D.ziemia);
 [['h-ceny','ceny'],['o-ceny','oceny'],['h-cz','cz'],['o-cz','ocz'],['h-of','of'],['o-of','oof'],['h-wy','wy'],['o-wy','owy'],['h-dr','dr'],['o-dr','odr'],['h-um','um'],['o-um','oum']].forEach(function(p){$(p[0]).textContent=T[p[1]]});
 var akt=(D.miejsca[0]||{}).id,wybOdsw=null;
@@ -511,6 +513,10 @@ function rysCeny(){var c=$('ceny');c.textContent='';D.ceny.filter(function(x){re
   wybOdsw=function(){var m=D.miejsca.filter(function(x){return x.id===akt})[0]||{};[].forEach.call(u.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',String(x.dataset.g===m.g))});
     r.textContent='';(G[m.g]||[]).forEach(function(q){var b=el('button',null,q.n);b.type='button';b.dataset.m=q.id;b.setAttribute('aria-pressed',String(q.id===akt));b.appendChild(el('small',null,String(ILE[q.id]||0)));b.onclick=function(){akt=q.id;rysCeny()};r.appendChild(b)})}})();rysCeny();
 D.czarter.forEach(function(x){$('czarter').appendChild(wiersz(x,true))});
+/* link prosto do towaru albo klasy statku (rynek.html#helium-3, z szukajki): pierwsze miejsce, które go sprzedaje, i od razu otwarty wykres */
+function zAdresu(){var h=location.hash.slice(1);if(!h)return;var x=D.ceny.filter(function(q){return kot(q.n)===h});if(x.length){var m=D.miejsca.filter(function(q){return x.some(function(y){return y.m===q.id})})[0];if(m&&m.id!==akt){akt=m.id;rysCeny()}}
+  var w=document.getElementById(h);if(w&&w.pokaz)w.pokaz()}
+window.addEventListener('hashchange',zAdresu);if(document.readyState==='complete')zAdresu();else window.addEventListener('load',function(){setTimeout(zAdresu,60)});
 (function(){var o=$('oferty');if(!D.oferty.length){var l=el('div','lista');l.appendChild(el('p','pusto',T.brakof));o.appendChild(l);return}
   var k=el('div','karty');D.oferty.forEach(function(x){var a=el('div','karta');a.appendChild(el('b',null,nz(x)));a.appendChild(el('small',null,x.m+' · '+T.wyst+' '+x.a));
     var m=el('div','miara');m.setAttribute('role','img');m.setAttribute('aria-label',T.stan+' '+x.s+' %');var i=el('i');i.style.width=x.s+'%';m.appendChild(i);a.appendChild(m);
