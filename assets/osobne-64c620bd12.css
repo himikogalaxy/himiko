@@ -763,6 +763,8 @@ img{max-width:100%}
    right of the title; on an upright screen a tall photograph stands above it */
 .story-hero img.bg.ship{object-position:72% 20%}
 @media(max-aspect-ratio:9/10){.story-hero img.bg.ship{object-position:50% 15%}}
+/* the title keeps a soft shadow of its own: the ship's white panels may stand behind it */
+.story-hero:has(img.ship) :is(h1,.story-kicker,.standfirst){text-shadow:0 0 5px rgba(6,5,4,.95),0 0 14px rgba(6,5,4,.95),0 0 26px rgba(6,5,4,.9),0 0 44px rgba(6,5,4,.8)}
 /* telefon w poziomie: statek po prawej, jego nazwa obok, nie na nim (0·327 ATR) */
 @media(max-height:480px) and (min-aspect-ratio:9/10){.story-hero img.bg.ship{transform:translateX(17%)}.story-hero:has(img.ship) h1{font-size:clamp(40px,7.4vw,68px);letter-spacing:.06em}}
 @media(max-width:819px){
