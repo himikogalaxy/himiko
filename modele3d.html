@@ -2141,6 +2141,25 @@ const D2R=Math.PI/180;
 function halfU(u,m){const p=u.prof;if(m<=p[0][0])return p[0][1];for(let i=0;i<p.length-1;i++){const[m0,h0]=p[i],[m1,h1]=p[i+1];if(m>=m0&&m<=m1)return h0+(h1-h0)*(m-m0)/((m1-m0)||1)}return p[p.length-1][1]}
 function pos(x,r,phi){const a=phi*D2R;return new THREE.Vector3(-r*Math.cos(a),x,r*Math.sin(a))}   // phi 0 = góra, 90 = bok od kamery (widok z boku)
 const linia=(g,p,m)=>g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(p),m));
+
+function modulMieszkalny(g,u,e){
+  const r=halfU(u,e.x),B=e.b,A=e.a,H=e.c,k=new THREE.Group(),Z=Klej(),I=new THREE.Quaternion(),V=(x,y,z)=>new THREE.Vector3(x,y,z),wys=0.9;   // x = po obwodzie, y = wzdłuż statku, z = na zewnątrz
+  const prost=(b,h,q)=>{const s=new THREE.Shape(),x=b/2,z=h/2;s.moveTo(-x+q,-z);s.lineTo(x-q,-z);s.quadraticCurveTo(x,-z,x,-z+q);s.lineTo(x,z-q);s.quadraticCurveTo(x,z,x-q,z);s.lineTo(-x+q,z);s.quadraticCurveTo(-x,z,-x,z-q);s.lineTo(-x,-z+q);s.quadraticCurveTo(-x,-z,-x+q,-z);return s};
+  const bryla=(b,h,q,dl,fz)=>{const o=new THREE.ExtrudeGeometry(prost(b-2*fz,h-2*fz,q),{depth:dl-2*fz,bevelEnabled:fz>0,bevelSize:fz,bevelThickness:fz,bevelSegments:4,curveSegments:10});o.translate(0,0,-(dl-2*fz)/2);o.rotateX(Math.PI/2);return o};
+  const zs=wys+H/2,mt=metal(e.kolor||'#c9ced4',0.11,0.11); k.add(new THREE.Mesh(bryla(B,H,1.5,A,0.45),mt)); k.children[0].position.z=zs;
+  const gr='#6b7077',ci='#2c3036',n=Math.max(3,Math.round(A/2.9)),mR=new THREE.MeshStandardMaterial({color:kol('#9aa1a9'),metalness:0.6,roughness:0.42}),wr=bryla(B+0.36,H+0.36,1.6,0.42,0.08);
+  for(let i=0;i<=n;i++){const m=new THREE.Mesh(wr,mR);m.position.set(0,-A/2+0.75+i*(A-1.5)/n,zs);k.add(m)}   // wręgi
+  for(const y of[-A*0.36,0,A*0.36])for(const s of[-1,1]){const x=s*B*0.40,dol=Math.sqrt(Math.max(1,r*r-x*x))-r;Z.pret(V(x,y,dol-0.2),V(x,y,wys+0.3),0.62,gr,'w');Z.kszt('w',V(x,y,dol+0.1),new THREE.Quaternion().setFromUnitVectors(V(0,1,0),V(0,0,1)),1.5,0.35,1.5,'#7d838b');Z.pret(V(x*0.55,y,Math.sqrt(r*r-x*x*0.3)-r-0.1),V(x,y,wys+0.2),0.34,gr)}   // nogi i zastrzały do krzywizny kadłuba
+  Z.kszt('w',V(0,A*0.5+1.0,zs-0.3),I,2.7,2.6,2.7,'#8d939b');Z.pret(V(0,A*0.5+1.5,zs-0.6),V(0,A*0.5+1.5,-0.4),2.4,'#8d939b','w');for(const y of[0.35,1.6])Z.kszt('w',V(0,A*0.5+y,zs-0.3),I,3.05,0.22,3.05,gr);   // tunel do kadłuba
+  for(const s of[-1,1]){for(const h of[0.35,0.75])Z.pret(V(s*(B/2+0.32),-A/2+0.6,wys+H*h),V(s*(B/2+0.32),A/2-0.6,wys+H*h),0.12,h<0.5?'#8a6a4a':'#c9cdd2');   // rury wzdłuż boku
+    Z.pret(V(s*B*0.3,-A/2+0.5,wys+H+0.62),V(s*B*0.3,A/2-0.5,wys+H+0.62),0.1,'#d9a520');for(let i=0;i<=6;i++){const y=-A/2+0.5+i*(A-1)/6;Z.pret(V(s*B*0.3,y,wys+H-0.1),V(s*B*0.3,y,wys+H+0.62),0.08,'#d9a520')}}   // żółte poręcze
+  for(let i=0;i<3;i++){const y=-A*0.3+i*A*0.3;Z.kszt('b',V((i-1)*0.7,y,wys+H+0.28),I,2.6,1.7,0.5,'#8d949c');Z.kszt('b',V((i-1)*0.7,y,wys+H+0.55),I,2.2,1.3,0.08,ci)}Z.kszt('k',V(B*0.40,-A*0.42,wys+H+0.1),I,1.1,1.1,0.9,'#e4e6e8');   // wymienniki i kopułka na dachu
+  k.add(Z.mesh(new THREE.MeshStandardMaterial({vertexColors:true,metalness:0.55,roughness:0.5})));
+  const sw=oknaSwiatlo(),ra=new THREE.MeshStandardMaterial({color:kol('#4a4f56'),metalness:0.6,roughness:0.4}),okno=(p,nz,i)=>{const q=new THREE.Quaternion().setFromUnitVectors(V(0,0,1),nz),o=new THREE.Mesh(new THREE.TorusGeometry(0.50,0.11,8,24),ra);o.position.copy(p);o.quaternion.copy(q);k.add(o);const w=new THREE.Mesh(new THREE.CircleGeometry(0.46,24),sw[(i*7+3)%11<8?0:1]);w.position.copy(p).addScaledVector(nz,0.02);w.quaternion.copy(q);k.add(w)};
+  let i=0;for(const s of[-1,1])for(const h of[0.30,0.68])for(let q=0;q<n;q++)okno(V(s*(B/2+0.03),-A/2+0.75+(q+0.5)*(A-1.5)/n,wys+H*h),V(s,0,0),i++);
+  for(let q=0;q<4;q++)okno(V((q-1.5)*B*0.2,-A/2-0.03,wys+H*0.55),V(0,-1,0),i++);   // okna w stronę dziobu
+  k.quaternion.copy(naKadlubie(e.phi));k.position.copy(pos(e.x,r,e.phi));g.add(k)}
+const oknaSwiatlo=()=>[new THREE.MeshBasicMaterial({color:0xffbe6e}),new THREE.MeshStandardMaterial({color:kol('#1b2633'),metalness:0.8,roughness:0.15,emissive:kol('#6a4a28'),emissiveIntensity:0.5})];   // zapalone i ciemne okno
 function detale(g,u){
   napisy=[]; const eps=Math.max(0.02,u.L*0.0002), Y=new THREE.Vector3(0,1,0);
   const cienka=new THREE.LineBasicMaterial({color:0x000000,transparent:true,opacity:0.09}), zarys=new THREE.LineBasicMaterial({color:0x22262b});
@@ -2327,13 +2346,20 @@ function detale(g,u){
       const m=mat(0x7d838b,0.7,0.4,{side:THREE.DoubleSide});
       for(let k=0;k<e.n;k++){const a=k*2*Math.PI/e.n,o=new THREE.Mesh(new THREE.CylinderGeometry(e.r*0.6,e.r,e.dl,24,1,true),m);o.position.set(e.rr*Math.cos(a),e.x+e.dl/2,e.rr*Math.sin(a));g.add(o);
         const z=new THREE.Mesh(new THREE.CylinderGeometry(e.r*0.62,e.r*0.62,0.3,24),mat(0x2b2d31,0.4,0.6));z.position.set(e.rr*Math.cos(a),e.x+0.15,e.rr*Math.sin(a));g.add(z)}
+    }else if(e.typ==='skrzynia'&&e.modul){ modulMieszkalny(g,u,e);
+    }else if(e.typ==='reflektor'){     // reflektor na wysięgniku oświetla burtę z nazwą (prawdziwe światło; tylko statki z takim wpisem)
+      const r=halfU(u,e.x),k=Klej(),a=pos(e.x,r-0.1,e.phi),b=pos(e.x,r+e.h,e.phi),c=pos(e.cel,halfU(u,e.cel),e.phi),d=c.clone().sub(b).normalize();
+      k.pret(a,b,0.28,'#6b7077','w');k.pret(pos(e.x-1.6,r-0.1,e.phi),b,0.16,'#6b7077');k.kszt('s',b.clone().addScaledVector(d,0.1),new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0,-1,0),d),1.1,1.0,1.1,'#3a3e44');g.add(k.mesh(new THREE.MeshStandardMaterial({vertexColors:true,metalness:0.55,roughness:0.5})));
+      const s=new THREE.Mesh(new THREE.CircleGeometry(0.44,20),new THREE.MeshBasicMaterial({color:0xfff3dc,side:THREE.DoubleSide}));s.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),d);s.position.copy(b).addScaledVector(d,0.63);g.add(s);
+      const l=new THREE.SpotLight(0xffe9cc,e.moc||2,e.zasieg||60,e.kat*D2R,0.9,1);l.position.copy(b).addScaledVector(d,0.8);l.target.position.copy(c);g.add(l);g.add(l.target);
     }else if(e.typ==='skrzynia'){     // dospawana skrzynia / moduł (stary kadłub po przeróbkach)
       const r=halfU(u,e.x), m=new THREE.Mesh(new THREE.BoxGeometry(e.b,e.a,e.c),metal(e.kolor||'#8d939a',1,2)); m.position.copy(pos(e.x,r+e.c/2-0.05,e.phi));
       m.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(pos(0,1,e.phi+90).setY(0).normalize(),Y,pos(0,1,e.phi).setY(0).normalize())); g.add(m);
     }else if(e.typ==='okna_rzad'){    // rząd okien kabin / panoramiczne okno salonu
-      const mt=mat(0x1b2633,0.8,0.15,{side:THREE.DoubleSide,emissive:kol('#3a5a7a'),emissiveIntensity:0.35});
-      for(const phi of e.phis)for(let x=e.x0+e.szer/2;x<=e.x1-e.szer/2+0.01;x+=e.krok){const r=halfU(u,x),m=new THREE.Mesh(new THREE.PlaneGeometry(e.wys,e.szer),mt);
-        m.position.copy(pos(x,r+0.04,phi));m.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(pos(0,1,phi+90).setY(0).normalize(),Y,pos(0,1,phi).setY(0).normalize()));g.add(m)}
+      const mt=mat(0x1b2633,0.8,0.15,{side:THREE.DoubleSide,emissive:kol('#3a5a7a'),emissiveIntensity:0.35}),sw=e.swieci?oknaSwiatlo():null,rl=e.swieci?new THREE.MeshStandardMaterial({color:kol('#5a5f66'),metalness:0.6,roughness:0.4}):null;let nr=0;   // swieci: w środku pali się światło, co któreś okno ciemne, dookoła rama
+      for(const phi of e.phis)for(let x=e.x0+e.szer/2;x<=e.x1-e.szer/2+0.01;x+=e.krok){const r=halfU(u,x),m=new THREE.Mesh(new THREE.PlaneGeometry(e.wys,e.szer),sw?sw[(nr*7+Math.round(phi)*3)%11<7?0:1]:mt);nr++;
+        m.position.copy(pos(x,r+(sw?0.12:0.04),phi));m.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(pos(0,1,phi+90).setY(0).normalize(),Y,pos(0,1,phi).setY(0).normalize()));g.add(m);
+        if(rl){const o=new THREE.Mesh(new THREE.BoxGeometry(e.wys+0.32,e.szer+0.32,0.2),rl);o.position.copy(pos(x,r+0.01,phi));o.quaternion.copy(m.quaternion);g.add(o)}}
     }else if(e.typ==='gniazdo'){      
       const r=halfU(u,e.x), dir=pos(0,1,e.phi).setY(0).normalize(), m=new THREE.Mesh(new THREE.CylinderGeometry(e.r,e.r*1.15,e.r*0.5,32),mat(0x4a4f56,0.6,0.5));
       m.quaternion.setFromUnitVectors(Y,dir); m.position.copy(pos(e.x,r+e.r*0.2,e.phi)); g.add(m);
