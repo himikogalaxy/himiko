@@ -359,7 +359,7 @@ wys();addEventListener('resize',wys);addEventListener('load',wys);
    Nazwę bierze z nagłówka otwartej teczki, bez numerów, przycisków i znaków z przodu; zamknięta teczka = tytuł strony. Nowy dział z teczkami = jeden wpis w GDZIE. */
 var GDZIE={people:'#tw h2',units:'#tw h2',records:'#tw h2',companies:'.w>button[aria-expanded="true"] .nz',families:'.w>button[aria-expanded="true"] .nz',printshops:'#sklep-nag h2',tree:'#karta h2'}[D];
 if(GDZIE&&window.MutationObserver){var TP=null,wiersz=null,zeg=0,TW=/^#tw /.test(GDZIE)?document.getElementById('tw'):null;   /* People, Units, Records: tylko ramka teczki, bo obok stoi lista 1 450 osób */
-  var czysta=function(e){var k=e.cloneNode(true);[].forEach.call(k.querySelectorAll('.note,small,a,button,svg,img,abbr'),function(x){x.remove()});
+  var czysta=function(e){var k=e.cloneNode(true);[].forEach.call(k.querySelectorAll('.note,small,a,button,svg,img'),function(x){x.remove()});
     return k.textContent.replace(/\s+/g,' ').replace(/^[^0-9A-Za-z\u00c0-\u024f]+/,'').replace(/[\s·,]+$/,'')};
   var tytul=function(){zeg=0;if(TP===null)TP=document.title;var L=TW?[].slice.call(TW.querySelectorAll('h2'),0,1):[].filter.call(document.querySelectorAll(GDZIE),function(x){return x.offsetParent!==null}),e=L[0];
     if(L.length>1&&wiersz&&L.indexOf(wiersz)>=0)e=wiersz;   /* kilka otwartych teczek firm albo rodzin: ta, którą otwarto ostatnio */
@@ -539,7 +539,8 @@ function podp(root){
   for(i=0;i<L.length;i++){e=L[i];ok=true;for(c=e.firstElementChild;c;c=c.nextElementSibling)if(c.nodeName!=='ABBR'){ok=false;break}if(!ok)continue;
     tx=e.textContent;if(WM.get(e)===tx)continue;WM.set(e,tx);if(tx.length<1||tx.length>90)continue;
     if(e.closest('#hk-nav,#hk-about,.hk-tip,a,button,select,summary,label,svg,[contenteditable]'))continue;
-    h=tipK(tx);if(!h){if(e.classList.contains('hk-i')||e.classList.contains('hk-iv')){e.classList.remove('hk-i','hk-iv');e.removeAttribute('data-tip')}continue}
+    h=tipK(tx);if(h&&h[1]!=='v'&&(e.nodeName==='DD'||e.nodeName==='TD'&&e.closest('table').tHead))h=null;   /* wartość to nie nazwa pola: „kind: ship” dostawało opis kolumny SHIP, a „source of wealth: savings” opis oszczędności (Z1514) */
+    if(!h){if(e.classList.contains('hk-i')||e.classList.contains('hk-iv')){e.classList.remove('hk-i','hk-iv');e.removeAttribute('data-tip')}continue}
     e.setAttribute('data-tip',h[0]);if(h[1]==='v')e.classList.add('hk-iv');else{e.classList.add('hk-i');e.tabIndex=0;e.setAttribute('aria-description',h[0])}}
   L=(root||document.body).querySelectorAll('table.hk-tab td[data-label]');
   for(i=0;i<L.length;i++){e=L[i];tx=e.getAttribute('data-label');if(WL.get(e)===tx)continue;WL.set(e,tx);h=tipK(tx);if(h&&h[1]!=='v'){e.setAttribute('data-hkl',h[0]);e.setAttribute('data-hku',tx.toUpperCase())}}}

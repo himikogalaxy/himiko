@@ -5211,15 +5211,15 @@ SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter L
 SHIP-BOWLINE,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-FENGHUANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,Entered service
-SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,1 new person: Lan Ding
+SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,2,New aboard: Lan Ding
 SHIP-GRACE-DARLING,2085-09-11,0·327 ATR,arrival,1,Registered: ship
 SHIP-GRACE-DARLING,2085-09-12,0·328 ATR,flight,2,Flight to Lassell Station
 SHIP-GRACE-DARLING,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 5 people"
-SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"5 new people: Felix Schneider, Su-bin Jang, Yannis Oikonomou, Thomas Walker, Megan Taylor"
-SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,1 new person: Hannah Hughes
-SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,1 new person: Tatiana Kozlova
-SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,1 new person: Réka Tóth
-SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"2 new people: Fernanda Ferreira, Shota Takahashi"
+SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"New aboard: Felix Schneider, Su-bin Jang, Yannis Oikonomou, Thomas Walker, Megan Taylor"
+SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,New aboard: Hannah Hughes
+SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,New aboard: Tatiana Kozlova
+SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,New aboard: Réka Tóth
+SHIP-HALLEY,2085-08-15,0·300 ATR,arrival,2,"New aboard: Fernanda Ferreira, Shota Takahashi"
 SHIP-HALLEY,2085-08-15,0·300 ATR,flight,2,Flight to the Rift
 SHIP-HALLEY,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALLEY,2085-08-16,0·301 ATR,work,1,"Evacuation drill, 90 people"
@@ -5235,7 +5235,7 @@ SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Halyard (single-ship company))
 SHIP-HALYARD,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,Entered service
-SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,1 new person: Noah Kelly
+SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,New aboard: Noah Kelly
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,1,Registered: ship
 SHIP-HENRY-BLOGG,2085-09-12,0·328 ATR,flight,2,Flight to Ceres Port
 SHIP-HENRY-BLOGG,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 5 people"
@@ -5255,7 +5255,7 @@ SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,2,Entered service
 SHIP-KAGUYA,2085-08-31,0·316 ATR,arrival,1,Registered: ship (Hayabusa Belt Mining)
 SHIP-KAGUYA,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Entered the registers
-SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,1 new person: Mostafa Saleh
+SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,New aboard: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Evacuation drill, 15 people"
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
@@ -5278,7 +5278,7 @@ SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,Entered service
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
 SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-NIULANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"4 new people: Sabbir Ahmed, Wei Li, Dana Zoubi, Hua Ding"
+SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"New aboard: Sabbir Ahmed, Wei Li, Dana Zoubi, Hua Ding"
 SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-NIULANG,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Imran Uddin (witness)."
 SHIP-NIULANG,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Niulang. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mateo Martínez (witness)."
@@ -5300,13 +5300,13 @@ SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, f
 SHIP-STONECHAT,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts and wear: 500 kg × 4 433.75 Kr/kg, Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and James Lewis (witness)."
 SHIP-STONECHAT,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
 SHIP-SUIREN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"12 new people: Katharina Becker, Yan Huang, Dong-hyun Jang, Georgia Makri and 8 more"
-SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,1 new person: Marcin Woźniak
+SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,"New aboard: Katharina Becker, Yan Huang, Dong-hyun Jang, Georgia Makri and 8 more"
+SHIP-SUIREN,2085-08-22,0·307 ATR,arrival,2,New aboard: Marcin Woźniak
 SHIP-SUIREN,2085-08-23,0·308 ATR,flight,2,Flight to Earth
 SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 13 people"
-SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Christina Zimmermann
-SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Harish Chatterjee
-SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,1 new person: Özlem Şen
+SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,New aboard: Christina Zimmermann
+SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,New aboard: Harish Chatterjee
+SHIP-SUIREN,2085-09-01,0·317 ATR,arrival,2,New aboard: Özlem Şen
 SHIP-TERN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
@@ -5318,7 +5318,7 @@ SHIP-TULPAR,2085-09-11,0·327 ATR,arrival,1,"Registered: ship (Steppe Orbital Li
 SHIP-TULPAR,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-VIGIL,2083-08-22,2·307 BTR,arrival,1,Registered: ship (Kovács Security)
 SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,Entered the registers
-SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,1 new person: Luis Cruz
+SHIP-VIGIL,2085-08-22,0·307 ATR,arrival,2,New aboard: Luis Cruz
 SHIP-VIGIL,2085-08-23,0·308 ATR,flight,2,Flight to Lassell Station
 SHIP-VIGIL,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 11 people"
 SHIP-VIGIL,2085-09-01,0·317 ATR,money,2,"Large transaction: 7 210 337 Kr, loan instalment: ship loan. Signed on Earth."
@@ -5341,7 +5341,7 @@ SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-ZHINU,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"4 new people: Anna Wagner, Lei Zhang, Jie Cai, Rahim Das"
+SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"New aboard: Anna Wagner, Lei Zhang, Jie Cai, Rahim Das"
 SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Hua Zhu (witness)."
 SHIP-ZHINU,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Li Tang (witness)."
@@ -5424,154 +5424,154 @@ STN-14191,2085-08-15,0·300 ATR,record,1,Already in the registers when they were
 STN-21713,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 268 092 Kr, fuel: taxi Voyager: hydrogen 15 412 kg × 17.39 Kr/kg. Signed on Earth."
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 172 702 Kr, parts and wear: 83 kg × 2 080.75 Kr/kg, Voyager. Signed on Earth."
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Annemarie De Haan
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Emmanuel Okeke
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Catherine Miller
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"9 new people: Kwame Fosu, Renzo Vásquez, Martina Gutiérrez, Florian Laurent and 5 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"14 new people: Arturo Gutiérrez, Olivier Ouellet, Andreas Krüger, Alejandro Fernández and 10 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"9 new people: Nestor Villanueva, Arthur Bernard, Nam Cao, Caleb Evans and 5 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"6 new people: Madison Lee, Hendra Lubis, Verónica Díaz, Jack Thompson and 2 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"5 new people: Sofía Gonzales, Julian Robinson, Óscar Gómez, Luciana Lopes, Victoria Molina"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"8 new people: Hauwa Adeleke, Luz Castaño, Arturo Mendoza, Thảo Trịnh and 4 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"10 new people: Matthew Gauthier, Lâm Hoang, Carlos Fernández, Hina Ishikawa and 6 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: João Rodrigues
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"4 new people: Pin-hsun Kuo, Silvia García, Elias Schulz, Anja Fuchs"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"6 new people: Lucy Roberts, Roberto Medina, Alonso Ramírez, Yusuke Ito and 2 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"4 new people: Sophia MacDonald, Aiden Smith, William Gagnon, Iker Vázquez"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"4 new people: Isaac Carter, Logan Campbell, Jackson Cruz, Anthony Reyes"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"2 new people: Sebastian Morales, Francois Radebe"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Carlos Cruz
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"5 new people: Silvia Salazar, Julio Medina, Katarzyna Witkowska, Merel Bos, Jennifer Hall"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"4 new people: Tomoya Ishii, Stella Gutierrez, Luna Phillips, Ann Maina"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Sarah Otieno
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"3 new people: Emma Morel, Sophia Anderson, Hoda Ramadan"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Diya Mukherjee
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"5 new people: Ellie O'Farrell, Regina Sánchez, Rahul Patel, Ryan Fortin, Hoda Wahba"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Juan García
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"6 new people: Eman Abdallah, Gerhard Mahlangu, Karla Gómez, Naoki Shimizu and 2 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"6 new people: Oliver Ross, Duan Joubert, Theodore Collins, Ivy Mitchell and 2 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"3 new people: Pierre Garcia, Emma Dubois, Ashley Howard"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Varun Nair
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Maxim Solovyov
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Na Yu
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Jie Song
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Asher Taylor
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"2 new people: Sunil Pillai, Hong Deng"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Lucas Roy
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Logan Mitchell
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Lucas Wong
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"4 new people: Fernando Ruiz, Emma Muller, Karolina Michalska, Lâm Hoàng"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Jack Stewart
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"2 new people: Hudson Hernandez, Ava White"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"2 new people: Javier Martínez, Margaux Lambert"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Krzysztof Nowicki
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Loan Châu
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"2 new people: Jennifer Stewart, Luke Martin"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Felix Clarke
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Charles Morris
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"6 new people: Luke Wilson, Daniel López, Lucas Roux, Jakub Stępień and 2 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"5 new people: Catherine Leblanc, Armando Jiménez, Grace Njenga, Emily Thompson, Jorge Vargas"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"7 new people: Liam Bailey, Ernesto Torres, Reem Mohamed, Rosie Wilson and 3 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"4 new people: Tess Dijkstra, Lucas Domínguez, Olivier Brown, Samuel Rocha"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Rosa Aguilar
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"8 new people: Min-ho Baek, Lily Gill, Mateo Rodríguez, Owen Roy and 4 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"6 new people: Adriana Rodríguez, Mateo Muñoz, Margarita Ruiz, David Green and 2 more"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"5 new people: Mercy Idowu, Oliver Singh, Folake Yusuf, Jacob Murphy, Yoko Ogawa"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,"3 new people: Lucas Machado, Carter Côté, Carmen Navarro"
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Pedro Sánchez
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Mai Đỗ
-STN-21713,2085-09-09,0·325 ATR,arrival,2,1 new person: Liam Gonzalez
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Annemarie De Haan
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Emmanuel Okeke
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Catherine Miller
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Kwame Fosu, Renzo Vásquez, Martina Gutiérrez, Florian Laurent and 5 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Arturo Gutiérrez, Olivier Ouellet, Andreas Krüger, Alejandro Fernández and 10 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Nestor Villanueva, Arthur Bernard, Nam Cao, Caleb Evans and 5 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Madison Lee, Hendra Lubis, Verónica Díaz, Jack Thompson and 2 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Sofía Gonzales, Julian Robinson, Óscar Gómez, Luciana Lopes, Victoria Molina"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Hauwa Adeleke, Luz Castaño, Arturo Mendoza, Thảo Trịnh and 4 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Matthew Gauthier, Lâm Hoang, Carlos Fernández, Hina Ishikawa and 6 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: João Rodrigues
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Pin-hsun Kuo, Silvia García, Elias Schulz, Anja Fuchs"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Lucy Roberts, Roberto Medina, Alonso Ramírez, Yusuke Ito and 2 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Sophia MacDonald, Aiden Smith, William Gagnon, Iker Vázquez"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Isaac Carter, Logan Campbell, Jackson Cruz, Anthony Reyes"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Sebastian Morales, Francois Radebe"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Carlos Cruz
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Silvia Salazar, Julio Medina, Katarzyna Witkowska, Merel Bos, Jennifer Hall"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Tomoya Ishii, Stella Gutierrez, Luna Phillips, Ann Maina"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Sarah Otieno
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Emma Morel, Sophia Anderson, Hoda Ramadan"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Diya Mukherjee
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Ellie O'Farrell, Regina Sánchez, Rahul Patel, Ryan Fortin, Hoda Wahba"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Juan García
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Eman Abdallah, Gerhard Mahlangu, Karla Gómez, Naoki Shimizu and 2 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Oliver Ross, Duan Joubert, Theodore Collins, Ivy Mitchell and 2 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Pierre Garcia, Emma Dubois, Ashley Howard"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Varun Nair
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Maxim Solovyov
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Na Yu
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Jie Song
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Asher Taylor
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Sunil Pillai, Hong Deng"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Lucas Roy
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Logan Mitchell
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Lucas Wong
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Fernando Ruiz, Emma Muller, Karolina Michalska, Lâm Hoàng"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Jack Stewart
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Hudson Hernandez, Ava White"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Javier Martínez, Margaux Lambert"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Krzysztof Nowicki
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Loan Châu
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Jennifer Stewart, Luke Martin"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Felix Clarke
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Charles Morris
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Luke Wilson, Daniel López, Lucas Roux, Jakub Stępień and 2 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Catherine Leblanc, Armando Jiménez, Grace Njenga, Emily Thompson, Jorge Vargas"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Liam Bailey, Ernesto Torres, Reem Mohamed, Rosie Wilson and 3 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Tess Dijkstra, Lucas Domínguez, Olivier Brown, Samuel Rocha"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Rosa Aguilar
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Min-ho Baek, Lily Gill, Mateo Rodríguez, Owen Roy and 4 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Adriana Rodríguez, Mateo Muñoz, Margarita Ruiz, David Green and 2 more"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Mercy Idowu, Oliver Singh, Folake Yusuf, Jacob Murphy, Yoko Ogawa"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Lucas Machado, Carter Côté, Carmen Navarro"
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Pedro Sánchez
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Mai Đỗ
+STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Liam Gonzalez
 STN-21713,2085-09-10,0·326 ATR,work,1,"Evacuation drill, 194 people"
-STN-21713,2085-09-11,0·327 ATR,arrival,2,1 new person: Daniel White
-STN-21713,2085-09-11,0·327 ATR,arrival,2,1 new person: Paola Ramírez
-STN-21713,2085-09-11,0·327 ATR,arrival,2,"2 new people: Jan Krawczyk, Mauricio López"
+STN-21713,2085-09-11,0·327 ATR,arrival,2,New here: Daniel White
+STN-21713,2085-09-11,0·327 ATR,arrival,2,New here: Paola Ramírez
+STN-21713,2085-09-11,0·327 ATR,arrival,2,"New here: Jan Krawczyk, Mauricio López"
 STN-34912,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 STN-41015,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-59798,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Sofia Xeni
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Johana Jiménez
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"6 new people: Marloes Van den Broek, Attila Mészáros, Stanisław Olszewski, Anna Lindberg and 2 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"6 new people: Bamba Cissé, Adebayo Ibrahim, Yolanda Álvarez, Edward King and 2 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"18 new people: Nisha Bose, Archie Robinson, Martin Christiansen, Yu-hsuan Lai and 14 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"60 new people: Viktor Kiss, Thomas Martin, Nathan Nicolas, Kristian Karlsen and 56 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"28 new people: Indrek Rand, Ginevra Martini, Zodwa Mazibuko, Lupita Herrera and 24 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"42 new people: Nika Lukić, Kamau Rotich, Ines Jukić, Karl Jonsson and 38 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"30 new people: Candela Luna, Leo Moore, Beatriz Rivera, Nikos Angelopoulos and 26 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"18 new people: Renzo Sánchez, Robert Kozłowski, Niels Svendsen, Federico Barbieri and 14 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"14 new people: Sophia Schmitz, Sebastián Fernández, Martín Moreno, Mikael Sjöberg and 10 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"16 new people: Gilang Hakim, Ava McCarthy, Fleur De Boer, Ori Shalom and 12 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"8 new people: William Lund, Takumi Matsumoto, Lukáš Polák, Iker Ramos and 4 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"16 new people: Imogen Edwards, Manon Girard, Mulugeta Hailu, Pavel Němec and 12 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"24 new people: Delfina Godoy, Bénédicte Nkulu, Eszter Biró, Frida Henriksson and 20 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"12 new people: Charlotte Cooper, Hana Benešová, Viktor Persson, Lukáš Sedláček and 8 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"14 new people: Paola De Luca, Olivier Rousseau, Faizal Lim, Susanne Koch and 10 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"12 new people: Tsung-han Peng, Amira Nasser, Mees Hoekstra, Eduardo Araújo and 8 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"21 new people: Sebastian Mayer, Oskar Laan, Aino Tamm, Rachel Quek and 17 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"18 new people: Ying Kumar, Harriet Ward, Konstantina Michailidou, Sun-hee Noh and 14 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"12 new people: Emil Olsson, Katarina Bošnjak, Louise Jeppesen, Helen Piir and 8 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"14 new people: Baptiste André, Araceli Castillo, Callum Khan, Alice Leroy and 10 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"12 new people: Nghĩa Nguyễn, Maximiliano Ruiz, Marek Doležal, Katarina Pavlović and 8 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"18 new people: Rasmus Hunt, Hugo Mitt, Issa Abdallah, Simone Longo and 14 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Agus Pratama
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"3 new people: Jan Górski, Nermeen Kamel, Lucy Morris"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"8 new people: Ruben De Bruin, Marcin Piotrowski, Duan Pillay, Thandiwe Cele and 4 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Martín Torres
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"7 new people: Charlie Brown, Godfrey Adu, Petra Király, Agustín Fuentes and 3 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Sofía Rodríguez
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"14 new people: Gerardo González, Alice Michel, Johanna Schmid, Ana Dias and 10 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"6 new people: Hsin-yi Lo, Jonas Nilsen, Lucas Murphy, Jan Walczak and 2 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"12 new people: Ghada Hegazy, Elisa Ferrara, Aurora Conti, Wilma Smit and 8 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"12 new people: Philipp Braun, Samir Salameh, Adebayo Onyeka, Emma Engström and 8 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"14 new people: Aoife Ryan, Jelena Popović, Oleksiy Savchenko, Katrin Org and 10 more"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Chloé Mercier
-STN-59798,2085-09-02,0·318 ATR,arrival,2,1 new person: Alice Fontana
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"3 new people: Liang Ma, Tunde Chukwu, Harish Verma"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"2 new people: Shweta Mehta, Ximena Estrada"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"2 new people: Lin Zhang, Yan Zhu"
-STN-59798,2085-09-02,0·318 ATR,arrival,2,"2 new people: Hannah White, Dan Yuan"
-STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Amelia Morin
-STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Sachin Banerjee
-STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Busisiwe Jacobs
-STN-59798,2085-09-03,0·319 ATR,arrival,2,1 new person: Michaela Kolářová
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Sofia Xeni
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Johana Jiménez
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Marloes Van den Broek, Attila Mészáros, Stanisław Olszewski, Anna Lindberg and 2 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Bamba Cissé, Adebayo Ibrahim, Yolanda Álvarez, Edward King and 2 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Nisha Bose, Archie Robinson, Martin Christiansen, Yu-hsuan Lai and 14 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Viktor Kiss, Thomas Martin, Nathan Nicolas, Kristian Karlsen and 56 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Indrek Rand, Ginevra Martini, Zodwa Mazibuko, Lupita Herrera and 24 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Nika Lukić, Kamau Rotich, Ines Jukić, Karl Jonsson and 38 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Candela Luna, Leo Moore, Beatriz Rivera, Nikos Angelopoulos and 26 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Renzo Sánchez, Robert Kozłowski, Niels Svendsen, Federico Barbieri and 14 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Sophia Schmitz, Sebastián Fernández, Martín Moreno, Mikael Sjöberg and 10 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Gilang Hakim, Ava McCarthy, Fleur De Boer, Ori Shalom and 12 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: William Lund, Takumi Matsumoto, Lukáš Polák, Iker Ramos and 4 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Imogen Edwards, Manon Girard, Mulugeta Hailu, Pavel Němec and 12 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Delfina Godoy, Bénédicte Nkulu, Eszter Biró, Frida Henriksson and 20 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Charlotte Cooper, Hana Benešová, Viktor Persson, Lukáš Sedláček and 8 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Paola De Luca, Olivier Rousseau, Faizal Lim, Susanne Koch and 10 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Tsung-han Peng, Amira Nasser, Mees Hoekstra, Eduardo Araújo and 8 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Sebastian Mayer, Oskar Laan, Aino Tamm, Rachel Quek and 17 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Ying Kumar, Harriet Ward, Konstantina Michailidou, Sun-hee Noh and 14 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Emil Olsson, Katarina Bošnjak, Louise Jeppesen, Helen Piir and 8 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Baptiste André, Araceli Castillo, Callum Khan, Alice Leroy and 10 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Nghĩa Nguyễn, Maximiliano Ruiz, Marek Doležal, Katarina Pavlović and 8 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Rasmus Hunt, Hugo Mitt, Issa Abdallah, Simone Longo and 14 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Agus Pratama
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Jan Górski, Nermeen Kamel, Lucy Morris"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Ruben De Bruin, Marcin Piotrowski, Duan Pillay, Thandiwe Cele and 4 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Martín Torres
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Charlie Brown, Godfrey Adu, Petra Király, Agustín Fuentes and 3 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Sofía Rodríguez
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Gerardo González, Alice Michel, Johanna Schmid, Ana Dias and 10 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Hsin-yi Lo, Jonas Nilsen, Lucas Murphy, Jan Walczak and 2 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Ghada Hegazy, Elisa Ferrara, Aurora Conti, Wilma Smit and 8 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Philipp Braun, Samir Salameh, Adebayo Onyeka, Emma Engström and 8 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Aoife Ryan, Jelena Popović, Oleksiy Savchenko, Katrin Org and 10 more"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Chloé Mercier
+STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Alice Fontana
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Liang Ma, Tunde Chukwu, Harish Verma"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Shweta Mehta, Ximena Estrada"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Lin Zhang, Yan Zhu"
+STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Hannah White, Dan Yuan"
+STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Amelia Morin
+STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Sachin Banerjee
+STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Busisiwe Jacobs
+STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Michaela Kolářová
 STN-59798,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 668 people"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,1 new person: Thomas Edwards
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"4 new people: Helena Nascimento, Damien Vincent, Hao Cheng, Elizabeth Morgan"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Sunita Ghosh, Ethan Campbell"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Leo Martin, Mohamed Khalil"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Gleb Kiselev, Francois Venter"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,1 new person: Priya Sharma
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Diya Mishra, Chao Dong"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"5 new people: Peng Li, Henrik Eklund, Anja Schmitt, Ying Feng, Madhavi Subramanian"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"5 new people: Lakshmi Shah, Peng Sun, Yu Liu, Zhen Peng, Xin Wang"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Feng Pan, Owen Ramirez"
-STN-59798,2085-09-09,0·325 ATR,arrival,2,"2 new people: Evie James, Kavya Krishnan"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,New here: Thomas Edwards
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Helena Nascimento, Damien Vincent, Hao Cheng, Elizabeth Morgan"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Sunita Ghosh, Ethan Campbell"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Leo Martin, Mohamed Khalil"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Gleb Kiselev, Francois Venter"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,New here: Priya Sharma
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Diya Mishra, Chao Dong"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Peng Li, Henrik Eklund, Anja Schmitt, Ying Feng, Madhavi Subramanian"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Lakshmi Shah, Peng Sun, Yu Liu, Zhen Peng, Xin Wang"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Feng Pan, Owen Ramirez"
+STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Evie James, Kavya Krishnan"
 STN-59798,2085-09-10,0·326 ATR,money,2,"Large transaction: 441 247 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Marcin Piotrowski (witness)."
-STN-59798,2085-09-10,0·326 ATR,arrival,2,1 new person: Li-hua Yu
-STN-59798,2085-09-10,0·326 ATR,arrival,2,1 new person: Noah Ortiz
-STN-59798,2085-09-10,0·326 ATR,arrival,2,1 new person: Yuna Ota
-STN-59798,2085-09-10,0·326 ATR,arrival,2,1 new person: Sebastián Moreno
-STN-59798,2085-09-10,0·326 ATR,arrival,2,1 new person: Ben Maier
+STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Li-hua Yu
+STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Noah Ortiz
+STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Yuna Ota
+STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Sebastián Moreno
+STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Ben Maier
 STN-59798,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Louise Moreau (witness)."
-STN-59798,2085-09-11,0·327 ATR,arrival,2,"11 new people: Yong Wei, Lan He, Constanza Álvarez, Lucy Clarke and 7 more"
+STN-59798,2085-09-11,0·327 ATR,arrival,2,"New here: Yong Wei, Lan He, Constanza Álvarez, Lucy Clarke and 7 more"
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
 STN-60846,2074-01-01,11·074 BTR,arrival,1,Registered: base
-STN-60846,2085-08-22,0·307 ATR,arrival,2,"202 new people: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
-STN-60846,2085-08-22,0·307 ATR,arrival,2,"20 new people: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
-STN-60846,2085-08-22,0·307 ATR,arrival,2,1 new person: Bo Yang
-STN-60846,2085-08-22,0·307 ATR,arrival,2,"2 new people: Wei Liu, Arif Ahmed"
-STN-60846,2085-08-22,0·307 ATR,arrival,2,1 new person: Rachel Lee
+STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
+STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
+STN-60846,2085-08-22,0·307 ATR,arrival,2,New here: Bo Yang
+STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Wei Liu, Arif Ahmed"
+STN-60846,2085-08-22,0·307 ATR,arrival,2,New here: Rachel Lee
 STN-60846,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 226 people"
 STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 198 888 Kr, fuel: prospector Stonechat: deuterium 1 253 kg × 1 754.90 Kr/kg. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Sipho Dlamini (witness)."
 STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts and wear: 500 kg × 4 433.75 Kr/kg, Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and James Lewis (witness)."
-STN-60846,2085-09-01,0·317 ATR,arrival,2,1 new person: Christina Zimmermann
-STN-60846,2085-09-01,0·317 ATR,arrival,2,1 new person: Harish Chatterjee
-STN-60846,2085-09-01,0·317 ATR,arrival,2,1 new person: Özlem Şen
-STN-60846,2085-09-09,0·325 ATR,arrival,2,"2 new people: Fang Deng, Samir Gaber"
-STN-60846,2085-09-11,0·327 ATR,arrival,2,"2 new people: Sunita Mehta, Ankit Pillai"
+STN-60846,2085-09-01,0·317 ATR,arrival,2,New here: Christina Zimmermann
+STN-60846,2085-09-01,0·317 ATR,arrival,2,New here: Harish Chatterjee
+STN-60846,2085-09-01,0·317 ATR,arrival,2,New here: Özlem Şen
+STN-60846,2085-09-09,0·325 ATR,arrival,2,"New here: Fang Deng, Samir Gaber"
+STN-60846,2085-09-11,0·327 ATR,arrival,2,"New here: Sunita Mehta, Ankit Pillai"
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Zhinü. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Dong Liang (witness)."
 STN-78398,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened

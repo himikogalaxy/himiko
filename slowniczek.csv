@@ -13,6 +13,7 @@ CA,Canada,Kanada,country code (people numbers),kod kraju (numery ludzi),country
 CAR,Care,"opieka i ratownictwo (pielęgniarki, sanitariusze)",skill (level 1–10),umiejętność (poziom 1–10),skill
 CBT,Close combat,walka wręcz,skill (level 1–10),umiejętność (poziom 1–10),skill
 CD,DR Congo,DR Konga,country code (people numbers),kod kraju (numery ludzi),country
+CIC,combat information centre,centrum informacji bojowej,the room where the picture from all sensors comes together; aboard the UNS Halley it is called the Ops room,"pomieszczenie, w którym schodzi się obraz ze wszystkich czujników; na UNS Halley nazywa się Ops room",place
 CIV,Civil piloting,"pilotaż jednostek cywilnych (promy, transportowce)",skill (level 1–10),umiejętność (poziom 1–10),skill
 CL,Chile,Chile,country code (people numbers),kod kraju (numery ludzi),country
 CMD,Command,dowodzenie,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -21,6 +22,7 @@ CO,Colombia,Kolumbia,country code (people numbers),kod kraju (numery ludzi),coun
 COM,Communications,łączność,skill (level 1–10),umiejętność (poziom 1–10),skill
 COO,Cooking,gotowanie,skill (level 1–10),umiejętność (poziom 1–10),skill
 CRY,Ciphers,szyfry,skill (level 1–10),umiejętność (poziom 1–10),skill
+CWN,Concord World News,Concord World News,the news channel of this world; nobody seals its news,kanał wiadomości tego świata; jego wiadomości nikt nie pieczętuje,world
 CY,Fast courier / yacht,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 CZ,Czechia,Czechy,country code (people numbers),kod kraju (numery ludzi),country
 DE,Germany,Niemcy,country code (people numbers),kod kraju (numery ludzi),country
@@ -38,11 +40,11 @@ ES,Spain,Hiszpania,country code (people numbers),kod kraju (numery ludzi),countr
 ET,Ethiopia,Etiopia,country code (people numbers),kod kraju (numery ludzi),country
 EVA,extravehicular activity,wyjście w próżnię,work outside the ship (also a skill),praca poza statkiem (też umiejętność),technology
 EVA,Spacewalk,praca w próżni,skill (level 1–10),umiejętność (poziom 1–10),skill
-FC,Charter Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+FC,Charter freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 FIR,Firefighting,gaszenie pożarów (dodatkowa funkcja: strażak pokładowy),skill (level 1–10),umiejętność (poziom 1–10),skill
-FK,Colony Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+FK,Colony freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 FR,France,Francja,country code (people numbers),kod kraju (numery ludzi),country
-FS,Slow Freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+FS,Slow freighter,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 FT,"Space fighter, interceptor",,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 Fog,the Fog (Time of the Fog),Mgła,"58–56 BTR (2027–2028), the years when people stopped trusting their screens; the Books begin there","58–56 BTR (2027–2028), lata, w których ludzie przestali ufać swoim ekranom; od nich zaczynają się Księgi",world
 GB,United Kingdom,Wielka Brytania,country code (people numbers),kod kraju (numery ludzi),country
@@ -60,6 +62,7 @@ IL,Israel,Izrael,country code (people numbers),kod kraju (numery ludzi),country
 IN,India,Indie,country code (people numbers),kod kraju (numery ludzi),country
 INV,Investigation,śledztwo,skill (level 1–10),umiejętność (poziom 1–10),skill
 IR,Iran,Iran,country code (people numbers),kod kraju (numery ludzi),country
+ISRU,in-situ resource utilisation,wykorzystanie miejscowych surowców,"making water, air and fuel from what lies on the spot, for example from ice","woda, powietrze i paliwo robione z tego, co leży na miejscu, na przykład z lodu",technology
 IT,Italy,Włochy,country code (people numbers),kod kraju (numery ludzi),country
 JO,Jordan,Jordania,country code (people numbers),kod kraju (numery ludzi),country
 JP,Japan,Japonia,country code (people numbers),kod kraju (numery ludzi),country
@@ -86,6 +89,7 @@ MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pik
 MX,Mexico,Meksyk,country code (people numbers),kod kraju (numery ludzi),country
 MY,Malaysia,Malezja,country code (people numbers),kod kraju (numery ludzi),country
 NAV,Navigation,nawigacja,skill (level 1–10),umiejętność (poziom 1–10),skill
+NDT,non-destructive testing,badania nieniszczące,checking a part for hidden cracks without cutting it open,szukanie ukrytych pęknięć w części bez jej rozcinania,technology
 NEP,nuclear electric propulsion,napęd jądrowo-elektryczny,reactor + plasma thrusters,reaktor i silniki plazmowe,technology
 NG,Nigeria,Nigeria,country code (people numbers),kod kraju (numery ludzi),country
 NH,Nuclear thermal hauler,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
@@ -122,8 +126,8 @@ SEC,Security,ochrona,skill (level 1–10),umiejętność (poziom 1–10),skill
 SG,Singapore,Singapur,country code (people numbers),kod kraju (numery ludzi),country
 SN,Senegal,Senegal,country code (people numbers),kod kraju (numery ludzi),country
 SOC,People,ludzie i rozmowa,skill (level 1–10),umiejętność (poziom 1–10),skill
-ST,Supply Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
-SV,Long-Range Survey Vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+ST,Supply tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
+SV,Long-range survey vessel,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 Sealed,Sealed,Zapieczętowana,transaction card checked in person by a Sealkeeper,karta transakcji sprawdzona na miejscu przez Pieczętnika,world
 Sealkeeper,Sealkeeper,Pieczętnik,a member of the Order who checks a large transaction in person and seals its card,"człowiek Zakonu, który sprawdza dużą transakcję na miejscu i pieczętuje jej kartę",world
 Seam,the Seam,Szew,the Order's name for the Rift (the same thing),nazwa Szczeliny używana przez Zakon (to samo),world
@@ -131,10 +135,12 @@ Signed only,Signed only,Tylko podpisana,"transaction card with signatures, still
 TH,Thailand,Tajlandia,country code (people numbers),kod kraju (numery ludzi),country
 TN,Tender,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 TR,Turkey,Turcja,country code (people numbers),kod kraju (numery ludzi),country
+TRL,technology readiness level,poziom gotowości technologii,NASA scale from 1 (the principle is known) to 9 (proven in real use),skala NASA od 1 (znana zasada) do 9 (sprawdzone w użyciu),technology
 TW,Taiwan,Tajwan,country code (people numbers),kod kraju (numery ludzi),country
 TX,Orbital taxi and courier,,"ship class code (hull numbers, e.g. PSV-TX-293)","kod klasy statku (numery burtowe, np. PSV-TX-293)",ship class
 Twin Books,Twin Books,Bliźniacze Księgi,"the money register, written twice: in the ledger of the Charter Bank and in the copy of the Order",rejestr pieniędzy pisany dwa razy: w księdze Charter Bank i w kopii Zakonu,world
 UA,Ukraine,Ukraina,country code (people numbers),kod kraju (numery ludzi),country
+UN,United Nations,Organizacja Narodów Zjednoczonych,the old union of the states of Earth; the governments paid for the UNS Halley through it,dawny związek państw Ziemi; przez niego rządy zapłaciły za UNS Halley,world
 UNS,United Nations Ship,statek ONZ,hull prefix: UN + Compact of Charters,przedrostek burtowy: ONZ + Compact of Charters,ship prefix
 US,United States,Stany Zjednoczone,country code (people numbers),kod kraju (numery ludzi),country
 USS,United States Ship,statek USA,hull prefix: US Navy,przedrostek burtowy: US Navy,ship prefix
