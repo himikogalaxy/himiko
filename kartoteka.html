@@ -671,9 +671,9 @@ async function drzewo(){
 SLW_P.then(drzewo);
 
 const INS_PRE={'Civil Fleet':['FLEET-'],'Defense Bureau':['DEF-'],'Order':['ORDER-','WARD-']};
-window.fotoNext=function(im,e){const s=+(im.getAttribute('data-s')||0),Lst=['portrety/'+e+'.png','awatary/'+e+'.png'];if(s<Lst.length){im.setAttribute('data-s',s+1);im.src=Lst[s]}else im.remove()};
+window.fotoNext=function(im,e){const s=+(im.getAttribute('data-s')||0),Lst=['portrety/'+e+'.png','awatary/'+e+'.jpg'];if(s<Lst.length){im.setAttribute('data-s',s+1);im.src=Lst[s]}else im.remove()};
 const FOTO={"GB-0005":"jpg","GB-0006":"jpg","GB-0007":"jpg","GB-0012":"jpg","HU-0001":"jpg","LB-0001":"jpg","NG-0002":"jpg","NG-0008":"jpg","NO-0002":"jpg"};   
-function fotoHtml(id){const e=encodeURIComponent(id);if(FOTO)return `<img class="foto" alt="" src="${FOTO[id]?`portrety/${e}.${FOTO[id]}`:`awatary/${e}.png`}" data-s="9" onerror="fotoNext(this,'${e}')">`;return `<img class="foto" alt="" src="portrety/${e}.jpg" onerror="fotoNext(this,'${e}')">`}
+function fotoHtml(id){const e=encodeURIComponent(id);if(FOTO)return `<img class="foto" alt="" src="${FOTO[id]?`portrety/${e}.${FOTO[id]}`:`awatary/${e}.jpg`}" data-s="9" onerror="fotoNext(this,'${e}')">`;return `<img class="foto" alt="" src="portrety/${e}.jpg" onerror="fotoNext(this,'${e}')">`}
 async function insHtml(p){const pre=INS_PRE[p.sluzba];if(!pre||!p.stopien)return '';const I=await csv('insygnia_v2.csv');const nm=s=>(s||'').replace(/\s*\[[^\]]*\]/g,'').trim().toLowerCase();
  const a=I.find(x=>pre.some(q=>x.id.startsWith(q))&&nm(x.nazwa)===nm(p.stopien));if(!a)return '';const dh=a.id.startsWith('DEF-')?80:64;
  return `<svg viewBox="0 0 64 ${dh}" role="img" aria-label="${esc(nm(a.nazwa))}">${a.svg_64x64}</svg>`}

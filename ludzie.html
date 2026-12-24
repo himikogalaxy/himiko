@@ -699,9 +699,9 @@ async function drzewo(){
 SLW_P.then(drzewo);
 
 const INS_PRE={'Civil Fleet':['FLEET-'],'Defense Bureau':['DEF-'],'Order':['ORDER-','WARD-']};
-window.fotoNext=function(im,e){const s=+(im.getAttribute('data-s')||0),Lst=['portrety/'+e+'.png','awatary/'+e+'.png'];if(s<Lst.length){im.setAttribute('data-s',s+1);im.src=Lst[s]}else im.remove()};
+window.fotoNext=function(im,e){const s=+(im.getAttribute('data-s')||0),Lst=['portrety/'+e+'.png','awatary/'+e+'.jpg'];if(s<Lst.length){im.setAttribute('data-s',s+1);im.src=Lst[s]}else im.remove()};
 const FOTO={"GB-0005":"jpg","GB-0006":"jpg","GB-0007":"jpg","GB-0012":"jpg","HU-0001":"jpg","LB-0001":"jpg","NG-0002":"jpg","NG-0008":"jpg","NO-0002":"jpg"};   
-function fotoHtml(id){const e=encodeURIComponent(id);if(FOTO)return `<img class="foto" alt="" src="${FOTO[id]?`portrety/${e}.${FOTO[id]}`:`awatary/${e}.png`}" data-s="9" onerror="fotoNext(this,'${e}')">`;return `<img class="foto" alt="" src="portrety/${e}.jpg" onerror="fotoNext(this,'${e}')">`}
+function fotoHtml(id){const e=encodeURIComponent(id);if(FOTO)return `<img class="foto" alt="" src="${FOTO[id]?`portrety/${e}.${FOTO[id]}`:`awatary/${e}.jpg`}" data-s="9" onerror="fotoNext(this,'${e}')">`;return `<img class="foto" alt="" src="portrety/${e}.jpg" onerror="fotoNext(this,'${e}')">`}
 async function insHtml(p){const pre=INS_PRE[p.sluzba];if(!pre||!p.stopien)return '';const I=await csv('insygnia_v2.csv');const nm=s=>(s||'').replace(/\s*\[[^\]]*\]/g,'').trim().toLowerCase();
  const a=I.find(x=>pre.some(q=>x.id.startsWith(q))&&nm(x.nazwa)===nm(p.stopien));if(!a)return '';const dh=a.id.startsWith('DEF-')?80:64;
  return `<svg viewBox="0 0 64 ${dh}" role="img" aria-label="${esc(nm(a.nazwa))}">${a.svg_64x64}</svg>`}
@@ -809,8 +809,8 @@ var G=[],STR={},OTW={};
 function wiek(p,teraz){var d=p.data_urodzenia;if(!/^\d{4}-\d\d-\d\d/.test(d)||!teraz)return p.wiek_karta||'';var a=+teraz.slice(0,4)-(+d.slice(0,4));if(teraz.slice(5,10)<d.slice(5,10))a--;return a}
 function karta(p){var st=[p.stopien,p.stanowisko].filter(function(x,i){return x&&!(i===0&&(p.stanowisko||'').toLowerCase().indexOf(x.toLowerCase())===0)}).map(function(x){return '<i>'+e(x)+'</i>'}).join(' · ');   // osobno, żeby słownik przetłumaczył każdy termin
   var n=encodeURIComponent(p.numer);   // twarz na karcie: zdjęcie z portrety/, a gdy brak, awatar
-  var F=typeof FOTO!=='undefined'&&FOTO,src=F?(F[p.numer]?'portrety/'+n+'.'+F[p.numer]:'awatary/'+n+'.png'):'portrety/'+n+'.jpg';   
-  return '<a class="karta" href="#'+n+'"><img class="tw" loading="lazy" alt="" src="'+src+'" '+(F?'data-a="1" ':'')+'onerror="if(!this.dataset.a){this.dataset.a=1;this.src=\'awatary/'+n+'.png\'}else this.remove()"><div><b'+(p.kolor_imienia?' class="'+e(p.kolor_imienia)+'"':'')+'>'+e(p.imie+' '+p.nazwisko)+'</b>'
+  var F=typeof FOTO!=='undefined'&&FOTO,src=F?(F[p.numer]?'portrety/'+n+'.'+F[p.numer]:'awatary/m/'+n+'.jpg'):'portrety/'+n+'.jpg';   
+  return '<a class="karta" href="#'+n+'"><img class="tw" loading="lazy" alt="" src="'+src+'" '+'onerror="if(!this.dataset.a){this.dataset.a=1;this.src=\'awatary/'+n+'.jpg\'}else this.remove()"><div><b'+(p.kolor_imienia?' class="'+e(p.kolor_imienia)+'"':'')+'>'+e(p.imie+' '+p.nazwisko)+'</b>'
    +(st?'<span>'+st+'</span>':'')+'<span>'+(p._wiek!==''?e(p._wiek)+' '+T.lat+' · ':'')+'<span class="nr">'+e(p.numer)+'</span></span></div></a>'}
 function rysuj(){
   var q=($('kq').value||'').trim().toLowerCase(),so=+$('ksort').value,ile=0,pas=0,h='';
