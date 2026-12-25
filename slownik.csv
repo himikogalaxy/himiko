@@ -587,6 +587,8 @@ Engineering instructor,Engineering instructor,instruktor mechaniki i elektroniki
 Enriched uranium,Enriched uranium,Uran wzbogacony,,
 Environmental systems and power,Environmental systems and power,systemy środowiskowe i zasilanie,,
 equipment condition,equipment condition,stan techniczny,,"SŁOWNIK NAZW: ogólny stan statku w %, technical condition [stan techniczny]; nowy statek 100 %"
+Equipment failure,Equipment failure,awaria,,
+Equipment failure,Equipment failure,awaria urządzenia,,
 Escape pod 1,Escape pod 1,kapsuła ratunkowa 1,,szalupy
 Escape pod 2,Escape pod 2,kapsuła ratunkowa 2,,szalupy
 European Union,European Union,Unia Europejska,,
@@ -605,6 +607,7 @@ Explosive compounds,Explosive compounds,Związki wybuchowe,,
 Explosives,Explosives,Materiały wybuchowe,,
 Fabrication,Fabrication,drukarnie 3D,,
 Fabricator,Fabricator,fabrykator,,
+failure_light,failure_light,lekka awaria,,
 "Family flats, reserve","Family flats, reserve",rezerwowe mieszkania rodzinne,,
 Family photo,Family photo,zdjęcie rodziny,,
 Fertilizer,Fertilizer,Nawozy,,

@@ -728,6 +728,7 @@ CN-32423,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lassell Statio
 CN-32423,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lassell B1-L1-009
 CN-32423,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
 CN-32423,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Zhinü. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Dong Liang (witness)."
+CN-32423,2085-09-13,0·329 ATR,money,2,"Large transaction: 1 300 914 Kr, station supplies: fresh food 939 kg for Lassell Station. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Julia Becker (witness)."
 CN-32560,2048-04-14,37·178 BTR,birth,1,Born (CN)
 CN-32560,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-32560,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-089
@@ -1599,6 +1600,7 @@ DE-91590,2034-08-18,51·303 BTR,birth,1,Born (DE)
 DE-91590,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 DE-91590,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-103
 DE-91590,2085-08-22,0·307 ATR,work,1,Post: Station services worker (Lassell Station)
+DE-91590,2085-09-13,0·329 ATR,money,2,"Large transaction: 1 300 914 Kr, station supplies: fresh food 939 kg for Lassell Station. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Julia Becker (witness)."
 DE-94790,2083-06-23,2·247 BTR,birth,1,Born (DE)
 DE-94790,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-562
 DE-95987,2049-12-17,35·059 BTR,birth,1,Born (DE)
@@ -2474,6 +2476,7 @@ GB-69092,2085-09-10,0·326 ATR,money,2,"Large transaction: 441 247 Kr, steel fro
 GB-69092,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Louise Moreau (witness)."
 GB-69092,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 GB-69092,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
+GB-69092,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -3572,6 +3575,7 @@ IL-63162,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supp
 IL-63162,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 IL-63162,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
 IL-63162,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Zhinü. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Dong Liang (witness)."
+IL-63162,2085-09-13,0·329 ATR,money,2,"Large transaction: 1 300 914 Kr, station supplies: fresh food 939 kg for Lassell Station. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Julia Becker (witness)."
 IL-74090,2068-07-10,17·265 BTR,birth,1,Born (IL)
 IL-74090,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-599
 IL-94875,2034-12-17,50·059 BTR,birth,1,Born (IL)
@@ -4019,6 +4023,7 @@ KE-81722,2058-06-05,27·229 BTR,birth,1,Born (KE)
 KE-81722,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 KE-81722,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-623
 KE-81722,2085-09-02,0·318 ATR,work,1,Post: Power plant operator (Lagrange Yards)
+KE-81722,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
 KE-89780,2073-11-24,11·036 BTR,birth,1,Born (KE)
 KE-89780,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-694
 KR-0001,2051-04-30,34·193 BTR,birth,1,Born (KR)
@@ -5340,6 +5345,7 @@ SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 SHIP-YEBOAH,2085-09-01,0·317 ATR,work,1,"Evacuation drill, 4 people"
+SHIP-YEBOAH,2085-09-13,0·329 ATR,failure,1,Failure: Laser link
 SHIP-ZHINU,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-ZHINU,2085-08-22,0·307 ATR,arrival,2,"New aboard: Anna Wagner, Lei Zhang, Jie Cai, Rahim Das"
 SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
@@ -5558,6 +5564,7 @@ STN-59798,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel fr
 STN-59798,2085-09-11,0·327 ATR,arrival,2,"New here: Yong Wei, Lan He, Constanza Álvarez, Lucy Clarke and 7 more"
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
+STN-59798,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -5574,6 +5581,7 @@ STN-60846,2085-09-09,0·325 ATR,arrival,2,"New here: Fang Deng, Samir Gaber"
 STN-60846,2085-09-11,0·327 ATR,arrival,2,"New here: Sunita Mehta, Ankit Pillai"
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Zhinü. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Dong Liang (witness)."
+STN-60846,2085-09-13,0·329 ATR,money,2,"Large transaction: 1 300 914 Kr, station supplies: fresh food 939 kg for Lassell Station. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Julia Becker (witness)."
 STN-78398,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-86065,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-95903,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
@@ -5928,6 +5936,7 @@ US-93869,2085-09-09,0·325 ATR,work,1,"Post: Branch manager, Charter Bank (Lagra
 US-93869,2085-09-10,0·326 ATR,money,2,"Large transaction: 441 247 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Marcin Piotrowski (witness)."
 US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Louise Moreau (witness)."
 US-93869,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
+US-93869,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
