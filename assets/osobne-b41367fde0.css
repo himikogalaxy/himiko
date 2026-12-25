@@ -1403,6 +1403,62 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 }
 @media(min-width:1520px){.ts-l{max-width:1080px}.ts-mc{max-width:1048px}}
 
+/* PAS FILMÓW na górze Timeline (strona/pas_filmow.py; P1250, P1255). Nazwy zaczynają się od fp-, więc nie ruszają niczego innego na stronie. */
+.fp{position:relative;padding:6px 0 0;--os:33px;--bok:max(20px,calc((100% - 1120px)/2 + 20px))}
+.fp-h{padding:0 var(--bok) 18px;display:grid;grid-template-columns:1fr auto;gap:0 16px;align-items:end}
+.fp-h .kicker{margin:0;color:var(--gold);grid-column:1/-1;font:.8rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.2em}
+.fp-h h3{margin:6px 0 0;font-size:clamp(1.7rem,6.6vw,2.4rem);line-height:1.1;color:#fbf5e6;letter-spacing:.03em}
+.fp-h p:last-of-type{margin:8px 0 0;font-size:1.1rem;line-height:1.45;color:var(--muted-dark);max-width:46ch;grid-column:1/-1}
+.fp-s{display:none;gap:8px}
+.fp-s button{width:44px;height:44px;background:none;border:1px solid var(--line-gold);color:var(--gold-bright);font:1.1rem "IBM Plex Mono",monospace;cursor:pointer}
+.fp-s button:hover{background:rgba(201,164,92,.2)}
+.fp-r{list-style:none;margin:0;padding:4px var(--bok) 0;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--bok);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fp-r::-webkit-scrollbar{display:none}
+.fp-f{flex:0 0 min(76vw,308px);scroll-snap-align:start;display:flex;flex-direction:column;position:relative}
+.fp-k{flex:1;display:flex;flex-direction:column;width:100%;padding:0;text-align:left;font:inherit;color:inherit;background:linear-gradient(160deg,color-mix(in srgb,var(--k) 13%,#0c0a07),#0c0a07 70%);border:1px solid color-mix(in srgb,var(--k) 42%,transparent);cursor:pointer;transition:border-color .18s,box-shadow .18s}
+.fp-k:hover,.fp-k:focus-visible{border-color:var(--k);box-shadow:0 10px 36px -14px var(--k)}
+.fp-k:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+.fp-o{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#000}
+.fp-o img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.fp-k:hover .fp-o img{transform:scale(1.04)}
+.fp-o::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,6,4,.28),transparent 35%,transparent 62%,rgba(8,6,4,.62))}
+.fp-g{position:absolute;z-index:1;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:grid;place-items:center;background:rgba(8,6,4,.62);border:1.5px solid #f4e6c4;color:#f4e6c4}
+.fp-g svg{width:22px;height:22px;fill:currentColor;margin-left:3px}
+.fp-m,.fp-t{position:absolute;z-index:1;font:600 .75rem/1 "IBM Plex Mono",monospace;letter-spacing:.06em;padding:6px 8px;background:rgba(8,6,4,.8);color:#f4e6c4}
+.fp-m{right:8px;bottom:8px}.fp-t{left:8px;top:8px;color:#0b0906;background:var(--k)}
+.fp-x{display:block;padding:13px 15px 15px}
+.fp-d{display:flex;flex-wrap:wrap;gap:0 10px;font:.86rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;color:var(--k)}
+.fp-d small{font-size:.75rem;line-height:1.6;color:var(--muted-dark);letter-spacing:.08em}
+.fp-n{display:block;margin-top:5px;font:600 1.22rem/1.25 Cinzel,Georgia,serif;letter-spacing:.02em;color:#fbf5e6}
+.fp-w{display:block;margin-top:6px;font-size:1.05rem;line-height:1.4;color:#cfc2a6}
+.fp-f.fp-z .fp-k{cursor:default}.fp-f.fp-z .fp-o img{filter:saturate(.75) brightness(.72)}
+/* noga karty i kropka na linii czasu */
+.fp-c{position:relative;height:46px;display:block}
+.fp-c::before{content:"";position:absolute;left:26px;top:0;width:1px;height:26px;background:var(--k);opacity:.6}
+.fp-c::after{content:"";position:absolute;left:20px;top:20px;width:13px;height:13px;border-radius:50%;background:#0b0906;border:2px solid var(--k);box-shadow:0 0 12px color-mix(in srgb,var(--k) 60%,transparent)}
+.fp-f.fp-teraz .fp-c::after{background:var(--k)}
+/* linia: w prawo = lata, które dopiero przyjdą; z lewej skręca w dół, w rzekę czasu */
+.fp-l{position:absolute;left:var(--os);right:0;bottom:0;height:19px;pointer-events:none;border-left:2px solid #fff;border-top-left-radius:18px;margin-left:-1px}
+.fp-l::before{content:"";position:absolute;left:16px;right:0;top:-1px;height:2px;background:repeating-linear-gradient(90deg,#f0d48a 0 12px,transparent 12px 20px);-webkit-mask:linear-gradient(90deg,#000 40%,rgba(0,0,0,.25));mask:linear-gradient(90deg,#000 40%,rgba(0,0,0,.25))}
+.fp-l::after{content:"";position:absolute;left:-2px;top:-1px;width:20px;height:20px;border-top:2px solid #f7e6b8;border-left:2px solid #fff;border-top-left-radius:18px;box-sizing:border-box}
+.fp-l{border-left-color:transparent}
+.fp-l i{position:absolute;left:-2px;top:16px;bottom:-30px;width:2px;background:#fff;box-shadow:0 0 14px 2px rgba(232,201,135,.35)}
+/* okno filmu */
+.fp-ok{border:1px solid var(--line-gold);background:#0a0806;color:#e4d9c0;padding:0;width:min(960px,94vw);max-width:none}
+.fp-ok::backdrop{background:rgba(4,3,2,.88)}
+.fp-ok video,.fp-ok img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.fp-ok div{padding:16px 18px 18px}.fp-ok h4{margin:4px 0 6px;font:600 1.4rem/1.2 Cinzel,Georgia,serif;color:#fbf5e6}.fp-ok p{margin:0 0 14px;font-size:1.08rem}
+.fp-ok nav{display:flex;flex-wrap:wrap;gap:8px}.fp-ok nav button{min-height:44px;padding:0 14px;background:none;border:1px solid var(--line-gold);color:var(--gold-bright);font:.78rem "IBM Plex Mono",monospace;letter-spacing:.06em;cursor:pointer}
+@media(min-width:900px){.fp-s{display:flex;grid-row:2;grid-column:2}.fp-f{flex-basis:312px}.fp-l{left:50%;right:0}.fp{--os:50%}
+.fp-l::before{left:-50vw}.fp-l{border:0}.fp-l::after{display:none}.fp-l i{top:0}}
+@media(prefers-reduced-motion:reduce){.fp-o img,.fp-k{transition:none}}
+.fp-ok .fp-a{margin:14px 0 0;font-size:.95rem;line-height:1.45;color:var(--muted-dark)}
+.fp-ok .fp-b{margin:0 0 14px;padding:12px 14px;border:1px solid #e08a78;color:#f6cdbf}
+.fp[hidden],#timeline-view.fp-sam .ts{display:none}
+/* niski ekran (laptop, telefon bokiem): film mieści się cały razem z przyciskami */
+.fp-ok video{max-height:calc(94vh - 190px);max-height:calc(94dvh - 190px);object-fit:contain}
+@media(max-height:480px){.fp-ok video{max-height:88vh;max-height:88dvh}}
+
 .hk-post{max-width:560px;margin:0 auto 22px;background:#0f2146;border:1px solid rgba(255,255,255,.14);border-radius:12px;overflow:hidden;color:#e8eefb;font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
 .hk-post .pg{display:flex;align-items:center;gap:11px;padding:14px 16px 6px}.hk-post .pg img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;margin:0;border:0}
 .hk-post .pg img[src*="bc01c24df703"]{object-fit:contain;background:#0a1f47;border-radius:8px}.hk-post .pg b{display:block;color:#fff;font-size:16px;line-height:1.3}.hk-post .pg span{display:block;color:#a9b8d6;font-size:14px;line-height:1.35}
