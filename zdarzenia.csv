@@ -1,3 +1,3 @@
 id,data,data_atr,typ,nazwa,statek,przedzial,opis,skutki,zrodlo,ziarno
 ZD-0001,2085-09-02,0·318 ATR,WYBUCH,Explosion,SHIP-HALLEY,R2,Explosion in the medbay. Wounded: Anneke de Vries. Damage: Medbay (light).,,,
-ZD-0002,2085-09-13,0·329 ATR,AWARIA,Equipment failure,SHIP-YEBOAH,C1,Equipment failure in the bridge and sensors.,,,
+ZD-0002,2085-09-13,0·329 ATR,AWARIA,Equipment failure,SHIP-YEBOAH,C1,Minor failure of the laser link.,,,

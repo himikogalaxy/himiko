@@ -25,6 +25,7 @@ CRY,Ciphers,szyfry,skill (level 1–10),umiejętność (poziom 1–10),skill
 CWN,Concord World News,Concord World News,the news channel of this world; nobody seals its news,kanał wiadomości tego świata; jego wiadomości nikt nie pieczętuje,world
 CY,Fast courier / yacht,,"ship class code, e.g. PSV-CY-9602 (Merlin)","kod klasy statku, np. PSV-CY-9602 (Merlin)",ship class
 CZ,Czechia,Czechy,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
+Crossroads,crossroads,rozdroże,"a moment when a person has to make a decision about their own life: work, money, home, family or love; the Timeline shows how many such decisions each day brought","chwila, w której człowiek podejmuje decyzję o własnym życiu: praca, pieniądze, dom, rodzina albo miłość; na Osi czasu widać, ile takich decyzji przyniósł dzień",world
 DE,Germany,Niemcy,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 DK,Denmark,Dania,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 DNB,Deneb,Deneb,people born on the planet Deneb,ludzie urodzeni na planecie Deneb,unit code
@@ -85,6 +86,8 @@ LS-TG,Lander tug,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-TG-1
 LS-UR,Utility rover,,"ground vehicle of Lassell Station (hull numbers, e.g. LS-UR-1)","pojazd naziemny, Lassell Station (numery burtowe, np. LS-UR-1)",vehicle
 LSU,Life support,podtrzymanie życia,skill (level 1–10),umiejętność (poziom 1–10),skill
 Lapsed,Lapsed,Wygasła,transaction card not sealed within a year of its signature,karta transakcji bez pieczęci przez rok od podpisu,world
+Large transaction,large transaction,duża transakcja,"a payment big enough to need a card of its own with three signatures: the bank, the Order and a witness","płatność tak duża, że ma własną kartę z trzema podpisami: banku, Zakonu i świadka",world
+Line,the Line,Linia,"the safe path through the Rift: nine centimetres wide, and it lasts only a few seconds",bezpieczna droga przez Szczelinę: dziewięć centymetrów szerokości i tylko kilka sekund,world
 MB,Mining barge,,"ship class code, e.g. PSV-MB-5274 (Ryugu)","kod klasy statku, np. PSV-MB-5274 (Ryugu)",ship class
 MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pikowana folia na zbiornikach,technology
 MX,Mexico,Meksyk,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
