@@ -428,7 +428,7 @@ var T=PL?{tyt:'Rynek',pod:function(a,z){return 'Ceny na dzień '+a+' ('+z+'). Ws
   ceny:'Ceny towarów',oceny:'Cena dnia w każdym miejscu, gdzie da się kupić. Daleko od źródła towar jest droższy o narzut i fracht. Dotknij wiersza, żeby zobaczyć wykres.',
   cz:'Stawki czarteru statków',ocz:'Czarter na czas: armator daje statek z załogą, paliwo płaci czarterujący. Stawka za dzień, osobno dla każdej klasy statku.',
   um:'Kursy czarterowe',oum:'Statki czarterowe naprawdę latają: czekają w porcie na klienta, ładują, lecą i wracają do właściciela. Najem płaci się od dnia przekazania statku do dnia zwrotu.',umbrak:'Nikt jeszcze nie wynajął statku.',
-  umst:{'zawarty':'załadunek','w drodze':'w drodze','rozładunek':'rozładunek','zakończony':'zakończony','przerwany':'przerwany'},umwy:'wylot',umpr:'przylot',umla:'ładunek',umpa:'pasażerów',umna:'najem',
+  umst:{'zawarty':'załadunek','w drodze':'w drodze','rozładunek':'rozładunek','zakończony':'zakończony','przerwany':'przerwany'},umwy:'wylot',umwyb:'wyleciał',umpr:'przylot',umprb:'przyleciał',umla:'ładunek',umpa:'pasażerów',umna:'najem',
   of:'Giełda rzeczy używanych',oof:'Oferty wystawione dziś. Cena zależy od stanu rzeczy.',
   wy:'Wypadki rynku',owy:'Zdarzenia, które ruszyły cenę mocniej niż zwykle.',
   dr:'Drukarnie części',odr:'Tu części zamienne powstają na miejscu, z proszku metalu. Dotknij drukarni, żeby zobaczyć jej maszyny, ceny, ludzi i zlecenia.',
@@ -443,7 +443,7 @@ var T=PL?{tyt:'Rynek',pod:function(a,z){return 'Ceny na dzień '+a+' ('+z+'). Ws
   ceny:'Commodity prices',oceny:'Price of the day at every place where you can buy. Far from the source, goods cost more by the markup and freight. Tap a row to see the chart. ▲ and ▼ show the change since the previous quote.',
   cz:'Ship charter rates',ocz:'Time charter: the owner provides the ship with crew, the charterer pays for fuel. Rate per day, by ship class. ▲ and ▼ show the change since the previous quote.',
   um:'Charter voyages',oum:'Charter ships really fly: they wait in port for a client, load, fly and go back to the owner. The hire is paid from the day the ship is handed over to the day it is returned.',umbrak:'No ship has been hired yet.',
-  umst:{'zawarty':'loading','w drodze':'under way','rozładunek':'unloading','zakończony':'completed','przerwany':'cut short'},umwy:'departs',umpr:'arrives',umla:'cargo',umpa:'passengers',umna:'hire',
+  umst:{'zawarty':'loading','w drodze':'under way','rozładunek':'unloading','zakończony':'completed','przerwany':'cut short'},umwy:'departs',umwyb:'departed',umpr:'arrives',umprb:'arrived',umla:'cargo',umpa:'passengers',umna:'hire',
   of:'Used goods exchange',oof:'Offers listed today. The price depends on condition.',
   wy:'Market events',owy:'Events that moved a price more than usual.',
   dr:'Parts print shops',odr:'Spare parts made on the spot, from metal powder. Tap a shop to see its machines, prices, people and jobs.',
@@ -541,7 +541,7 @@ window.addEventListener('hashchange',zAdresu);if(document.readyState==='complete
     a.appendChild(el('small',null,T.stan+' '+x.s+' % · '+(x.pr?T.pryw:T.diler)));a.appendChild(el('div','cena',kr(x.c)+' Kr'));k.appendChild(a)});o.appendChild(k)})();
 (function(){var w=$('umowy');if(!D.umowy||!D.umowy.length){w.appendChild(el('p','pusto',T.umbrak));return}
   D.umowy.forEach(function(x){var z=el('div','zd');z.appendChild(el('b',null,x.statek+': '+x.skad+' → '+x.dokad));z.appendChild(document.createElement('br'));
-    var a=(x.status==='przerwany'?[T.umst[x.status]+' '+x.do_atr]:[T.umst[x.status]||x.status,T.umwy+' '+x.wylot_atr,T.umpr+' '+x.przylot_atr]).concat([T.umla+' '+(x.ladunek_t<10?String(Math.round(x.ladunek_t*10)/10).replace('.',PL?',':'.'):kr(x.ladunek_t))+' t']);
+    var a=(x.status==='przerwany'?[T.umst[x.status]+' '+x.do_atr]:[T.umst[x.status]||x.status,(x.status==='zawarty'?T.umwy:T.umwyb)+' '+x.wylot_atr,(/^(rozładunek|zakończony)$/.test(x.status)?T.umprb:T.umpr)+' '+x.przylot_atr]).concat([T.umla+' '+(x.ladunek_t<10?String(Math.round(x.ladunek_t*10)/10).replace('.',PL?',':'.'):kr(x.ladunek_t))+' t']);
     if(x.pasazerowie)a.push(T.umpa+' '+x.pasazerowie);a.push(T.umna+' '+kr(x.stawka)+' '+T.jed.dzien);
     z.appendChild(el('span',null,a.join(' · ')));z.appendChild(document.createElement('br'));z.appendChild(el('span',null,'📦 '+x.opis));w.appendChild(z)})})();
 (function(){var w=$('bilety'),B=D.bilety||{linie:[],koje:[]};if(!B.linie.length&&!B.koje.length){w.appendChild(el('p','pusto',T.bibrak));return}   

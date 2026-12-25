@@ -153,3 +153,7 @@ tardigrade_therapy,Tardigrade-gene therapy,"Gives human cells a gene from the ta
 bionanomachines,Bionanomachines,Proteins and enzymes designed on a computer to work like tiny machines.,,production,medium,BIO;ENG,nanobots;fermentation,no,,,,,,,,,,,,2085-09-13
 dna_origami,DNA origami structures,"Strands of DNA folded into tiny shapes that hold a medicine, a sensor or a part of a machine.",,production,medium,BIO;ENG,dna_storage,no,,,,,,,,,,,,2085-09-13
 insect_swarms,Insect-size drone swarms,"Swarms of drones no bigger than an insect, used to watch or to attack.",,military,medium,ELE;ENG,drone_swarms,no,,,,,,,,,,,,2085-09-13
+printed_food,3D-printed food,"A printer that lays down protein paste in thin layers and builds a cutlet, pasta or a whole meal.",,food,small,ELE;COO,printing_3d,no,2021,,,,,,,,,,,2085-09-13
+structured_meat,Structured cultured meat,"Meat cells grown on a scaffold, so that they form a real steak and not only mince.",,food,small,BIO,lab_meat,no,2041,,,,,,,,,,,2085-09-13
+co2_protein,Microbial protein from CO2,"Bacteria fed on carbon dioxide and hydrogen make protein, with no soil and no sunlight.",,food,small,BIO,,no,2023,,,,,,,,,,,2085-09-13
+insect_farms,Insect protein farms,Farms where insects turn leftovers into cheap protein.,,food,small,BIO,algae_food,no,2019,,,,,,,,,,,2085-09-13
