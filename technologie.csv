@@ -4,7 +4,7 @@ microgrid,Neighbourhood microgrids,A small power network that can feed a neighbo
 perovskite_solar,Perovskite solar panels,"Thin, light solar cells made from a crystal that is cheap to produce.",,energy,small,ELE;PHY,,no,2033,,,,,,,,,,,2085-08-22
 offshore_wind,Floating offshore wind farms,"Wind turbines that float on deep water, where the wind is strong and steady.",,energy,medium,ENG,,no,2017,,,,,,,,,,,2085-09-10
 smr,Small modular reactors,"Compact nuclear power plants, built in a factory and assembled on site.",,energy,large,ENG;PHY,,no,2020,,,,,,,,,,,2085-09-10
-grid_storage,Gravity and salt-cavern storage,Keeps spare power for later by lifting heavy weights or pressing air into salt caverns.,,energy,medium,ENG,microgrid,no,2026,,,,,,,,,,,2085-09-10
+grid_storage,Gravity and salt-cavern storage,Keeps spare power for later by lifting heavy weights or pressing air into salt caverns.,,energy,medium,ENG,,no,1978,,,,,,,,,,,2085-09-13
 hydrogen_economy,Hydrogen fuel and storage,"Making, storing and burning hydrogen as a clean fuel.",,energy,medium,ENG,offshore_wind,no,2045,,,,,,,,,,,2085-08-22
 deep_geothermal,Deep geothermal (plasma drilling),"Heat drawn from deep under the ground, reached by a drill that melts the rock with plasma.",,energy,large,ENG;PHY,,no,2047,,,,,,,,,,,2085-08-22
 nuclear_battery,Long-life nuclear batteries,A sealed battery that lives for years on the slow decay of a radioactive material.,,energy,medium,PHY;ELE,smr,no,2048,,,,,,,,,,,2085-08-22
@@ -30,7 +30,7 @@ homomorphic,Homomorphic encryption and zero-knowledge proofs,"Lets a computer wo
 biometrics,Biometrics,"Knows a person by the body: a face, a fingerprint, an eye or a voice.",,information,small,ELE,,no,2026,,,,,,,,,,,2085-09-10
 deepfakes,Deepfakes and forged evidence,"Pictures, voices and recordings made up by a machine to look real, false evidence included.",,information,small,ELE;COM,,no,2024,,,,,,,,,,,2085-09-10
 ledgers,Distributed ledgers,"Registers copied across many computers, so that no single hand can quietly change an entry.",,information,small,CRY,,no,2026,,,,,,,,,,,2085-09-10
-datacenters,Hyperscale data centers,"Halls of computers, as large as factories, that run the networks and train the machines.",,information,large,ELE;ENG,,no,2033,,,,,,,,,,,2085-08-22
+datacenters,Hyperscale data centres,"Halls of computers, as large as factories, that run the networks and train the machines.",,information,large,ELE;ENG,,no,2017,,,,,,,,,,,2085-09-13
 dna_storage,DNA data storage,"Writes data into strands of DNA, where a great deal fits into very little space and lasts a very long time.",,information,medium,BIO;ELE,,no,2046,,,,,,,,,,,2085-08-22
 cold_imprints,Cold Imprints (paper hashes),"A short print of a digital register, kept on paper; if anyone changes the register, the print no longer matches.",,information,small,REC;CRY,ledgers,no,canon,,,,,,,,,,,2085-08-22
 mirror_net,Mirror Net,A perfect copy of the Named Net that ran beside the real one and collected people's identities.,,information,medium,ELE;COM,deepfakes,no,2046,,,,,,,,,,,2085-08-23
@@ -58,7 +58,7 @@ mrna_vaccines,On-demand mRNA vaccines,"Vaccines written in a few weeks for a new
 breath_diagnostics,Breath and sweat diagnostics,"Finds signs of illness in a person's breath and sweat, without a needle.",,medicine,small,DOC;ELE,,no,2038,,,,,,,,,,,2085-08-22
 remote_surgery,Remote surgical robots,"A robot at the operating table, guided by a surgeon who may be far away.",,medicine,medium,DOC;ELE,,no,2026,,,,,,,,,,,2085-09-10
 neural_prosthetics,Nerve-controlled prosthetics,Artificial limbs that move when the wearer's own nerves tell them to.,,medicine,medium,DOC;ELE,,no,2023,,,,,,,,,,,2085-09-10
-artificial_organs,Artificial device organs,"Machines that do the work of a heart, a kidney or another organ.",,medicine,medium,DOC;ENG,,no,2048,,,,,,,,,,,2085-08-22
+artificial_organs,Artificial device organs,"Machines that do the work of a heart, a kidney or another organ.",,medicine,medium,DOC;ENG,,no,2004,,,,,,,,,,,2085-09-13
 tissue_printing,Organ cloning and tissue printing,Grows or prints new tissue and organs from a patient's own cells.,,medicine,medium,BIO;DOC,printing_3d;gene_editing,no,2049,,,,,,,,,,,2085-08-22
 senolytics,Senolytic life extension,Medicines that clear out worn cells to slow the ageing of the body.,,medicine,medium,BIO;DOC,,no,2055,,,,,,,,,,,2085-08-22
 nanobots,Medical nanobots and smart pills,"Tiny devices, swallowed or injected, that look inside the body or carry a medicine to the right place.",,medicine,medium,DOC;ELE,,no,2056,,,,,,,,,,,2085-08-22
@@ -67,7 +67,7 @@ translators,Real-time speech translators,Turn speech into another language while
 speech_implant,Speech Implant,A small plate under the skin that turns what the brain means to say into a voice.,,medicine,medium,DOC;ELE,translators;bci,no,2031,,,,,,,,,,,2085-08-23
 learning_chips,Learning Chips,An implant the size of a grain of rice that holds the attention for hours without a break.,,medicine,medium,DOC;ELE,speech_implant,no,2044,,,,,,,,,,,2085-08-23
 ectogenesis,Ectogenesis,"Carries a child to birth outside the body, in the machines that everyone calls cradles.",,medicine,large,BIO;DOC,tissue_printing,no,2053,,,,,,,,,,,2085-08-23
-orbital_adaptation,Orbital Adaptation,Therapies that protect people who live in orbit from thinning bones and radiation damage.,,medicine,large,BIO;DOC,gene_editing;ectogenesis,no,2058,,,,,,,,,,,2085-08-23
+orbital_adaptation,Orbital Adaptation,Therapies that protect people who live in orbit from thinning bones and radiation damage.,,medicine,large,BIO;DOC,gene_editing,no,2058,,,,,,,,,,,2085-09-13
 slow_berths,Slow Berths (torpor),Racks of artificial sleep that save food and room on a long flight; not every sleeper wakes.,,medicine,medium,DOC;LSU,,no,canon,,,,,,,,,,,2085-08-22
 full_hibernation,Full hibernation (years),"A sleep of years, much longer and deeper than the one in a Slow Berth.",,medicine,large,DOC;LSU,slow_berths,no,,,,,,,,,,,,2085-08-22
 quiet_cure,Quiet Cure (AI-found drugs),"A family of medicines discovered by an AI in its cage, with people watching every step.",,medicine,medium,BIO;DOC,caged_ai,no,2069,,,,,,,,,,,2085-08-23
@@ -79,7 +79,7 @@ vertical_farms,Vertical farms and city greenhouses,"Crops grown indoors on stack
 algae_food,Algae and fungi food,"Food made from algae and fungi, which grow quickly in a small space.",,food,small,BIO,,no,1985,,,,,,,,,,,2085-09-10
 fermentation,Precision fermentation,"Microbes set to brew one chosen thing, such as milk protein, fat or a vitamin.",,food,small,BIO,,no,2026,,,,,,,,,,,2085-09-10
 drought_crops,Drought- and salt-resistant crops,Crops bred or edited to grow with little water or on salty soil.,,food,medium,BIO,gene_editing,no,2023,,,,,,,,,,,2085-09-10
-precision_farming,Precision agriculture,Sensors and drones tell the farmer which part of the field needs water or feed.,,food,small,ELE;BIO,transport_drones,no,2016,,,,,,,,,,,2085-09-10
+precision_farming,Precision agriculture,Sensors and drones tell the farmer which part of the field needs water or feed.,,food,small,ELE;BIO,,no,1993,,,,,,,,,,,2085-09-13
 desalination,Large-scale desalination,Turns sea water into drinking water for whole cities.,,food,medium,ENG,,no,2020,,,,,,,,,,,2085-09-10
 space_hydroponics,Space hydroponics,"Vegetables grown aboard a ship, in water instead of soil.",,food,medium,BIO;LSU,vertical_farms,no,canon,,,,,,,,,,,2085-08-22
 electric_planes,Electric regional aircraft,Small passenger aircraft that fly short routes on batteries.,,transport,medium,ENG,sodium_ion_battery,no,2044,,,,,,,,,,,2085-08-22
@@ -88,9 +88,9 @@ vactrains,Vacuum trains and short maglev,"Trains that float on magnets, the fast
 hypersonic,Hypersonic missiles,Missiles that fly many times faster than sound and can turn on the way.,,military,medium,ENG,,no,2026,,,,,,,,,,,2085-09-10
 unmanned_warships,Unmanned warships and underwater drones,Warships and submarines that go to sea with no one aboard.,,military,large,ENG;ELE,autonomous_vehicles,no,2026,,,,,,,,,,,2085-09-10
 electronic_warfare,Electronic warfare and GPS jamming,"Blinds and confuses the enemy's radio, radar and satellite navigation.",,military,small,ELE;COM,,no,2022,,,,,,,,,,,2085-09-10
-military_lasers,Military and industrial lasers,Strong beams of light that cut metal in a workshop and burn a target in battle.,,military,medium,PHY;ELE,,no,2050,,,,,,,,,,,2085-08-22
+military_lasers,Military and industrial lasers,Strong beams of light that cut metal in a workshop and burn a target in battle.,,military,medium,PHY;ELE,,no,1965,,,,,,,,,,,2085-09-13
 railgun,Kinetic weapons (railgun),A gun that throws a metal slug with electricity instead of powder.,,military,large,ENG;PHY,hts_cables,no,2058,,,,,,,,,,,2085-08-22
-printed_armor,Printed armor and adaptive vests,"Armour printed to fit one body, which can stiffen where it is hit.",,military,small,ENG,printing_3d,no,2046,,,,,,,,,,,2085-08-22
+printed_armor,Printed armour and adaptive vests,"Armour printed to fit one body, which can stiffen where it is hit.",,military,small,ENG,printing_3d,no,2046,,,,,,,,,,,2085-08-22
 osint,Satellite reconnaissance and OSINT,Finds out what others are doing from satellite pictures and from what anyone can read.,,military,small,COM;INV,sat_internet,no,2026,,,,,,,,,,,2085-09-10
 nonlethal,Non-lethal incapacitating weapons,Weapons made to stop a person without killing.,,military,small,ENG;DOC,,no,2026,,,,,,,,,,,2085-09-10
 cold_ignition,Cold Ignition and self-destruct,"A charge in the hull, connected to nothing, that destroys the ship only when two officers turn two keys by hand.",,military,small,ENG;ELE,,no,2072,,,,,,,,,,,2085-08-23
@@ -103,7 +103,7 @@ ar_glasses,AR glasses and display lenses,Glasses and lenses that lay pictures an
 persistent_vr,Persistent full-immersion worlds,Made-up worlds that go on when you leave them and can be entered with all the senses.,,everyday,medium,ELE,datacenters,no,2058,,,,,,,,,,,2085-08-22
 reusable_rockets,Reusable rockets,Rockets that land after a flight and fly again.,,space_orbit,medium,ENG,,no,2017,,,,,,,,,,,2085-09-10
 commercial_stations,Commercial space stations,Space stations run by companies instead of states; Kestrel Station was the first.,,space_orbit,large,ENG;LSU,reusable_rockets,no,2038,,,,,,,,,,,2085-09-10
-orbital_refueling,Orbital servicing and refuelling,Ships that repair satellites and fill the tanks of other ships in orbit.,,space_orbit,medium,ENG;EVA,reusable_rockets,no,2045,,,,,,,,,,,2085-08-22
+orbital_refueling,Orbital servicing and refuelling,Ships that repair satellites and fill the tanks of other ships in orbit.,,space_orbit,medium,ENG;EVA,,no,1978,,,,,,,,,,,2085-09-13
 debris_sweepers,Orbital debris sweepers,Ships that clear dead satellites and scrap from orbit.,,space_orbit,medium,ENG;EVA,orbital_refueling,no,2063,,,,,,,,,,,2085-08-23
 lunar_bases,Lunar polar bases,"Bases at the poles of the Moon, close to ice and to almost constant sunlight.",,space_orbit,large,ENG;LSU,commercial_stations,no,2049,,,,,,,,,,,2085-08-22
 space_elevator,Orbital elevator and launch loop,"Ways to reach orbit without a rocket: a cable into space, or a fast loop that throws cargo upwards.",,space_orbit,giant,ENG;PHY,nanomaterials,no,,,,,,,,,,,,2085-08-22
@@ -114,7 +114,7 @@ ion_drives,Ion and electric thrusters,"Engines that push with a thin stream of c
 nuclear_thermal,Nuclear thermal rocket,A rocket that heats its hydrogen in a nuclear reactor instead of burning it.,,space_drive,large,PHY;ENG,smr,no,2050,,,,,,,,,,,2085-08-22
 nuclear_electric,Nuclear-electric propulsion,A nuclear reactor makes the electricity that drives a ship's ion engines.,,space_drive,large,PHY;ENG,ion_drives;nuclear_battery,no,2055,,,,,,,,,,,2085-08-22
 pulsed_fusion,Pulsed fusion propulsion,A drive that pushes a ship with a rapid series of small fusion bursts.,,space_drive,giant,PHY;ENG,compact_fusion,no,2074,,,,,,,,,,,2085-09-10
-dhe3_drive,D-He3 fusion drive,A drive that fuses deuterium with helium-3 and pushes with the hot exhaust; the fastest ships fly on it.,,space_drive,giant,PHY;ENG,compact_fusion;he3_supply,no,canon,,,,,,,,,,,2085-08-22
+dhe3_drive,D-He3 fusion drive,A drive that fuses deuterium with helium-3 and pushes with the hot exhaust; the fastest ships fly on it.,,space_drive,giant,PHY;ENG,compact_fusion,no,canon,,,,,,,,,,,2085-09-13
 h2o2_craft,Hydrogen–oxygen small craft,"Small craft, shuttles and landers that burn hydrogen with oxygen.",,space_drive,medium,ENG;SCR,reusable_rockets,no,canon,,,,,,,,,,,2085-08-22
 electrolysis,Water electrolysis for propellant,"Splits water into hydrogen and oxygen, so that small craft can be refuelled on board.",,space_drive,small,LSU;ENG,hydrogen_economy,no,canon,,,,,,,,,,,2085-08-22
 closed_loop,Closed-loop life support,"Cleans the air and water on board and uses them again, so that a ship need carry far less.",,space_life,large,LSU;BIO,vertical_farms;desalination,no,2070,,,,,,,,,,,2085-08-22
@@ -125,7 +125,7 @@ whipple_ice,Ice Whipple shields,A shield in layers: thin plates break up a speck
 storm_coil,Storm coil (superconducting magnet),A superconducting magnet that turns a solar storm aside before it reaches the crew.,,space_shield,large,PHY;ELE,hts_cables;radiation_shielding,no,canon,,,,,,,,,,,2085-08-22
 debris_defence,Debris radar and laser defence,Radar that sees debris coming and a laser that clears it out of the way.,,space_shield,medium,ELE;PHY,military_lasers,no,canon,,,,,,,,,,,2085-08-22
 asteroid_mining,Asteroid mining,Digs metal and ice out of asteroids.,,space_resources,large,ENG,orbital_refueling,no,2060,,,,,,,,,,,2085-08-22
-he3_supply,Helium-3 extraction,"Gathers helium-3, very rare on Earth and the fuel of the fastest ships.",,space_resources,giant,ENG;PHY,lunar_bases;asteroid_mining,no,canon,,,,,,,,,,,2085-08-22
+he3_supply,Helium-3 extraction,"Gathers helium-3, very rare on Earth and the fuel of the fastest ships.",,space_resources,giant,ENG;PHY,reusable_rockets,no,canon,,,,,,,,,,,2085-09-13
 deep_probes,Deep-space probes,Probes that go far from the Sun without a crew and send back what they measure.,,space_probes,medium,AST;ENG,ion_drives,no,canon,,,,,,,,,,,2085-08-22
 seed_ship,Seed ship (pathfinder),A ship sent ahead to find the way for those who will follow.,,space_probes,medium,AST;ENG,nuclear_electric,no,2080,,,,,,,,,,,2085-08-22
 gw_detectors,Space gravitational-wave detectors,Spacecraft that fly far apart and measure the faint ripples a distant collision leaves in space itself.,,space_probes,giant,PHY;AST,laser_links,no,2040,,,,,,,,,,,2085-08-22
@@ -147,3 +147,9 @@ suborbital_p2p,Suborbital point-to-point rockets,Rockets that leap over the edge
 antimatter_fusion,Antimatter-catalysed fusion,A fusion drive set off by a trace of antimatter.,,space_drive,giant,PHY;ENG,pulsed_fusion,no,,,,,,,,,,,,2085-08-24
 metallic_hydrogen,Metallic hydrogen fuel,"Hydrogen pressed until it behaves like a metal, sought after as a very powerful fuel.",,space_drive,giant,PHY;ENG,rt_superconductors,no,,,,,,,,,,,,2085-08-24
 connectome_mapping,Connectome mapping,A record of every connection in the brain of a dying or dead person.,,medicine,large,DOC;BIO;ELE,bci;dna_storage;full_hibernation,no,,,,,,,,,,,,2085-09-03
+radioprotective_pills,Radioprotective pills,"Pills taken before a spacewalk or a solar storm, so that radiation does less harm to the cells.",,medicine,medium,BIO;DOC,dna_repair_drugs;quiet_cure,no,,,,,,,,,,,,2085-09-13
+marrow_banking,Marrow banking,"Keeps a frozen sample of a person's own bone marrow, to give back after a heavy dose of radiation.",,medicine,medium,BIO;DOC,cryo_banks;tissue_printing,no,,,,,,,,,,,,2085-09-13
+tardigrade_therapy,Tardigrade-gene therapy,"Gives human cells a gene from the tardigrade, a tiny animal whose DNA stands up to radiation.",,medicine,medium,BIO;DOC,gene_editing,no,,,,,,,,,,,,2085-09-13
+bionanomachines,Bionanomachines,Proteins and enzymes designed on a computer to work like tiny machines.,,production,medium,BIO;ENG,nanobots;fermentation,no,,,,,,,,,,,,2085-09-13
+dna_origami,DNA origami structures,"Strands of DNA folded into tiny shapes that hold a medicine, a sensor or a part of a machine.",,production,medium,BIO;ENG,dna_storage,no,,,,,,,,,,,,2085-09-13
+insect_swarms,Insect-size drone swarms,"Swarms of drones no bigger than an insect, used to watch or to attack.",,military,medium,ELE;ENG,drone_swarms,no,,,,,,,,,,,,2085-09-13

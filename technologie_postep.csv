@@ -13,6 +13,7 @@ FAC-0001,avatars,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,bci,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0001,bionanomachines,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0001,bioregenerative_ls,8,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0001,bone_loss_therapy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0001,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -37,6 +38,7 @@ FAC-0001,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0001,dna_origami,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0001,dna_repair_drugs,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0001,dna_storage,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -65,6 +67,7 @@ FAC-0001,homomorphic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,hts_cables,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,hypersonic,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0001,insect_swarms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0001,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,lab_meat,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -113,6 +116,7 @@ FAC-0001,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-23
+FAC-0001,radioprotective_pills,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0001,railgun,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,regolith_oxygen,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,remote_surgery,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -136,6 +140,7 @@ FAC-0001,speech_implant,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,spin_gravity,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,storm_coil,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,suborbital_p2p,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0001,tardigrade_therapy,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0001,tissue_printing,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0001,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0001,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -160,6 +165,7 @@ FAC-0002,avatars,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,bci,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0002,bionanomachines,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0002,bioregenerative_ls,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0002,bone_loss_therapy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0002,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -184,6 +190,7 @@ FAC-0002,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0002,dna_origami,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0002,dna_repair_drugs,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0002,dna_storage,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -212,6 +219,7 @@ FAC-0002,homomorphic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,hts_cables,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0002,insect_swarms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0002,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -260,6 +268,7 @@ FAC-0002,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-23
+FAC-0002,radioprotective_pills,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0002,railgun,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,regolith_oxygen,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0002,remote_surgery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -283,6 +292,7 @@ FAC-0002,speech_implant,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,spin_gravity,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0002,storm_coil,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,suborbital_p2p,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0002,tardigrade_therapy,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0002,tissue_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0002,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -307,6 +317,7 @@ FAC-0003,avatars,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,bci,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
+FAC-0003,bionanomachines,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0003,bioregenerative_ls,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,bone_loss_therapy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -331,6 +342,7 @@ FAC-0003,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,direct_air_capture,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0003,dna_origami,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0003,dna_repair_drugs,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,dna_storage,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -359,6 +371,7 @@ FAC-0003,homomorphic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,hts_cables,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,hypersonic,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0003,insect_swarms,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0003,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -386,7 +399,7 @@ FAC-0003,neural_prosthetics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,nonlethal,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,nuclear_battery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,nuclear_electric,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
-FAC-0003,nuclear_thermal,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0003,nuclear_thermal,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0003,offshore_wind,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,orbital_adaptation,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,orbital_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -407,6 +420,7 @@ FAC-0003,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-23
+FAC-0003,radioprotective_pills,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0003,railgun,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0003,regolith_oxygen,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0003,remote_surgery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -430,6 +444,7 @@ FAC-0003,speech_implant,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,spin_gravity,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,storm_coil,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,suborbital_p2p,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0003,tardigrade_therapy,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0003,tissue_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
 FAC-0003,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-22
@@ -467,6 +482,7 @@ FAC-0006,avatars,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,bci,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0006,bionanomachines,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0006,bioregenerative_ls,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,bone_loss_therapy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -491,6 +507,7 @@ FAC-0006,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0006,dna_origami,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0006,dna_repair_drugs,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,dna_storage,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -519,6 +536,7 @@ FAC-0006,homomorphic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,hts_cables,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,hypersonic,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0006,insect_swarms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0006,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -545,8 +563,8 @@ FAC-0006,nanomaterials,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,neural_prosthetics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,nonlethal,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,nuclear_battery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
-FAC-0006,nuclear_electric,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
-FAC-0006,nuclear_thermal,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0006,nuclear_electric,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
+FAC-0006,nuclear_thermal,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0006,offshore_wind,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,orbital_adaptation,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,orbital_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -567,6 +585,7 @@ FAC-0006,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-24
+FAC-0006,radioprotective_pills,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0006,railgun,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0006,regolith_oxygen,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0006,remote_surgery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -590,6 +609,7 @@ FAC-0006,speech_implant,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,spin_gravity,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,storm_coil,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,suborbital_p2p,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0006,tardigrade_therapy,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0006,tissue_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0006,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -614,6 +634,7 @@ FAC-0007,avatars,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,bci,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0007,bionanomachines,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0007,bioregenerative_ls,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0007,bone_loss_therapy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -638,6 +659,7 @@ FAC-0007,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,direct_air_capture,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0007,dna_origami,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0007,dna_repair_drugs,7,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,dna_storage,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -666,6 +688,7 @@ FAC-0007,homomorphic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,hts_cables,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0007,insect_swarms,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0007,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -714,6 +737,7 @@ FAC-0007,quantum_links,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,quiet_cure,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,radiation_suit,9,full,,2085-08-23,0·308 ATR,tak,,2085-08-24
+FAC-0007,radioprotective_pills,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0007,railgun,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,regolith_oxygen,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,remote_surgery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -737,6 +761,7 @@ FAC-0007,speech_implant,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,spin_gravity,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0007,storm_coil,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,suborbital_p2p,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0007,tardigrade_therapy,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0007,tissue_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0007,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -760,6 +785,7 @@ FAC-0008,avatars,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,bci,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,bionanomachines,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0008,bioregenerative_ls,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,bone_loss_therapy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -784,6 +810,7 @@ FAC-0008,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,dhe3_drive,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0008,dna_origami,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0008,dna_repair_drugs,5,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,dna_storage,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -812,6 +839,7 @@ FAC-0008,homomorphic,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,insect_swarms,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0008,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,lab_meat,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -860,6 +888,7 @@ FAC-0008,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,quiet_cure,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,radiation_shielding,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,radiation_suit,8,full,,2085-08-23,0·308 ATR,tak,,2085-09-10
+FAC-0008,radioprotective_pills,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0008,railgun,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,regolith_oxygen,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,remote_surgery,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -882,6 +911,7 @@ FAC-0008,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,spin_gravity,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,storm_coil,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,suborbital_p2p,8,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0008,tardigrade_therapy,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0008,tissue_printing,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0008,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0008,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -905,6 +935,7 @@ FAC-0009,avatars,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,bci,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,bionanomachines,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0009,bioregenerative_ls,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,bone_loss_therapy,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -929,6 +960,7 @@ FAC-0009,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,dhe3_drive,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,direct_air_capture,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0009,dna_origami,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0009,dna_repair_drugs,6,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,dna_storage,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -957,6 +989,7 @@ FAC-0009,homomorphic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,hypersonic,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,insect_swarms,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0009,ion_drives,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,lab_meat,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1005,6 +1038,7 @@ FAC-0009,quantum_links,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,quiet_cure,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,radiation_shielding,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,radiation_suit,8,full,,2085-08-23,0·308 ATR,tak,,2085-09-10
+FAC-0009,radioprotective_pills,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0009,railgun,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,regolith_oxygen,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,remote_surgery,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1028,6 +1062,7 @@ FAC-0009,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,spin_gravity,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,storm_coil,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,suborbital_p2p,8,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
+FAC-0009,tardigrade_therapy,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0009,tissue_printing,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0009,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
 FAC-0009,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-08-24
@@ -1051,6 +1086,7 @@ FAC-0010,avatars,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,bci,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0010,bionanomachines,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0010,bioregenerative_ls,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,bone_loss_therapy,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,breath_diagnostics,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1075,6 +1111,7 @@ FAC-0010,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,dhe3_drive,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0010,dna_origami,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0010,dna_repair_drugs,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,dna_storage,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1103,6 +1140,7 @@ FAC-0010,homomorphic,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,hypersonic,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0010,insect_swarms,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0010,ion_drives,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,lab_meat,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1151,6 +1189,7 @@ FAC-0010,quantum_links,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,quiet_cure,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,radiation_shielding,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,radiation_suit,7,full,,2085-08-23,0·308 ATR,tak,,2085-09-10
+FAC-0010,radioprotective_pills,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0010,railgun,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,regolith_oxygen,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,remote_surgery,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1173,6 +1212,7 @@ FAC-0010,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,spin_gravity,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,storm_coil,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,suborbital_p2p,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0010,tardigrade_therapy,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0010,tissue_printing,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0010,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0010,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1196,6 +1236,7 @@ FAC-0011,avatars,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,bci,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0011,bionanomachines,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0011,bioregenerative_ls,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,bone_loss_therapy,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,breath_diagnostics,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1220,6 +1261,7 @@ FAC-0011,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,desalination,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,dhe3_drive,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,direct_air_capture,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0011,dna_origami,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0011,dna_repair_drugs,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,dna_storage,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1248,6 +1290,7 @@ FAC-0011,homomorphic,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,hts_cables,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,hydrogen_economy,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0011,hypersonic,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0011,insect_swarms,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0011,ion_drives,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,lab_meat,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,large_printing,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1296,6 +1339,7 @@ FAC-0011,quantum_links,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,quiet_cure,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,radiation_shielding,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,radiation_suit,5,full,,2085-08-23,0·308 ATR,tak,,2085-09-10
+FAC-0011,radioprotective_pills,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0011,railgun,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,regolith_oxygen,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,remote_surgery,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1318,6 +1362,7 @@ FAC-0011,speech_implant,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,spin_gravity,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,storm_coil,4,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,suborbital_p2p,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0011,tardigrade_therapy,2,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0011,tissue_printing,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0011,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1341,6 +1386,7 @@ FAC-0012,avatars,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,bci,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,biometric_payments,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,biometrics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,bionanomachines,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0012,bioregenerative_ls,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,bone_loss_therapy,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,breath_diagnostics,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1365,6 +1411,7 @@ FAC-0012,deepfakes,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,desalination,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,dhe3_drive,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,direct_air_capture,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0012,dna_origami,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0012,dna_repair_drugs,6,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,dna_storage,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,dose_cards,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1393,6 +1440,7 @@ FAC-0012,homomorphic,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,hts_cables,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,hydrogen_economy,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,hypersonic,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0012,insect_swarms,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0012,ion_drives,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,lab_meat,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,large_printing,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1441,6 +1489,7 @@ FAC-0012,quantum_links,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,quiet_cure,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,radiation_shielding,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,radiation_suit,7,full,,2085-08-23,0·308 ATR,tak,,2085-09-10
+FAC-0012,radioprotective_pills,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0012,railgun,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,regolith_oxygen,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,remote_surgery,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
@@ -1464,6 +1513,7 @@ FAC-0012,speech_implant,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,spin_gravity,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,storm_coil,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,suborbital_p2p,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
+FAC-0012,tardigrade_therapy,3,full,,2085-08-15,0·300 ATR,tak,,2085-09-13
 FAC-0012,tissue_printing,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,translators,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,transport_drones,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
@@ -1474,3 +1524,4 @@ FAC-0012,warm_archive,9,full,,2085-08-15,0·300 ATR,tak,,2085-09-02
 FAC-0012,weather_engineering,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,whipple_ice,8,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
 FAC-0012,zero_g_factories,7,full,,2085-08-15,0·300 ATR,tak,,2085-09-10
+FAC-0013,marrow_banking,5,full,,2085-08-15,0·300 ATR,tak,,2085-09-13

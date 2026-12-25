@@ -296,6 +296,7 @@ CA-34154,2037-07-06,48·260 BTR,birth,1,Born (CA)
 CA-34154,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-34154,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-148
 CA-34154,2085-09-09,0·325 ATR,work,1,Post: Head of the L1 insurance office (Varnholt L1 Exchange)
+CA-34154,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Saiga (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Lucas Roy (witness)."
 CA-35976,2064-09-30,21·347 BTR,birth,1,Born (CA)
 CA-35976,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-35976,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-036
@@ -324,6 +325,7 @@ CA-41896,2062-01-02,23·075 BTR,birth,1,Born (CA)
 CA-41896,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-41896,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-039
 CA-41896,2085-09-09,0·325 ATR,work,1,Post: Print operator (Varnholt L1 Exchange)
+CA-41896,2085-09-11,0·327 ATR,money,2,"Large transaction: 280 000 Kr, founding capital: Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rebecca Smith (witness)."
 CA-44829,2026-08-07,59·292 BTR,birth,1,Born (CA)
 CA-44829,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard PSV Tulpar
 CA-44829,2085-09-11,0·327 ATR,home,1,Quarters assigned: Tulpar D3-001
@@ -764,6 +766,7 @@ CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts a
 CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 320 850 Kr, canteen meals: 230 people × 31 days. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Maja Johansson (witness)."
 CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 284 947 Kr, goods at cost: canteen. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mei Huang (witness)."
 CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 31 761 562 Kr, parts and wear: fleet. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Alessandro Colombo (witness)."
+CN-35435,2085-09-01,0·317 ATR,money,2,"Large transaction: 650 000 Kr, business loan: Charter Bank, Lassell branch. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ha-eun Choi (witness)."
 CN-35435,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
 CN-35435,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 CN-35547,2060-03-03,25·136 BTR,birth,1,Born (CN)
@@ -1041,8 +1044,16 @@ CN-75425,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-054
 CN-75425,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
 CN-75932,2035-04-19,50·182 BTR,birth,1,Born (CN)
 CN-75932,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
+CN-75932,2085-09-09,0·325 ATR,money,2,"Large transaction: 13 390 000 Kr, founding capital: Varnholt L1 Exchange Operations. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Levi Torres (witness)."
+CN-75932,2085-09-09,0·325 ATR,money,2,"Large transaction: 740 000 Kr, founding capital: Third Signature Assurance, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Kwame Fosu (witness)."
+CN-75932,2085-09-09,0·325 ATR,money,2,"Large transaction: 960 000 Kr, founding capital: Concord World News, L1 bureau. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Hoda Wahba (witness)."
+CN-75932,2085-09-09,0·325 ATR,money,2,"Large transaction: 50 280 000 Kr, founding capital: Solar Research Bureau, L1 branch. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and William Jones (witness)."
 CN-75932,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-005
 CN-75932,2085-09-09,0·325 ATR,work,1,Post: Sealkeeper of the Order (Varnholt L1 Exchange)
+CN-75932,2085-09-11,0·327 ATR,money,2,"Large transaction: 280 000 Kr, founding capital: Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rebecca Smith (witness)."
+CN-75932,2085-09-11,0·327 ATR,money,2,"Large transaction: 1 414 140 000 Kr, founding capital: ships of Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Sarah Otieno (witness)."
+CN-75932,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Tulpar (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Óscar Gómez (witness)."
+CN-75932,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Saiga (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Lucas Roy (witness)."
 CN-75954,2038-10-22,46·003 BTR,birth,1,Born (CN)
 CN-75954,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-75954,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-072
@@ -1485,6 +1496,7 @@ DE-0003,2085-08-15,0·300 ATR,work,1,Post: Plasma physicist (Halley)
 DE-0004,2054-11-17,30·029 BTR,birth,1,Born (DE)
 DE-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-017
 DE-0004,2085-08-15,0·300 ATR,work,1,Post: Reserve pilot (Halley)
+DE-0004,2085-09-02,0·318 ATR,money,2,"Large transaction: 45 282 357 Kr, working capital (3 instalments): Lantern. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Greta Haas (witness)."
 DE-0005,2037-04-07,48·170 BTR,birth,1,Born (DE)
 DE-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-004
 DE-0005,2085-08-15,0·300 ATR,work,1,Post: Purser (Halley)
@@ -1743,6 +1755,7 @@ DK-89755,2085-08-22,0·307 ATR,work,1,Post: Helmsman (Merlin)
 DK-91071,2045-04-05,40·168 BTR,birth,1,Born (DK)
 DK-91071,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 DK-91071,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-070
+DK-91071,2085-09-01,0·317 ATR,money,2,"Large transaction: 250 000 Kr, share capital: Ruach Suitworks. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Sun (witness)."
 DK-91071,2085-09-01,0·317 ATR,work,1,Post: Suit designer and owner (Lassell Station)
 DK-91738,2075-05-07,10·200 BTR,birth,1,Born (DK)
 DK-91738,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-649
@@ -1938,6 +1951,7 @@ EG-63312,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-073
 EG-63312,2085-08-22,0·307 ATR,work,1,Post: Scoop technician (Lassell Station)
 EG-83886,2045-08-28,40·313 BTR,birth,1,Born (EG)
 EG-83886,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
+EG-83886,2085-09-09,0·325 ATR,money,2,"Large transaction: 960 000 Kr, founding capital: Concord World News, L1 bureau. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Hoda Wahba (witness)."
 EG-83886,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-060
 EG-83886,2085-09-09,0·325 ATR,work,1,Post: Warehouse worker (Varnholt L1 Exchange)
 EG-84226,2078-03-18,7·150 BTR,birth,1,Born (EG)
@@ -2049,6 +2063,7 @@ ES-75600,2049-03-22,36·154 BTR,birth,1,Born (ES)
 ES-75600,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 ES-75600,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-062
 ES-75600,2085-09-09,0·325 ATR,work,1,Post: Power plant operator (Varnholt L1 Exchange)
+ES-75600,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Tulpar (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Óscar Gómez (witness)."
 ES-75889,2083-02-13,2·117 BTR,birth,1,Born (ES)
 ES-75889,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-688
 ES-76592,2057-10-21,27·002 BTR,birth,1,Born (ES)
@@ -2308,6 +2323,9 @@ GB-0005,2085-08-15,0·300 ATR,work,1,Post: Chronicler of the Order (Halley)
 GB-0006,2035-04-29,50·192 BTR,birth,1,Born (GB)
 GB-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 GB-0006,2085-08-15,0·300 ATR,work,1,Post: Sealkeeper of the Order (Halley)
+GB-0006,2085-08-24,0·309 ATR,money,2,"Large transaction: 3 000 000 Kr, share capital: Harlow Print Works L1. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+GB-0006,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
+GB-0006,2085-08-31,0·316 ATR,money,2,"Large transaction: 300 000 000 Kr, share capital: Hayabusa Belt Mining. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 48 770 000 Kr, shipbuilding and repairs: 400 t of material. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 39 016 000 Kr, steel from Earth: 400 t × 97 540 Kr/t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
@@ -2325,7 +2343,26 @@ GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 7
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
 GB-0006,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 300 063 Kr, parts and wear: fleet. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Wen Zhao (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 532 415 Kr, port shop opening stock: rations 15 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 147 610 Kr, port shop opening stock: fresh food 1 500 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Pieter Lund (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 940 040 Kr, port shop opening stock: water 20 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 228 176 Kr, port shop opening stock: medical kits 2 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Jun-ho Seong (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 56 605 800 Kr, port shop opening stock: spare parts 30 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 2 830 000 000 Kr, founding capital: Compact Charter Lines. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 249 745 500 Kr, ship down payment 40 %: Halyard (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 13 048 908 Kr, working capital (3 instalments): Halyard. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Yuki Hasegawa (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 240 741 000 Kr, ship down payment 40 %: Bowline (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 12 578 433 Kr, working capital (3 instalments): Bowline. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Anselm Okwu (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 896 227 200 Kr, ship down payment 40 %: Mainstay (Slow Freighter, Mid-life). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 866 667 600 Kr, ship down payment 40 %: Lantern (Passenger Packet, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Carlos Benítez (witness)."
+GB-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 45 282 357 Kr, working capital (3 instalments): Lantern. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Greta Haas (witness)."
 GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
+GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 1 306 390 274 Kr, founding capital: Irtysh Salvage & Tow. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Torres (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
+GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Kristoffersen (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nadia Volkova (witness)."
+GB-0006,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 GB-0006,2085-09-04,0·320 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rasmus Holm (witness)."
 GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
 GB-0006,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
@@ -2340,6 +2377,7 @@ GB-0007,2039-11-21,45·033 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
 GB-0007,2085-08-15,0·300 ATR,work,1,"Post: Major, flight liaison officer and Tern pilot (Halley)"
+GB-0007,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 532 415 Kr, port shop opening stock: rations 15 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
 GB-0007,2085-09-06,0·322 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
 GB-0010,2054-07-22,31·276 BTR,birth,1,Born (GB)
 GB-0010,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -2350,6 +2388,7 @@ GB-0011,2052-06-17,33·242 BTR,birth,1,Born (GB)
 GB-0011,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0011,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-021
 GB-0011,2085-08-15,0·300 ATR,work,1,Post: Hydroponics technician (Halley)
+GB-0011,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 940 040 Kr, port shop opening stock: water 20 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
 GB-0011,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
 GB-0012,2043-02-12,42·116 BTR,birth,1,Born (GB)
 GB-0012,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -2371,6 +2410,7 @@ GB-18112,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-539
 GB-18112,2085-09-02,0·318 ATR,work,1,Post: Robotics maintenance technician (Lagrange Yards)
 GB-19931,2030-07-20,55·274 BTR,birth,1,Born (GB)
 GB-19931,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
+GB-19931,2085-09-09,0·325 ATR,money,2,"Large transaction: 50 280 000 Kr, founding capital: Solar Research Bureau, L1 branch. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and William Jones (witness)."
 GB-19931,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-187
 GB-19931,2085-09-09,0·325 ATR,work,1,Post: Metallurgist (Varnholt L1 Exchange)
 GB-20397,2028-08-01,57·287 BTR,birth,1,Born (GB)
@@ -2473,6 +2513,7 @@ GB-69092,2036-06-07,49·232 BTR,birth,1,Born (GB)
 GB-69092,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-69092,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-012
 GB-69092,2085-09-10,0·326 ATR,money,2,"Large transaction: 441 247 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Marcin Piotrowski (witness)."
+GB-69092,2085-09-10,0·326 ATR,money,2,"Large transaction: 370 000 Kr, founding capital: Merchant Fleet Academy, Lagrange branch. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Ingrid Smits (witness)."
 GB-69092,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Louise Moreau (witness)."
 GB-69092,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 GB-69092,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
@@ -2539,6 +2580,7 @@ GH-0002,2042-05-24,43·217 BTR,birth,1,Born (GH)
 GH-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Tobias Wren
 GH-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-008
 GH-0002,2085-08-15,0·300 ATR,work,1,Post: Medical doctor (Halley)
+GH-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
 GH-25400,2036-08-31,49·317 BTR,birth,1,Born (GH)
 GH-25400,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 GH-25400,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-079
@@ -2565,6 +2607,7 @@ GH-73056,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-328
 GH-73056,2085-09-02,0·318 ATR,work,1,Post: Electrical and avionics engineer (Lagrange Yards)
 GH-74604,2059-06-17,26·241 BTR,birth,1,Born (GH)
 GH-74604,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
+GH-74604,2085-09-09,0·325 ATR,money,2,"Large transaction: 740 000 Kr, founding capital: Third Signature Assurance, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Kwame Fosu (witness)."
 GH-74604,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-072
 GH-74604,2085-09-09,0·325 ATR,work,1,Post: Port traffic controller (Varnholt L1 Exchange)
 GH-74736,2053-04-14,32·177 BTR,birth,1,Born (GH)
@@ -3377,11 +3420,15 @@ ID-94515,2085-09-02,0·318 ATR,work,1,Post: Navigator (Lantern)
 IE-0001,2043-05-25,42·218 BTR,birth,1,Born (IE)
 IE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-024
 IE-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, coolant lines (Halley)"
+IE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0001,2085-09-09,0·325 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0002,2034-10-15,51·361 BTR,birth,1,Born (IE)
 IE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-009
 IE-0002,2085-08-15,0·300 ATR,work,1,Post: Quartermaster (Halley)
+IE-0002,2085-08-24,0·309 ATR,money,2,"Large transaction: 3 000 000 Kr, share capital: Harlow Print Works L1. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+IE-0002,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
+IE-0002,2085-08-31,0·316 ATR,money,2,"Large transaction: 300 000 000 Kr, share capital: Hayabusa Belt Mining. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 48 770 000 Kr, shipbuilding and repairs: 400 t of material. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 39 016 000 Kr, steel from Earth: 400 t × 97 540 Kr/t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
@@ -3399,7 +3446,26 @@ IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 7
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
 IE-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 300 063 Kr, parts and wear: fleet. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Wen Zhao (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 532 415 Kr, port shop opening stock: rations 15 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 147 610 Kr, port shop opening stock: fresh food 1 500 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Pieter Lund (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 940 040 Kr, port shop opening stock: water 20 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 228 176 Kr, port shop opening stock: medical kits 2 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Jun-ho Seong (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 56 605 800 Kr, port shop opening stock: spare parts 30 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 2 830 000 000 Kr, founding capital: Compact Charter Lines. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 249 745 500 Kr, ship down payment 40 %: Halyard (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 13 048 908 Kr, working capital (3 instalments): Halyard. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Yuki Hasegawa (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 240 741 000 Kr, ship down payment 40 %: Bowline (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 12 578 433 Kr, working capital (3 instalments): Bowline. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Anselm Okwu (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 896 227 200 Kr, ship down payment 40 %: Mainstay (Slow Freighter, Mid-life). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 866 667 600 Kr, ship down payment 40 %: Lantern (Passenger Packet, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Carlos Benítez (witness)."
+IE-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 45 282 357 Kr, working capital (3 instalments): Lantern. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Greta Haas (witness)."
 IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
+IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 1 306 390 274 Kr, founding capital: Irtysh Salvage & Tow. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Torres (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
+IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Kristoffersen (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nadia Volkova (witness)."
+IE-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0002,2085-09-04,0·320 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rasmus Holm (witness)."
 IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
 IE-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
@@ -3571,6 +3637,7 @@ IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts a
 IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 320 850 Kr, canteen meals: 230 people × 31 days. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Maja Johansson (witness)."
 IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 284 947 Kr, goods at cost: canteen. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Mei Huang (witness)."
 IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 31 761 562 Kr, parts and wear: fleet. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Alessandro Colombo (witness)."
+IL-63162,2085-09-01,0·317 ATR,money,2,"Large transaction: 650 000 Kr, business loan: Charter Bank, Lassell branch. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ha-eun Choi (witness)."
 IL-63162,2085-09-05,0·321 ATR,money,2,"Large transaction: 137 142 Kr, port supplies: fresh food 86 kg for Stonechat. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Xiu Su (witness)."
 IL-63162,2085-09-07,0·323 ATR,money,2,"Large transaction: 293 558 Kr, wholesale: 240 kg of spare parts. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Lei Yang (witness)."
 IL-63162,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
@@ -3855,6 +3922,7 @@ JO-0001,2053-12-18,31·060 BTR,birth,1,Born (JO)
 JO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-025
 JO-0001,2085-08-15,0·300 ATR,work,1,"Post: Communications, ciphers (Halley)"
 JO-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 39 016 000 Kr, steel from Earth: 400 t × 97 540 Kr/t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
+JO-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 2 830 000 000 Kr, founding capital: Compact Charter Lines. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
 JO-16691,2038-03-28,47·160 BTR,birth,1,Born (JO)
 JO-16691,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 JO-16691,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-536
@@ -3896,6 +3964,7 @@ JP-0002,2085-08-15,0·300 ATR,work,1,Post: Atmospheric spectroscopy (Halley)
 JP-0003,2050-02-10,35·114 BTR,birth,1,Born (JP)
 JP-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-010
 JP-0003,2085-08-15,0·300 ATR,work,1,Post: Helm pilot (Halley)
+JP-0003,2085-09-02,0·318 ATR,money,2,"Large transaction: 13 048 908 Kr, working capital (3 instalments): Halyard. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Yuki Hasegawa (witness)."
 JP-0005,2057-08-06,28·291 BTR,birth,1,Born (JP)
 JP-0005,2084-10-19,0·000 ATR,relations,1,Became friends with Fernanda Ferreira
 JP-0005,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -3991,6 +4060,7 @@ KE-40249,2027-06-27,58·251 BTR,birth,1,Born (KE)
 KE-40249,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 KE-40249,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-085
 KE-40249,2085-09-09,0·325 ATR,work,1,Post: Trading house manager (Varnholt L1 Exchange)
+KE-40249,2085-09-11,0·327 ATR,money,2,"Large transaction: 1 414 140 000 Kr, founding capital: ships of Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Sarah Otieno (witness)."
 KE-43648,2032-09-19,53·336 BTR,birth,1,Born (KE)
 KE-43648,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 KE-43648,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-176
@@ -4029,6 +4099,7 @@ KE-89780,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-694
 KR-0001,2051-04-30,34·193 BTR,birth,1,Born (KR)
 KR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-006
 KR-0001,2085-08-15,0·300 ATR,work,1,Post: Probe propulsion (Halley)
+KR-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 228 176 Kr, port shop opening stock: medical kits 2 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Jun-ho Seong (witness)."
 KR-0002,2051-01-20,34·093 BTR,birth,1,Born (KR)
 KR-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-026
 KR-0002,2085-08-15,0·300 ATR,work,1,Post: Spacewalk equipment (Halley)
@@ -4103,6 +4174,7 @@ KR-75781,2040-04-06,45·170 BTR,birth,1,Born (KR)
 KR-75781,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 KR-75781,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-017
 KR-75781,2085-08-22,0·307 ATR,work,1,Post: Senior scoop technician (Lassell Station)
+KR-75781,2085-09-01,0·317 ATR,money,2,"Large transaction: 650 000 Kr, business loan: Charter Bank, Lassell branch. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ha-eun Choi (witness)."
 KR-84268,2082-08-17,3·302 BTR,birth,1,Born (KR)
 KR-84268,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 KR-84268,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-102
@@ -4346,6 +4418,8 @@ NG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, photometry (Halley)"
 NG-0002,2032-07-07,53·262 BTR,birth,1,Born (NG)
 NG-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-031
 NG-0002,2085-08-15,0·300 ATR,work,1,Post: Navigator of the Seam Lodge (Halley)
+NG-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 249 745 500 Kr, ship down payment 40 %: Halyard (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+NG-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 1 306 390 274 Kr, founding capital: Irtysh Salvage & Tow. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
 NG-0003,2050-07-30,35·284 BTR,birth,1,Born (NG)
 NG-0003,2084-10-19,0·000 ATR,relations,1,Rivalry with Chidi Okafor
 NG-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-002
@@ -4363,6 +4437,7 @@ NG-0006,2037-09-14,48·330 BTR,birth,1,Born (NG)
 NG-0006,2084-10-19,0·000 ATR,relations,1,Became friends with Clara Bautista
 NG-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-011
 NG-0006,2085-08-15,0·300 ATR,work,1,Post: First officer (Halley)
+NG-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 12 578 433 Kr, working capital (3 instalments): Bowline. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Anselm Okwu (witness)."
 NG-0007,2056-01-27,29·100 BTR,birth,1,Born (NG)
 NG-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-028
 NG-0007,2085-08-15,0·300 ATR,work,1,Post: Supplies and rations (Halley)
@@ -4421,6 +4496,7 @@ NG-92727,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
 NL-0001,2061-11-14,23·026 BTR,birth,1,Born (NL)
 NL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-033
 NL-0001,2085-08-15,0·300 ATR,work,1,"Post: Student, physics (Halley)"
+NL-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 147 610 Kr, port shop opening stock: fresh food 1 500 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Pieter Lund (witness)."
 NL-0002,2039-08-04,46·289 BTR,birth,1,Born (NL)
 NL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-012
 NL-0002,2085-08-15,0·300 ATR,work,1,Post: Ship's doctor (Halley)
@@ -4488,6 +4564,7 @@ NL-63656,2058-11-24,26·036 BTR,birth,1,Born (NL)
 NL-63656,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-63656,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-617
 NL-63656,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
+NL-63656,2085-09-10,0·326 ATR,money,2,"Large transaction: 370 000 Kr, founding capital: Merchant Fleet Academy, Lagrange branch. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Ingrid Smits (witness)."
 NL-65739,2056-07-20,29·275 BTR,birth,1,Born (NL)
 NL-65739,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-65739,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-635
@@ -4566,6 +4643,7 @@ PE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-034
 PE-0001,2085-08-15,0·300 ATR,work,1,Post: Time metrology (Halley)
 PE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
 PE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest most."
+PE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Torres (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
 PE-18112,2038-12-17,46·059 BTR,birth,1,Born (PE)
 PE-18112,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PE-18112,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-107
@@ -4760,9 +4838,12 @@ PL-0002,2039-02-03,46·107 BTR,birth,1,Born (PL)
 PL-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Tamsin Okoro
 PL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-009
 PL-0002,2085-08-15,0·300 ATR,work,1,Post: Head of probes (Halley)
+PL-0002,2085-08-31,0·316 ATR,money,2,"Large transaction: 300 000 000 Kr, share capital: Hayabusa Belt Mining. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 PL-0003,2056-05-31,29·225 BTR,birth,1,Born (PL)
 PL-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-037
 PL-0003,2085-08-15,0·300 ATR,work,1,Post: Paper copies of the record (Halley)
+PL-0003,2085-08-24,0·309 ATR,money,2,"Large transaction: 3 000 000 Kr, share capital: Harlow Print Works L1. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+PL-0003,2085-09-02,0·318 ATR,money,2,"Large transaction: 56 605 800 Kr, port shop opening stock: spare parts 30 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
 PL-0004,2029-02-01,56·105 BTR,birth,1,Born (PL)
 PL-0004,2084-10-19,0·000 ATR,relations,1,Mentor and student: Anders Vik
 PL-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-015
@@ -4781,6 +4862,7 @@ PL-0008,2042-04-23,43·186 BTR,birth,1,Born (PL)
 PL-0008,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-001
 PL-0008,2085-08-15,0·300 ATR,work,1,"Post: Captain, commander of the Defense detachment (Halley)"
 PL-0008,2085-09-01,0·317 ATR,money,2,"Large transaction: 137 172 Kr, sales: 3 × radiation-absorbing suit. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
+PL-0008,2085-09-02,0·318 ATR,money,2,"Large transaction: 240 741 000 Kr, ship down payment 40 %: Bowline (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
 PL-10808,2035-05-14,50·207 BTR,birth,1,Born (PL)
 PL-10808,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Suiren
 PL-10808,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D6-009
@@ -4914,6 +4996,7 @@ PLAN-78405,2085-08-15,0·300 ATR,record,1,Already in the registers when they wer
 PY-0001,2049-06-10,36·234 BTR,birth,1,Born (PY)
 PY-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-032
 PY-0001,2085-08-15,0·300 ATR,work,1,Post: Onboard equipment technician (Halley)
+PY-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 866 667 600 Kr, ship down payment 40 %: Lantern (Passenger Packet, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Carlos Benítez (witness)."
 PY-65377,2054-11-17,30·029 BTR,birth,1,Born (PY)
 PY-65377,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PY-65377,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-026
@@ -4929,9 +5012,11 @@ RU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print shop
 RU-0002,2041-07-07,44·261 BTR,birth,1,Born (RU)
 RU-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-016
 RU-0002,2085-08-15,0·300 ATR,work,1,Post: Communications (Halley)
+RU-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
 RU-0003,2054-05-15,31·208 BTR,birth,1,Born (RU)
 RU-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-041
 RU-0003,2085-08-15,0·300 ATR,work,1,Post: Corporal (Halley)
+RU-0003,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Kristoffersen (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nadia Volkova (witness)."
 RU-0006,2037-10-28,47·009 BTR,birth,1,Born (RU)
 RU-0006,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 RU-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043b
@@ -5014,6 +5099,7 @@ SE-0001,2037-03-27,48·159 BTR,birth,1,Born (SE)
 SE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-039
 SE-0001,2085-08-15,0·300 ATR,work,1,Post: Planetology (Halley)
 SE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Unexpected money (inheritance, prize, find)”. The answer: invest it."
+SE-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 896 227 200 Kr, ship down payment 40 %: Mainstay (Slow Freighter, Mid-life). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 SE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 SE-0002,2052-12-01,32·043 BTR,birth,1,Born (SE)
 SE-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Aisha Rahman
@@ -5132,6 +5218,7 @@ SE-97507,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
 SG-0001,2045-12-17,39·059 BTR,birth,1,Born (SG)
 SG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-040
 SG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, telescopes (Halley)"
+SG-0001,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 SG-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 SG-11603,2034-10-12,51·358 BTR,birth,1,Born (SG)
 SG-11603,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -5212,6 +5299,7 @@ SG-99830,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridi
 SG-99830,2085-08-22,0·307 ATR,work,1,Post: Medic (Meridian)
 SHIP-BIFANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,2,Entered service
+SHIP-BOWLINE,2085-09-02,0·318 ATR,money,2,"Large transaction: 12 578 433 Kr, working capital (3 instalments): Bowline. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Anselm Okwu (witness)."
 SHIP-BOWLINE,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Bowline (single-ship company))
 SHIP-BOWLINE,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-FENGHUANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
@@ -5237,6 +5325,7 @@ SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
+SHIP-HALYARD,2085-09-02,0·318 ATR,money,2,"Large transaction: 13 048 908 Kr, working capital (3 instalments): Halyard. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Yuki Hasegawa (witness)."
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Halyard (single-ship company))
 SHIP-HALYARD,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,2,Entered service
@@ -5264,14 +5353,17 @@ SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,New aboard: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Evacuation drill, 15 people"
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
+SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
 SHIP-KRISTOFFERSEN,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,money,2,"Large transaction: 221 495 Kr, port supplies: food 2 160 kg for Kristoffersen. Signed on Earth."
 SHIP-KRISTOFFERSEN,2085-09-05,0·321 ATR,money,2,"Large transaction: 453 471 Kr, port supplies: water (recycled) 4 762 kg for Kristoffersen. Signed on Earth."
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,2,Entered service
+SHIP-LANTERN,2085-09-02,0·318 ATR,money,2,"Large transaction: 45 282 357 Kr, working capital (3 instalments): Lantern. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Greta Haas (witness)."
 SHIP-LANTERN,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Lantern (single-ship company))
 SHIP-LANTERN,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 8 people"
 SHIP-MAINSTAY,2085-09-02,0·318 ATR,arrival,2,Entered service
+SHIP-MAINSTAY,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
 SHIP-MAINSTAY,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Mainstay (single-ship company))
 SHIP-MAINSTAY,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 6 people"
 SHIP-MERIDIAN,2079-08-22,6·307 BTR,arrival,1,Registered: ship (Meridian Passenger Line)
@@ -5314,6 +5406,7 @@ SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next r
 SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Özlem Şen"
 SHIP-TERN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
+SHIP-TORRES,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Torres (single-ship company))
 SHIP-TORRES,2085-09-04,0·320 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-TORRES,2085-09-07,0·323 ATR,money,2,"Large transaction: 559 935 Kr, port supplies: water (recycled) 5 880 kg for Torres. Signed on Earth."
@@ -5428,6 +5521,7 @@ SOLE-0012,2085-09-03,0·319 ATR,arrival,1,Registered: single-ship company
 SOLE-0013,2085-09-03,0·319 ATR,arrival,1,Registered: single-ship company
 STN-14191,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-21713,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-21713,2085-08-24,0·309 ATR,money,2,"Large transaction: 3 000 000 Kr, share capital: Harlow Print Works L1. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 268 092 Kr, fuel: taxi Voyager: hydrogen 15 412 kg × 17.39 Kr/kg. Signed on Earth."
 STN-21713,2085-09-01,0·317 ATR,money,2,"Large transaction: 172 702 Kr, parts and wear: 83 kg × 2 080.75 Kr/kg, Voyager. Signed on Earth."
 STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Annemarie De Haan
@@ -5487,16 +5581,26 @@ STN-21713,2085-09-09,0·325 ATR,arrival,2,"New here: Lucas Machado, Carter Côt�
 STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Pedro Sánchez
 STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Mai Đỗ
 STN-21713,2085-09-09,0·325 ATR,arrival,2,New here: Liam Gonzalez
+STN-21713,2085-09-09,0·325 ATR,money,2,"Large transaction: 13 390 000 Kr, founding capital: Varnholt L1 Exchange Operations. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Levi Torres (witness)."
+STN-21713,2085-09-09,0·325 ATR,money,2,"Large transaction: 740 000 Kr, founding capital: Third Signature Assurance, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Kwame Fosu (witness)."
+STN-21713,2085-09-09,0·325 ATR,money,2,"Large transaction: 960 000 Kr, founding capital: Concord World News, L1 bureau. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Hoda Wahba (witness)."
+STN-21713,2085-09-09,0·325 ATR,money,2,"Large transaction: 50 280 000 Kr, founding capital: Solar Research Bureau, L1 branch. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and William Jones (witness)."
 STN-21713,2085-09-10,0·326 ATR,work,1,"Evacuation drill, 194 people"
 STN-21713,2085-09-11,0·327 ATR,arrival,2,New here: Daniel White
 STN-21713,2085-09-11,0·327 ATR,arrival,2,New here: Paola Ramírez
 STN-21713,2085-09-11,0·327 ATR,arrival,2,"New here: Jan Krawczyk, Mauricio López"
+STN-21713,2085-09-11,0·327 ATR,money,2,"Large transaction: 280 000 Kr, founding capital: Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rebecca Smith (witness)."
+STN-21713,2085-09-11,0·327 ATR,money,2,"Large transaction: 1 414 140 000 Kr, founding capital: ships of Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Sarah Otieno (witness)."
+STN-21713,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Tulpar (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Óscar Gómez (witness)."
+STN-21713,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Saiga (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Lucas Roy (witness)."
 STN-34912,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-34912,2085-08-31,0·316 ATR,money,2,"Large transaction: 300 000 000 Kr, share capital: Hayabusa Belt Mining. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 STN-41015,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-59798,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-59798,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Sofia Xeni
 STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Johana Jiménez
 STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Marloes Van den Broek, Attila Mészáros, Stanisław Olszewski, Anna Lindberg and 2 more"
@@ -5538,10 +5642,29 @@ STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Liang Ma, Tunde Chukwu, Har
 STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Shweta Mehta, Ximena Estrada"
 STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Lin Zhang, Yan Zhu"
 STN-59798,2085-09-02,0·318 ATR,arrival,2,"New here: Hannah White, Dan Yuan"
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 532 415 Kr, port shop opening stock: rations 15 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 147 610 Kr, port shop opening stock: fresh food 1 500 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Pieter Lund (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 940 040 Kr, port shop opening stock: water 20 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 228 176 Kr, port shop opening stock: medical kits 2 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Jun-ho Seong (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 56 605 800 Kr, port shop opening stock: spare parts 30 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 2 830 000 000 Kr, founding capital: Compact Charter Lines. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 249 745 500 Kr, ship down payment 40 %: Halyard (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 13 048 908 Kr, working capital (3 instalments): Halyard. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Yuki Hasegawa (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 240 741 000 Kr, ship down payment 40 %: Bowline (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 12 578 433 Kr, working capital (3 instalments): Bowline. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Anselm Okwu (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 896 227 200 Kr, ship down payment 40 %: Mainstay (Slow Freighter, Mid-life). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 866 667 600 Kr, ship down payment 40 %: Lantern (Passenger Packet, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Carlos Benítez (witness)."
+STN-59798,2085-09-02,0·318 ATR,money,2,"Large transaction: 45 282 357 Kr, working capital (3 instalments): Lantern. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Greta Haas (witness)."
 STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Amelia Morin
 STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Sachin Banerjee
 STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Busisiwe Jacobs
 STN-59798,2085-09-03,0·319 ATR,arrival,2,New here: Michaela Kolářová
+STN-59798,2085-09-03,0·319 ATR,money,2,"Large transaction: 1 306 390 274 Kr, founding capital: Irtysh Salvage & Tow. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+STN-59798,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Torres (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+STN-59798,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
+STN-59798,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Kristoffersen (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nadia Volkova (witness)."
+STN-59798,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 STN-59798,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 668 people"
 STN-59798,2085-09-09,0·325 ATR,arrival,2,New here: Thomas Edwards
 STN-59798,2085-09-09,0·325 ATR,arrival,2,"New here: Helena Nascimento, Damien Vincent, Hao Cheng, Elizabeth Morgan"
@@ -5560,6 +5683,7 @@ STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Noah Ortiz
 STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Yuna Ota
 STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Sebastián Moreno
 STN-59798,2085-09-10,0·326 ATR,arrival,2,New here: Ben Maier
+STN-59798,2085-09-10,0·326 ATR,money,2,"Large transaction: 370 000 Kr, founding capital: Merchant Fleet Academy, Lagrange branch. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Ingrid Smits (witness)."
 STN-59798,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Louise Moreau (witness)."
 STN-59798,2085-09-11,0·327 ATR,arrival,2,"New here: Yong Wei, Lan He, Constanza Álvarez, Lucy Clarke and 7 more"
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
@@ -5577,6 +5701,7 @@ STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 2 216 875 Kr, parts 
 STN-60846,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the Suiren: Christina Zimmermann"
 STN-60846,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the Suiren: Harish Chatterjee"
 STN-60846,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the Suiren: Özlem Şen"
+STN-60846,2085-09-01,0·317 ATR,money,2,"Large transaction: 650 000 Kr, business loan: Charter Bank, Lassell branch. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ha-eun Choi (witness)."
 STN-60846,2085-09-09,0·325 ATR,arrival,2,"New here: Fang Deng, Samir Gaber"
 STN-60846,2085-09-11,0·327 ATR,arrival,2,"New here: Sunita Mehta, Ankit Pillai"
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Niulang. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Ana Horvat (witness)."
@@ -5905,6 +6030,7 @@ US-83486,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-004
 US-83486,2085-08-15,0·300 ATR,work,1,"Post: Engineer, reactor (Kittiwake)"
 US-85814,2035-04-28,50·191 BTR,birth,1,Born (US)
 US-85814,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
+US-85814,2085-09-09,0·325 ATR,money,2,"Large transaction: 13 390 000 Kr, founding capital: Varnholt L1 Exchange Operations. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Levi Torres (witness)."
 US-85814,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-130
 US-85814,2085-09-09,0·325 ATR,work,1,Post: Port traffic controller (Varnholt L1 Exchange)
 US-86641,2034-05-25,51·218 BTR,birth,1,Born (US)
@@ -5931,10 +6057,19 @@ US-93747,2085-08-22,0·307 ATR,work,1,Post: Logistics supervisor (Lassell Statio
 US-93747,2085-09-01,0·317 ATR,money,2,"Large transaction: 3 715 471 Kr, loan instalment: ship loan. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Ashley Johnson (witness)."
 US-93869,2048-07-17,37·272 BTR,birth,1,Born (US)
 US-93869,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lagrange Yards
+US-93869,2085-09-09,0·325 ATR,money,2,"Large transaction: 13 390 000 Kr, founding capital: Varnholt L1 Exchange Operations. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Levi Torres (witness)."
+US-93869,2085-09-09,0·325 ATR,money,2,"Large transaction: 740 000 Kr, founding capital: Third Signature Assurance, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Kwame Fosu (witness)."
+US-93869,2085-09-09,0·325 ATR,money,2,"Large transaction: 960 000 Kr, founding capital: Concord World News, L1 bureau. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Hoda Wahba (witness)."
+US-93869,2085-09-09,0·325 ATR,money,2,"Large transaction: 50 280 000 Kr, founding capital: Solar Research Bureau, L1 branch. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and William Jones (witness)."
 US-93869,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-132
 US-93869,2085-09-09,0·325 ATR,work,1,"Post: Branch manager, Charter Bank (Lagrange Yards)"
 US-93869,2085-09-10,0·326 ATR,money,2,"Large transaction: 441 247 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Marcin Piotrowski (witness)."
+US-93869,2085-09-10,0·326 ATR,money,2,"Large transaction: 370 000 Kr, founding capital: Merchant Fleet Academy, Lagrange branch. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Ingrid Smits (witness)."
 US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel from Earth: 4.5 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Louise Moreau (witness)."
+US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 280 000 Kr, founding capital: Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rebecca Smith (witness)."
+US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 1 414 140 000 Kr, founding capital: ships of Steppe Orbital Lines, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Sarah Otieno (witness)."
+US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Tulpar (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Óscar Gómez (witness)."
+US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Saiga (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Lucas Roy (witness)."
 US-93869,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
 US-93869,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)

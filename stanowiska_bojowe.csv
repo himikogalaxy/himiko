@@ -326,9 +326,9 @@ CN-82036,B3 Commons,Children to Refuge,
 CN-57963,B3 Commons,Children to Refuge,
 CN-31835,B3 Commons,Children to Refuge,
 CN-12921,B3 Commons,Children to Refuge,
-CN-35435,,,
-CN-35547,,,
-BD-24729,,,
+CN-35435,B3 Archive,Keeper of the record in battle,Commons
+CN-35547,B3 Archive,Guard of the vault,Commons
+BD-24729,B3 Archive,Guard of the vault,Commons
 BD-42720,C1 Bridge and sensors,Commanding officer,Bridge
 CN-17083,C5 Reactor,Damage control party,Corridors and airlocks
 JO-80662,C4 Cargo frame,Damage control party,Corridors and airlocks
@@ -383,7 +383,7 @@ CN-56384,C3 Medbay,Casualty station,Medbay
 CN-61164,C4 Security deck and weapons bay,Damage control party,Corridors and airlocks
 CZ-15711,C4 Security deck and weapons bay,Damage control party,Corridors and airlocks
 CN-10245,C4 Security deck and weapons bay,Damage control party,Corridors and airlocks
-MX-50854,,,
+MX-50854,"C1 Bridge and sensors, records locker",Keeper of the record in battle,Bridge
 PL-42057,C1 Cockpit and avionics,Commanding officer,Bridge
 IN-74615,C1 Bridge and sensors,Commanding officer,Bridge
 CN-93726,C8 Reactor,Damage control party,Corridors and airlocks
@@ -1138,7 +1138,7 @@ CN-32423,B3 Commons,Refuge shelter,
 EG-53347,B3 Commons,Refuge shelter,
 GB-69092,"Y3 Habitat C, Lagrange House",Refuge shelter,
 IN-45913,"Y3 Habitat C, Lagrange House",Refuge shelter,
-NL-12014,,,
+NL-12014,R1 Offices,Refuge shelter,Ring
 NG-71240,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 CA-78950,D6 Power and radiators,Refuge shelter,Power and radiators
 GH-74604,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
@@ -1202,37 +1202,37 @@ JP-92348,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 CA-60368,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 ES-43741,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 MX-27998,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
-BR-83034,,,
-TW-40444,,,
-PE-18137,,,
-DE-25193,,,
-DE-84035,,,
-US-99343,,,
-MX-36204,,,
-CL-23033,,,
-JP-45530,,,
-MX-70626,,,
-ID-55380,,,
+BR-83034,R1 Clinic,Refuge shelter,Ring
+TW-40444,R1 Clinic,Refuge shelter,Ring
+PE-18137,R1 Clinic,Refuge shelter,Ring
+DE-25193,R1 Clinic,Refuge shelter,Ring
+DE-84035,R1 Clinic,Refuge shelter,Ring
+US-99343,R1 Guest rooms,Refuge shelter,Ring
+MX-36204,R1 Guest rooms,Refuge shelter,Ring
+CL-23033,R1 Guest rooms,Refuge shelter,Ring
+JP-45530,R1 Guest rooms,Refuge shelter,Ring
+MX-70626,R1 Guest rooms,Refuge shelter,Ring
+ID-55380,R1 Guest rooms,Refuge shelter,Ring
 ES-91670,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 CA-61609,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 ZA-16782,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
 CA-17541,D2 Customs and transfer hall,Refuge shelter,Customs and transfer hall
-US-37212,,,
-US-62996,,,
-US-57709,,,
-US-35830,,,
-US-96509,,,
-ZA-98292,,,
-PE-69444,,,
-MX-56770,,,
-PE-51225,,,
-PL-78674,,,
-NL-45201,,,
-US-91443,,,
-JP-86410,,,
-US-44099,,,
-US-68148,,,
-KE-65957,,,
+US-37212,R1 Offices,Refuge shelter,Ring
+US-62996,R1 Offices,Refuge shelter,Ring
+US-57709,R1 Offices,Refuge shelter,Ring
+US-35830,R1 Offices,Refuge shelter,Ring
+US-96509,R1 Hydroponics,Refuge shelter,Ring
+ZA-98292,R1 Hydroponics,Refuge shelter,Ring
+PE-69444,R1 Galley and mess,Refuge shelter,Ring
+MX-56770,R1 Galley and mess,Refuge shelter,Ring
+PE-51225,R1 Galley and mess,Refuge shelter,Ring
+PL-78674,R1 Galley and mess,Refuge shelter,Ring
+NL-45201,R1 Galley and mess,Refuge shelter,Ring
+US-91443,R1 Galley and mess,Refuge shelter,Ring
+JP-86410,R1 Galley and mess,Refuge shelter,Ring
+US-44099,R1 Galley and mess,Refuge shelter,Ring
+US-68148,R1 Galley and mess,Refuge shelter,Ring
+KE-65957,R1 Galley and mess,Refuge shelter,Ring
 KE-40249,D4 Trading House warehouse,Refuge shelter,Trading House warehouse
 EG-60660,D4 Trading House warehouse,Refuge shelter,Trading House warehouse
 FR-87914,D4 Trading House warehouse,Refuge shelter,Trading House warehouse
@@ -1266,77 +1266,77 @@ CN-95408,"R1 Archive vault, Varnholt L1 Exchange",Refuge shelter,
 US-60023,"R1 Archive vault, Varnholt L1 Exchange",Refuge shelter,
 IN-36068,"R1 Archive vault, Varnholt L1 Exchange",Refuge shelter,
 CN-93899,"R1 Archive vault, Varnholt L1 Exchange",Refuge shelter,
-CA-34154,,,
-US-58409,,,
-CA-85364,,,
-MX-83357,,,
-FR-48708,,,
-PL-42147,,,
-VN-76147,,,
-CA-87319,,,
-US-31556,,,
-CA-71375,,,
-MX-21680,,,
-FR-75766,,,
-PL-52900,,,
-VN-31150,,,
-US-42823,,,
-CA-85948,,,
-CA-28329,,,
-US-66292,,,
-CA-41770,,,
-MX-42781,,,
-FR-10618,,,
-PL-28300,,,
-VN-41523,,,
-US-71883,,,
-CA-45654,,,
-MX-83669,,,
-KE-68017,,,
-CA-97017,,,
-CO-30982,,,
-US-96579,,,
-MX-54267,,,
-EG-84846,,,
-GB-80230,,,
-BR-13244,,,
-EG-34655,,,
-KE-62150,,,
-NL-13011,,,
-AR-21521,,,
-CA-67567,,,
-BR-87915,,,
-MX-15641,,,
-KR-95679,,,
-CA-97210,,,
-AR-64805,,,
-CA-79206,,,
-IN-61263,,,
-MX-18607,,,
-GB-19931,,,
-FR-32711,,,
-MX-52303,,,
-ES-45402,,,
-MX-78252,,,
-US-89876,,,
-CA-60772,,,
-PL-18823,,,
-NG-66519,,,
-CA-45176,,,
-NG-77708,,,
-CA-97678,,,
-JP-45320,,,
-BR-82393,,,
-CA-10247,,,
-ES-50237,,,
-MX-94645,,,
-VN-97391,,,
-US-77230,,,
-TW-25154,,,
-US-19666,,,
-JP-55168,,,
-AR-21957,,,
-DE-74642,,,
+CA-34154,R1 Offices,Refuge shelter,Ring
+US-58409,R1 Offices,Refuge shelter,Ring
+CA-85364,R1 Offices,Refuge shelter,Ring
+MX-83357,R1 Offices,Refuge shelter,Ring
+FR-48708,R1 Offices,Refuge shelter,Ring
+PL-42147,R1 Offices,Refuge shelter,Ring
+VN-76147,R1 Offices,Refuge shelter,Ring
+CA-87319,R1 Offices,Refuge shelter,Ring
+US-31556,R1 Offices,Refuge shelter,Ring
+CA-71375,R1 Offices,Refuge shelter,Ring
+MX-21680,R1 Offices,Refuge shelter,Ring
+FR-75766,R1 Offices,Refuge shelter,Ring
+PL-52900,R1 Offices,Refuge shelter,Ring
+VN-31150,R1 Offices,Refuge shelter,Ring
+US-42823,R1 Offices,Refuge shelter,Ring
+CA-85948,R1 Offices,Refuge shelter,Ring
+CA-28329,R1 Research Bureau: offices,Refuge shelter,Ring
+US-66292,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+CA-41770,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+MX-42781,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+FR-10618,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+PL-28300,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+VN-41523,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+US-71883,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+CA-45654,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+MX-83669,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+KE-68017,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+CA-97017,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+CO-30982,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+US-96579,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+MX-54267,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+EG-84846,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+GB-80230,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+BR-13244,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+EG-34655,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+KE-62150,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+NL-13011,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+AR-21521,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+CA-67567,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+BR-87915,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+MX-15641,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+KR-95679,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+CA-97210,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+AR-64805,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+CA-79206,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+IN-61263,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+MX-18607,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+GB-19931,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+FR-32711,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+MX-52303,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+ES-45402,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+MX-78252,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+US-89876,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+CA-60772,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+PL-18823,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+NG-66519,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+CA-45176,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+NG-77708,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+CA-97678,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+JP-45320,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+BR-82393,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+CA-10247,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+ES-50237,D4 Research Bureau: weightless workshop,Refuge shelter,Trading House warehouse
+MX-94645,R1 Research Bureau: offices,Refuge shelter,Ring
+VN-97391,R1 Research Bureau: Lab 1,Refuge shelter,Ring
+US-77230,R1 Research Bureau: offices,Refuge shelter,Ring
+TW-25154,Y3 Academy: offices,Refuge shelter,Habitat C
+US-19666,Y3 Academy: simulator hall,Refuge shelter,Habitat C
+JP-55168,Y3 Academy: spacewalk and rescue hall,Refuge shelter,Habitat C
+AR-21957,Y3 Academy: classrooms,Refuge shelter,Habitat C
+DE-74642,Y3 Academy: spacewalk and rescue hall,Refuge shelter,Habitat C
 TH-32881,C1 Bridge and sensors,Commanding officer,Bridge
 CN-63589,C1 Bridge and sensors,Helm,Bridge
 CN-42112,C7 Reactor,Damage control party,Corridors and airlocks
@@ -1360,10 +1360,10 @@ IN-28453,Y4 Commons,Children to Refuge,Commons
 IN-31198,Y4 Commons,Children to Refuge,Commons
 IN-21182,B3 Commons,Children to Refuge,Commons
 IN-51106,B3 Commons,Children to Refuge,Commons
-CA-67189,,,
-CO-49365,,,
-PL-71556,,,
-CO-40728,,,
+CA-67189,R1 Offices,Refuge shelter,Ring
+CO-49365,R1 Offices,Refuge shelter,Ring
+PL-71556,R1 Offices,Refuge shelter,Ring
+CO-40728,R1 Offices,Refuge shelter,Ring
 CA-44829,C1 Bridge and sensors,Commanding officer,Bridge
 CN-58112,C7 Reactor,Damage control party,Corridors and airlocks
 CN-53560,C5 Cargo hold,Damage control party,Corridors and airlocks

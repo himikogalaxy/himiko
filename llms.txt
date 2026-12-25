@@ -33,7 +33,7 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [3D models](https://himiko.world/modele3d.html): Turn every ship, base and ground vehicle in your hand, and the sun, planets and moons of the Solenne system.
 - [Print shops](https://himiko.world/printshops.html): Where spare parts are made on the spot: machines, prices, people, every job.
 - [Family files](https://himiko.world/rodziny.html): Every household counted by the engine: who makes it up, where they live, shared money month by month.
-- [Market](https://himiko.world/rynek.html): Prices with charts, ship charter rates, homes to rent, the used goods exchange.
+- [Market](https://himiko.world/rynek.html): Prices with charts, ship charter rates, tickets, homes to rent, the used goods exchange.
 - [Secrets](https://himiko.world/secrets.html): What people keep to themselves, and what their files do not say.
 - [Glossary](https://himiko.world/slowniczek.html): Every abbreviation explained: skills, codes, units.
 - [Ship files](https://himiko.world/statek.html): One page per ship: model, interior, data, crew, history.

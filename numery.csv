@@ -22,7 +22,7 @@ EE,0001,random
 EG,0002,random
 ES,0003,random
 ET,0000,random
-FAC,0009,seq
+FAC,0013,seq
 FR,0000,random
 GB,0012,random
 GH,0002,random
@@ -56,7 +56,7 @@ PK,0003,random
 PL,0009,random
 PLAN,0001,random
 PY,0001,random
-RND,0004,seq
+RND,0005,seq
 ROB,0220,seq
 ROCK,0000,random
 RU,0006,random

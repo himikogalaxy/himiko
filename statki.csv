@@ -23,7 +23,7 @@ SHIP-RYUGU,Ryugu,Mining barge,CORP-0015,4,"Asteroid belt, out of Ceres Port",Min
 SHIP-ITOKAWA,Itokawa,Mining barge,CORP-0015,4,in flight to Lagrange Yards,Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,2086-09-02 (1·318 ATR),,w drodze do L1 (ruda),2085-09-13,2.005,1229,3946,50
 SHIP-KAGUYA,Kaguya,Mining barge,CORP-0015,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w pasie planetoid (wydobycie),2085-08-31,2.087,1229,3946,50
 SHIP-SOKOLOV,Sokolov,Mining barge,SOLE-0006,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,,w pasie planetoid (wydobycie),2085-08-31,2.087,1329,4267,50
-SHIP-YEBOAH,Yeboah,Mining barge,SOLE-0007,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,C1: Laser link (ZD-0002),w pasie planetoid (wydobycie),2085-08-31,2.087,1329,4267,50
+SHIP-YEBOAH,Yeboah,Mining barge,SOLE-0007,4,"Asteroid belt, out of Ceres Port",Mines ore in the asteroid belt and sells it to the shipyard at L1,2085-08-31,,Bridge and sensors: Laser link (ZD-0002),w pasie planetoid (wydobycie),2085-08-31,2.087,1329,4267,50
 SHIP-HALYARD,Halyard,Light freighter,SOLE-0008,3,Earth,Carries freight under charter,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
 SHIP-BOWLINE,Bowline,Light freighter,SOLE-0009,3,Earth,Carries freight under charter,2085-09-02,,,w porcie,2085-09-02,0,359,634,10000
 SHIP-MAINSTAY,Mainstay,Slow freighter,SOLE-0010,6,Earth,Carries freight under charter,2085-09-02,,,w porcie,2085-09-02,0,1345,2221,10000
