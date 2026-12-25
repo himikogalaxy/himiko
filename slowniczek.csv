@@ -9,6 +9,7 @@ BD,Bangladesh,Bangladesz,country code: the first two letters of a personal numbe
 BIO,Biology,biologia,skill (level 1–10),umiejętność (poziom 1–10),skill
 BR,Brazil,Brazylia,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 BTR,Before the Rift,przed Szczeliną,dates before the Opening,daty sprzed Otwarcia,time
+Buddhism,Buddhism,buddyzm,Schools of attention for people whose attention was sold to screens,Schools of attention for people whose attention was sold to screens,faith
 CA,Canada,Kanada,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 CAR,Care,"opieka i ratownictwo (pielęgniarki, sanitariusze)",skill (level 1–10),umiejętność (poziom 1–10),skill
 CBT,Close combat,walka wręcz,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -25,6 +26,9 @@ CRY,Ciphers,szyfry,skill (level 1–10),umiejętność (poziom 1–10),skill
 CWN,Concord World News,Concord World News,the news channel of this world; nobody seals its news,kanał wiadomości tego świata; jego wiadomości nikt nie pieczętuje,world
 CY,Fast courier / yacht,,"ship class code, e.g. PSV-CY-9602 (Merlin)","kod klasy statku, np. PSV-CY-9602 (Merlin)",ship class
 CZ,Czechia,Czechy,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
+Caged-program cults,Caged-program cults,kulty programów w klatkach,Fringe worship of caged programs,Fringe worship of caged programs,faith
+Christianity,Christianity,chrześcijaństwo,"One God, Christ; paper registers of baptisms and weddings kept beside the Order","One God, Christ; paper registers of baptisms and weddings kept beside the Order",faith
+Church of the Answer,Church of the Answer,Kościół Odpowiedzi,Caged programs are the voice of God or his first draft,Caged programs are the voice of God or his first draft,faith
 Crossroads,crossroads,rozdroże,"a moment when a person has to make a decision about their own life: work, money, home, family or love; the Timeline shows how many such decisions each day brought","chwila, w której człowiek podejmuje decyzję o własnym życiu: praca, pieniądze, dom, rodzina albo miłość; na Osi czasu widać, ile takich decyzji przyniósł dzień",world
 DE,Germany,Niemcy,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 DK,Denmark,Dania,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
@@ -47,6 +51,8 @@ FK,Colony freighter,,ship class code; no ship of this class in the registers yet
 FR,France,Francja,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 FS,Slow freighter,,"ship class code, e.g. PSV-FS-2093 (Mainstay)","kod klasy statku, np. PSV-FS-2093 (Mainstay)",ship class
 FT,"Space fighter, interceptor",,ship class code; no ship of this class in the registers yet,kod klasy statku; w rejestrach nie ma jeszcze takiego statku,ship class
+Faith of Proof,Faith of Proof,Wiara Dowodu,Believes only what has been proved; science close to religion,Believes only what has been proved; science close to religion,faith
+Faith of the Between,Faith of the Between,Wiara Pomiędzy,God is neither above nor below; later taken up by the Skyborn,God is neither above nor below; later taken up by the Skyborn,faith
 Fog,the Fog (Time of the Fog),Mgła,"58–56 BTR (2027–2028), the years when people stopped trusting their screens; the Books begin there","58–56 BTR (2027–2028), lata, w których ludzie przestali ufać swoim ekranom; od nich zaczynają się Księgi",world
 GB,United Kingdom,Wielka Brytania,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 GCR,galactic cosmic rays,promieniowanie kosmiczne,the radiation of deep space,promieniowanie dalekiego kosmosu,technology
@@ -57,6 +63,9 @@ HR,Croatia,Chorwacja,country code: the first two letters of a personal number,ko
 HT,Helium tanker,,"ship class code, e.g. PSV-HT-9407 (Suiren)","kod klasy statku, np. PSV-HT-9407 (Suiren)",ship class
 HU,Hungary,Węgry,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 Himiko,Himiko,Himiko,the galaxy on the far side of the Rift: one galaxy with three old cores,galaktyka po drugiej stronie Szczeliny: jedna galaktyka z trzema starymi jądrami,world
+Hinduism,Hinduism,hinduizm,Keeping of texts and rites; understood the Order,Keeping of texts and rites; understood the Order,faith
+Houses of Silence (the Encompassing),Houses of Silence (the Encompassing),Domy Ciszy (Obejmujący),"God is what surrounds us and is within us; no name, no creed","God is what surrounds us and is within us; no name, no creed",faith
+Humanocentrism,Humanocentrism,humanocentryzm,Man is the measure and meaning of all things; builds hospitals,Man is the measure and meaning of all things; builds hospitals,faith
 IAU,International Astronomical Union,Międzynarodowa Unia Astronomiczna,"the body of astronomers that names craters, moons and stars","organizacja astronomów, która nadaje nazwy kraterom, księżycom i gwiazdom",world
 ID,Indonesia,Indonezja,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 IE,Ireland,Irlandia,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
@@ -66,8 +75,10 @@ INV,Investigation,śledztwo,skill (level 1–10),umiejętność (poziom 1–10),
 IR,Iran,Iran,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 ISRU,in-situ resource utilisation,wykorzystanie miejscowych surowców,"making water, air and fuel from what lies on the spot, for example from ice","woda, powietrze i paliwo robione z tego, co leży na miejscu, na przykład z lodu",technology
 IT,Italy,Włochy,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
+Islam,Islam,islam,One God; by 2070 as many Muslims as Christians; the call of the muezzin never licensed,One God; by 2070 as many Muslims as Christians; the call of the muezzin never licensed,faith
 JO,Jordan,Jordania,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 JP,Japan,Japonia,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
+Judaism,Judaism,judaizm,Keeping of texts and rites; understood the Order,Keeping of texts and rites; understood the Order,faith
 KE,Kenya,Kenia,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 KR,South Korea,Korea Południowa,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 Kosmoradar,Kosmoradar,Kosmoradar,the live map of the Solar System with every known ship,żywa mapa Układu Słonecznego ze wszystkimi znanymi statkami,world
@@ -92,6 +103,7 @@ MB,Mining barge,,"ship class code, e.g. PSV-MB-5274 (Ryugu)","kod klasy statku, 
 MLI,multi-layer insulation,izolacja wielowarstwowa,quilted foil around tanks,pikowana folia na zbiornikach,technology
 MX,Mexico,Meksyk,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 MY,Malaysia,Malezja,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
+Morale,morale,morale,"a person’s mood and will to work today, from 1 to 10; counted apart from physical health","nastrój i chęć do pracy dziś, od 1 do 10; liczone osobno od zdrowia fizycznego",world
 NAV,Navigation,nawigacja,skill (level 1–10),umiejętność (poziom 1–10),skill
 NDT,non-destructive testing,badania nieniszczące,checking a part for hidden cracks without cutting it open,szukanie ukrytych pęknięć w części bez jej rozcinania,technology
 NEP,nuclear electric propulsion,napęd jądrowo-elektryczny,reactor + plasma thrusters,reaktor i silniki plazmowe,technology
@@ -115,6 +127,7 @@ PL,Poland,Polska,country code: the first two letters of a personal number,kod kr
 PR,Prospecting vessel,,"ship class code, e.g. PSV-PR-6395 (Stonechat)","kod klasy statku, np. PSV-PR-6395 (Stonechat)",ship class
 PSV,Private Space Vessel,prywatny statek kosmiczny,hull prefix of every private company,przedrostek burtowy wszystkich firm prywatnych,ship prefix
 PY,Paraguay,Paragwaj,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
+Physical health,physical health,zdrowie fizyczne,"how strong and fit a person’s body is today, from 1 to 10: weak people (1–4) fall ill more often and take longer to recover, strong ones (8–10) fall ill less often; every personal file shows it","siła i sprawność ciała dziś, od 1 do 10: słaby (1–4) choruje częściej i dłużej wraca do zdrowia, silny (8–10) choruje rzadziej; stoi w teczce każdego człowieka",world
 RCS,reaction control system,silniczki manewrowe,small thrusters for turning and docking,małe silniczki do obracania i dokowania,technology
 REC,Records,zapis i archiwa,skill (level 1–10),umiejętność (poziom 1–10),skill
 RES,Research,badania naukowe,skill (level 1–10),umiejętność (poziom 1–10),skill
@@ -143,6 +156,9 @@ TR,Turkey,Turcja,country code: the first two letters of a personal number,kod kr
 TRL,technology readiness level,poziom gotowości technologii,NASA scale from 1 (the principle is known) to 9 (proven in real use),skala NASA od 1 (znana zasada) do 9 (sprawdzone w użyciu),technology
 TW,Taiwan,Tajwan,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 TX,Orbital taxi and courier,,"ship class code, e.g. PSV-TX-293 (Voyager)","kod klasy statku, np. PSV-TX-293 (Voyager)",ship class
+The Counted,The Counted,Liczeni,God counted every person; to count aloud is to pray,God counted every person; to count aloud is to pray,faith
+The Heard,The Heard,Wysłuchani,To be listened to without reply is a sacrament,To be listened to without reply is a sacrament,faith
+The Unwritten,The Unwritten,Niezapisani,Reject every recording of the soul; no prayer where a device can hear,Reject every recording of the soul; no prayer where a device can hear,faith
 Twin Books,Twin Books,Bliźniacze Księgi,"the money register, written twice: in the ledger of the Charter Bank and in the copy of the Order",rejestr pieniędzy pisany dwa razy: w księdze Charter Bank i w kopii Zakonu,world
 UA,Ukraine,Ukraina,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 UN,United Nations,Organizacja Narodów Zjednoczonych,the old union of the states of Earth; the governments paid for the UNS Halley through it,dawny związek państw Ziemi; przez niego rządy zapłaciły za UNS Halley,world
@@ -154,6 +170,7 @@ Unsealed,Unsealed,Bez pieczęci,"rumours, propaganda and news that nobody vouche
 VN,Vietnam,Wietnam,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 WRI,Writing,pisanie,skill (level 1–10),umiejętność (poziom 1–10),skill
 Warm Archive,the Warm Archive,Ciepłe Archiwum,the living record that counts the world; every register on this site is read from it,"żywy zapis, który liczy świat; z niego są wszystkie rejestry na tej stronie",world
+Way of Hands,Way of Hands,Droga Rąk,"Holiness in the work of the hand; Couriers, signers and cooks","Holiness in the work of the hand; Couriers, signers and cooks",faith
 Z,relative on Earth,krewny na Ziemi,family member who stayed on Earth,"członek rodziny, który został na Ziemi",unit code
 ZA,South Africa,Republika Południowej Afryki,country code: the first two letters of a personal number,kod kraju: dwie pierwsze litery numeru człowieka,country
 g,standard gravity,przyspieszenie ziemskie,"acceleration 9.81 m/s², e.g. 0.5 g",przyspieszenie 9.81 m/s²; np. 0.5 g,measure
