@@ -1446,8 +1446,8 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .fp-m{right:8px;bottom:8px}.fp-t{left:8px;top:8px;color:#0b0906;background:var(--k)}
 .ts .ts-film .ts-k{border:1px solid color-mix(in srgb,var(--k) 60%,transparent);box-shadow:0 14px 44px -22px var(--k)}
 .ts .fp-z{cursor:default}.fp-z .fp-o img{filter:saturate(.75) brightness(.72)}
-/* koniec rozdziału: film stoi pod tekstem i pieczęcią, nad PREVIOUS i NEXT (Andrzej P1288) */
-.fp-r{display:grid;gap:18px;margin:44px 0 0;padding:0}.hk-read .fp-r1{margin:0;font:600 .8rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.14em;color:var(--gold)}
+/* w rozdziale film stoi w tekście, tuż przed akapitem, który o nim opowiada (Andrzej P1365) */
+.fp-r{display:grid;gap:18px;margin:38px 0 40px;padding:0}
 .fp-k{all:unset;box-sizing:border-box;display:block;overflow:hidden;cursor:pointer;border:1px solid var(--k);border-color:color-mix(in srgb,var(--k) 60%,transparent);background:#0c0a07;background:linear-gradient(135deg,color-mix(in srgb,var(--k) 10%,#0c0a07),#0c0a07 72%);box-shadow:0 14px 44px -22px var(--k);transition:border-color .18s}
 .fp-k:hover{border-color:var(--k)}.fp-k:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
 .fp-x{display:block;padding:16px 18px 19px}.fp-x .ts-n{font-size:1.42rem}
