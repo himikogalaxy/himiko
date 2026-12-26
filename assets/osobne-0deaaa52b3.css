@@ -1475,6 +1475,20 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .fp-ok video{max-height:calc(94vh - 190px);max-height:calc(94dvh - 190px);object-fit:contain}
 @media(max-height:480px){.fp-ok video{max-height:88vh;max-height:88dvh}}
 
+/* UDOSTĘPNIANIE (strona/udostepnij.py; Andrzej P1375): jeden przycisk wszędzie; klasa dwa razy, bo ma być silniejsza niż „.ts button” i „.fp-ok nav button” */
+.hk-sh.hk-sh{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;margin:0;padding:0 15px;background:#0d0a06;border:1px solid var(--gold,#c9a45c);color:var(--gold-bright,#e8c987);font:600 .8rem/1 "IBM Plex Mono",monospace;letter-spacing:.1em;white-space:nowrap;cursor:pointer;transition:background .18s,color .18s,opacity .5s}
+.hk-sh svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.hk-sh.hk-sh:hover{background:#2b2212}.hk-sh.hk-sh:focus-visible{outline:2px solid var(--gold-bright,#e8c987);outline-offset:3px}.hk-sh.hk-sh-ok,.hk-sh.hk-sh-ok:hover{background:#e8c987;color:#0b0906}
+/* karta na Timeline: przycisk stoi w jej prawym dolnym rogu, a tekst karty zostawia mu miejsce */
+.ts-u{position:relative;z-index:2}.ts .ts-u>.ts-w{width:calc(100% - var(--od))}.ts-u .ts-tx{padding-bottom:70px!important}.ts-u>.hk-sh.hk-sh{position:absolute;z-index:3;right:12px;bottom:12px}
+.ts-ruch .ts-u>.ts-w:not(.ts-jest)+.hk-sh{opacity:0}
+@media(min-width:900px){.ts .ts-u{margin:0 0 20px;grid-column:1;grid-row:var(--r);align-self:start}.ts .ts-u.ts-p{grid-column:3}.ts .ts-u>.ts-w{width:100%;margin:0}}
+/* apokryf: pod zdaniem w nagłówku i pod pieczęcią */
+.hk-sh-p{margin:16px 0 4px}.hk-sh-dol{max-width:680px;margin:0 auto;padding:4px 20px 30px;text-align:center}.hk-sh-dol p{margin:0 0 14px;font-size:1.15rem;color:var(--muted-dark,#b9ad92)}
+/* własna strona filmu */
+.hk-film{padding-top:26px;text-align:center}.hk-film h1{margin:0 16px 18px;font:600 clamp(1.8rem,8vw,3rem)/1.15 Cinzel,Georgia,serif;letter-spacing:.04em;color:#fbf5e6}.hk-film .fp-w{margin-bottom:22px;width:min(1000px,100% - 24px,max(440px,(100svh - 400px)*1.7778))}@media(max-width:560px){.hk-film .fp-w{width:calc(100% - 24px)}}.hk-film .hk-ukryty{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hk-film-d{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;padding:0 16px 44px}.hk-film-a{display:inline-flex;align-items:center;min-height:44px;padding:0 15px;border:1px solid var(--line-gold);color:var(--gold-bright);font:600 .8rem/1 "IBM Plex Mono",monospace;letter-spacing:.08em;text-decoration:none}.hk-film-a:hover,.hk-film-a:focus-visible{background:#2b2212}
+
 .hk-post{max-width:560px;margin:0 auto 22px;background:#0f2146;border:1px solid rgba(255,255,255,.14);border-radius:12px;overflow:hidden;color:#e8eefb;font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
 .hk-post .pg{display:flex;align-items:center;gap:11px;padding:14px 16px 6px}.hk-post .pg img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;margin:0;border:0}
 .hk-post .pg img[src*="bc01c24df703"]{object-fit:contain;background:#0a1f47;border-radius:8px}.hk-post .pg b{display:block;color:#fff;font-size:16px;line-height:1.3}.hk-post .pg span{display:block;color:#a9b8d6;font-size:14px;line-height:1.35}
