@@ -38,6 +38,7 @@ AR-54198,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-004
 AR-54198,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
 AR-54198,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor (Meridian)"
 AR-54198,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Ask for a raise”. The answer: ask."
+AR-54198,2085-09-14,0·330 ATR,health,1,"Illness, 2 days, still at work, until 0·332 ATR"
 AR-58089,2072-11-01,12·013 BTR,birth,1,Born (AR)
 AR-58089,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-532
 AR-64805,2054-10-24,30·005 BTR,birth,1,Born (AR)
@@ -122,6 +123,7 @@ BD-18151,2036-05-11,49·205 BTR,birth,1,Born (BD)
 BD-18151,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Zhinü
 BD-18151,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-003
 BD-18151,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Zhinü)"
+BD-18151,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 BD-24729,2063-03-21,22·153 BTR,birth,1,Born (BD)
 BD-24729,2081-03-21,4·153 BTR,relations,1,Became friends with Wei Liu
 BD-24729,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
@@ -224,6 +226,7 @@ BR-52358,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Sokolo
 BR-52358,2085-08-31,0·316 ATR,home,1,Quarters assigned: Sokolov D3-002
 BR-52358,2085-08-31,0·316 ATR,work,1,"Post: Mining foreman, driller (Sokolov)"
 BR-52358,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
+BR-52358,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 BR-56859,2042-07-12,43·266 BTR,birth,1,Born (BR)
 BR-56859,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 BR-56859,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-559
@@ -330,6 +333,7 @@ CA-44829,2026-08-07,59·292 BTR,birth,1,Born (CA)
 CA-44829,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard PSV Tulpar
 CA-44829,2085-09-11,0·327 ATR,home,1,Quarters assigned: Tulpar D3-001
 CA-44829,2085-09-11,0·327 ATR,work,1,Post: Captain of the Tulpar
+CA-44829,2085-09-14,0·330 ATR,work,1,"Started a course in Command at the Academy, level 4 to 5, until 1·015 ATR"
 CA-45176,2044-10-06,41·353 BTR,birth,1,Born (CA)
 CA-45176,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-45176,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-172
@@ -346,6 +350,7 @@ CA-53244,2036-12-20,48·062 BTR,birth,1,Born (CA)
 CA-53244,2085-09-03,0·319 ATR,arrival,2,Entered the registers aboard PSV Torres
 CA-53244,2085-09-03,0·319 ATR,home,1,Quarters assigned: Torres D3-002
 CA-53244,2085-09-03,0·319 ATR,work,1,"Post: Engineer, reactor and drive (Torres)"
+CA-53244,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CA-60368,2030-02-07,55·111 BTR,birth,1,Born (CA)
 CA-60368,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-60368,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-041
@@ -510,6 +515,7 @@ CL-52757,2028-07-28,57·283 BTR,birth,1,Born (CL)
 CL-52757,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CL-52757,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-091
 CL-52757,2085-09-02,0·318 ATR,work,1,Post: Security officer (Lagrange Yards)
+CL-52757,2085-09-14,0·330 ATR,health,1,"Illness, 1 day, still at work, until 0·331 ATR"
 CL-55216,2051-10-25,33·006 BTR,birth,1,Born (CL)
 CL-55216,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CL-55216,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-049
@@ -561,6 +567,7 @@ CN-11743,2059-10-28,25·009 BTR,birth,1,Born (CN)
 CN-11743,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Halyard
 CN-11743,2085-09-02,0·318 ATR,home,1,Quarters assigned: Halyard D3-002
 CN-11743,2085-09-02,0·318 ATR,work,1,Post: Cargo hand (Halyard)
+CN-11743,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-11959,2058-10-12,27·358 BTR,birth,1,Born (CN)
 CN-11959,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-11959,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-018
@@ -586,6 +593,7 @@ CN-13099,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Hongyu
 CN-13099,2085-08-22,0·307 ATR,work,1,Post: Cargo hand (Hongyun)
 CN-13099,2085-08-22,0·307 ATR,relations,1,Became friends with Hsin-yi Li
 CN-13099,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
+CN-13099,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-14044,2038-03-15,47·147 BTR,birth,1,Born (CN)
 CN-14044,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-14044,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-020
@@ -597,6 +605,7 @@ CN-14524,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Stonec
 CN-14524,2085-08-22,0·307 ATR,work,1,"Post: Prospector, geologist (Stonechat)"
 CN-14524,2085-08-22,0·307 ATR,relations,1,Became friends with Ling Zhang
 CN-14524,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
+CN-14524,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-14646,2031-05-14,54·207 BTR,birth,1,Born (CN)
 CN-14646,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-14646,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-021
@@ -635,6 +644,7 @@ CN-17083,2036-04-10,49·174 BTR,birth,1,Born (CN)
 CN-17083,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Niulang
 CN-17083,2085-08-22,0·307 ATR,home,1,Quarters assigned: Niulang D3-003
 CN-17083,2085-08-22,0·307 ATR,work,1,"Post: Engineer, reactor and drive (Niulang)"
+CN-17083,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-18400,2038-08-09,47·294 BTR,birth,1,Born (CN)
 CN-18400,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-18400,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-026
@@ -668,10 +678,12 @@ CN-22451,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lagrange Yards
 CN-23024,2081-09-14,4·330 BTR,birth,1,Born (CN)
 CN-23024,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-23024,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-099
+CN-23024,2085-09-14,0·330 ATR,family,1,Birthday party
 CN-23546,2055-05-16,30·209 BTR,birth,1,Born (CN)
 CN-23546,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard the UNS Grace Darling
 CN-23546,2085-09-11,0·327 ATR,home,1,Quarters assigned: Grace Darling D4-005
 CN-23546,2085-09-11,0·327 ATR,work,1,Post: Ship's doctor (Grace Darling)
+CN-23546,2085-09-14,0·330 ATR,work,1,"Started training in Ship helm, level 0 to 1, until 0·340 ATR"
 CN-24688,2042-04-25,43·188 BTR,birth,1,Born (CN)
 CN-24688,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-24688,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-030
@@ -681,6 +693,7 @@ CN-25073,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Kaguya
 CN-25073,2085-08-31,0·316 ATR,home,1,Quarters assigned: Kaguya D3-002
 CN-25073,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Kaguya)
 CN-25073,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Cannot pay a debt instalment”. The answer: ask for restructuring."
+CN-25073,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-25739,2018-03-12,67·144 BTR,birth,1,Born (CN)
 CN-25739,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-25739,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-001
@@ -823,6 +836,7 @@ CN-42112,2060-06-09,25·234 BTR,birth,1,Born (CN)
 CN-42112,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard the UNS Henry Blogg
 CN-42112,2085-09-11,0·327 ATR,home,1,Quarters assigned: Henry Blogg D4-003
 CN-42112,2085-09-11,0·327 ATR,work,1,"Post: Engineer, reactor and drive (Henry Blogg)"
+CN-42112,2085-09-14,0·330 ATR,work,1,"Started training in Ship helm, level 0 to 1, until 0·340 ATR"
 CN-42563,2049-07-31,36·285 BTR,birth,1,Born (CN)
 CN-42563,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-42563,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-039
@@ -853,6 +867,7 @@ CN-45363,2041-09-14,44·330 BTR,birth,1,Born (CN)
 CN-45363,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-45363,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-041
 CN-45363,2085-08-22,0·307 ATR,work,1,Post: Gas plant technician (Lassell Station)
+CN-45363,2085-09-14,0·330 ATR,family,1,Birthday party
 CN-45638,2046-09-01,39·317 BTR,birth,1,Born (CN)
 CN-45638,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-002
 CN-45638,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
@@ -997,6 +1012,7 @@ CN-67133,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-001
 CN-67133,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
 CN-67133,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Meridian
 CN-67133,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
+CN-67133,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-67949,2058-11-29,26·041 BTR,birth,1,Born (CN)
 CN-67949,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-67949,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-047
@@ -1093,6 +1109,7 @@ CN-78668,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Suiren
 CN-78668,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D5-001
 CN-78668,2085-08-22,0·307 ATR,work,1,Post: Captain of the Suiren
 CN-78668,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
+CN-78668,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-78736,2039-11-11,45·023 BTR,birth,1,Born (CN)
 CN-78736,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-78736,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-074
@@ -1107,6 +1124,7 @@ CN-79381,2085-08-31,0·316 ATR,home,1,Quarters assigned: Ryugu D3-002
 CN-79381,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Ryugu)
 CN-79381,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Rival: make peace or fight on”. The answer: make peace."
 CN-79381,2085-09-02,0·318 ATR,family,1,Birthday party
+CN-79381,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-80421,2032-07-23,53·278 BTR,birth,1,Born (CN)
 CN-80421,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Mainstay
 CN-80421,2085-09-02,0·318 ATR,home,1,Quarters assigned: Mainstay D3-005
@@ -1142,6 +1160,7 @@ CN-83158,2055-07-05,30·259 BTR,birth,1,Born (CN)
 CN-83158,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Zhinü
 CN-83158,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-002
 CN-83158,2085-08-22,0·307 ATR,work,1,Post: Cargo handler (Zhinü)
+CN-83158,2085-09-14,0·330 ATR,work,2,Talent discovered
 CN-83756,2049-01-25,36·098 BTR,birth,1,Born (CN)
 CN-83756,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-83756,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-085
@@ -1211,10 +1230,12 @@ CN-97501,2060-01-03,25·076 BTR,birth,1,Born (CN)
 CN-97501,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Bowline
 CN-97501,2085-09-02,0·318 ATR,home,1,Quarters assigned: Bowline D3-002
 CN-97501,2085-09-02,0·318 ATR,work,1,"Post: Engineer, reactor and drive (Bowline)"
+CN-97501,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-97596,2065-08-12,20·297 BTR,birth,1,Born (CN)
 CN-97596,2085-09-03,0·319 ATR,arrival,2,Entered the registers aboard PSV Kristoffersen
 CN-97596,2085-09-03,0·319 ATR,home,1,Quarters assigned: Kristoffersen D3-002
 CN-97596,2085-09-03,0·319 ATR,work,1,Post: Cargo handler (Kristoffersen)
+CN-97596,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CN-98760,2046-05-29,39·222 BTR,birth,1,Born (CN)
 CN-98760,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-98760,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-079
@@ -1304,6 +1325,7 @@ CO-86875,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-001
 CO-86875,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Merlin
 CO-86875,2085-08-22,0·307 ATR,work,1,Post: Captain of the Merlin
 CO-86875,2085-09-01,0·317 ATR,decision,1,Life goal reached: Radiation-absorbing suit
+CO-86875,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 CO-87477,2054-07-01,31·255 BTR,birth,1,Born (CO)
 CO-87477,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CO-87477,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-595
@@ -2289,6 +2311,7 @@ FR-92943,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Yeboah
 FR-92943,2085-08-31,0·316 ATR,home,1,Quarters assigned: Yeboah D3-002
 FR-92943,2085-08-31,0·316 ATR,work,1,Post: Miner and loadmaster (Yeboah)
 FR-92943,2085-09-02,0·318 ATR,decision,3,"Faced a choice, “Invest savings in a company”. The answer: invest part."
+FR-92943,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 FR-94906,2030-05-10,55·203 BTR,birth,1,Born (FR)
 FR-94906,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 FR-94906,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-442
@@ -2518,6 +2541,7 @@ GB-69092,2085-09-11,0·327 ATR,money,2,"Large transaction: 439 905 Kr, steel fro
 GB-69092,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 GB-69092,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
 GB-69092,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
+GB-69092,2085-09-14,0·330 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Emil Olsson (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -3331,6 +3355,7 @@ HU-60163,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-001
 HU-60163,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Vigil
 HU-60163,2085-08-22,0·307 ATR,work,1,Post: Captain and owner of the Vigil
 HU-60163,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 751 905 Kr, owner's draw. Signed on Earth."
+HU-60163,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 HU-60502,2037-06-07,48·231 BTR,birth,1,Born (HU)
 HU-60502,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 HU-60502,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-002
@@ -3400,6 +3425,7 @@ ID-64824,2058-05-01,27·194 BTR,birth,1,Born (ID)
 ID-64824,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard PSV Saiga
 ID-64824,2085-09-11,0·327 ATR,home,1,Quarters assigned: Saiga D3-002
 ID-64824,2085-09-11,0·327 ATR,work,1,Post: Cargo hand (Saiga)
+ID-64824,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 ID-66910,2037-02-28,48·132 BTR,birth,1,Born (ID)
 ID-66910,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 ID-66910,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-590
@@ -3614,6 +3640,7 @@ IL-50852,2048-04-19,37·183 BTR,birth,1,Born (IL)
 IL-50852,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 IL-50852,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-128
 IL-50852,2085-09-02,0·318 ATR,work,1,Post: Workshop fitter and welder (Lagrange Yards)
+IL-50852,2085-09-14,0·330 ATR,health,1,"Illness, 3 days, still at work, until 0·333 ATR"
 IL-58436,2054-04-30,31·193 BTR,birth,1,Born (IL)
 IL-58436,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 IL-58436,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-005
@@ -3669,10 +3696,12 @@ IN-13416,2028-04-19,57·183 BTR,birth,1,Born (IN)
 IN-13416,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Mainstay
 IN-13416,2085-09-02,0·318 ATR,home,1,Quarters assigned: Mainstay D3-001
 IN-13416,2085-09-02,0·318 ATR,work,1,Post: Captain of the Mainstay
+IN-13416,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 IN-17406,2027-07-03,58·257 BTR,birth,1,Born (IN)
 IN-17406,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Itokawa
 IN-17406,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-002
 IN-17406,2085-08-31,0·316 ATR,work,1,"Post: Engineer, reactor and thrusters (Itokawa)"
+IN-17406,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 IN-17576,2035-02-23,50·127 BTR,birth,1,Born (IN)
 IN-17576,2085-09-03,0·319 ATR,arrival,2,Entered the registers at Lagrange Yards
 IN-17576,2085-09-03,0·319 ATR,home,1,Quarters assigned: Lagrange Y3-L1-114
@@ -3812,6 +3841,7 @@ IR-12455,2041-05-13,44·206 BTR,birth,1,Born (IR)
 IR-12455,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Lantern
 IR-12455,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lantern D3-001
 IR-12455,2085-09-02,0·318 ATR,work,1,Post: Captain of the Lantern
+IR-12455,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 IT-0001,2039-12-30,45·072 BTR,birth,1,Born (IT)
 IT-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-026
 IT-0001,2085-08-15,0·300 ATR,work,1,Post: Optics (Halley)
@@ -3978,6 +4008,7 @@ JP-45320,2057-08-05,28·290 BTR,birth,1,Born (JP)
 JP-45320,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 JP-45320,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-190
 JP-45320,2085-09-09,0·325 ATR,work,1,Post: Solidification physicist (Varnholt L1 Exchange)
+JP-45320,2085-09-14,0·330 ATR,health,1,"Illness, 1 day, still at work, until 0·331 ATR"
 JP-45530,2046-12-04,38·046 BTR,birth,1,Born (JP)
 JP-45530,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 JP-45530,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-079
@@ -4539,6 +4570,7 @@ NL-31280,2023-09-14,62·330 BTR,birth,1,Born (NL)
 NL-31280,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-31280,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-230
 NL-31280,2085-09-02,0·318 ATR,work,1,Post: Hull engineer (Lagrange Yards)
+NL-31280,2085-09-14,0·330 ATR,family,1,Birthday party
 NL-36581,2049-12-15,35·057 BTR,birth,1,Born (NL)
 NL-36581,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-36581,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-608
@@ -4610,6 +4642,7 @@ NO-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-001
 NO-0002,2085-08-15,0·300 ATR,work,1,Post: Captain of the Halley
 NO-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 NO-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 486 382 Kr, printed parts: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
+NO-0002,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 NO-0003,2040-07-19,45·274 BTR,birth,1,Born (NO)
 NO-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Birgit Roos
 NO-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-013
@@ -5130,6 +5163,7 @@ SE-38167,2041-08-28,44·313 BTR,birth,1,Born (SE)
 SE-38167,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SE-38167,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-560
 SE-38167,2085-09-02,0·318 ATR,work,1,Post: Dock traffic controller (Lagrange Yards)
+SE-38167,2085-09-14,0·330 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Emil Olsson (witness)."
 SE-43487,2054-01-12,31·085 BTR,birth,1,Born (SE)
 SE-43487,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SE-43487,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-641
@@ -5352,6 +5386,7 @@ SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,Entered the registers
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,arrival,2,New aboard: Mostafa Saleh
 SHIP-KITTIWAKE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-KITTIWAKE,2085-08-17,0·302 ATR,work,1,"Evacuation drill, 15 people"
+SHIP-KITTIWAKE,2085-09-14,0·330 ATR,relations,2,Daniel Moore: divorced
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 SHIP-KRISTOFFERSEN,2085-09-03,0·319 ATR,arrival,1,Registered: ship (Irtysh Salvage & Tow: Kristoffersen (single-ship company))
@@ -5434,6 +5469,7 @@ SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 138 825 Kr, servi
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Large transaction: 268 092 Kr, fuel surcharge: hydrogen 15 412 kg. Signed on Earth."
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Varnholt L1 Exchange: large transaction, 268 092 Kr, fuel: taxi Voyager: hydrogen 15 412 kg × 17.39 Kr/kg. Signed on Earth."
 SHIP-VOYAGER,2085-09-01,0·317 ATR,money,2,"Varnholt L1 Exchange: large transaction, 172 702 Kr, parts and wear: 83 kg × 2 080.75 Kr/kg, Voyager. Signed on Earth."
+SHIP-VOYAGER,2085-09-14,0·330 ATR,flight,2,Flight to Shackleton
 SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
@@ -5445,6 +5481,7 @@ SHIP-ZHINU,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
 SHIP-ZHINU,2085-08-26,0·311 ATR,money,2,"Large transaction: 5 148 822 Kr, port supplies: food 2 167 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Hua Zhu (witness)."
 SHIP-ZHINU,2085-08-30,0·315 ATR,money,2,"Large transaction: 176 212 Kr, port supplies: fresh food 113 kg for Zhinü. Signed by Noa Avraham (bank), Bo Yang (Order of Archivists) and Li Tang (witness)."
 SHIP-ZHINU,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Zhinü. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Dong Liang (witness)."
+SHIP-ZHINU,2085-09-14,0·330 ATR,work,2,Jie Cai: talent discovered
 SHIP-ZHUQUE,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SN-0001,2048-10-05,37·352 BTR,birth,1,Born (SN)
 SN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-034
@@ -5689,6 +5726,7 @@ STN-59798,2085-09-11,0·327 ATR,arrival,2,"New here: Yong Wei, Lan He, Constanza
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
 STN-59798,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
 STN-59798,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
+STN-59798,2085-09-14,0·330 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Emil Olsson (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -5890,6 +5928,7 @@ US-29674,2031-09-25,54·341 BTR,birth,1,Born (US)
 US-29674,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-29674,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D3-001
 US-29674,2085-08-15,0·300 ATR,work,1,Post: Captain of the Kittiwake
+US-29674,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
 US-31353,2049-11-11,35·023 BTR,birth,1,Born (US)
 US-31353,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-31353,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-119
@@ -5994,6 +6033,7 @@ US-69129,2051-06-20,34·244 BTR,birth,1,Born (US)
 US-69129,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-69129,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D7-002
 US-69129,2085-08-15,0·300 ATR,work,1,Post: Senior guard (Kittiwake)
+US-69129,2085-09-14,0·330 ATR,relations,2,Divorced
 US-69570,2078-03-06,7·138 BTR,birth,1,Born (US)
 US-69570,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-673
 US-70338,2063-02-19,22·123 BTR,birth,1,Born (US)
@@ -6072,6 +6112,7 @@ US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship 
 US-93869,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Saiga (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Lucas Roy (witness)."
 US-93869,2085-09-12,0·328 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Alice Leroy (witness)."
 US-93869,2085-09-13,0·329 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Nyambura Kipchoge (witness)."
+US-93869,2085-09-14,0·330 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Emil Olsson (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
@@ -6150,6 +6191,7 @@ VN-71550,2048-09-14,37·331 BTR,birth,1,Born (VN)
 VN-71550,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 VN-71550,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-593
 VN-71550,2085-09-02,0·318 ATR,work,1,Post: Power plant operator (Lagrange Yards)
+VN-71550,2085-09-14,0·330 ATR,family,1,Birthday party
 VN-72922,2052-12-29,32·071 BTR,birth,1,Born (VN)
 VN-72922,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 VN-72922,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-137

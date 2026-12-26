@@ -69,6 +69,7 @@ SN,0001,random
 SOLE,0013,seq
 STN,0000,random
 SYS,0001,random
+SZK,0025,seq
 TH,0000,random
 TR,0000,random
 TW,0002,random
@@ -76,5 +77,5 @@ UA,0000,random
 US,0000,random
 VEH,0008,seq
 VN,0000,random
-WAT,0044,seq
+WAT,0047,seq
 ZA,0001,random

@@ -3,5 +3,5 @@ VEH-0008,DRIVE,Drive,2085-08-24,ground vehicle failure (at work),repaired,light,
 VEH-0006,DRIVE,Drive,2085-08-25,ground vehicle failure (at work),repaired,light,10,10.00,not needed,0,2085-08-29,,4
 VEH-0007,WORK,Work tool,2085-08-26,ground vehicle failure (at work),repaired,heavy,30,30.00,not needed,0,2085-09-06,,16
 SHIP-HALLEY,R2,Medbay,2085-09-02,Explosion,repaired,light,5,5.00,not needed,1.0,2085-09-03,,11
-VEH-0006,LIFE,Life support,2085-09-11,ground vehicle failure (at work),under repair,heavy,12.5,8.40,not needed,0,,,16
-SHIP-YEBOAH,C1,Laser link,2085-09-13,Equipment failure,under repair,light,2.3,0.90,not needed,6.0,,,3
+VEH-0006,LIFE,Life support,2085-09-11,ground vehicle failure (at work),under repair,heavy,12.5,11.20,not needed,0,,,16
+SHIP-YEBOAH,C1,Laser link,2085-09-13,Equipment failure,under repair,light,2.3,1.80,not needed,6.0,,,3
