@@ -210,7 +210,7 @@ section{padding:64px 0 70px}
 @media(min-width:820px){.reg-groups{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* apocrypha */
-.apo-grid{display:grid;gap:26px}
+.apo-grid,.apo-karty{display:grid;gap:26px}
 .apo-text p{margin:0 0 16px;font-size:1.18rem;color:var(--muted-dark)}
 .apo-text p strong{color:var(--cream)}
 .apo-text .voice{border-left:2px solid var(--gold-dim);padding:4px 0 4px 20px;margin:24px 0;
@@ -1452,6 +1452,8 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .fp-k:hover{border-color:var(--k)}.fp-k:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
 .fp-x{display:block;padding:16px 18px 19px}.fp-x .ts-n{font-size:1.42rem}
 .fp-x .when{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;font-family:"IBM Plex Mono",monospace;font-size:.86rem;letter-spacing:.08em;color:var(--k)}.fp-x .when small{font-size:.75rem;letter-spacing:.1em;color:var(--muted-dark)}
+/* film na końcu apokryfu (Andrzej P1296, P1350) */
+.story-body .fp-w{margin:34px 0 40px}.fp-w .fp-x .ts-n{display:block;color:#fbf5e6;font-family:Cinzel,Georgia,serif;font-weight:600;line-height:1.25;margin:6px 0}.fp-w .fp-x .ts-o{display:block;color:#d8c9a8;font-size:1.12rem;line-height:1.45}
 /* okno filmu */
 .fp-ok{border:1px solid var(--line-gold);background:#0a0806;color:#e4d9c0;padding:0;width:min(960px,94vw);max-width:none}
 .fp-ok::backdrop{background:rgba(4,3,2,.88)}
@@ -1523,6 +1525,9 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .sz-ile{margin:16px 0 10px;color:var(--muted-dark);font-size:1.05rem}.sz-lista{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .sz-w{box-sizing:border-box;display:block;width:100%;text-align:left;cursor:pointer;font:inherit;text-decoration:none;color:var(--cream);background:rgba(20,13,6,.72);border:1px solid var(--line-gold);padding:12px 14px}
 .sz-w:hover,.sz-w:focus-visible{border-color:var(--gold-bright)}.sz-w i{display:block;font:normal .75rem "IBM Plex Mono",monospace;letter-spacing:.14em;color:var(--gold)}.sz-w b{display:block;font-size:1.14rem;margin:2px 0;overflow-wrap:anywhere}.sz-w span{display:block;color:var(--muted-dark);font-size:1.02rem;line-height:1.4;overflow-wrap:anywhere}
+/* film w wynikach: okładka z kółkiem odtwarzania; klik otwiera to samo okno co na Timeline (Andrzej P1359) */
+.sz-film{display:grid;grid-template-columns:minmax(112px,34%) 1fr;gap:14px;align-items:center;padding:0;overflow:hidden}.sz-film .sz-fx{display:block;padding:12px 14px 12px 0;color:inherit;min-width:0}.sz-film .fp-o{align-self:stretch;aspect-ratio:auto;min-height:96px}.sz-film .fp-g{display:grid;width:44px;height:44px;margin:-22px 0 0 -22px;color:#f4e6c4}.sz-film .fp-m,.sz-film .fp-t{font-size:.75rem;line-height:1;color:#f4e6c4}.sz-film .fp-t{color:#0b0906}.sz-film .fp-g svg{width:17px;height:17px}
+.sz-film b.ts-n{font-family:inherit;font-size:1.14rem;letter-spacing:0;color:inherit}.sz-film .when small{font-size:.94rem;margin-left:8px}.sz-film .ts-o{margin:0;font-size:1.02rem;color:var(--muted-dark)}
 .sz-w mark{background:rgba(240,212,138,.24);color:var(--gold-bright);padding:0 1px}.sz-wiecej{display:block;margin:16px auto 0}
 .hk-trafiony{background:rgba(240,212,138,.16);box-shadow:0 0 0 8px rgba(240,212,138,.16)}
 .hk-szukaj{display:flex;gap:8px;margin:0 0 14px}.hk-szukaj input{box-sizing:border-box;flex:1;min-width:0;min-height:48px;font:1.1rem "EB Garamond",Georgia,serif;color:var(--cream);background:rgba(20,13,6,.72);border:1px solid var(--line-gold);border-radius:0;padding:8px 14px}
