@@ -1452,8 +1452,12 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .fp-k:hover{border-color:var(--k)}.fp-k:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
 .fp-x{display:block;padding:16px 18px 19px}.fp-x .ts-n{font-size:1.42rem}
 .fp-x .when{display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline;font-family:"IBM Plex Mono",monospace;font-size:.86rem;letter-spacing:.08em;color:var(--k)}.fp-x .when small{font-size:.75rem;letter-spacing:.1em;color:var(--muted-dark)}
-/* film na końcu apokryfu (Andrzej P1296, P1350) */
-.story-body .fp-w{margin:34px 0 40px}.fp-w .fp-x .ts-n{display:block;color:#fbf5e6;font-family:Cinzel,Georgia,serif;font-weight:600;line-height:1.25;margin:6px 0}.fp-w .fp-x .ts-o{display:block;color:#d8c9a8;font-size:1.12rem;line-height:1.45}
+/* film na początku apokryfu: szeroki, zaraz pod nagłówkiem strony, tekst pod nim (Andrzej P1363); nagłówek jest wtedy niższy, więc film widać od razu */
+.story-hero.z-filmem{min-height:74svh}.story-hero.z-filmem img.bg{height:74%;-webkit-mask-image:linear-gradient(#000 62%,transparent);mask-image:linear-gradient(#000 62%,transparent)}.story-hero.z-filmem .story-hero-text{padding-bottom:22px}
+.fp-w{width:min(1000px,100% - 24px);margin:6px auto 44px;gap:14px}.fp-w .fp-r1{margin:0;text-align:center;font:600 .8rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.2em;color:var(--gold)}
+.fp-w .fp-k{border-width:1px;box-shadow:0 0 0 1px rgba(6,5,4,.9),0 26px 90px -24px var(--k),0 0 60px -26px var(--k)}
+.fp-w .fp-g{width:84px;height:84px;margin:-42px 0 0 -42px}.fp-w .fp-g svg{width:32px;height:32px;margin-left:5px}@media(max-width:560px){.fp-w .fp-g{width:68px;height:68px;margin:-34px 0 0 -34px}.fp-w .fp-g svg{width:26px;height:26px}}
+.fp-w .fp-x{text-align:center;padding:20px 18px 24px}.fp-w .fp-x .when{justify-content:center}.fp-w .fp-x .ts-n{display:block;color:#fbf5e6;font-family:Cinzel,Georgia,serif;font-weight:600;line-height:1.25;margin:6px 0;font-size:clamp(1.4rem,4.4vw,2rem)}.fp-w .fp-x .ts-o{display:block;color:#d8c9a8;font-size:1.12rem;line-height:1.45}
 /* okno filmu */
 .fp-ok{border:1px solid var(--line-gold);background:#0a0806;color:#e4d9c0;padding:0;width:min(960px,94vw);max-width:none}
 .fp-ok::backdrop{background:rgba(4,3,2,.88)}
