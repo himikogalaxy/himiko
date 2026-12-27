@@ -67,13 +67,14 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .entry .num{font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.68rem);letter-spacing:.24em;color:var(--gold)}
 .entry h2{margin:5px 0 4px;font-size:1.12rem;letter-spacing:.06em;line-height:1.25}
 .entry p{margin:0;font-size:1rem;line-height:1.35;color:var(--muted-dark)}
-/* START HERE (Andrzej 16.12.2026): one long entrance above the four, for someone who comes for the first time */
-.entry-start{grid-column:1/-1;display:flex;align-items:center;gap:16px;border-color:var(--gold-bright);
+/* START HERE (Andrzej 16.12.2026) and Timeline (P1466): two equal long entrances at the top, one under the other on a phone, side by side from 820px */
+.entry-start,.entry-os{grid-column:1/-1;display:flex;align-items:center;gap:16px;border-color:var(--gold-bright);
   background:linear-gradient(90deg,rgba(60,40,14,.9),rgba(20,13,6,.78));padding:18px 18px 16px}
-.entry-start .es-play{flex:none;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold-bright);display:grid;place-items:center;
+.entry-start .es-play,.entry-os .es-play{flex:none;width:52px;height:52px;border-radius:50%;border:1.5px solid var(--gold-bright);display:grid;place-items:center;
   color:var(--gold-bright);font-size:1.2rem;padding-left:4px}
-.entry-start h2{font-size:1.32rem}
-.entry-start .es-go{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.2em;color:var(--gold-bright);white-space:nowrap}
+.entry-start,.entry-os{min-height:148px}
+.entry-start h2,.entry-os h2{font-size:1.32rem}
+.entry-start .es-go,.entry-os .es-go{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.2em;color:var(--gold-bright);white-space:nowrap}
 #start-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
 #start-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 .st-film{aspect-ratio:16/9;width:100%;border:1px solid var(--line-gold);background:radial-gradient(80% 80% at 50% 40%,rgba(201,164,92,.16),rgba(0,0,0,.6));
@@ -131,6 +132,7 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 }
 @media(min-width:820px){
   .entries{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding:0 20px}
+  .entry-start,.entry-os{grid-column:span 2}
   .entry{padding:20px 20px 18px}
   .entry h2{font-size:1.3rem}
   .hero-mid{justify-content:center;padding-top:10vh}
@@ -877,30 +879,12 @@ img{max-width:100%}
 .story-top .st-mark{white-space:nowrap}
 .story-back{white-space:nowrap}
 
-/* smaller entrances under the four: a delicate separator, then
-   lesser doors — the main page itself stays small and listless */
+/* the pictured entrances (strona/kafle.py), search, what is new and the rest of the pages */
 .secondary{background:var(--black);padding:4px 16px 36px}
 .secondary .sec-in{width:min(1120px,100%);margin:0 auto}
 .secondary .sep{display:flex;align-items:center;gap:14px;color:var(--gold-dim);margin:0 0 18px;font-size:.8rem}
 .secondary .sep::before,.secondary .sep::after{content:"";height:1px;flex:1;background:rgba(201,164,92,.3)}
-.secondary .doors{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.sec-door{display:block;width:100%;text-align:left;cursor:pointer;color:var(--muted-dark);
-  background:rgba(36,23,8,.38);border:1px solid rgba(201,164,92,.3);padding:14px 14px 12px;
-  transition:border-color .15s,background .15s,color .15s}
-.sec-door:hover,.sec-door:focus-visible{border-color:var(--gold-bright);background:rgba(58,40,23,.55);color:var(--cream)}
-.sec-door .sd-tag{display:block;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.6rem);letter-spacing:.22em;color:var(--gold-txt)}
-.sec-door strong{display:block;font-family:"Cinzel",serif;font-weight:600;font-size:1.02rem;letter-spacing:.04em;
-  line-height:1.25;margin:5px 0 4px;color:var(--parchment);overflow-wrap:normal;word-break:normal}
-.sec-door .sd-desc{display:block;font-size:.94rem;line-height:1.35}
-.sec-door .sd-go{display:block;margin-top:9px;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.66rem);letter-spacing:.18em;color:var(--gold)}
-@media(max-width:560px){
-  .secondary{padding:2px 12px 30px}
-  .secondary .doors{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-  .sec-door{padding:14px 13px 12px;min-width:0}
-  .sec-door strong{font-size:.98rem;letter-spacing:.02em}
-  .sec-door .sd-desc{font-size:.94rem}
-  .sec-door .sd-tag{letter-spacing:.14em}
-}
+@media(max-width:560px){.secondary{padding:2px 16px 30px}}   /* te same krawędzie co START HERE i Timeline */
 /* Institutions: their own page, reached from the smaller doors */
 #institutions-view{background:radial-gradient(120% 70% at 50% 0%,#f0e3c6,var(--parchment) 50%,var(--parchment2));color:var(--ink)}
 #institutions-view .sub-foot{border-top:1px solid var(--line-ink);color:var(--ink-soft)}
@@ -1097,13 +1081,6 @@ img{max-width:100%}
 #devices-view,#glossary-view{background:radial-gradient(120% 70% at 50% 0%,#f0e3c6,var(--parchment) 50%,var(--parchment2));color:var(--ink)}
 #devices-view .sub-foot,#glossary-view .sub-foot{border-top:1px solid var(--line-ink);color:var(--ink-soft)}
 #devices-view .sub-foot .sub-back,#glossary-view .sub-foot .sub-back{border-color:var(--line-ink);color:var(--ink)}
-/* eleven lesser doors under the four: four across on a wide screen */
-.secondary .doors{grid-template-columns:repeat(4,minmax(0,1fr))}
-@media(max-width:900px){.secondary .doors{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:560px){
-  .secondary .doors{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .secondary .doors .sec-door:last-child{grid-column:1/-1}
-}
 /* filter chips and search, shared by the new shelves */
 .filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .filter-chip{cursor:pointer;background:none;border:1px solid var(--line-gold);color:var(--muted-dark);
@@ -1291,7 +1268,7 @@ img{max-width:100%}
 .tl-cisza{cursor:default;opacity:.85}.tl-dzien{all:unset;cursor:pointer;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .tl-dzien:focus-visible{outline:2px solid var(--gold-bright)}
 
-.secondary .doors .door-head{grid-column:1/-1;margin:18px 0 0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.66rem);letter-spacing:.26em;color:var(--gold)}.secondary .doors .door-head:first-child{margin-top:0}@media(max-width:560px){.secondary .doors .sec-door:last-child{grid-column:auto}.secondary .doors .sec-door.door-wide{grid-column:1/-1}}@media(min-width:561px){.secondary .doors{grid-template-columns:repeat(12,minmax(0,1fr))}.secondary .doors .sec-door{grid-column:span var(--tab,4);display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}.secondary .doors .sec-door .sd-go{margin-top:auto;padding-top:9px}.entries .entry:not(.entry-start){display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start}}@media(min-width:901px){.secondary .doors .sec-door{grid-column:span var(--kom,3)}}@media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+@media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
 /* TIMELINE GRAFICZNY (strona/os_czasu.py). --k = kolor epoki; linia czasu: na telefonie z lewej, od 900 px na środku. */
 #timeline-view{overflow-x:clip}
 .ts{position:relative;--os:33px;--od:52px;margin-top:8px}
@@ -1329,7 +1306,7 @@ img{max-width:100%}
 .ts-tu{position:relative;z-index:2;scroll-margin-top:calc(var(--nav-h,54px) + 86px);padding:20px 0 22px;background:linear-gradient(180deg,rgba(240,212,138,.13),rgba(240,212,138,.05) 45%,rgba(240,212,138,.1));border-top:2px solid #f0d48a;border-bottom:2px solid #f0d48a;--k:#f0d48a}
 .ts-tu .ts-f{padding:0 16px 20px}
 .ts-kier{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:560px;margin:0 auto;padding:0 16px 14px}
-.ts .ts-kier button{text-align:center;padding:10px 4px;font-size:1rem;letter-spacing:.02em}
+.ts .ts-kier button,.ts-kg button{text-align:center;padding:10px 4px;font-size:1rem;letter-spacing:.02em}
 .ts-tu .filter-chip{background-color:#0d0a06}.ts-tu .filter-chip[aria-pressed=true]{background-color:#4a3b1c;color:#fff3cf}
 .ts .ts-ku{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;width:calc(100% - 32px);max-width:1040px;margin:0 auto;min-height:48px;padding:10px 14px;background:#0d0a06;border:1px dashed color-mix(in srgb,var(--k) 55%,transparent);cursor:pointer;font-family:"IBM Plex Mono",monospace;color:#f0d48a}
 .ts-ku span{font-size:1.15rem;line-height:1}.ts-ku b{font-weight:600;font-size:.86rem;letter-spacing:.1em}.ts-ku small{font-size:.78rem;letter-spacing:.03em;color:var(--muted-dark)}
@@ -1406,6 +1383,15 @@ button.ts-w::before{content:"";position:absolute;top:28px;left:calc(34px - var(-
 .ts-px .when{justify-content:center;margin-top:auto;padding-top:min(48vh,390px);font-size:1rem}.ts-px .ts-cz{text-align:center}
 .ts-px .ts-ab{font-family:"IBM Plex Mono",monospace;font-size:.82rem;letter-spacing:.08em;color:#e9f1ff}.ts-px .ts-ab:last-child{margin-top:22px}
 /* legenda (Andrzej P1292): ten sam układ co „About this page” na stronach silnika, w barwach Timeline */
+/* mała ramka przy pierwszej wizycie (Andrzej P1481) */
+.ts-nowy{position:relative;z-index:3;width:calc(100% - 32px);max-width:680px;margin:0 auto 14px;padding:16px 18px 18px;background:linear-gradient(120deg,#17223a,#0d0a06 78%);border:1px solid #93bdff}
+.ts-nowy h3{margin:0 0 12px;font:600 1.16rem/1.3 Cinzel,Georgia,serif;letter-spacing:.03em;color:#fbf5e6}
+.ts-nowy ol{list-style:none;margin:0 0 16px;padding:0;counter-reset:tn}
+.ts-nowy li{counter-increment:tn;display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;align-items:start;font-size:1.06rem;line-height:1.42;color:#dfd5bf}.ts-nowy li+li{margin-top:10px}
+.ts-nowy li::before{content:counter(tn);display:grid;place-items:center;width:28px;height:28px;border:1.5px solid #93bdff;border-radius:50%;color:#a9caff;font:600 .95rem/1 "IBM Plex Mono",monospace}
+.ts-nowy li>span{align-self:center}
+.ts-nowy button{display:block;margin-left:auto;min-height:46px;padding:0 26px;background:#e8c987;border:1px solid #e8c987;color:#0b0906;font:600 1rem Cinzel,Georgia,serif;letter-spacing:.04em;cursor:pointer}
+.ts-nowy button:hover{background:#f7dda3}.ts-nowy button:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .ts-leg{position:relative;z-index:3;width:calc(100% - 32px);max-width:980px;margin:0 auto 14px;background:#0d0a06;border:1px solid var(--line-gold)}
 .ts-leg>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;color:var(--gold-bright)}.ts-leg>summary::-webkit-details-marker{display:none}
 .ts-leg>summary::after{content:"+";margin-left:auto;font-size:1.4rem;line-height:1}.ts-leg[open]>summary::after{content:"–"}.ts-leg>summary:hover{background:#1b150b}.ts-leg>summary:focus-visible{outline:2px solid var(--gold-bright);outline-offset:-2px}
@@ -1451,6 +1437,19 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .ts-mb em{left:-5px;top:0;width:23px;height:3px;margin:0}
 }
 @media(min-width:1520px){.ts-l{max-width:1080px}.ts-mc{max-width:1048px}}
+/* pas Timeline na stronie głównej, obok START HERE (Andrzej P1466; os_czasu.py, pas_strony): te same odcinki co na mapie czasu, znacznik „dziś” świeci */
+.entry-os{position:relative;border-color:#6d8fc4;background:linear-gradient(90deg,rgba(22,34,58,.92),rgba(12,12,16,.8));padding-bottom:42px}
+.entry-os:hover,.entry-os:focus-visible{border-color:#93bdff;background:linear-gradient(90deg,rgba(30,46,78,.95),rgba(16,18,26,.85))}
+.entry-os .num,.entry-os .es-go,.entry-os .es-play{color:#a9caff}.entry-os .es-play{border-color:#93bdff;padding:0}
+.entry-os .es-play svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.os-pas{position:absolute;left:18px;right:18px;bottom:16px;height:10px;display:flex;gap:3px}
+.os-pas.os-wprzod{flex-direction:row-reverse}
+.os-pas i{flex:var(--lat) 1 0;min-width:12px;position:relative;background:var(--k);opacity:.62;border-radius:2px}
+.os-pas i:has(b){opacity:1}
+.os-pas b{position:absolute;top:-6px;bottom:-6px;left:var(--p);width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 9px 2px rgba(255,255,255,.8);border-radius:2px}
+.os-pas.os-wprzod b{left:auto;right:var(--p)}
+/* przełącznik kierunku na samej górze i na samym dole strony (Andrzej P1491) */
+.ts-kg{position:relative;z-index:3;width:min(720px,100%);margin:0 auto}.ts-kd{padding:22px 0 26px}
 
 /* FILMY NA TIMELINE I W ROZDZIAŁACH KSIĄG (strona/pas_filmow.py; P1250, P1270, P1288): kadr na karcie osi (.ts-film), karta na końcu rozdziału (.fp-k) i okno filmu. Nazwy zaczynają się od fp-, więc nie ruszają niczego innego na stronie. */
 .fp-o{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#000}
@@ -1534,6 +1533,29 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
 
 .hk-post .ps{display:flex;border-top:1px solid rgba(255,255,255,.14)}.hk-post .ps .hk-sh.hk-sh{flex:1;min-height:52px;border:0;background:none;color:#cfe0ff;font:600 1rem/1 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.02em}.hk-post .ps .hk-sh.hk-sh:hover{background:rgba(255,255,255,.07)}.hk-post .ps .hk-sh.hk-sh:focus-visible{outline-offset:-3px}
 .hk-postp{padding:26px 12px 40px;background:#071129}.hk-post h1{margin:0 0 .5em;color:#fff;font:600 22px/1.3 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:0}
+
+.kf-gl{display:flex;align-items:center;gap:16px;margin:34px 0 14px;font-size:1.32rem;letter-spacing:.1em;color:var(--gold-bright);font-weight:600}.kf-gl::before,.kf-gl::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(201,164,92,.55))}.kf-gl::after{transform:scaleX(-1)}.secondary .kf-gl:first-child{margin-top:4px}.secondary .sep{margin:26px 0 18px}
+.kf-siatka{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.kf{position:relative;display:flex;flex-direction:column;justify-content:flex-end;grid-column:span var(--d);min-height:264px;padding:0;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:var(--cream);background:#0a0806;border:1px solid var(--line-gold);transition:border-color .2s,box-shadow .2s}
+.kf-maly{grid-column:span var(--m);min-height:218px}
+.kf-ob{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease,filter .3s}
+.kf-t{position:relative;display:block;padding:58px 18px 16px;background:linear-gradient(180deg,rgba(6,5,4,0),rgba(6,5,4,.74) 52px,rgba(6,5,4,.93) 100%)}
+.kf-tag{display:block;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.2em;color:var(--gold-bright);text-shadow:0 1px 4px #000,0 0 10px #000}
+.kf strong{display:block;margin:4px 0 3px;font-family:Cinzel,Georgia,serif;font-weight:600;font-size:1.42rem;line-height:1.2;letter-spacing:.04em;color:#fbf5e6;text-shadow:0 1px 6px #000}
+.kf-op{display:block;font-size:1rem;line-height:1.35;color:#ddd0b4;text-shadow:0 1px 4px #000}
+.kf-maly .kf-t{padding:44px 14px 13px;background:linear-gradient(180deg,rgba(6,5,4,0),rgba(6,5,4,.76) 40px,rgba(6,5,4,.94) 100%)}.kf-maly strong{font-size:1.14rem}.kf-maly .kf-op{font-size:.96rem}.kf-maly .kf-tag{letter-spacing:.14em}
+.kf:hover,.kf:focus-visible{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright),0 6px 28px rgba(201,164,92,.22)}.kf:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
+.kf:hover img.kf-ob{transform:scale(1.045)}
+.kf-gielda{display:block;padding:10px 14px;background:radial-gradient(120% 90% at 80% 0,#0c2a1c,#04100a 70%);font-family:"IBM Plex Mono",monospace;font-size:.8rem;line-height:1}
+.kf-gielda>span{position:relative;z-index:1;display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid rgba(120,220,160,.14)}.kf-gielda i{font-style:normal;color:#a9cdb8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.kf-gielda b{flex:none;font-weight:500}.kf-gielda .up{color:#6fe39c}.kf-gielda .dn{color:#ff9a86}
+.kf-reszta{margin:26px 0 0;padding:18px 18px 14px;border:1px solid var(--line-gold);background:rgba(20,13,6,.72)}.kf-reszta h2{margin:0 0 8px;font-size:1.12rem;letter-spacing:.08em;color:var(--gold-bright)}
+.kf-reszta nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:0 18px}
+.kf-reszta button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;min-height:46px;border-top:1px solid rgba(201,164,92,.2);font-size:1.08rem;color:var(--cream)}.kf-reszta button::after{content:"→";margin-left:auto;padding-left:8px;color:var(--gold)}
+.kf-reszta button:hover{color:var(--gold-bright)}.kf-reszta button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:-2px}
+@media(max-width:899px){.kf-maly{grid-column:span 6}}
+@media(max-width:699px){.kf-siatka{gap:10px}.kf{grid-column:span 6;min-height:206px}.kf-maly{min-height:178px}.kf-siatka .kf-duzy{grid-column:1/-1;min-height:204px}
+.kf strong{font-size:1.32rem}.kf-maly .kf-op{display:none}.kf-t{padding:50px 13px 12px}.kf-maly .kf-t{padding:40px 12px 11px}.kf-gielda{padding:6px 12px;font-size:.75rem}.kf-tag{letter-spacing:.1em}.kf-gl{font-size:1.16rem;margin-top:28px}.kf-reszta nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:359px){.kf-siatka .kf{grid-column:1/-1}.kf-reszta nav{grid-template-columns:1fr}}
 
 .hk-post{max-width:560px;margin:0 auto 22px;background:#0f2146;border:1px solid rgba(255,255,255,.14);border-radius:12px;overflow:hidden;color:#e8eefb;font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
 .hk-post .pg{display:flex;align-items:center;gap:11px;padding:14px 16px 6px}.hk-post .pg img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none;margin:0;border:0}

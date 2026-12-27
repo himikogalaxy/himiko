@@ -5024,6 +5024,8 @@ PLAN-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were
 PLAN-14498,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-41418,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-41760,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-44508,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PLAN-50182,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-50776,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-52836,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-68226,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
@@ -5646,6 +5648,7 @@ STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel:
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
 STN-41015,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-41470,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-59798,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-59798,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 STN-59798,2085-09-02,0·318 ATR,arrival,2,New here: Sofia Xeni
@@ -5757,6 +5760,7 @@ STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port sup
 STN-60846,2085-09-12,0·328 ATR,money,2,"Large transaction: 183 387 Kr, port supplies: fresh food 115 kg for Zhinü. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Dong Liang (witness)."
 STN-60846,2085-09-13,0·329 ATR,money,2,"Large transaction: 1 300 914 Kr, station supplies: fresh food 939 kg for Lassell Station. Signed by Noa Avraham (bank), Fang Deng (Order of Archivists) and Julia Becker (witness)."
 STN-78398,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+STN-82874,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-86065,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-95903,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SYS-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
