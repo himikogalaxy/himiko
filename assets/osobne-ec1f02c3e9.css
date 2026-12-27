@@ -98,7 +98,7 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .gx a{color:var(--gold-bright);text-underline-offset:3px}
 /* CO NOWEGO na stronie głównej (P307, Z444): trzy zdania i wejście do całości */
 .hk-nowe{border:1px solid var(--line-gold);border-left:3px solid var(--gold);background:rgba(20,13,6,.72);padding:16px 18px 14px;margin:0 0 26px;color:var(--cream)}.hk-nowe h2{font-size:1.2rem;letter-spacing:.05em;margin:4px 0 8px}
-.hk-nowe .hk-ok{margin:0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.16em;color:var(--gold)}.hk-nowe p{margin:0 0 .5em;line-height:1.5;font-size:1.06rem}
+.hk-nowe .hk-nowe-okres{margin:0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.16em;color:var(--gold)}.hk-nowe p{margin:0 0 .5em;line-height:1.5;font-size:1.06rem}
 .hk-nowe button{all:unset;cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.16em;color:var(--gold-bright);padding:10px 0;min-height:24px}.hk-nowe button:hover,.hk-nowe button:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .hk-fikcja{font-size:.98rem;color:var(--muted-dark)}.hk-fikcja button{all:unset;cursor:pointer;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px;padding:8px 0}.hk-fikcja button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
 .gx-dalej{display:grid;gap:10px}.gx-dalej>:last-child:nth-child(odd){grid-column:1/-1}@media(min-width:700px){.gx-dalej{grid-template-columns:repeat(2,minmax(0,1fr))}}
