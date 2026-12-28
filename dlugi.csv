@@ -804,3 +804,18 @@ CO-40728,consumer loan,15800,9.0,328
 CN-58112,consumer loan,16300,9.0,518
 ES-64285,mortgage,113600,4.0,1150
 ID-64824,mortgage,84800,4.0,514
+VN-37886,mortgage,64700,4.0,392
+PE-11622,modification debt,49800,6.0,963
+CA-73406,mortgage,76900,4.0,466
+CA-73406,modification debt,32400,6.0,626
+US-43430,modification debt,42000,6.0,812
+JP-34411,mortgage,76900,4.0,779
+MX-67391,mortgage,89000,4.0,539
+DE-41042,mortgage,174500,4.0,1767
+KR-77065,mortgage,84600,4.0,513
+KR-77065,modification debt,49900,6.0,965
+US-91988,modification debt,47100,6.0,911
+VN-63640,mortgage,68300,4.0,692
+VN-63640,modification debt,33700,6.0,652
+VN-63640,consumer loan,5900,9.0,270
+AR-55537,mortgage,192700,4.0,1168

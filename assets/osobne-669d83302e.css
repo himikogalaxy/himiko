@@ -406,6 +406,11 @@ footer .fmono{margin-top:20px;font-family:"IBM Plex Mono",monospace;font-size:ma
 .door-order img{width:84px;height:84px}
 .door-order .id-tag{color:#c9a45c}.door-order strong{font-family:"Crimson Text",Georgia,serif;font-weight:700;font-size:1.5rem}
 .door-order .id-sub{color:#cdb98f;font-style:italic}.door-order .id-go{color:#c9a45c}
+.door-transport{background:linear-gradient(135deg,#0f4c7a,#071824);border:1px solid #5fb0e8;color:#eef6fb;box-shadow:0 10px 28px rgba(7,24,36,.4)}
+.door-transport:hover,.door-transport:focus-visible{border-color:#ffb640}
+.door-transport img{width:88px;height:88px}
+.door-transport .id-tag{color:#ffd591}.door-transport strong{font-family:"IBM Plex Sans",sans-serif;font-size:1.28rem;color:#fff}
+.door-transport .id-sub{color:#cfe6f6}.door-transport .id-go{color:#ffd591}
 .door-assurance{background:#fff;border:1px solid #1d5c3a;color:#173d28;box-shadow:0 10px 28px rgba(29,92,58,.16)}
 .door-assurance:hover,.door-assurance:focus-visible{border-color:#123d26}
 .door-assurance img{width:150px;height:auto}
