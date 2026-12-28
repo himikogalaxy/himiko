@@ -28,7 +28,7 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [Life goals](https://himiko.world/goals.html): What people put part of their pay aside for, and how much they already have.
 - [Units](https://himiko.world/jednostki.html): Tree of units: planets, bases, ships, vehicles.
 - [Records](https://himiko.world/kartoteka.html): Every public register in one place.
-- [Kosmoradar](https://himiko.world/kosmoradar.html): Live map of the Solar System: planets, the Rift and every known ship.
+- [Kosmoradar](https://himiko.world/kosmoradar.html): Three live maps: the Solar System with every known ship, Solenne beyond the Rift, and the Himiko galaxy.
 - [People](https://himiko.world/ludzie.html): Everyone in the registry: search, open a personal file.
 - [3D models](https://himiko.world/modele3d.html): Turn every ship, base and ground vehicle in your hand, and the sun, planets and moons of the Solenne system.
 - [Print shops](https://himiko.world/printshops.html): Where spare parts are made on the spot: machines, prices, people, every job.
