@@ -461,7 +461,8 @@ function about(){
   var d=document.createElement('details');d.id='hk-about';d.innerHTML=window.HK_ABOUT;
   var k='hk-about-ok:'+D,byl=null;try{byl=localStorage.getItem(k)}catch(e){}
   var prosto=D==='models'&&location.hash.slice(1).split('&').some(function(x){return x&&!/^(en|pl|embed|off|cut)$/i.test(x)});
-  d.open=byl!=='1'&&!prosto;
+  var mapaTel=D==='radar'&&innerWidth<=640;   
+  d.open=byl!=='1'&&!prosto&&!mapaTel;
   var ob=document.createElement('section');ob.style.display='contents';ob.setAttribute('aria-label',L==='pl'?'O tej stronie':'About this page');ob.appendChild(d);   /* obszar dla czytnika ekranu, bez wpływu na układ (Z1552) */
   var n=$('#hk-nav');if(n&&n.parentNode)n.parentNode.insertBefore(ob,n.nextSibling);else document.body.insertBefore(ob,document.body.firstChild);
   var z=d.querySelector('.hk-abz button');if(z)z.addEventListener('click',function(){d.open=false;try{localStorage.setItem(k,'1')}catch(e){}try{d.querySelector('summary').focus()}catch(e){}});
