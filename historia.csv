@@ -2686,6 +2686,7 @@ GH-91828,2085-08-22,0·307 ATR,work,1,Post: Station services worker (Lassell Sta
 GR-0001,2034-09-10,51·326 BTR,birth,1,Born (GR)
 GR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-023
 GR-0001,2085-08-15,0·300 ATR,work,1,Post: Time and atomic clocks (Halley)
+GR-0001,2085-09-16,0·332 ATR,record,2,Soaked when a water valve let go in the hangar; unhurt
 GR-0002,2065-06-01,20·225 BTR,birth,1,Born (GR)
 GR-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Felix Schneider
 GR-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -5426,6 +5427,9 @@ SHIP-HALLEY,2085-09-02,0·318 ATR,record,2,Explosion in the medbay. Wounded: Ann
 SHIP-HALLEY,2085-09-02,0·318 ATR,failure,1,Failure: Medbay
 SHIP-HALLEY,2085-09-03,0·319 ATR,award,2,Anneke de Vries: decorated for wounds
 SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
+SHIP-HALLEY,2085-09-16,0·332 ATR,record,2,Equipment failure in the water store. Damage: Water store (light).
+SHIP-HALLEY,2085-09-16,0·332 ATR,failure,1,Failure: Water store
+SHIP-HALLEY,2085-09-16,0·332 ATR,failure,1,Repaired: Water store
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
