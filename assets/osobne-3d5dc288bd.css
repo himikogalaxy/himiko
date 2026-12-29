@@ -1645,6 +1645,8 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
   #talk-view .tk-ok{margin:10px 0 0;min-height:1.5em;font-size:1rem;color:var(--gold-bright)}#talk-view .tk-ok textarea{display:block;width:100%;height:150px;margin:8px 0 0;font:16px/1.4 "IBM Plex Mono",monospace;background:#0d0804;color:var(--cream);border:1px solid var(--gold-dim);padding:10px}
   #talk-view .tk-kroki{list-style:none;counter-reset:tk;margin:16px 0 0;padding:0}#talk-view .tk-kroki li{counter-increment:tk;position:relative;padding:0 0 22px 60px;font-size:1.12rem;line-height:1.55}
   #talk-view .tk-kroki li::before{content:counter(tk);position:absolute;left:0;top:0;width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;font-family:Cinzel,Georgia,serif;color:var(--gold-bright);font-size:1.1rem}
+  #talk-view .tk-najpierw{margin:28px 0 0;padding:26px 24px 8px;border:2px solid var(--gold);background:rgba(212,175,55,.07)}#talk-view .tk-znak{display:inline-block;margin:0 0 14px;padding:6px 14px;background:var(--gold-bright);color:#160d06;font:700 1rem/1.3 "IBM Plex Mono",monospace;letter-spacing:.12em}
+  #talk-view .tk-ludzie h3{margin:0}#talk-view .tk-ludzie+.hero-grid{margin:18px 0 0}@media(max-width:480px){#talk-view .tk-najpierw{padding:20px 16px 2px}}
   #talk-view .tk-kroki strong{display:block;font-size:1.16rem;letter-spacing:.03em;color:var(--cream)}
   
 
