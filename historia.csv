@@ -13,6 +13,7 @@ AR-0001,2046-06-13,39·237 BTR,birth,1,Born (AR)
 AR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-010
 AR-0001,2085-08-15,0·300 ATR,work,1,Post: Materials engineering (Halley)
 AR-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, licence for print patterns, 2 677 kg printed. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
+AR-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 AR-21521,2033-05-24,52·217 BTR,birth,1,Born (AR)
 AR-21521,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 AR-21521,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-164
@@ -123,6 +124,7 @@ BD-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-011
 BD-0001,2085-08-15,0·300 ATR,work,1,Post: Instrument power supply (Halley)
 BD-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 48 770 000 Kr, shipbuilding and repairs: 400 t of material. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 BD-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
+BD-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 BD-18151,2036-05-11,49·205 BTR,birth,1,Born (BD)
 BD-18151,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Zhinü
 BD-18151,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-003
@@ -177,11 +179,13 @@ BD-94942,2085-08-22,0·307 ATR,work,1,Post: Canteen worker (Lassell Station)
 BR-0001,2053-11-21,31·033 BTR,birth,1,Born (BR)
 BR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-012
 BR-0001,2085-08-15,0·300 ATR,work,1,Post: Orbital mechanics (Halley)
+BR-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 BR-0002,2059-06-04,26·228 BTR,birth,1,Born (BR)
 BR-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Shota Takahashi
 BR-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 BR-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042a
 BR-0002,2085-08-15,0·300 ATR,work,1,Post: Warden of the Order (Halley)
+BR-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 BR-10701,2056-03-05,29·138 BTR,birth,1,Born (BR)
 BR-10701,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lagrange Yards
 BR-10701,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-120
@@ -558,6 +562,7 @@ CN-0001,2041-10-20,43·001 BTR,birth,1,Born (CN)
 CN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-013
 CN-0001,2085-08-15,0·300 ATR,work,1,"Post: Cold Machines, data archive (Halley)"
 CN-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 300 063 Kr, parts and wear: fleet. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Wen Zhao (witness)."
+CN-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 CN-10245,2046-11-14,38·026 BTR,birth,1,Born (CN)
 CN-10245,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-005
 CN-10245,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Vigil
@@ -1392,6 +1397,7 @@ CORP-0033,2085-09-15,0·331 ATR,arrival,1,Registered: corporation (UN Space Tran
 CZ-0001,2047-07-06,38·260 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
+CZ-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 CZ-12382,2028-01-29,57·102 BTR,birth,1,Born (CZ)
 CZ-12382,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CZ-12382,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-394
@@ -1531,6 +1537,7 @@ DE-0001,2040-11-02,44·014 BTR,birth,1,Born (DE)
 DE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-015
 DE-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, spectra (Halley)"
 DE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
+DE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 DE-0002,2031-11-04,53·016 BTR,birth,1,Born (DE)
 DE-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Inés Valdivia
 DE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-003
@@ -1538,6 +1545,7 @@ DE-0002,2085-08-15,0·300 ATR,work,1,Post: Instrument quality control (Halley)
 DE-0003,2030-01-03,55·076 BTR,birth,1,Born (DE)
 DE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-016
 DE-0003,2085-08-15,0·300 ATR,work,1,Post: Plasma physicist (Halley)
+DE-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 DE-0004,2054-11-17,30·029 BTR,birth,1,Born (DE)
 DE-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-017
 DE-0004,2085-08-15,0·300 ATR,work,1,Post: Reserve pilot (Halley)
@@ -1552,6 +1560,7 @@ DE-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-017
 DE-0006,2085-08-15,0·300 ATR,work,1,"Post: Botanist, long-flight food research (Halley)"
 DE-0006,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take on an apprentice”. The answer: mentor them."
 DE-0006,2085-09-01,0·317 ATR,relations,1,Mentor and student: Thomas Walker
+DE-0006,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 DE-13198,2048-03-31,37·164 BTR,birth,1,Born (DE)
 DE-13198,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-13198,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-142
@@ -1676,6 +1685,7 @@ DK-0001,2085-09-04,0·320 ATR,money,2,"Large transaction: 443 392 Kr, steel from
 DK-0002,2041-04-24,44·187 BTR,birth,1,Born (DK)
 DK-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-001
 DK-0002,2085-08-15,0·300 ATR,work,1,"Post: Biologist, planetary safety (Halley)"
+DK-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 DK-15911,2040-09-02,45·319 BTR,birth,1,Born (DK)
 DK-15911,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DK-15911,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-643
@@ -2023,11 +2033,13 @@ ES-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, calibration (Halley)
 ES-0001,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take on an apprentice”. The answer: mentor them."
 ES-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Daniel Mercer
 ES-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
+ES-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 ES-0002,2038-11-15,46·027 BTR,birth,1,Born (ES)
 ES-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-019
 ES-0002,2085-08-15,0·300 ATR,work,1,Post: Experimental physicist (Halley)
 ES-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 148 000 Kr, investment: fund on Earth. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 ES-0002,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest most."
+ES-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 ES-0003,2032-12-30,52·072 BTR,birth,1,Born (ES)
 ES-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-019
 ES-0003,2085-08-15,0·300 ATR,work,1,Post: Cook (Halley)
@@ -2354,14 +2366,17 @@ GB-0001,2052-08-13,33·299 BTR,birth,1,Born (GB)
 GB-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-020
 GB-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, clock measurement (Halley)"
 GB-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Inés Calderón
+GB-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GB-0002,2048-11-10,36·022 BTR,birth,1,Born (GB)
 GB-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-021
 GB-0002,2085-08-15,0·300 ATR,work,1,Post: Cold Machines programmer (Halley)
 GB-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
+GB-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GB-0003,2061-06-20,24·244 BTR,birth,1,Born (GB)
 GB-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Piotr Zalewski
 GB-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-022
 GB-0003,2085-08-15,0·300 ATR,work,1,"Post: Student, physics (Halley)"
+GB-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GB-0004,2045-11-16,39·028 BTR,birth,1,Born (GB)
 GB-0004,2084-10-19,0·000 ATR,relations,1,Mentor and student: Magnus Kerr
 GB-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-006
@@ -2371,6 +2386,7 @@ GB-0005,2084-10-19,0·000 ATR,relations,1,Became friends with Leila Farouk
 GB-0005,2084-10-19,0·000 ATR,relations,1,Rivalry with Kwame Asante
 GB-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-007
 GB-0005,2085-08-15,0·300 ATR,work,1,Post: Chronicler of the Order (Halley)
+GB-0005,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GB-0006,2035-04-29,50·192 BTR,birth,1,Born (GB)
 GB-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 GB-0006,2085-08-15,0·300 ATR,work,1,Post: Sealkeeper of the Order (Halley)
@@ -2424,6 +2440,7 @@ GB-0006,2085-09-06,0·322 ATR,money,2,"Large transaction: 443 392 Kr, steel from
 GB-0006,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Noor Siddiqui (witness)."
 GB-0006,2085-09-08,0·324 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Emil Strand (witness)."
 GB-0006,2085-09-09,0·325 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
+GB-0006,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GB-0007,2039-11-21,45·033 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
@@ -2445,6 +2462,7 @@ GB-0012,2043-02-12,42·116 BTR,birth,1,Born (GB)
 GB-0012,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0012,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043a
 GB-0012,2085-08-15,0·300 ATR,work,1,Post: Archivist of the Order (Halley)
+GB-0012,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GB-13279,2077-08-22,8·307 BTR,birth,1,Born (GB)
 GB-13279,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-655
 GB-17928,2027-05-08,58·201 BTR,birth,1,Born (GB)
@@ -2573,6 +2591,7 @@ GB-69092,2085-09-14,0·330 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 GB-69092,2085-09-15,0·331 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yi Seah (witness)."
 GB-69092,2085-09-15,0·331 ATR,money,2,"Large transaction: 1 890 000 Kr, founding capital: Spare Hands Agency. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yao-hua Chou (witness)."
 GB-69092,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Hana Staňková (witness)."
+GB-69092,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -2687,6 +2706,7 @@ GR-0001,2034-09-10,51·326 BTR,birth,1,Born (GR)
 GR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-023
 GR-0001,2085-08-15,0·300 ATR,work,1,Post: Time and atomic clocks (Halley)
 GR-0001,2085-09-16,0·332 ATR,record,2,Soaked when a water valve let go in the hangar; unhurt
+GR-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 GR-0002,2065-06-01,20·225 BTR,birth,1,Born (GR)
 GR-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Felix Schneider
 GR-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -3346,10 +3366,12 @@ HU-0001,2037-08-09,48·294 BTR,birth,1,Born (HU)
 HU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-024
 HU-0001,2085-08-15,0·300 ATR,work,1,Post: Chief scientist of the Halley
 HU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
+HU-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 HU-0003,2051-12-01,33·043 BTR,birth,1,Born (HU)
 HU-0003,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 HU-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042b
 HU-0003,2085-08-15,0·300 ATR,work,1,"Post: Senior warden, Wardens of the Order (Halley)"
+HU-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 HU-10592,2036-08-17,49·303 BTR,birth,1,Born (HU)
 HU-10592,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HU-10592,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-607
@@ -3672,6 +3694,7 @@ IL-0001,2045-01-19,40·092 BTR,birth,1,Born (IL)
 IL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-025
 IL-0001,2085-08-15,0·300 ATR,work,1,Post: Microbiologist (Halley)
 IL-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 000 000 Kr, energy, staff and dock costs. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tamar Levin (witness)."
+IL-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 IL-19694,2062-02-06,23·110 BTR,birth,1,Born (IL)
 IL-19694,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 IL-19694,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-004
@@ -3856,6 +3879,7 @@ IN-85228,2050-07-22,35·276 BTR,birth,1,Born (IN)
 IN-85228,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 IN-85228,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-469
 IN-85228,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
+IN-85228,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 IN-86180,2053-05-24,32·217 BTR,birth,1,Born (IN)
 IN-86180,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Itokawa
 IN-86180,2085-08-31,0·316 ATR,home,1,Quarters assigned: Itokawa D3-003
@@ -3889,6 +3913,7 @@ IR-12455,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, u
 IT-0001,2039-12-30,45·072 BTR,birth,1,Born (IT)
 IT-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-026
 IT-0001,2085-08-15,0·300 ATR,work,1,Post: Optics (Halley)
+IT-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 IT-13758,2043-02-02,42·106 BTR,birth,1,Born (IT)
 IT-13758,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 IT-13758,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-605
@@ -4032,9 +4057,11 @@ JP-0001,2026-10-17,59·363 BTR,birth,1,Born (JP)
 JP-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-027
 JP-0001,2085-08-15,0·300 ATR,work,1,"Post: Cosmologist, Rift model (Halley)"
 JP-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest part."
+JP-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 JP-0002,2049-07-16,36·270 BTR,birth,1,Born (JP)
 JP-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-028
 JP-0002,2085-08-15,0·300 ATR,work,1,Post: Atmospheric spectroscopy (Halley)
+JP-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 JP-0003,2050-02-10,35·114 BTR,birth,1,Born (JP)
 JP-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-010
 JP-0003,2085-08-15,0·300 ATR,work,1,Post: Helm pilot (Halley)
@@ -4044,6 +4071,7 @@ JP-0005,2084-10-19,0·000 ATR,relations,1,Became friends with Fernanda Ferreira
 JP-0005,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 JP-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042c
 JP-0005,2085-08-15,0·300 ATR,work,1,Post: Warden of the Order (Halley)
+JP-0005,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 JP-33304,2044-05-26,41·220 BTR,birth,1,Born (JP)
 JP-33304,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 JP-33304,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-103
@@ -4305,6 +4333,7 @@ MX-0001,2044-12-25,40·067 BTR,birth,1,Born (MX)
 MX-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Anselm Okwu
 MX-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-029
 MX-0001,2085-08-15,0·300 ATR,work,1,Post: Recorders and their reserve (Halley)
+MX-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 MX-0002,2044-03-29,41·162 BTR,birth,1,Born (MX)
 MX-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-039
 MX-0002,2085-08-15,0·300 ATR,work,1,Post: Sergeant (Halley)
@@ -4445,6 +4474,8 @@ MX-79779,2044-04-28,41·192 BTR,birth,1,Born (MX)
 MX-79779,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 MX-79779,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-099
 MX-79779,2085-09-09,0·325 ATR,work,1,Post: Station maintenance technician (Varnholt L1 Exchange)
+MX-79779,2085-09-17,0·333 ATR,health,1,"Illness, 5 days off duty, until 0·338 ATR"
+MX-79779,2085-09-17,0·333 ATR,decision,1,"Faced a choice, “Strange symptoms”. The answer: ask for leave."
 MX-79949,2029-10-06,56·352 BTR,birth,1,Born (MX)
 MX-79949,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 MX-79949,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-212
@@ -4506,24 +4537,29 @@ MY-91072,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-590
 NG-0001,2049-04-09,36·172 BTR,birth,1,Born (NG)
 NG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-030
 NG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, photometry (Halley)"
+NG-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NG-0002,2032-07-07,53·262 BTR,birth,1,Born (NG)
 NG-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-031
 NG-0002,2085-08-15,0·300 ATR,work,1,Post: Navigator of the Seam Lodge (Halley)
 NG-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 249 745 500 Kr, ship down payment 40 %: Halyard (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
 NG-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 1 306 390 274 Kr, founding capital: Irtysh Salvage & Tow. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
+NG-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NG-0003,2050-07-30,35·284 BTR,birth,1,Born (NG)
 NG-0003,2084-10-19,0·000 ATR,relations,1,Rivalry with Chidi Okafor
 NG-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-002
 NG-0003,2085-08-15,0·300 ATR,work,1,"Post: Navigation, tables (Halley)"
 NG-0003,2085-08-29,0·314 ATR,health,1,"Illness, 5 days off duty, until 0·319 ATR"
 NG-0003,2085-08-29,0·314 ATR,decision,1,"Faced a choice, “Strange symptoms”. The answer: see the doctor."
+NG-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NG-0004,2047-09-20,38·336 BTR,birth,1,Born (NG)
 NG-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 NG-0004,2085-08-15,0·300 ATR,work,1,Post: Sensors (Halley)
+NG-0004,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NG-0005,2047-01-02,38·075 BTR,birth,1,Born (NG)
 NG-0005,2084-10-19,0·000 ATR,relations,1,Rivalry with Adaeze Nwosu
 NG-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-032
 NG-0005,2085-08-15,0·300 ATR,work,1,"Post: Physiologist, effects of the crossing on the body (Halley)"
+NG-0005,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NG-0006,2037-09-14,48·330 BTR,birth,1,Born (NG)
 NG-0006,2084-10-19,0·000 ATR,relations,1,Became friends with Clara Bautista
 NG-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-011
@@ -4588,6 +4624,7 @@ NL-0001,2061-11-14,23·026 BTR,birth,1,Born (NL)
 NL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-033
 NL-0001,2085-08-15,0·300 ATR,work,1,"Post: Student, physics (Halley)"
 NL-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 147 610 Kr, port shop opening stock: fresh food 1 500 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Pieter Lund (witness)."
+NL-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NL-0002,2039-08-04,46·289 BTR,birth,1,Born (NL)
 NL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-012
 NL-0002,2085-08-15,0·300 ATR,work,1,Post: Ship's doctor (Halley)
@@ -4738,6 +4775,7 @@ PE-0001,2085-08-15,0·300 ATR,work,1,Post: Time metrology (Halley)
 PE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 321 kg of rations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
 PE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest most."
 PE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Torres (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
+PE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 PE-11622,2049-04-30,36·193 BTR,birth,1,Born (PE)
 PE-11622,2085-09-15,0·331 ATR,arrival,2,Entered the registers at Lagrange Yards
 PE-11622,2085-09-15,0·331 ATR,home,1,Quarters assigned: Lagrange Y3-L1-225
@@ -4880,6 +4918,7 @@ PK-0001,2053-01-16,32·089 BTR,birth,1,Born (PK)
 PK-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-035
 PK-0001,2085-08-15,0·300 ATR,work,1,Post: Time offset analysis (Halley)
 PK-0001,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Noor Siddiqui (witness)."
+PK-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 PK-0002,2044-11-21,40·033 BTR,birth,1,Born (PK)
 PK-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-014
 PK-0002,2085-08-15,0·300 ATR,work,1,"Post: Life support, air and water (Halley)"
@@ -4933,6 +4972,7 @@ PK-90821,2085-09-01,0·317 ATR,work,1,Post: Suit workshop stores and sales (Lass
 PL-0001,2044-03-20,41·153 BTR,birth,1,Born (PL)
 PL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-036
 PL-0001,2085-08-15,0·300 ATR,work,1,"Post: Astronomer, Rift observations (Halley)"
+PL-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 PL-0002,2039-02-03,46·107 BTR,birth,1,Born (PL)
 PL-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Tamsin Okoro
 PL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-009
@@ -4943,6 +4983,7 @@ PL-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-037
 PL-0003,2085-08-15,0·300 ATR,work,1,Post: Paper copies of the record (Halley)
 PL-0003,2085-08-24,0·309 ATR,money,2,"Large transaction: 3 000 000 Kr, share capital: Harlow Print Works L1. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
 PL-0003,2085-09-02,0·318 ATR,money,2,"Large transaction: 56 605 800 Kr, port shop opening stock: spare parts 30 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
+PL-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 PL-0004,2029-02-01,56·105 BTR,birth,1,Born (PL)
 PL-0004,2084-10-19,0·000 ATR,relations,1,Mentor and student: Anders Vik
 PL-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-015
@@ -5110,6 +5151,7 @@ RU-0001,2033-10-24,51·005 BTR,birth,1,Born (RU)
 RU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-038
 RU-0001,2085-08-15,0·300 ATR,work,1,Post: Reactor physics (Halley)
 RU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print shop staff: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
+RU-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 RU-0002,2041-07-07,44·261 BTR,birth,1,Born (RU)
 RU-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-016
 RU-0002,2085-08-15,0·300 ATR,work,1,Post: Communications (Halley)
@@ -5122,6 +5164,7 @@ RU-0006,2037-10-28,47·009 BTR,birth,1,Born (RU)
 RU-0006,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 RU-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043b
 RU-0006,2085-08-15,0·300 ATR,work,1,"Post: Watch leader, Wardens of the Order (Halley)"
+RU-0006,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 RU-22987,2074-04-27,11·190 BTR,birth,1,Born (RU)
 RU-22987,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 RU-22987,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-104
@@ -5204,6 +5247,7 @@ SE-0001,2085-08-15,0·300 ATR,work,1,Post: Planetology (Halley)
 SE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Unexpected money (inheritance, prize, find)”. The answer: invest it."
 SE-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 896 227 200 Kr, ship down payment 40 %: Mainstay (Slow Freighter, Mid-life). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 SE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
+SE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 SE-0002,2052-12-01,32·043 BTR,birth,1,Born (SE)
 SE-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Aisha Rahman
 SE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-033
@@ -5324,6 +5368,7 @@ SG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-040
 SG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, telescopes (Halley)"
 SG-0001,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 SG-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
+SG-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 SG-11603,2034-10-12,51·358 BTR,birth,1,Born (SG)
 SG-11603,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 SG-11603,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-030
@@ -5478,6 +5523,7 @@ SHIP-MAINSTAY,2085-09-02,0·318 ATR,arrival,2,Entered service
 SHIP-MAINSTAY,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
 SHIP-MAINSTAY,2085-09-02,0·318 ATR,arrival,1,Registered: ship (Compact Charter Lines: Mainstay (single-ship company))
 SHIP-MAINSTAY,2085-09-03,0·319 ATR,work,1,"Evacuation drill, 6 people"
+SHIP-MAINSTAY,2085-09-17,0·333 ATR,flight,2,Flight to Lassell Station
 SHIP-MERIDIAN,2079-08-22,6·307 BTR,arrival,1,Registered: ship (Meridian Passenger Line)
 SHIP-MERIDIAN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 8 people"
@@ -5486,6 +5532,7 @@ SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,"Large transaction: 6 768 750 Kr, pa
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,Entered service
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
 SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
+SHIP-MERLIN,2085-09-17,0·333 ATR,failure,1,Failure: Cargo crane
 SHIP-NIULANG,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-NIULANG,2085-08-22,0·307 ATR,arrival,2,"New aboard: Sabbir Ahmed, Wei Li, Dana Zoubi, Hua Ding"
 SHIP-NIULANG,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
@@ -5516,6 +5563,7 @@ SHIP-SUIREN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 13 people"
 SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Christina Zimmermann"
 SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Harish Chatterjee"
 SHIP-SUIREN,2085-09-01,0·317 ATR,work,2,"Hired, waiting on Earth for the next run: Özlem Şen"
+SHIP-SUIREN,2085-09-17,0·333 ATR,failure,1,"Shield hit, 1 t of shield ice lost"
 SHIP-TERN,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-TORRES,2085-09-03,0·319 ATR,arrival,2,Entered service
 SHIP-TORRES,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
@@ -5830,6 +5878,7 @@ STN-59798,2085-09-15,0·331 ATR,arrival,2,New here: Sofia Sanchez
 STN-59798,2085-09-15,0·331 ATR,arrival,2,New here: Thomas Cook
 STN-59798,2085-09-15,0·331 ATR,money,2,"Large transaction: 1 890 000 Kr, founding capital: Spare Hands Agency. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yao-hua Chou (witness)."
 STN-59798,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Hana Staňková (witness)."
+STN-59798,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -6062,6 +6111,7 @@ US-33409,2033-09-17,52·333 BTR,birth,1,Born (US)
 US-33409,2085-09-11,0·327 ATR,arrival,2,Entered the registers aboard the UNS Henry Blogg
 US-33409,2085-09-11,0·327 ATR,home,1,Quarters assigned: Henry Blogg D4-005
 US-33409,2085-09-11,0·327 ATR,work,1,Post: Ship's doctor (Henry Blogg)
+US-33409,2085-09-17,0·333 ATR,family,1,Birthday party
 US-35830,2048-03-07,37·140 BTR,birth,1,Born (US)
 US-35830,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-35830,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-120
@@ -6242,6 +6292,7 @@ US-93869,2085-09-15,0·331 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 US-93869,2085-09-15,0·331 ATR,money,2,"Large transaction: 1 890 000 Kr, founding capital: Spare Hands Agency. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yao-hua Chou (witness)."
 US-93869,2085-09-15,0·331 ATR,money,2,"Large transaction: 230 000 Kr, founding capital: UN Space Transport Bureau, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Lily Gill (witness)."
 US-93869,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Hana Staňková (witness)."
+US-93869,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
