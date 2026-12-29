@@ -212,21 +212,17 @@ section{padding:64px 0 70px}
 @media(min-width:820px){.reg-groups{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* apocrypha */
-.apo-grid,.apo-karty{display:grid;gap:26px}
+.apo-grid{display:grid;gap:26px;margin-bottom:34px}
 .apo-text p{margin:0 0 16px;font-size:1.18rem;color:var(--muted-dark)}
 .apo-text p strong{color:var(--cream)}
 .apo-text .voice{border-left:2px solid var(--gold-dim);padding:4px 0 4px 20px;margin:24px 0;
   font-style:italic;font-size:1.25rem;color:var(--parchment)}
-.apo-card{border:1px solid var(--line-gold);background:rgba(36,23,8,.55);padding:26px 24px}
-.apo-card .tag{font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.24em;color:var(--gold)}
-.apo-card h3{margin:9px 0 8px;font-size:1.5rem;letter-spacing:.04em}
-.apo-card p{margin:0 0 18px;color:var(--muted-dark);font-size:1.1rem}
-.apo-card ul{margin:0 0 20px;padding-left:1.2rem;color:var(--muted-dark);font-size:1.08rem}
-.apo-card li{margin-bottom:7px}
+.apo-text ul{margin:0;padding-left:1.2rem;color:var(--muted-dark);font-size:1.08rem}
+.apo-text li{margin-bottom:7px}
 .open-btn{cursor:pointer;background:none;border:1px solid var(--gold-dim);color:var(--gold-bright);
   padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.16em;transition:border-color .15s,background .15s}
 .open-btn:hover{border-color:var(--gold-bright);background:rgba(201,164,92,.12)}
-@media(min-width:820px){.apo-grid{grid-template-columns:1.2fr .9fr;align-items:start}}
+@media(min-width:820px){.apo-grid{grid-template-columns:1fr 1fr;gap:26px 54px;align-items:start}}
 
 /* seam measure */
 .measure{display:grid;gap:26px;align-items:center;border:1px solid var(--line-ink);
@@ -808,7 +804,6 @@ img{max-width:100%}
 }
 /* a long title: three lines on a phone, two on a wide screen, so it stays under the picture's bright line */
 @media(min-width:820px){.story-hero h1 br.br-phone{display:none}}
-.apo-card img.apo-okl{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 18px;border:1px solid var(--line-gold)}
 /* Okładka z własnym napisem albo symbolem (img.bg.cover; pierwsza: apokryf „The Week Without a Monday”, Andrzej P1654): obraz widać cały, a tytuł stoi obok niego (szeroki ekran) albo pod nim (telefon), nigdy na nim. */
 .story-hero:has(img.cover){--okl:min(88vw,46svh)}
 .story-hero:has(img.cover)::after{background:none}
@@ -1287,6 +1282,60 @@ img{max-width:100%}
 .tl-dzien:focus-visible{outline:2px solid var(--gold-bright)}
 
 @media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
+/* PÓŁKA APOCRYPHA: mini Timeline i karty w rzędach bez dziur (strona/polka.py; Andrzej P1695, P1703) */
+.apo-ster{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.apo-kr{display:inline-block;width:11px;height:11px;border-radius:50%;box-sizing:border-box;flex:none}
+.apo-kr.apo-bylo{background:var(--gold-dim)}
+.apo-kr.apo-teraz{background:#ffe9b0;box-shadow:0 0 0 3px rgba(240,212,138,.28),0 0 14px 3px rgba(240,212,138,.75)}
+.apo-kr.apo-przed{border:2px solid #93bdff;background:rgba(147,189,255,.18)}
+.apo-czas{border:1px solid var(--line-gold);background:linear-gradient(90deg,rgba(36,23,8,.75),rgba(18,20,34,.7));padding:18px 16px 14px;margin:0 0 30px}
+.apo-pas{display:grid;grid-template-columns:3.4fr repeat(var(--ile),1fr)}
+.apo-pole{appearance:none;background:none;border:0;padding:0;margin:0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;color:var(--muted-dark);font:inherit;min-height:84px}
+button.apo-pole{cursor:pointer;color:var(--cream)}
+.apo-ks{display:flex;flex-wrap:wrap-reverse;gap:6px;justify-content:center;align-content:flex-start;padding:4px 3px 9px;flex:1}
+.apo-ks b{font:600 12px/1 "IBM Plex Mono",monospace;color:var(--gold-bright)}
+.apo-os{display:block;position:relative;height:3px;background:rgba(147,189,255,.34);border-left:1px solid rgba(233,220,192,.55)}
+.apo-przed-otw .apo-os{background:linear-gradient(90deg,rgba(138,111,60,.15),var(--gold-dim))}
+.apo-os em{position:absolute;left:var(--u);bottom:-9px;width:2px;min-height:calc(46px + var(--n)*6px);margin-left:-1px;background:var(--gold-bright);box-shadow:0 0 8px rgba(240,212,138,.8);display:flex;flex-direction:column;align-items:center;gap:7px}
+.apo-os em .apo-kr{margin-top:0}
+.apo-pole s{text-decoration:none}
+.apo-pole small{display:block;text-align:center;padding-top:9px;font:500 12px/1.2 "IBM Plex Mono",monospace;letter-spacing:.04em;white-space:nowrap}
+.apo-przed-otw small{text-align:left}
+button.apo-pole:hover .apo-kr,button.apo-pole:focus-visible .apo-kr{transform:scale(1.25)}
+button.apo-pole:hover small,button.apo-pole:focus-visible small{color:var(--gold-bright);text-decoration:underline}
+.apo-leg{display:flex;flex-wrap:wrap;gap:6px 20px;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line-gold);font:500 12px/1.4 "IBM Plex Mono",monospace;color:var(--muted-dark)}
+.apo-leg span{display:inline-flex;align-items:center;gap:8px}
+.apo-dz{display:inline-block;width:2px;height:15px;background:var(--gold-bright);box-shadow:0 0 6px rgba(240,212,138,.8)}
+.apo-czesc{padding:0;margin:0;border:0;max-width:none}
+.apo-polka{display:flex;flex-direction:column;gap:30px;margin-bottom:34px}
+.apo-nag{display:flex;align-items:center;gap:16px;margin:0 0 16px;font:600 .82rem/1.3 "IBM Plex Mono",monospace;letter-spacing:.2em;color:var(--gold)}
+.apo-nag::after{content:"";flex:1;height:1px;background:var(--line-gold)}
+.apo-nag small{font:500 12px/1.3 "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--muted-dark);margin-left:14px}
+.apo-n-teraz{color:var(--gold-bright)}.apo-n-teraz::after{height:2px;background:linear-gradient(90deg,var(--gold-bright),transparent)}
+.apo-n-przed{color:#93bdff}
+.apo-karty{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.apo-card{display:flex;flex-direction:column;border:1px solid var(--line-gold);background:rgba(36,23,8,.55);padding:22px;scroll-margin-top:120px;transition:border-color .3s}
+.apo-card[hidden]{display:none}
+.apo-card.apo-trafiony{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright)}
+.apo-card img.apo-okl{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 18px;border:1px solid var(--line-gold)}
+.apo-tx{display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.apo-card .apo-kd{display:block;margin:0;color:var(--gold-bright);font:600 .8rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.05em}
+.apo-kd .apo-kr{margin-right:10px;vertical-align:-1px}
+.apo-kd small{display:block;font:500 12px/1.5 "IBM Plex Mono",monospace;color:var(--muted-dark);letter-spacing:.03em}
+.apo-card h3{margin:10px 0 8px;font-size:1.5rem;letter-spacing:.04em}
+.apo-card .apo-tx>p:not(.apo-kd){margin:0 0 18px;color:var(--muted-dark);font-size:1.1rem}
+.apo-tx>button{margin-top:auto}
+.apo-wiecej{margin-top:22px}
+@media(max-width:699px){.apo-ster{gap:6px}.apo-ster button{flex:1 1 auto;padding:9px 8px;font-size:12px;letter-spacing:0;white-space:nowrap}.apo-pole s span{display:none}.apo-os em{min-height:calc(46px + var(--n)*17px)}.apo-czas{padding:14px 8px 12px}.apo-pas{grid-template-columns:2.4fr repeat(var(--ile),1fr)}}
+/* dwie w rzędzie; ostatnia bez pary na całą szerokość, obrazek obok tekstu */
+@media(min-width:700px){
+  .apo-karty{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .apo-card{grid-column:span 3}
+  .apo-card.apo-cala{grid-column:1/-1;flex-direction:row;gap:28px;align-items:stretch}
+  .apo-card.apo-cala img.apo-okl{width:46%;margin:0;flex:none;align-self:center}
+}
+@media(min-width:1000px){.apo-card{grid-column:span 2}.apo-card.apo-pol{grid-column:span 3}}
+
 /* TIMELINE GRAFICZNY (strona/os_czasu.py). --k = kolor epoki; linia czasu: na telefonie z lewej, od 900 px na środku. */
 #timeline-view{overflow-x:clip}
 .ts{position:relative;--os:33px;--od:52px;margin-top:8px}

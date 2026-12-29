@@ -213,21 +213,17 @@ section{padding:64px 0 70px}
 @media(min-width:820px){.reg-groups{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* apocrypha */
-.apo-grid,.apo-karty{display:grid;gap:26px}
+.apo-grid{display:grid;gap:26px;margin-bottom:34px}
 .apo-text p{margin:0 0 16px;font-size:1.18rem;color:var(--muted-dark)}
 .apo-text p strong{color:var(--cream)}
 .apo-text .voice{border-left:2px solid var(--gold-dim);padding:4px 0 4px 20px;margin:24px 0;
   font-style:italic;font-size:1.25rem;color:var(--parchment)}
-.apo-card{border:1px solid var(--line-gold);background:rgba(36,23,8,.55);padding:26px 24px}
-.apo-card .tag{font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.24em;color:var(--gold)}
-.apo-card h3{margin:9px 0 8px;font-size:1.5rem;letter-spacing:.04em}
-.apo-card p{margin:0 0 18px;color:var(--muted-dark);font-size:1.1rem}
-.apo-card ul{margin:0 0 20px;padding-left:1.2rem;color:var(--muted-dark);font-size:1.08rem}
-.apo-card li{margin-bottom:7px}
+.apo-text ul{margin:0;padding-left:1.2rem;color:var(--muted-dark);font-size:1.08rem}
+.apo-text li{margin-bottom:7px}
 .open-btn{cursor:pointer;background:none;border:1px solid var(--gold-dim);color:var(--gold-bright);
   padding:11px 20px;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.16em;transition:border-color .15s,background .15s}
 .open-btn:hover{border-color:var(--gold-bright);background:rgba(201,164,92,.12)}
-@media(min-width:820px){.apo-grid{grid-template-columns:1.2fr .9fr;align-items:start}}
+@media(min-width:820px){.apo-grid{grid-template-columns:1fr 1fr;gap:26px 54px;align-items:start}}
 
 /* seam measure */
 .measure{display:grid;gap:26px;align-items:center;border:1px solid var(--line-ink);
@@ -800,7 +796,6 @@ img{max-width:100%}
 }
 /* a long title: three lines on a phone, two on a wide screen, so it stays under the picture's bright line */
 @media(min-width:820px){.story-hero h1 br.br-phone{display:none}}
-.apo-card img.apo-okl{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 18px;border:1px solid var(--line-gold)}
 
 .story-hero:has(img.cover){--okl:min(88vw,46svh)}
 .story-hero:has(img.cover)::after{background:none}
@@ -1279,7 +1274,60 @@ img{max-width:100%}
 .tl-dzien:focus-visible{outline:2px solid var(--gold-bright)}
 </style>
 <style id="hk-menu">@media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase}</style>
-<style id="hk-os">
+<style>
+.apo-ster{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.apo-kr{display:inline-block;width:11px;height:11px;border-radius:50%;box-sizing:border-box;flex:none}
+.apo-kr.apo-bylo{background:var(--gold-dim)}
+.apo-kr.apo-teraz{background:#ffe9b0;box-shadow:0 0 0 3px rgba(240,212,138,.28),0 0 14px 3px rgba(240,212,138,.75)}
+.apo-kr.apo-przed{border:2px solid #93bdff;background:rgba(147,189,255,.18)}
+.apo-czas{border:1px solid var(--line-gold);background:linear-gradient(90deg,rgba(36,23,8,.75),rgba(18,20,34,.7));padding:18px 16px 14px;margin:0 0 30px}
+.apo-pas{display:grid;grid-template-columns:3.4fr repeat(var(--ile),1fr)}
+.apo-pole{appearance:none;background:none;border:0;padding:0;margin:0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;color:var(--muted-dark);font:inherit;min-height:84px}
+button.apo-pole{cursor:pointer;color:var(--cream)}
+.apo-ks{display:flex;flex-wrap:wrap-reverse;gap:6px;justify-content:center;align-content:flex-start;padding:4px 3px 9px;flex:1}
+.apo-ks b{font:600 12px/1 "IBM Plex Mono",monospace;color:var(--gold-bright)}
+.apo-os{display:block;position:relative;height:3px;background:rgba(147,189,255,.34);border-left:1px solid rgba(233,220,192,.55)}
+.apo-przed-otw .apo-os{background:linear-gradient(90deg,rgba(138,111,60,.15),var(--gold-dim))}
+.apo-os em{position:absolute;left:var(--u);bottom:-9px;width:2px;min-height:calc(46px + var(--n)*6px);margin-left:-1px;background:var(--gold-bright);box-shadow:0 0 8px rgba(240,212,138,.8);display:flex;flex-direction:column;align-items:center;gap:7px}
+.apo-os em .apo-kr{margin-top:0}
+.apo-pole s{text-decoration:none}
+.apo-pole small{display:block;text-align:center;padding-top:9px;font:500 12px/1.2 "IBM Plex Mono",monospace;letter-spacing:.04em;white-space:nowrap}
+.apo-przed-otw small{text-align:left}
+button.apo-pole:hover .apo-kr,button.apo-pole:focus-visible .apo-kr{transform:scale(1.25)}
+button.apo-pole:hover small,button.apo-pole:focus-visible small{color:var(--gold-bright);text-decoration:underline}
+.apo-leg{display:flex;flex-wrap:wrap;gap:6px 20px;margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line-gold);font:500 12px/1.4 "IBM Plex Mono",monospace;color:var(--muted-dark)}
+.apo-leg span{display:inline-flex;align-items:center;gap:8px}
+.apo-dz{display:inline-block;width:2px;height:15px;background:var(--gold-bright);box-shadow:0 0 6px rgba(240,212,138,.8)}
+.apo-czesc{padding:0;margin:0;border:0;max-width:none}
+.apo-polka{display:flex;flex-direction:column;gap:30px;margin-bottom:34px}
+.apo-nag{display:flex;align-items:center;gap:16px;margin:0 0 16px;font:600 .82rem/1.3 "IBM Plex Mono",monospace;letter-spacing:.2em;color:var(--gold)}
+.apo-nag::after{content:"";flex:1;height:1px;background:var(--line-gold)}
+.apo-nag small{font:500 12px/1.3 "IBM Plex Mono",monospace;letter-spacing:.04em;color:var(--muted-dark);margin-left:14px}
+.apo-n-teraz{color:var(--gold-bright)}.apo-n-teraz::after{height:2px;background:linear-gradient(90deg,var(--gold-bright),transparent)}
+.apo-n-przed{color:#93bdff}
+.apo-karty{display:grid;gap:26px;grid-template-columns:minmax(0,1fr)}
+.apo-card{display:flex;flex-direction:column;border:1px solid var(--line-gold);background:rgba(36,23,8,.55);padding:22px;scroll-margin-top:120px;transition:border-color .3s}
+.apo-card[hidden]{display:none}
+.apo-card.apo-trafiony{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright)}
+.apo-card img.apo-okl{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin:0 0 18px;border:1px solid var(--line-gold)}
+.apo-tx{display:flex;flex-direction:column;flex:1;align-items:flex-start}
+.apo-card .apo-kd{display:block;margin:0;color:var(--gold-bright);font:600 .8rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.05em}
+.apo-kd .apo-kr{margin-right:10px;vertical-align:-1px}
+.apo-kd small{display:block;font:500 12px/1.5 "IBM Plex Mono",monospace;color:var(--muted-dark);letter-spacing:.03em}
+.apo-card h3{margin:10px 0 8px;font-size:1.5rem;letter-spacing:.04em}
+.apo-card .apo-tx>p:not(.apo-kd){margin:0 0 18px;color:var(--muted-dark);font-size:1.1rem}
+.apo-tx>button{margin-top:auto}
+.apo-wiecej{margin-top:22px}
+@media(max-width:699px){.apo-ster{gap:6px}.apo-ster button{flex:1 1 auto;padding:9px 8px;font-size:12px;letter-spacing:0;white-space:nowrap}.apo-pole s span{display:none}.apo-os em{min-height:calc(46px + var(--n)*17px)}.apo-czas{padding:14px 8px 12px}.apo-pas{grid-template-columns:2.4fr repeat(var(--ile),1fr)}}
+/* dwie w rzędzie; ostatnia bez pary na całą szerokość, obrazek obok tekstu */
+@media(min-width:700px){
+  .apo-karty{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .apo-card{grid-column:span 3}
+  .apo-card.apo-cala{grid-column:1/-1;flex-direction:row;gap:28px;align-items:stretch}
+  .apo-card.apo-cala img.apo-okl{width:46%;margin:0;flex:none;align-self:center}
+}
+@media(min-width:1000px){.apo-card{grid-column:span 2}.apo-card.apo-pol{grid-column:span 3}}
+</style><style id="hk-os">
 #timeline-view{overflow-x:clip}
 .ts{position:relative;--os:33px;--od:52px;margin-top:8px}
 .ts-tor{position:absolute;top:0;bottom:0;left:var(--os);width:0;z-index:1;pointer-events:none}
@@ -3405,37 +3453,22 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
       <div class="apo-text">
         <p><strong>The kiosk keeper</strong> works across from an important office and watches admirals and generals walk past her window. She never sees the mission. She sees exactly what it does to her street.</p>
         <p class="voice">“They came past again this morning, the ones with the gold on their sleeves. Whatever is up there, it has made the whole city look up.”</p>
-        <p>Apocrypha are as true as the Books. They add to the story and never change it. The one who tells it may not know everything — but never lies.</p>
       </div>
-      <div class="apo-karty">
-      <div class="apo-card">
-        <img class="apo-okl" loading="lazy" decoding="async" style="object-position:50% 50%" src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Rift: a thin bright line across a black, star-filled sky">
-        <span class="tag">KEPT ON PARCHMENT · SEALED</span>
-        <h3 aria-level="2">The Road to the Seam</h3>
-        <p>The flight of the UNS Halley from Earth to the Rift, as entered by Tobias Wren, the Order’s Chronicler aboard.</p>
+      <div class="apo-text">
+        <p>Apocrypha are as true as the Books. They add to the story and never change it. The one who tells it may not know everything — but never lies.</p>
         <ul>
           <li>Short prose pieces beside the books</li>
           <li>Letters, documents and broadcasts from inside the world</li>
           <li>Marked <span class="badge b-apocrypha" style="border-color:rgba(201,164,92,.5);color:var(--gold-bright)">Apocrypha</span> — true, sealed by the Order</li>
         </ul>
-        <button class="open-btn" type="button" data-page="road">READ THE STORY →</button>
-      </div>
-      <div class="apo-card">
-        <img class="apo-okl" loading="lazy" decoding="async" style="object-position:50% 50%" src="assets/hikari_za_pylem.jpg" width="1920" height="1080" data-wym alt="The star Hikari: a red-gold light shining through a torn cloud of dust">
-        <span class="tag">KEPT ON PARCHMENT · SEALED</span>
-        <h3 aria-level="2">The Light Behind the Dust</h3>
-        <p>How the star Hikari got its name, told by Elias Marden, the Order’s Chronicler. It opens with the film “Himiko Hikari”.</p>
-        <button class="open-btn" type="button" data-page="dust">READ THE STORY →</button>
-      </div>
-      <div class="apo-card">
-        <img class="apo-okl" loading="lazy" decoding="async" style="object-position:0 100%" src="assets/tydzien_bez_poniedzialku.jpg" width="1920" height="1080" data-wym alt="A wall calendar with the Monday of one week torn out">
-        <span class="tag">KEPT ON PARCHMENT · SEALED</span>
-        <h3 aria-level="2">The Week Without a Monday</h3>
-        <p>How the first settlers on planet Deneb learned to count their days, told by Odile Fenn, the Order’s Chronicler among them.</p>
-        <button class="open-btn" type="button" data-page="monday">READ THE STORY →</button>
-      </div>
       </div>
     </div>
+    <div class="apo-ramka"><div class="apo-ster" role="group" aria-label="Where to start reading"><button type="button" class="filter-chip" data-od="poczatek" aria-pressed="false">From the beginning</button><button type="button" class="filter-chip" data-od="dzis" aria-pressed="true">Today</button><button type="button" class="filter-chip" data-od="koniec" aria-pressed="false">From the end</button></div>
+<div class="apo-czas" role="group" aria-label="When the stories happen"><div class="apo-pas" style="--ile:11"><span class="apo-pole apo-przed-otw" title="Before the Opening" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small><s>BEFORE<span> THE OPENING</span></s></small></span><button type="button" class="apo-pole" data-pole="1" title="Year Zero" aria-label="Year Zero: 1 story"><span class="apo-ks"></span><span class="apo-os"><em style="--u:90.6%;--n:0"><i class="apo-kr apo-teraz"></i></em></span><small>0</small></button><button type="button" class="apo-pole" data-pole="2" title="Year One" aria-label="Year One: 1 story"><span class="apo-ks"><i class="apo-kr apo-przed"></i></span><span class="apo-os"></span><small>1</small></button><span class="apo-pole" title="Year Two" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>2</small></span><span class="apo-pole" title="Year Three" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>3</small></span><span class="apo-pole" title="Year Four" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>4</small></span><span class="apo-pole" title="Year Five" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>5</small></span><span class="apo-pole" title="Year Six" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>6</small></span><span class="apo-pole" title="Year Seven" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>7</small></span><span class="apo-pole" title="Year Eight" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>8</small></span><button type="button" class="apo-pole" data-pole="10" title="Year Nine" aria-label="Year Nine: 1 story"><span class="apo-ks"><i class="apo-kr apo-przed"></i></span><span class="apo-os"></span><small>9</small></button><span class="apo-pole" title="Year Ten" aria-hidden="true"><span class="apo-ks"></span><span class="apo-os"></span><small>10</small></span></div><p class="apo-leg"><span><i class="apo-kr apo-bylo"></i>already happened</span><span><i class="apo-kr apo-teraz"></i>happening now</span><span><i class="apo-kr apo-przed"></i>still ahead</span><span><i class="apo-dz"></i>today, 0·332 ATR</span><span class="apo-lata">numbers: years after the Opening</span></p></div>
+<div class="apo-polka" data-naraz="9">
+<section class="apo-czesc" data-cz="teraz"><h3 aria-level="2" class="apo-nag apo-n-teraz"><span>TODAY<small>0·332 ATR (2085-09-16)</small></span></h3><div class="apo-karty"><article class="apo-card" id="apo-road" data-pole="1"><img class="apo-okl" loading="lazy" decoding="async" style="object-position:50% 50%" src="assets/b100da4f4d84.jpg" width="2048" height="1152" data-wym alt="The Rift: a thin bright line across a black, star-filled sky"><div class="apo-tx"><p class="apo-kd"><i class="apo-kr apo-teraz" aria-hidden="true"></i>0·300–0·336 ATR<small>15 AUG – 20 SEP 2085</small></p><h3 aria-level="2">The Road to the Seam</h3><p>The flight of the UNS Halley from Earth to the Rift, as entered by Tobias Wren, the Order’s Chronicler aboard.</p><button class="open-btn" type="button" data-page="road">READ THE STORY →</button></div></article></div></section>
+<section class="apo-czesc" data-cz="przed"><h3 aria-level="2" class="apo-nag apo-n-przed"><span>STILL AHEAD</span></h3><div class="apo-karty"><article class="apo-card" id="apo-dust" data-pole="2"><img class="apo-okl" loading="lazy" decoding="async" style="object-position:50% 50%" src="assets/hikari_za_pylem.jpg" width="1920" height="1080" data-wym alt="The star Hikari: a red-gold light shining through a torn cloud of dust"><div class="apo-tx"><p class="apo-kd"><i class="apo-kr apo-przed" aria-hidden="true"></i>1·191 ATR<small>28 APR 2086</small></p><h3 aria-level="2">The Light Behind the Dust</h3><p>How the star Hikari got its name, told by Elias Marden, the Order’s Chronicler. It opens with the film “Himiko Hikari”.</p><button class="open-btn" type="button" data-page="dust">READ THE STORY →</button></div></article><article class="apo-card" id="apo-monday" data-pole="10"><img class="apo-okl" loading="lazy" decoding="async" style="object-position:0 100%" src="assets/tydzien_bez_poniedzialku.jpg" width="1920" height="1080" data-wym alt="A wall calendar with the Monday of one week torn out"><div class="apo-tx"><p class="apo-kd"><i class="apo-kr apo-przed" aria-hidden="true"></i>8·070–9·121 ATR<small>28 DEC 2092 – 17 FEB 2094</small></p><h3 aria-level="2">The Week Without a Monday</h3><p>How the first settlers on planet Deneb learned to count their days, told by Odile Fenn, the Order’s Chronicler among them.</p><button class="open-btn" type="button" data-page="monday">READ THE STORY →</button></div></article></div></section>
+</div><hr hidden class="apo-koniec"></div>
     <div style="margin-top:34px">
       <p style="margin:0 0 6px;color:var(--muted-dark);font-size:1.14rem;max-width:62ch">Not every shorter text is an apocryphon. A text about a hero rests with the hero; a device with Devices; a word with the Glossary. Apocrypha keeps only what was told from the margins.</p>
       <button class="mini-door door-kosmo" type="button" data-page="heroes">
@@ -5493,7 +5526,29 @@ function hkZaloga(jed){   /* także z adresu #crew-SHIP-HALLEY, z osobnej strony
   markNav(currentView);
 })();
 </script>
-<script id="hk-os-js">
+<script>
+(function(){
+var V=document.getElementById("apocrypha-view"),P=V&&V.querySelector(".apo-polka");if(!P)return;
+var L=function(s,k){return Array.prototype.slice.call((k||V).querySelectorAll(s))},C={},NA=+P.getAttribute("data-naraz"),KOL={dzis:["teraz","przed","bylo"],poczatek:["bylo","teraz","przed"],koniec:["przed","teraz","bylo"]};
+/* karty każdej części zapamiętane od najdawniejszej; „bylo” przychodzi ze strony od najświeższej */
+L(".apo-czesc").forEach(function(s){var k=s.getAttribute("data-cz"),K=L(".apo-card",s);if(k==="bylo")K.reverse();C[k]={s:s,k:K,ile:NA}});
+function uloz(c){var W=c.k.filter(function(x){return !x.hidden}),n=W.length;W=L(".apo-card",c.s).filter(function(x){return !x.hidden});
+  var trzy=matchMedia("(min-width:1000px)").matches,r=n%(trzy?3:2);
+  W.forEach(function(x,i){x.classList.toggle("apo-cala",r===1&&i===n-1);x.classList.toggle("apo-pol",trzy&&r===2&&i>=n-2)})}
+function pokaz(c){var K=L(".apo-card",c.s),b=c.s.querySelector(".apo-wiecej"),z=K.length-c.ile;K.forEach(function(x,i){x.hidden=i>=c.ile});
+  if(z>0&&!b){b=document.createElement("button");b.type="button";b.className="open-btn apo-wiecej";b.addEventListener("click",function(){c.ile+=NA;pokaz(c)});c.s.appendChild(b)}
+  if(b){b.hidden=z<=0;b.textContent="SHOW "+Math.min(z,NA)+" MORE"}uloz(c)}
+function od(co){KOL[co].forEach(function(k){var c=C[k];if(!c)return;P.appendChild(c.s);var T=co==="koniec"||co==="dzis"&&k==="bylo"?c.k.slice().reverse():c.k,g=c.s.querySelector(".apo-karty");
+    if(g)T.forEach(function(x){g.appendChild(x)});c.ile=NA;pokaz(c)});
+  L("[data-od]").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-od")===co?"true":"false")})}
+L("[data-od]").forEach(function(b){b.addEventListener("click",function(){od(b.getAttribute("data-od"))})});
+L("button.apo-pole").forEach(function(b){b.addEventListener("click",function(){var n=b.getAttribute("data-pole"),K=L(".apo-card").filter(function(x){return x.getAttribute("data-pole")===n});if(!K.length)return;
+  Object.keys(C).forEach(function(k){var c=C[k],i=L(".apo-card",c.s).map(function(x){return x.getAttribute("data-pole")===n}).lastIndexOf(true);if(i>=c.ile){c.ile=i+1;pokaz(c)}});
+  L(".apo-trafiony").forEach(function(x){x.classList.remove("apo-trafiony")});K.forEach(function(x){x.classList.add("apo-trafiony")});
+  K[0].scrollIntoView({block:"start"});var g=K[0].querySelector(".open-btn");if(g)g.focus({preventScroll:true})})});
+addEventListener("resize",function(){Object.keys(C).forEach(function(k){uloz(C[k])})});od("dzis");
+})();
+</script><script id="hk-os-js">
 (function(){
 var V=document.getElementById("timeline-view"),T=V&&V.querySelector(".ts");if(!T)return;
 var $=function(s,k){return Array.prototype.slice.call((k||T).querySelectorAll(s))},E=$(".ts-e"),M=T.querySelector(".ts-mapa"),B=$(".ts-mb button"),mt=M.querySelector(".ts-mt"),zn=M.querySelector("em"),co="all",
@@ -5832,7 +5887,7 @@ window.HK_UDOSTEPNIJ=function(a,t){var b=el("button","hk-sh");b.type="button";b.
   if(hkY) setTimeout(function(){backTo(hkY);},0);   
 })();
 </script>
-<script>window.HK_SZUKAJ_V="1b2b1c985d"</script>
+<script>window.HK_SZUKAJ_V="a682b437b9"</script>
 <style>
 #search-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#search-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 .sz{max-width:820px;margin:0 auto}.sz-pole{display:flex;gap:8px}.sz-pole input{flex:1;min-width:0}
@@ -6065,7 +6120,7 @@ window.HK_UDOSTEPNIJ=function(a,t){var b=el("button","hk-sh");b.type="button";b.
   zHasha();
 })();
 </script>
-<script>(function(){var V="86502dc19b7e5273",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
+<script>(function(){var V="27004a41589006f8",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><script>(function(){var T=null;function b(n){var a=document.createElement('a');a.className='hk-secrets';a.href='secrets.html#'+n;a.textContent='Secrets';a.style.cssText='display:inline-block;margin:18px 0 6px;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.12em;text-decoration:none;color:inherit';return a}
 function rob(){if(!T)return;var h=decodeURIComponent(location.hash.slice(1)),n=h.replace(/^p-/i,'').split('&')[0].toUpperCase(),g=/^p-/i.test(h)?document.getElementById('art-links'):document.getElementById('tw');
  [].forEach.call(document.querySelectorAll('.hk-secrets'),function(x){if(x.getAttribute('data-n')!==n||!g||!g.contains(x))x.remove()});if(!g||T.indexOf(n)<0||g.querySelector('.hk-secrets')||!g.textContent.trim()&&g.id==='tw')return;var a=b(n);a.setAttribute('data-n',n);g.appendChild(a)}
 fetch('sekrety_kto.json').then(function(r){return r.ok?r.json():null}).then(function(j){T=j;rob();setInterval(rob,700)}).catch(function(){})})();</script><script>(function(){function r(){if(document.querySelector('.hk-report-error'))return;var p=document.createElement('p'),a=document.createElement('a');function h(){a.href='https://tally.so/r/PRE0W1?page='+encodeURIComponent(location.href)}h();['pointerdown','focus','click'].forEach(function(z){a.addEventListener(z,h)});p.style.cssText='margin:18px 0 0;text-align:center';a.className='hk-report-error';a.target='_blank';a.rel='noopener';a.textContent='REPORT AN ERROR';a.style.cssText='display:inline-block;padding:11px 12px;white-space:nowrap;color:#d4af37;font:.85rem/1.5 monospace!important;letter-spacing:.18em;text-decoration:underline;text-underline-offset:4px';p.appendChild(a);(document.getElementById('hk-konta')||document.body).appendChild(p)}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',r);else r()})()</script></body>
