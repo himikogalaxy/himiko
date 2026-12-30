@@ -6,4 +6,5 @@ SHIP-HALLEY,R2,Medbay,2085-09-02,Explosion,repaired,light,5,5.00,not needed,1.0,
 VEH-0006,LIFE,Life support,2085-09-11,ground vehicle failure (at work),repaired,heavy,12.5,12.50,not needed,0,2085-09-15,,16
 SHIP-YEBOAH,C1,Laser link,2085-09-13,Equipment failure,repaired,light,2.3,2.30,not needed,6.0,2085-09-15,,3
 SHIP-HALLEY,C9,Water store,2085-09-16,Equipment failure,repaired,light,4.2,4.20,not needed,0,2085-09-16,,
-SHIP-MERLIN,C5,Cargo crane,2085-09-17,Equipment failure,under repair,light,5.4,0.50,not needed,6.0,,,3
+SHIP-MERLIN,C5,Cargo crane,2085-09-17,Equipment failure,under repair,light,5.4,1.00,not needed,6.0,,,3
+SHIP-ITOKAWA,C8,Radiators,2085-09-18,Equipment failure,under repair,heavy,15.6,2.00,not needed,3.0,,,12
