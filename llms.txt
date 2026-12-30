@@ -62,6 +62,7 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [The Week of Silence (2029) · Before the Sky Opened](https://himiko.world/prologue-the-week-of-silence.html)
 
 ## Apocrypha
+- [The First Evening](https://himiko.world/the-first-evening.html)
 - [The Light Behind the Dust](https://himiko.world/the-light-behind-the-dust.html)
 - [The Road to the Seam](https://himiko.world/the-road-to-the-seam.html)
 - [The Week Without a Monday](https://himiko.world/the-week-without-a-monday.html)
@@ -75,7 +76,9 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [Tobias Wren](https://himiko.world/tobias-wren.html)
 
 ## More pages
+- [Bound beyond the inner system?](https://himiko.world/bound-beyond-the-inner-system.html)
 - [The Road to the Seam · Order of Archivists](https://himiko.world/chronicle-of-the-order-no-1.html)
+- [Concord Radio is looking for musicians](https://himiko.world/concord-radio-is-looking-for-musicians.html)
 - [Entre Dos Mundos · Film](https://himiko.world/film-entre-dos-mundos.html)
 - [Himiko Hikari (Himiko no Hikari · 卑弥呼の光) · Film](https://himiko.world/film-himiko-hikari.html)
 - [Last Light of Home (آخر ضوء من الوطن) · Film](https://himiko.world/film-last-light-of-home.html)
@@ -83,6 +86,7 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [The Plague of Adults · Film](https://himiko.world/film-the-plague-of-adults.html)
 - [Through the Void · Film](https://himiko.world/film-through-the-void.html)
 - [We Are the Strangers · Film](https://himiko.world/film-we-are-the-strangers.html)
+- [Found a mistake? Tell us](https://himiko.world/found-a-mistake-tell-us.html)
 - [What is the Rift? · Solar Research Bureau](https://himiko.world/mission-briefing-no-1.html)
 - [Who is aboard UNS Halley? · Solar Research Bureau](https://himiko.world/mission-briefing-no-2.html)
 - [UNS Halley ready for departure to the Rift · Solar Research Bureau](https://himiko.world/press-release-no-0.html)
