@@ -2158,10 +2158,10 @@ ES-93327,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 ES-93327,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-670
 ES-93327,2085-09-02,0·318 ATR,work,1,Post: Robotics maintenance technician (Lagrange Yards)
 ES-95832,2048-03-29,37·162 BTR,birth,1,Born (ES)
+ES-95832,2083,2–1 BTR,relations,1,Became friends with Andree Nomada
 ES-95832,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 ES-95832,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-064
 ES-95832,2085-09-09,0·325 ATR,work,1,Post: Port traffic controller (Varnholt L1 Exchange)
-ES-95832,2085-09-17,0·333 ATR,relations,1,Became friends with Andree Nomada
 ES-99735,2072-08-21,13·307 BTR,birth,1,Born (ES)
 ES-99735,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-685
 ET-27273,2078-04-24,7·187 BTR,birth,1,Born (ET)
@@ -5062,10 +5062,10 @@ PL-37324,2085-08-22,0·307 ATR,work,1,Post: Nurse (Lassell Station)
 PL-38297,2083-07-03,2·257 BTR,birth,1,Born (PL)
 PL-38297,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-632
 PL-42057,2043-01-10,42·083 BTR,birth,1,Born (PL)
+PL-42057,2083,2–1 BTR,relations,1,Became friends with Martina Gutiérrez
 PL-42057,2085-08-23,0·308 ATR,arrival,2,Entered the registers aboard PSV Voyager
 PL-42057,2085-08-23,0·308 ATR,home,1,Quarters assigned: Voyager D3-001
 PL-42057,2085-08-23,0·308 ATR,work,1,Post: Captain and owner of the Voyager
-PL-42057,2085-09-17,0·333 ATR,relations,1,Became friends with Martina Gutiérrez
 PL-42147,2063-08-09,22·294 BTR,birth,1,Born (PL)
 PL-42147,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 PL-42147,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-152
