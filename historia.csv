@@ -14,6 +14,8 @@ AR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-010
 AR-0001,2085-08-15,0·300 ATR,work,1,Post: Materials engineering (Halley)
 AR-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 297 195 Kr, licence for print patterns, 2 677 kg printed. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lucía Ferreyra (witness)."
 AR-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+AR-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+AR-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 AR-21521,2033-05-24,52·217 BTR,birth,1,Born (AR)
 AR-21521,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 AR-21521,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-164
@@ -125,6 +127,7 @@ BD-0001,2085-08-15,0·300 ATR,work,1,Post: Instrument power supply (Halley)
 BD-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 48 770 000 Kr, shipbuilding and repairs: 400 t of material. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 BD-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Aisha Rahman (witness)."
 BD-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+BD-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 BD-18151,2036-05-11,49·205 BTR,birth,1,Born (BD)
 BD-18151,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Zhinü
 BD-18151,2085-08-22,0·307 ATR,home,1,Quarters assigned: Zhinü D3-003
@@ -180,12 +183,14 @@ BR-0001,2053-11-21,31·033 BTR,birth,1,Born (BR)
 BR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-012
 BR-0001,2085-08-15,0·300 ATR,work,1,Post: Orbital mechanics (Halley)
 BR-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+BR-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 BR-0002,2059-06-04,26·228 BTR,birth,1,Born (BR)
 BR-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Shota Takahashi
 BR-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 BR-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042a
 BR-0002,2085-08-15,0·300 ATR,work,1,Post: Warden of the Order (Halley)
 BR-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+BR-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 BR-10701,2056-03-05,29·138 BTR,birth,1,Born (BR)
 BR-10701,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lagrange Yards
 BR-10701,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-120
@@ -504,6 +509,8 @@ CL-0001,2047-12-12,37·054 BTR,birth,1,Born (CL)
 CL-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Matthias Roth
 CL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-002
 CL-0001,2085-08-15,0·300 ATR,work,1,"Post: Engineer, reactor (Halley)"
+CL-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+CL-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 CL-12484,2049-03-10,36·142 BTR,birth,1,Born (CL)
 CL-12484,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CL-12484,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-047
@@ -512,6 +519,7 @@ CL-17350,2026-06-16,59·240 BTR,birth,1,Born (CL)
 CL-17350,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CL-17350,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-385
 CL-17350,2085-09-02,0·318 ATR,work,1,Post: Teacher (Lagrange Yards)
+CL-17350,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 CL-23033,2027-06-11,58·235 BTR,birth,1,Born (CL)
 CL-23033,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CL-23033,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-048
@@ -563,6 +571,8 @@ CN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-013
 CN-0001,2085-08-15,0·300 ATR,work,1,"Post: Cold Machines, data archive (Halley)"
 CN-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 300 063 Kr, parts and wear: fleet. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Wen Zhao (witness)."
 CN-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+CN-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+CN-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 CN-10245,2046-11-14,38·026 BTR,birth,1,Born (CN)
 CN-10245,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-005
 CN-10245,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Vigil
@@ -1280,6 +1290,8 @@ CO-0001,2047-08-09,38·294 BTR,birth,1,Born (CO)
 CO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-002
 CO-0001,2085-08-15,0·300 ATR,work,1,Post: Helm pilot (Halley)
 CO-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 176 901 Kr, print shop power and hub rent: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mateo Rivas (witness)."
+CO-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+CO-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 CO-18687,2052-06-30,33·255 BTR,birth,1,Born (CO)
 CO-18687,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CO-18687,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-064
@@ -1400,6 +1412,8 @@ CZ-0001,2047-07-06,38·260 BTR,birth,1,Born (CZ)
 CZ-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-014
 CZ-0001,2085-08-15,0·300 ATR,work,1,Post: Probe electronics (Halley)
 CZ-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+CZ-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+CZ-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 CZ-12382,2028-01-29,57·102 BTR,birth,1,Born (CZ)
 CZ-12382,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 CZ-12382,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-394
@@ -1542,21 +1556,28 @@ DE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-015
 DE-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, spectra (Halley)"
 DE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 549 269 Kr, sales: 5 768 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Lukas Brenner (witness)."
 DE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+DE-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+DE-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 DE-0002,2031-11-04,53·016 BTR,birth,1,Born (DE)
 DE-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Inés Valdivia
 DE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-003
 DE-0002,2085-08-15,0·300 ATR,work,1,Post: Instrument quality control (Halley)
+DE-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 DE-0003,2030-01-03,55·076 BTR,birth,1,Born (DE)
 DE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-016
 DE-0003,2085-08-15,0·300 ATR,work,1,Post: Plasma physicist (Halley)
 DE-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+DE-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+DE-0003,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 DE-0004,2054-11-17,30·029 BTR,birth,1,Born (DE)
 DE-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-017
 DE-0004,2085-08-15,0·300 ATR,work,1,Post: Reserve pilot (Halley)
 DE-0004,2085-09-02,0·318 ATR,money,2,"Large transaction: 45 282 357 Kr, working capital (3 instalments): Lantern. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Greta Haas (witness)."
+DE-0004,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 DE-0005,2037-04-07,48·170 BTR,birth,1,Born (DE)
 DE-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-004
 DE-0005,2085-08-15,0·300 ATR,work,1,Post: Purser (Halley)
+DE-0005,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 DE-0006,2050-01-10,35·083 BTR,birth,1,Born (DE)
 DE-0006,2084-10-19,0·000 ATR,relations,1,Became friends with Yannis Oikonomou
 DE-0006,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
@@ -1565,6 +1586,7 @@ DE-0006,2085-08-15,0·300 ATR,work,1,"Post: Botanist, long-flight food research 
 DE-0006,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take on an apprentice”. The answer: mentor them."
 DE-0006,2085-09-01,0·317 ATR,relations,1,Mentor and student: Thomas Walker
 DE-0006,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+DE-0006,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 DE-13198,2048-03-31,37·164 BTR,birth,1,Born (DE)
 DE-13198,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-13198,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-142
@@ -1686,10 +1708,13 @@ DK-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Aisha Rahman
 DK-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-004
 DK-0001,2085-08-15,0·300 ATR,work,1,Post: Orbital mechanics (Halley)
 DK-0001,2085-09-04,0·320 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rasmus Holm (witness)."
+DK-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 DK-0002,2041-04-24,44·187 BTR,birth,1,Born (DK)
 DK-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-001
 DK-0002,2085-08-15,0·300 ATR,work,1,"Post: Biologist, planetary safety (Halley)"
 DK-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+DK-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+DK-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 DK-15911,2040-09-02,45·319 BTR,birth,1,Born (DK)
 DK-15911,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DK-15911,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-643
@@ -1838,6 +1863,7 @@ EE-0001,2047-08-07,38·292 BTR,birth,1,Born (EE)
 EE-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Sven Torstensen
 EE-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-018
 EE-0001,2085-08-15,0·300 ATR,work,1,Post: Nurse (Halley)
+EE-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 EE-28271,2030-01-29,55·102 BTR,birth,1,Born (EE)
 EE-28271,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 EE-28271,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-193
@@ -1939,6 +1965,8 @@ EG-0001,2044-06-03,41·228 BTR,birth,1,Born (EG)
 EG-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Tobias Wren
 EG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-005
 EG-0001,2085-08-15,0·300 ATR,work,1,"Post: Engineer, drive (Halley)"
+EG-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+EG-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 EG-0002,2033-01-01,52·074 BTR,birth,1,Born (EG)
 EG-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 EG-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D3-004
@@ -2040,15 +2068,20 @@ ES-0001,2085-09-01,0·317 ATR,decision,1,"Faced a choice, “Take on an apprenti
 ES-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Daniel Mercer
 ES-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 732 510 Kr, freight: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Inés Calderón (witness)."
 ES-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+ES-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+ES-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 ES-0002,2038-11-15,46·027 BTR,birth,1,Born (ES)
 ES-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-019
 ES-0002,2085-08-15,0·300 ATR,work,1,Post: Experimental physicist (Halley)
 ES-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 148 000 Kr, investment: fund on Earth. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 ES-0002,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest most."
 ES-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+ES-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+ES-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 ES-0003,2032-12-30,52·072 BTR,birth,1,Born (ES)
 ES-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-019
 ES-0003,2085-08-15,0·300 ATR,work,1,Post: Cook (Halley)
+ES-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 ES-13756,2074-05-11,11·204 BTR,birth,1,Born (ES)
 ES-13756,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-685
 ES-14037,2061-01-22,24·095 BTR,birth,1,Born (ES)
@@ -2064,6 +2097,7 @@ ES-25151,2041-06-15,44·239 BTR,birth,1,Born (ES)
 ES-25151,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 ES-25151,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-688
 ES-25151,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
+ES-25151,2085-09-19,0·335 ATR,health,1,"Illness, 2 days, still at work, until 0·337 ATR"
 ES-26669,2032-02-11,53·115 BTR,birth,1,Born (ES)
 ES-26669,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 ES-26669,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-241
@@ -2201,6 +2235,7 @@ ET-95100,2066-09-19,19·335 BTR,birth,1,Born (ET)
 ET-95100,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 ET-95100,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-262
 ET-95100,2085-09-02,0·318 ATR,work,1,Post: Apprentice (Lagrange Yards)
+ET-95100,2085-09-19,0·335 ATR,family,1,Birthday party
 FR-10618,2027-11-23,57·035 BTR,birth,1,Born (FR)
 FR-10618,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 FR-10618,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-185
@@ -2374,26 +2409,33 @@ GB-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-020
 GB-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, clock measurement (Halley)"
 GB-0001,2085-09-01,0·317 ATR,relations,1,Mentor and student: Inés Calderón
 GB-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GB-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GB-0002,2048-11-10,36·022 BTR,birth,1,Born (GB)
 GB-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-021
 GB-0002,2085-08-15,0·300 ATR,work,1,Post: Cold Machines programmer (Halley)
 GB-0002,2085-09-05,0·321 ATR,money,2,"Large transaction: 702 086 Kr, freight: 7 238 kg of water. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ellis Hargrove (witness)."
 GB-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GB-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GB-0003,2061-06-20,24·244 BTR,birth,1,Born (GB)
 GB-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Piotr Zalewski
 GB-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-022
 GB-0003,2085-08-15,0·300 ATR,work,1,"Post: Student, physics (Halley)"
 GB-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GB-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GB-0004,2045-11-16,39·028 BTR,birth,1,Born (GB)
 GB-0004,2084-10-19,0·000 ATR,relations,1,Mentor and student: Magnus Kerr
 GB-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-006
 GB-0004,2085-08-15,0·300 ATR,work,1,"Post: Second officer, onboard navigation (Halley)"
+GB-0004,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GB-0004,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GB-0005,2030-02-06,55·110 BTR,birth,1,Born (GB)
 GB-0005,2084-10-19,0·000 ATR,relations,1,Became friends with Leila Farouk
 GB-0005,2084-10-19,0·000 ATR,relations,1,Rivalry with Kwame Asante
 GB-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-007
 GB-0005,2085-08-15,0·300 ATR,work,1,Post: Chronicler of the Order (Halley)
 GB-0005,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GB-0005,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GB-0005,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GB-0006,2035-04-29,50·192 BTR,birth,1,Born (GB)
 GB-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 GB-0006,2085-08-15,0·300 ATR,work,1,Post: Sealkeeper of the Order (Halley)
@@ -2448,28 +2490,35 @@ GB-0006,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from
 GB-0006,2085-09-08,0·324 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Emil Strand (witness)."
 GB-0006,2085-09-09,0·325 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 GB-0006,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GB-0006,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GB-0006,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GB-0007,2039-11-21,45·033 BTR,birth,1,Born (GB)
 GB-0007,2084-10-19,0·000 ATR,relations,1,Mentor and student: Dara Whitlock
 GB-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-036
 GB-0007,2085-08-15,0·300 ATR,work,1,"Post: Major, flight liaison officer and Tern pilot (Halley)"
 GB-0007,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 532 415 Kr, port shop opening stock: rations 15 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
 GB-0007,2085-09-06,0·322 ATR,money,2,"Large transaction: 443 392 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Magnus Kerr (witness)."
+GB-0007,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GB-0010,2054-07-22,31·276 BTR,birth,1,Born (GB)
 GB-0010,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0010,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-020
 GB-0010,2085-08-15,0·300 ATR,work,1,Post: Gardener (Halley)
 GB-0010,2085-09-01,0·317 ATR,relations,1,Mentor and student: Felix Schneider
+GB-0010,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GB-0011,2052-06-17,33·242 BTR,birth,1,Born (GB)
 GB-0011,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0011,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-021
 GB-0011,2085-08-15,0·300 ATR,work,1,Post: Hydroponics technician (Halley)
 GB-0011,2085-09-02,0·318 ATR,money,2,"Large transaction: 1 940 040 Kr, port shop opening stock: water 20 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
 GB-0011,2085-09-05,0·321 ATR,money,2,"Large transaction: 222 421 Kr, freight: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Megan Taylor (witness)."
+GB-0011,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GB-0012,2043-02-12,42·116 BTR,birth,1,Born (GB)
 GB-0012,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GB-0012,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043a
 GB-0012,2085-08-15,0·300 ATR,work,1,Post: Archivist of the Order (Halley)
 GB-0012,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GB-0012,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GB-0012,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GB-13279,2077-08-22,8·307 BTR,birth,1,Born (GB)
 GB-13279,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-655
 GB-17928,2027-05-08,58·201 BTR,birth,1,Born (GB)
@@ -2600,6 +2649,7 @@ GB-69092,2085-09-15,0·331 ATR,money,2,"Large transaction: 1 890 000 Kr, foundin
 GB-69092,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Hana Staňková (witness)."
 GB-69092,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 GB-69092,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
+GB-69092,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -2658,11 +2708,15 @@ GH-0001,2052-08-10,33·296 BTR,birth,1,Born (GH)
 GH-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-022
 GH-0001,2085-08-15,0·300 ATR,work,1,Post: Cooling technician (Halley)
 GH-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
+GH-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GH-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GH-0002,2042-05-24,43·217 BTR,birth,1,Born (GH)
 GH-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Tobias Wren
 GH-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-008
 GH-0002,2085-08-15,0·300 ATR,work,1,Post: Medical doctor (Halley)
 GH-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 251 362 Kr, working capital (3 months of costs): Torres. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kwame Asante (witness)."
+GH-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GH-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GH-25400,2036-08-31,49·317 BTR,birth,1,Born (GH)
 GH-25400,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 GH-25400,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-079
@@ -2715,11 +2769,14 @@ GR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-023
 GR-0001,2085-08-15,0·300 ATR,work,1,Post: Time and atomic clocks (Halley)
 GR-0001,2085-09-16,0·332 ATR,record,2,Soaked when a water valve let go in the hangar; unhurt
 GR-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+GR-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+GR-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 GR-0002,2065-06-01,20·225 BTR,birth,1,Born (GR)
 GR-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Felix Schneider
 GR-0002,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 GR-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-023
 GR-0002,2085-08-15,0·300 ATR,work,1,Post: Gardener (Halley)
+GR-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 GR-12976,2035-10-06,50·352 BTR,birth,1,Born (GR)
 GR-12976,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GR-12976,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-334
@@ -3268,6 +3325,7 @@ HOME-0407,2085-09-15,0·331 ATR,arrival,1,Registered: household
 HR-0001,2048-06-02,37·227 BTR,birth,1,Born (HR)
 HR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-005
 HR-0001,2085-08-15,0·300 ATR,work,1,Post: Offset statistics (Halley)
+HR-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 HR-13740,2049-11-29,35·041 BTR,birth,1,Born (HR)
 HR-13740,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 HR-13740,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-105
@@ -3375,11 +3433,15 @@ HU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-024
 HU-0001,2085-08-15,0·300 ATR,work,1,Post: Chief scientist of the Halley
 HU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 224 322 Kr, sales: 2 293 kg of fresh food. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Ilka Varga (witness)."
 HU-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+HU-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+HU-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 HU-0003,2051-12-01,33·043 BTR,birth,1,Born (HU)
 HU-0003,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 HU-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042b
 HU-0003,2085-08-15,0·300 ATR,work,1,"Post: Senior warden, Wardens of the Order (Halley)"
 HU-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+HU-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+HU-0003,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 HU-10592,2036-08-17,49·303 BTR,birth,1,Born (HU)
 HU-10592,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HU-10592,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-607
@@ -3520,6 +3582,8 @@ IE-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, coolant lines (Halley)"
 IE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 6 248 212 Kr, working capital (3 months of costs): Kristoffersen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0001,2085-09-05,0·321 ATR,money,2,"Large transaction: 581 206 Kr, wholesale: 81 390 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0001,2085-09-09,0·325 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
+IE-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+IE-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 IE-0002,2034-10-15,51·361 BTR,birth,1,Born (IE)
 IE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-009
 IE-0002,2085-08-15,0·300 ATR,work,1,Post: Quartermaster (Halley)
@@ -3574,9 +3638,11 @@ IE-0002,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from
 IE-0002,2085-09-08,0·324 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Emil Strand (witness)."
 IE-0002,2085-09-09,0·325 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rory Calloway (witness)."
 IE-0002,2085-09-12,0·328 ATR,money,2,"Large transaction: 480 033 700 Kr, first shipyard instalment: Long Patience. Signed by Lorcan Moody (bank), Evie James (Order of Archivists) and Jaana Mägi (witness)."
+IE-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 IE-0003,2059-06-29,26·253 BTR,birth,1,Born (IE)
 IE-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-038
 IE-0003,2085-08-15,0·300 ATR,work,1,Post: Guard (Halley)
+IE-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 IE-10264,2050-11-02,34·014 BTR,birth,1,Born (IE)
 IE-10264,2085-09-15,0·331 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 IE-10264,2085-09-15,0·331 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-011
@@ -3705,6 +3771,8 @@ IL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-025
 IL-0001,2085-08-15,0·300 ATR,work,1,Post: Microbiologist (Halley)
 IL-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 5 000 000 Kr, energy, staff and dock costs. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tamar Levin (witness)."
 IL-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+IL-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+IL-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 IL-19694,2062-02-06,23·110 BTR,birth,1,Born (IL)
 IL-19694,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 IL-19694,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-004
@@ -3924,6 +3992,8 @@ IT-0001,2039-12-30,45·072 BTR,birth,1,Born (IT)
 IT-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-026
 IT-0001,2085-08-15,0·300 ATR,work,1,Post: Optics (Halley)
 IT-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+IT-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+IT-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 IT-13758,2043-02-02,42·106 BTR,birth,1,Born (IT)
 IT-13758,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 IT-13758,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-605
@@ -4033,6 +4103,8 @@ JO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-025
 JO-0001,2085-08-15,0·300 ATR,work,1,"Post: Communications, ciphers (Halley)"
 JO-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 39 016 000 Kr, steel from Earth: 400 t × 97 540 Kr/t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
 JO-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 2 830 000 000 Kr, founding capital: Compact Charter Lines. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Salma Karim (witness)."
+JO-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+JO-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 JO-16691,2038-03-28,47·160 BTR,birth,1,Born (JO)
 JO-16691,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 JO-16691,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-536
@@ -4069,20 +4141,26 @@ JP-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-027
 JP-0001,2085-08-15,0·300 ATR,work,1,"Post: Cosmologist, Rift model (Halley)"
 JP-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest part."
 JP-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+JP-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+JP-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 JP-0002,2049-07-16,36·270 BTR,birth,1,Born (JP)
 JP-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-028
 JP-0002,2085-08-15,0·300 ATR,work,1,Post: Atmospheric spectroscopy (Halley)
 JP-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+JP-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 JP-0003,2050-02-10,35·114 BTR,birth,1,Born (JP)
 JP-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-010
 JP-0003,2085-08-15,0·300 ATR,work,1,Post: Helm pilot (Halley)
 JP-0003,2085-09-02,0·318 ATR,money,2,"Large transaction: 13 048 908 Kr, working capital (3 instalments): Halyard. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Yuki Hasegawa (witness)."
+JP-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+JP-0003,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 JP-0005,2057-08-06,28·291 BTR,birth,1,Born (JP)
 JP-0005,2084-10-19,0·000 ATR,relations,1,Became friends with Fernanda Ferreira
 JP-0005,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 JP-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-042c
 JP-0005,2085-08-15,0·300 ATR,work,1,Post: Warden of the Order (Halley)
 JP-0005,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+JP-0005,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 JP-33304,2044-05-26,41·220 BTR,birth,1,Born (JP)
 JP-33304,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 JP-33304,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-103
@@ -4183,6 +4261,7 @@ KE-43648,2032-09-19,53·336 BTR,birth,1,Born (KE)
 KE-43648,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 KE-43648,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-176
 KE-43648,2085-09-02,0·318 ATR,work,1,Post: Robotics maintenance technician (Lagrange Yards)
+KE-43648,2085-09-19,0·335 ATR,family,1,Birthday party
 KE-50847,2055-04-05,30·168 BTR,birth,1,Born (KE)
 KE-50847,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 KE-50847,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-620
@@ -4218,13 +4297,17 @@ KR-0001,2051-04-30,34·193 BTR,birth,1,Born (KR)
 KR-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-006
 KR-0001,2085-08-15,0·300 ATR,work,1,Post: Probe propulsion (Halley)
 KR-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 228 176 Kr, port shop opening stock: medical kits 2 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Jun-ho Seong (witness)."
+KR-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 KR-0002,2051-01-20,34·093 BTR,birth,1,Born (KR)
 KR-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-026
 KR-0002,2085-08-15,0·300 ATR,work,1,Post: Spacewalk equipment (Halley)
+KR-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+KR-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 KR-0004,2045-01-20,40·093 BTR,birth,1,Born (KR)
 KR-0004,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 KR-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-027
 KR-0004,2085-08-15,0·300 ATR,work,1,Post: Head gardener (Halley)
+KR-0004,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 KR-10226,2051-01-11,34·084 BTR,birth,1,Born (KR)
 KR-10226,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 KR-10226,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-185
@@ -4324,6 +4407,7 @@ KR-95679,2085-09-09,0·325 ATR,work,1,Post: Metallurgist (Varnholt L1 Exchange)
 LB-0001,2032-11-22,52·034 BTR,birth,1,Born (LB)
 LB-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-007
 LB-0001,2085-08-15,0·300 ATR,work,1,Post: Astrometry (Halley)
+LB-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 LB-15080,2035-01-12,50·085 BTR,birth,1,Born (LB)
 LB-15080,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 LB-15080,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-018
@@ -4346,9 +4430,12 @@ MX-0001,2084-10-19,0·000 ATR,relations,1,Became friends with Anselm Okwu
 MX-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-029
 MX-0001,2085-08-15,0·300 ATR,work,1,Post: Recorders and their reserve (Halley)
 MX-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+MX-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+MX-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 MX-0002,2044-03-29,41·162 BTR,birth,1,Born (MX)
 MX-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-039
 MX-0002,2085-08-15,0·300 ATR,work,1,Post: Sergeant (Halley)
+MX-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 MX-10734,2032-09-23,53·340 BTR,birth,1,Born (MX)
 MX-10734,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 MX-10734,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-088
@@ -4551,12 +4638,15 @@ NG-0001,2049-04-09,36·172 BTR,birth,1,Born (NG)
 NG-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-030
 NG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, photometry (Halley)"
 NG-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+NG-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NG-0002,2032-07-07,53·262 BTR,birth,1,Born (NG)
 NG-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-031
 NG-0002,2085-08-15,0·300 ATR,work,1,Post: Navigator of the Seam Lodge (Halley)
 NG-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 249 745 500 Kr, ship down payment 40 %: Halyard (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
 NG-0002,2085-09-03,0·319 ATR,money,2,"Large transaction: 1 306 390 274 Kr, founding capital: Irtysh Salvage & Tow. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kunle Oyelaran (witness)."
 NG-0002,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+NG-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+NG-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 NG-0003,2050-07-30,35·284 BTR,birth,1,Born (NG)
 NG-0003,2084-10-19,0·000 ATR,relations,1,Rivalry with Chidi Okafor
 NG-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-002
@@ -4564,27 +4654,35 @@ NG-0003,2085-08-15,0·300 ATR,work,1,"Post: Navigation, tables (Halley)"
 NG-0003,2085-08-29,0·314 ATR,health,1,"Illness, 5 days off duty, until 0·319 ATR"
 NG-0003,2085-08-29,0·314 ATR,decision,1,"Faced a choice, “Strange symptoms”. The answer: see the doctor."
 NG-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+NG-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NG-0004,2047-09-20,38·336 BTR,birth,1,Born (NG)
 NG-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 NG-0004,2085-08-15,0·300 ATR,work,1,Post: Sensors (Halley)
 NG-0004,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+NG-0004,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NG-0005,2047-01-02,38·075 BTR,birth,1,Born (NG)
 NG-0005,2084-10-19,0·000 ATR,relations,1,Rivalry with Adaeze Nwosu
 NG-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-032
 NG-0005,2085-08-15,0·300 ATR,work,1,"Post: Physiologist, effects of the crossing on the body (Halley)"
 NG-0005,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+NG-0005,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NG-0006,2037-09-14,48·330 BTR,birth,1,Born (NG)
 NG-0006,2084-10-19,0·000 ATR,relations,1,Became friends with Clara Bautista
 NG-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-011
 NG-0006,2085-08-15,0·300 ATR,work,1,Post: First officer (Halley)
 NG-0006,2085-09-02,0·318 ATR,money,2,"Large transaction: 12 578 433 Kr, working capital (3 instalments): Bowline. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Anselm Okwu (witness)."
+NG-0006,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+NG-0006,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 NG-0007,2056-01-27,29·100 BTR,birth,1,Born (NG)
 NG-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-028
 NG-0007,2085-08-15,0·300 ATR,work,1,Post: Supplies and rations (Halley)
+NG-0007,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+NG-0007,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 NG-0008,2056-08-23,29·309 BTR,birth,1,Born (NG)
 NG-0008,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-040
 NG-0008,2085-08-15,0·300 ATR,work,1,"Post: Senior guard, records guard (Halley)"
 NG-0008,2085-08-23,0·308 ATR,family,1,Birthday party
+NG-0008,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NG-14496,2047-09-25,38·341 BTR,birth,1,Born (NG)
 NG-14496,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NG-14496,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-682
@@ -4638,11 +4736,14 @@ NL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-033
 NL-0001,2085-08-15,0·300 ATR,work,1,"Post: Student, physics (Halley)"
 NL-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 147 610 Kr, port shop opening stock: fresh food 1 500 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Pieter Lund (witness)."
 NL-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+NL-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NL-0002,2039-08-04,46·289 BTR,birth,1,Born (NL)
 NL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-012
 NL-0002,2085-08-15,0·300 ATR,work,1,Post: Ship's doctor (Halley)
 NL-0002,2085-09-02,0·318 ATR,health,3,"Wounded: explosion in the medbay, aboard the UNS Halley; off duty until 0·357 ATR"
 NL-0002,2085-09-03,0·319 ATR,award,2,Decorated for wounds
+NL-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+NL-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 NL-10109,2048-09-09,37·326 BTR,birth,1,Born (NL)
 NL-10109,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-10109,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-571
@@ -4748,16 +4849,20 @@ NO-0001,2042-10-10,43·356 BTR,birth,1,Born (NO)
 NO-0001,2084-10-19,0·000 ATR,relations,1,Mentor and student: Jerzy Banach
 NO-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-008
 NO-0001,2085-08-15,0·300 ATR,work,1,Post: Probe communications (Halley)
+NO-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NO-0002,2031-06-04,54·228 BTR,birth,1,Born (NO)
 NO-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-001
 NO-0002,2085-08-15,0·300 ATR,work,1,Post: Captain of the Halley
 NO-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 NO-0002,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 486 382 Kr, printed parts: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
 NO-0002,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
+NO-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 NO-0003,2040-07-19,45·274 BTR,birth,1,Born (NO)
 NO-0003,2084-10-19,0·000 ATR,relations,1,Became friends with Birgit Roos
 NO-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-013
 NO-0003,2085-08-15,0·300 ATR,work,1,"Post: Engineer, reactor (Halley)"
+NO-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+NO-0003,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 NO-15911,2047-08-26,38·311 BTR,birth,1,Born (NO)
 NO-15911,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NO-15911,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-242
@@ -4789,6 +4894,8 @@ PE-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 238 005 Kr, sales: 2 3
 PE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Invest savings in a company”. The answer: invest most."
 PE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Torres (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Rafael Quispe (witness)."
 PE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+PE-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+PE-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 PE-11622,2049-04-30,36·193 BTR,birth,1,Born (PE)
 PE-11622,2085-09-15,0·331 ATR,arrival,2,Entered the registers at Lagrange Yards
 PE-11622,2085-09-15,0·331 ATR,home,1,Quarters assigned: Lagrange Y3-L1-225
@@ -4862,6 +4969,7 @@ PH-15507,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-269
 PH-15507,2085-09-02,0·318 ATR,work,1,Post: Office clerk (Lagrange Yards)
 PH-21503,2074-09-19,11·335 BTR,birth,1,Born (PH)
 PH-21503,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-626
+PH-21503,2085-09-19,0·335 ATR,family,1,Birthday party
 PH-23794,2050-12-22,34·064 BTR,birth,1,Born (PH)
 PH-23794,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 PH-23794,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-272
@@ -4932,12 +5040,15 @@ PK-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-035
 PK-0001,2085-08-15,0·300 ATR,work,1,Post: Time offset analysis (Halley)
 PK-0001,2085-09-07,0·323 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Noor Siddiqui (witness)."
 PK-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+PK-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PK-0002,2044-11-21,40·033 BTR,birth,1,Born (PK)
 PK-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-014
 PK-0002,2085-08-15,0·300 ATR,work,1,"Post: Life support, air and water (Halley)"
+PK-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PK-0003,2050-10-24,34·005 BTR,birth,1,Born (PK)
 PK-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-037
 PK-0003,2085-08-15,0·300 ATR,work,1,"Post: Lieutenant, security officer (Halley)"
+PK-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PK-34229,2060-02-05,25·109 BTR,birth,1,Born (PK)
 PK-34229,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PK-34229,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-021
@@ -4986,36 +5097,45 @@ PL-0001,2044-03-20,41·153 BTR,birth,1,Born (PL)
 PL-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-036
 PL-0001,2085-08-15,0·300 ATR,work,1,"Post: Astronomer, Rift observations (Halley)"
 PL-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+PL-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+PL-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 PL-0002,2039-02-03,46·107 BTR,birth,1,Born (PL)
 PL-0002,2084-10-19,0·000 ATR,relations,1,Became friends with Tamsin Okoro
 PL-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-009
 PL-0002,2085-08-15,0·300 ATR,work,1,Post: Head of probes (Halley)
 PL-0002,2085-08-31,0·316 ATR,money,2,"Large transaction: 300 000 000 Kr, share capital: Hayabusa Belt Mining. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
+PL-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-0003,2056-05-31,29·225 BTR,birth,1,Born (PL)
 PL-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-037
 PL-0003,2085-08-15,0·300 ATR,work,1,Post: Paper copies of the record (Halley)
 PL-0003,2085-08-24,0·309 ATR,money,2,"Large transaction: 3 000 000 Kr, share capital: Harlow Print Works L1. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
 PL-0003,2085-09-02,0·318 ATR,money,2,"Large transaction: 56 605 800 Kr, port shop opening stock: spare parts 30 000 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marta Kowalczyk (witness)."
 PL-0003,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+PL-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-0004,2029-02-01,56·105 BTR,birth,1,Born (PL)
 PL-0004,2084-10-19,0·000 ATR,relations,1,Mentor and student: Anders Vik
 PL-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-015
 PL-0004,2085-08-15,0·300 ATR,work,1,Post: Chief engineer (Halley)
+PL-0004,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-0005,2035-11-17,49·029 BTR,birth,1,Born (PL)
 PL-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-029
 PL-0005,2085-08-15,0·300 ATR,work,1,"Post: Hull, welding (Halley)"
+PL-0005,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-0006,2058-05-20,27·213 BTR,birth,1,Born (PL)
 PL-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-030
 PL-0006,2085-08-15,0·300 ATR,work,1,"Post: Steward, living decks (Halley)"
+PL-0006,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-0007,2057-03-11,28·143 BTR,birth,1,Born (PL)
 PL-0007,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-031
 PL-0007,2085-08-15,0·300 ATR,work,1,Post: Assistant engineer (Halley)
 PL-0007,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 139 176 Kr, sales: 65 978 kg of hydrogen. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Tomasz Gajda (witness)."
+PL-0007,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-0008,2042-04-23,43·186 BTR,birth,1,Born (PL)
 PL-0008,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-001
 PL-0008,2085-08-15,0·300 ATR,work,1,"Post: Captain, commander of the Defense detachment (Halley)"
 PL-0008,2085-09-01,0·317 ATR,money,2,"Large transaction: 137 172 Kr, sales: 3 × radiation-absorbing suit. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
 PL-0008,2085-09-02,0·318 ATR,money,2,"Large transaction: 240 741 000 Kr, ship down payment 40 %: Bowline (Light Freighter, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Zofia Dąbrowska (witness)."
+PL-0008,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PL-10808,2035-05-14,50·207 BTR,birth,1,Born (PL)
 PL-10808,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Suiren
 PL-10808,2085-08-22,0·307 ATR,home,1,Quarters assigned: Suiren D6-009
@@ -5153,6 +5273,7 @@ PY-0001,2049-06-10,36·234 BTR,birth,1,Born (PY)
 PY-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-032
 PY-0001,2085-08-15,0·300 ATR,work,1,Post: Onboard equipment technician (Halley)
 PY-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 866 667 600 Kr, ship down payment 40 %: Lantern (Passenger Packet, New build). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Carlos Benítez (witness)."
+PY-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 PY-65377,2054-11-17,30·029 BTR,birth,1,Born (PY)
 PY-65377,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 PY-65377,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-026
@@ -5166,19 +5287,25 @@ RU-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-038
 RU-0001,2085-08-15,0·300 ATR,work,1,Post: Reactor physics (Halley)
 RU-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 312 200 Kr, print shop staff: 2 677 kg. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Dmitri Volkov (witness)."
 RU-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+RU-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+RU-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 RU-0002,2041-07-07,44·261 BTR,birth,1,Born (RU)
 RU-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-016
 RU-0002,2085-08-15,0·300 ATR,work,1,Post: Communications (Halley)
 RU-0002,2085-09-02,0·318 ATR,money,2,"Large transaction: 46 826 811 Kr, working capital (3 instalments): Mainstay. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nikolai Petrov (witness)."
+RU-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+RU-0002,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 RU-0003,2054-05-15,31·208 BTR,birth,1,Born (RU)
 RU-0003,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-041
 RU-0003,2085-08-15,0·300 ATR,work,1,Post: Corporal (Halley)
 RU-0003,2085-09-03,0·319 ATR,money,2,"Large transaction: 646 875 000 Kr, ship purchase in cash: Kristoffersen (Orbital Tug). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Nadia Volkova (witness)."
+RU-0003,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 RU-0006,2037-10-28,47·009 BTR,birth,1,Born (RU)
 RU-0006,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard the UNS Halley
 RU-0006,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-043b
 RU-0006,2085-08-15,0·300 ATR,work,1,"Post: Watch leader, Wardens of the Order (Halley)"
 RU-0006,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+RU-0006,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 RU-22987,2074-04-27,11·190 BTR,birth,1,Born (RU)
 RU-22987,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 RU-22987,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-104
@@ -5263,11 +5390,14 @@ SE-0001,2085-09-01,0·317 ATR,decision,2,"Faced a choice, “Unexpected money (i
 SE-0001,2085-09-02,0·318 ATR,money,2,"Large transaction: 896 227 200 Kr, ship down payment 40 %: Mainstay (Slow Freighter, Mid-life). Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 SE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from Earth: 4.6 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Beatrix Lindqvist (witness)."
 SE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+SE-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+SE-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 SE-0002,2052-12-01,32·043 BTR,birth,1,Born (SE)
 SE-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Aisha Rahman
 SE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-033
 SE-0002,2085-08-15,0·300 ATR,work,1,Post: Water recovery (Halley)
 SE-0002,2085-09-08,0·324 ATR,money,2,"Large transaction: 442 856 Kr, steel from Earth: 4.5 t. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Emil Strand (witness)."
+SE-0002,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 SE-14219,2077-01-12,8·085 BTR,birth,1,Born (SE)
 SE-14219,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-557
 SE-15377,2045-05-12,40·205 BTR,birth,1,Born (SE)
@@ -5384,6 +5514,7 @@ SG-0001,2085-08-15,0·300 ATR,work,1,"Post: Astrophysicist, telescopes (Halley)"
 SG-0001,2085-08-31,0·316 ATR,money,2,"Large transaction: 500 000 000 Kr, share capital: Lagrange Yards Operations. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 SG-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 225 937 Kr, sales: 623 kg of spare parts. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Mei-Ling Tran (witness)."
 SG-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
+SG-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 SG-11603,2034-10-12,51·358 BTR,birth,1,Born (SG)
 SG-11603,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 SG-11603,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-030
@@ -5410,6 +5541,8 @@ SG-49553,2034-01-18,51·091 BTR,birth,1,Born (SG)
 SG-49553,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SG-49553,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-326
 SG-49553,2085-09-02,0·318 ATR,work,1,Post: Security officer (Lagrange Yards)
+SG-49553,2085-09-19,0·335 ATR,health,1,"Illness, 3 days off duty, until 0·338 ATR"
+SG-49553,2085-09-19,0·335 ATR,decision,1,"Faced a choice, “Strange symptoms”. The answer: see the doctor."
 SG-57217,2062-12-05,22·047 BTR,birth,1,Born (SG)
 SG-57217,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 SG-57217,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-033
@@ -5490,6 +5623,7 @@ SHIP-HALLEY,2085-09-03,0·319 ATR,failure,1,Repaired: Medbay
 SHIP-HALLEY,2085-09-16,0·332 ATR,record,2,Equipment failure in the water store. Damage: Water store (light).
 SHIP-HALLEY,2085-09-16,0·332 ATR,failure,1,Failure: Water store
 SHIP-HALLEY,2085-09-16,0·332 ATR,failure,1,Repaired: Water store
+SHIP-HALLEY,2085-09-19,0·335 ATR,flight,2,Arrived at the Rift
 SHIP-HALLEY-S1,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALLEY-S2,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 SHIP-HALYARD,2085-09-02,0·318 ATR,arrival,2,Entered service
@@ -5545,6 +5679,7 @@ SHIP-MERIDIAN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-MERIDIAN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 8 people"
 SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,"Large transaction: 16 223 257 Kr, loan instalment: ship loan. Signed on Earth."
 SHIP-MERIDIAN,2085-09-01,0·317 ATR,money,2,"Large transaction: 6 768 750 Kr, parts and wear: 3 750 kg × 1 805 Kr/kg, Meridian. Signed on Earth."
+SHIP-MERIDIAN,2085-09-19,0·335 ATR,flight,2,Flight to Lassell Station
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,2,Entered service
 SHIP-MERLIN,2085-08-22,0·307 ATR,arrival,1,Registered: ship (Kestrel Deep Capital)
 SHIP-MERLIN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 4 people"
@@ -5636,6 +5771,8 @@ SN-0001,2048-10-05,37·352 BTR,birth,1,Born (SN)
 SN-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-034
 SN-0001,2085-08-15,0·300 ATR,work,1,"Post: Hull, seals (Halley)"
 SN-0001,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
+SN-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+SN-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
 SN-21980,2061-03-16,24·148 BTR,birth,1,Born (SN)
 SN-21980,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 SN-21980,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-034
@@ -5899,6 +6036,7 @@ STN-59798,2085-09-15,0·331 ATR,money,2,"Large transaction: 1 890 000 Kr, foundi
 STN-59798,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Hana Staňková (witness)."
 STN-59798,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 STN-59798,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
+STN-59798,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -5945,6 +6083,7 @@ TR-86761,2085-09-02,0·318 ATR,work,1,Post: Design and configuration engineer (L
 TW-0001,2045-07-08,40·262 BTR,birth,1,Born (TW)
 TW-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-035
 TW-0001,2085-08-15,0·300 ATR,work,1,Post: Cook (Halley)
+TW-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 TW-11923,2041-12-25,43·067 BTR,birth,1,Born (TW)
 TW-11923,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 TW-11923,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-604
@@ -6220,6 +6359,7 @@ US-68148,2041-08-10,44·295 BTR,birth,1,Born (US)
 US-68148,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-68148,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-128
 US-68148,2085-09-09,0·325 ATR,work,1,Post: Canteen server (Varnholt L1 Exchange)
+US-68148,2085-09-19,0·335 ATR,health,1,"Injury, 6 days off duty, until 0·341 ATR"
 US-69129,2051-06-20,34·244 BTR,birth,1,Born (US)
 US-69129,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-69129,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D7-002
@@ -6315,6 +6455,7 @@ US-93869,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 US-93869,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 US-93869,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hydrogen 1 605 kg for Saiga. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rosa Aguilar (witness)."
 US-93869,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
+US-93869,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
@@ -6426,6 +6567,7 @@ VN-97391,2085-09-09,0·325 ATR,work,1,Post: Laboratory safety officer (Varnholt 
 ZA-0001,2044-06-04,41·229 BTR,birth,1,Born (ZA)
 ZA-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-002
 ZA-0001,2085-08-15,0·300 ATR,work,1,Post: Geophysics (Halley)
+ZA-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 ZA-16782,2028-12-26,56·068 BTR,birth,1,Born (ZA)
 ZA-16782,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 ZA-16782,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-139
