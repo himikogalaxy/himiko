@@ -99,7 +99,7 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .gx-droga li::after{left:26px;right:10px;top:6px;bottom:auto;width:auto;height:1px}}
 .gx a{color:var(--gold-bright);text-underline-offset:3px}
 /* CO NOWEGO na stronie głównej (P307, Z444): trzy zdania i wejście do całości */
-.hk-nowe{border:1px solid var(--line-gold);border-left:3px solid var(--gold);background:rgba(20,13,6,.72);padding:16px 18px 14px;margin:0 0 26px;color:var(--cream)}.hk-nowe h2{font-size:1.2rem;letter-spacing:.05em;margin:4px 0 8px}
+.hk-nowe{border:1px solid var(--line-gold);border-left:3px solid var(--gold);background:rgba(20,13,6,.72);padding:16px 18px 14px;margin:34px 0 26px;color:var(--cream)}.hk-nowe h2{font-size:1.2rem;letter-spacing:.05em;margin:4px 0 8px}
 .hk-nowe .hk-nowe-okres{margin:0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.16em;color:var(--gold)}.hk-nowe p{margin:0 0 .5em;line-height:1.5;font-size:1.06rem}
 .hk-nowe button{all:unset;cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.16em;color:var(--gold-bright);padding:10px 0;min-height:24px}.hk-nowe button:hover,.hk-nowe button:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .hk-fikcja{font-size:.98rem;color:var(--muted-dark)}.hk-fikcja button{all:unset;cursor:pointer;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px;padding:8px 0}.hk-fikcja button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
@@ -1275,7 +1275,7 @@ img{max-width:100%}
 .tl-dzien:focus-visible{outline:2px solid var(--gold-bright)}
 </style>
 <style id="hk-og-css">
-.og{position:relative;margin:14px 0 26px;padding:0;border:1px solid var(--line-gold);background:#0c0906;color:var(--cream)}
+.og{position:relative;margin:0 0 26px;padding:0;border:1px solid var(--line-gold);background:#0c0906;color:var(--cream)}
 .og-tasma{display:grid;touch-action:pan-y}
 .og-k{grid-area:1/1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:264px;visibility:hidden;opacity:0;transition:opacity .9s ease,visibility 0s .9s}
 .og-k.og-teraz{visibility:visible;opacity:1;transition:opacity .9s ease}
@@ -1299,6 +1299,33 @@ img{max-width:100%}
 .og-str .og-koniec{padding:12px 14px;border:1px solid #e08a78;color:#f6cdbf}
 .og-dol{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
 .og-drogi{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+<style id="hk-bn-css">
+.bn{max-width:970px;margin:30px auto;padding:0}
+.bn-p{border:1px solid var(--line-gold,#6b5226);background:#0c0906;padding:8px}
+.bn-znak{display:block;margin:0 0 8px;padding:0 2px;font:600 .75rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;color:#9fd0f5}.bn-himiko .bn-znak{color:var(--gold-bright,#f0d283)}
+.bn a{display:block}.bn a:focus-visible{outline:2px solid var(--gold-bright,#f0d283);outline-offset:3px}
+.bn img{display:block;width:100%;height:auto;aspect-ratio:1940/500;object-fit:cover}
+@media(max-width:699px){.bn img{aspect-ratio:1200/750}}
+</style>
+<style id="hk-pt-css">
+.pty{background:#f3e7d3;color:#2a1512}
+.pty-gora{position:relative;padding:44px 20px 40px;text-align:center;color:#fff3e0;background:repeating-conic-gradient(from 0deg at 50% 210px,rgba(255,150,110,.12) 0 6deg,transparent 6deg 15deg),radial-gradient(75% 95% at 50% 210px,#d8342d,#a91619 50%,#5d090d);border-bottom:8px solid #6a7684}
+.pty-gora img{display:block;width:min(300px,64vw);height:auto;margin:0 auto 22px}
+.pty-gora h1{margin:0;font:700 clamp(2.5rem,9vw,4.4rem)/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#fff3e0;text-shadow:0 3px 0 #4a0709}
+.pty-gora .pty-od{margin:10px 0 0;font:600 1.1rem/1.4 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffe3bd}
+.pty-gora .pty-haslo{max-width:24ch;margin:26px auto 0;font:600 clamp(1.5rem,5vw,2.1rem)/1.15 "Barlow Condensed",sans-serif;color:#ffd566}
+.pty-tresc{max-width:700px;margin:0 auto;padding:38px 20px 20px}
+.pty-tresc section{padding:0 0 26px}
+.pty-tresc h2{margin:0 0 8px;font:700 1.75rem/1.15 "Barlow Condensed",sans-serif;letter-spacing:.02em;color:#a01418;text-transform:none}
+.pty-tresc p{margin:0;font-size:1.2rem;line-height:1.6;color:#2a1512}
+.pty-tresc p a{color:#a01418;text-underline-offset:3px}
+.pty-stopka{max-width:700px;margin:0 auto;padding:18px 20px 44px;border-top:3px solid #a01418}
+.pty-stopka p{margin:0 0 18px;font-size:1.05rem;line-height:1.5;color:#5b3f38}
+.pty-guziki{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pty-guziki a,.pty .pty-guziki button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #a01418;background:#a01418;color:#fff3e0;font:600 1.05rem/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-decoration:none}
+.pty-guziki a:hover,.pty .pty-guziki button:hover{background:#7d0d11}.pty-guziki a:focus-visible{outline:3px solid #2a1512;outline-offset:3px}
+.door-partia{background:#a91619;border:1px solid #6b0c10;color:#fff3e0;text-decoration:none}.door-partia img{width:96px;height:96px}.door-partia .id-tag,.door-partia .id-go{color:#ffd566}.door-partia .id-sub{color:#ffe3bd}.door-partia strong{color:#fff3e0}
 </style>
 <style id="hk-menu">@media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase}</style>
 <style>
@@ -1617,7 +1644,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .hk-sh-gl body:has(#home-view:not([hidden])) .gnav .gnav-share{display:inline-flex;order:-1;margin:0 auto 0 0}.hk-sh-gl body:has(#home-view:not([hidden])) .gnav-share span{display:inline}
 html:not(.hk-sh-gl) body:has(#home-view:not([hidden])) :is(.gnav-share,.d-share,.hk-sh-pas){display:none!important}
 
-body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,body:has(#film-view,#post-view) .hk-sh-pas,body:has(#home-view:not([hidden])) .hk-sh-pas{display:none}
+body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,body:has(#film-view,#post-view,#partia-view,#ogloszenie-view) .hk-sh-pas,body:has(#home-view:not([hidden])) .hk-sh-pas{display:none}
 
 .hk-post .ps{display:flex;border-top:1px solid rgba(255,255,255,.14)}.hk-post .ps .hk-sh.hk-sh{flex:1;min-height:52px;border:0;background:none;color:#cfe0ff;font:600 1rem/1 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.02em}.hk-post .ps .hk-sh.hk-sh:hover{background:rgba(255,255,255,.07)}.hk-post .ps .hk-sh.hk-sh:focus-visible{outline-offset:-3px}
 .hk-postp{padding:26px 12px 40px;background:#071129}.hk-post h1{margin:0 0 .5em;color:#fff;font:600 22px/1.3 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:0}
@@ -1662,7 +1689,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
   bez.znak=znak;
   bez.ma=function(q,t){return bez(q).split(/\s+/).every(function(w){return t.indexOf(w)>=0})};
   return bez})();</script><style id="hk-szukaj-css">.gnav-search{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:center;flex:none;margin-left:auto;min-height:38px;padding:8px 12px;cursor:pointer;text-decoration:none;font:600 max(var(--hk-min,0px),.72rem) "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;color:#efe3c8;background:rgba(36,23,8,.55);border:1px solid rgba(201,164,92,.35);border-radius:0;box-shadow:none}.gnav-search svg{color:#f0d48a;flex:none}.gnav-search:hover,.gnav-search:focus-visible{border-color:#f0d48a;color:#f0d48a}.gnav-search~.gnav-burger{margin-left:0}.gnav-links~.gnav-search{margin-left:auto}@media(min-width:1180px){.gnav-links~.gnav-search{margin-left:8px}}@media(max-width:760px){.gnav-search{padding:8px 10px;min-height:40px}.gnav-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}</style>
-<script id="hk-adr">var HK_ADR={"prologue-1": "prologue-the-chroniclers-preface.html", "prologue-2": "prologue-the-fog.html", "prologue-3": "prologue-the-week-of-silence.html", "prologue-4": "prologue-the-cold-archives-and-the-named-net.html", "prologue-5": "prologue-the-age-of-charters-the-forties.html", "prologue-6": "prologue-the-age-of-charters-the-fifties.html", "prologue-7": "prologue-the-hollow-states.html", "prologue-8": "prologue-the-last-race.html", "book-one-1": "book-one-a-note-before-the-years.html", "book-one-2": "book-one-year-zero.html", "book-one-3": "book-one-year-one.html", "book-one-4": "book-one-year-two.html", "book-one-5": "book-one-year-three.html", "book-one-6": "book-one-year-four.html", "book-one-7": "book-one-year-five.html", "book-one-8": "book-one-year-six.html", "book-one-9": "book-one-year-seven.html", "book-one-10": "book-one-year-eight.html", "book-one-11": "book-one-year-nine.html", "book-one-12": "book-one-year-ten.html", "elias": "elias-marden.html", "marit": "marit-solheim.html", "ilka": "ilka-varga.html", "tobias": "tobias-wren.html", "halley": "uns-halley.html", "road": "the-road-to-the-seam.html", "dust": "the-light-behind-the-dust.html", "monday": "the-week-without-a-monday.html", "evening": "the-first-evening.html"}</script><script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="hk-adr">var HK_ADR={"prologue-1": "prologue-the-chroniclers-preface.html", "prologue-2": "prologue-the-fog.html", "prologue-3": "prologue-the-week-of-silence.html", "prologue-4": "prologue-the-cold-archives-and-the-named-net.html", "prologue-5": "prologue-the-age-of-charters-the-forties.html", "prologue-6": "prologue-the-age-of-charters-the-fifties.html", "prologue-7": "prologue-the-hollow-states.html", "prologue-8": "prologue-the-last-race.html", "book-one-1": "book-one-a-note-before-the-years.html", "book-one-2": "book-one-year-zero.html", "book-one-3": "book-one-year-one.html", "book-one-4": "book-one-year-two.html", "book-one-5": "book-one-year-three.html", "book-one-6": "book-one-year-four.html", "book-one-7": "book-one-year-five.html", "book-one-8": "book-one-year-six.html", "book-one-9": "book-one-year-seven.html", "book-one-10": "book-one-year-eight.html", "book-one-11": "book-one-year-nine.html", "book-one-12": "book-one-year-ten.html", "elias": "elias-marden.html", "marit": "marit-solheim.html", "ilka": "ilka-varga.html", "tobias": "tobias-wren.html", "halley": "uns-halley.html", "road": "the-road-to-the-seam.html", "dust": "the-light-behind-the-dust.html", "monday": "the-week-without-a-monday.html", "evening": "the-first-evening.html"}</script><script>try{if(parent!==window&&parent.HK_RADIO_OKNO)window.goatcounter={allow_frame:true}}catch(e){}</script><script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="icon" type="image/png" href="assets/zakon_ikona.png">
 <style id="hk-min">:root{--hk-min:12px}:where(small,sub,sup){font-size:max(12px,.8333em)}</style><style id="hk-wym">:where(img[data-wym]){width:auto;height:auto}</style></head>
 <body><div id="hk-budowa" role="region" aria-label="Under construction" style="display:flex;align-items:center;justify-content:center;gap:12px;padding:7px 14px;background:linear-gradient(180deg,#f4e7c9,#e4d0a6);color:#3b2412;border-bottom:3px solid #8f1d1d;font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:.82rem;font-weight:600;letter-spacing:.32em;text-transform:uppercase;line-height:1.2;position:relative;z-index:70"><img src="assets/zakon_lak_64.png" alt="" width="32" height="32" style="width:32px;height:32px;flex:none;filter:drop-shadow(0 1px 1.5px rgba(60,30,10,.5))"><span>Under construction</span><script>(function(){if(/(^|[#&])embed(&|$)/.test(location.hash)){document.getElementById("hk-budowa").remove();return}function g(){var e=document.getElementById("hk-budowa"),b=document.body;if(e&&b&&b.firstChild!==e)b.insertBefore(e,b.firstChild)}document.addEventListener("DOMContentLoaded",function(){g();setTimeout(g,0)});window.addEventListener("load",g)})()</script></div>
@@ -1821,7 +1848,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
     </nav>
     <div class="sep" aria-hidden="true"><span>✦</span></div>
     <form class="hk-szukaj" id="hk-szukaj" role="search"><input type="search" enterkeyhint="search" placeholder="Search the whole site…" aria-label="Search the whole site"><button class="sz-go" type="submit">SEARCH</button></form>
-    <section class="og og-kilka" aria-label="Announcements"><div class="og-tasma"><article class="og-k og-teraz"><div class="og-ob"><img src="assets/ogloszenie_muzycy.jpg" width="1100" height="619" style="object-position:86% 60%" alt="A small astronaut lamp throwing green lasers and violet light into the night" decoding="async"></div><div class="og-t"><span class="og-skad og-real">From the real world</span><h2>Concord Radio is looking for musicians</h2><p>Your music on the air in the world of Himiko, under your own name.</p><a class="og-d" href="concord-radio-is-looking-for-musicians.html" aria-label="READ MORE: Concord Radio is looking for musicians">READ MORE →</a></div></article><article class="og-k"><div class="og-ob"><img src="assets/ogloszenie_blad.jpg" width="1100" height="619" style="object-position:50% 45%" alt="A golden star shining through clouds of dark dust" decoding="async"></div><div class="og-t"><span class="og-skad og-real">From the real world</span><h2>Found a mistake? Tell us</h2><p>A wrong date, a broken link, a sentence that makes no sense: we want to know.</p><a class="og-d" href="found-a-mistake-tell-us.html" aria-label="READ MORE: Found a mistake? Tell us">READ MORE →</a></div></article><article class="og-k"><div class="og-ob"><img src="assets/ogloszenie_rekruci.jpg" width="1100" height="619" style="object-position:50% 45%" alt="The city of Shackleton on the Moon: round grey roofs on pale ground beside a dark crater" decoding="async"></div><div class="og-t"><span class="og-skad og-himiko">From the world of Himiko</span><h2>Bound beyond the inner system?</h2><p>The Lunar Recruitment Center in Shackleton is where the long road begins.</p><a class="og-d" href="bound-beyond-the-inner-system.html" aria-label="READ MORE: Bound beyond the inner system?">READ MORE →</a></div></article></div><div class="og-st"><button type="button" class="og-wstecz" aria-label="Previous announcement">←</button><span>1 / 3</span><button type="button" class="og-dalej" aria-label="Next announcement">→</button></div></section>
+    <div class="sep" aria-hidden="true"><span>✦</span></div><section class="og og-kilka" aria-label="Announcements"><div class="og-tasma"><article class="og-k og-teraz"><div class="og-ob"><img src="assets/ogloszenie_muzycy.jpg" width="1100" height="619" style="object-position:86% 60%" alt="A small astronaut lamp throwing green lasers and violet light into the night" decoding="async"></div><div class="og-t"><span class="og-skad og-real">From the real world</span><h2>Concord Radio is looking for musicians</h2><p>Your music on the air in the world of Himiko, under your own name.</p><a class="og-d" href="concord-radio-is-looking-for-musicians.html" aria-label="READ MORE: Concord Radio is looking for musicians">READ MORE →</a></div></article><article class="og-k"><div class="og-ob"><img src="assets/ogloszenie_blad.jpg" width="1100" height="619" style="object-position:50% 45%" alt="A golden star shining through clouds of dark dust" decoding="async"></div><div class="og-t"><span class="og-skad og-real">From the real world</span><h2>Found a mistake? Tell us</h2><p>A wrong date, a broken link, a sentence that makes no sense: we want to know.</p><a class="og-d" href="found-a-mistake-tell-us.html" aria-label="READ MORE: Found a mistake? Tell us">READ MORE →</a></div></article><article class="og-k"><div class="og-ob"><img src="assets/ogloszenie_rekruci.jpg" width="1100" height="619" style="object-position:50% 45%" alt="The city of Shackleton on the Moon: round grey roofs on pale ground beside a dark crater" decoding="async"></div><div class="og-t"><span class="og-skad og-himiko">From the world of Himiko</span><h2>Bound beyond the inner system?</h2><p>The Lunar Recruitment Center in Shackleton is where the long road begins.</p><a class="og-d" href="bound-beyond-the-inner-system.html" aria-label="READ MORE: Bound beyond the inner system?">READ MORE →</a></div></article></div><div class="og-st"><button type="button" class="og-wstecz" aria-label="Previous announcement">←</button><span>1 / 3</span><button type="button" class="og-dalej" aria-label="Next announcement">→</button></div></section>
     <h2 class="kf-gl"><span>See the World</span></h2>
     <nav class="kf-siatka" style="--d:6;--m:3" aria-label="See the World">
       <button class="kf kf-duzy" type="button" data-page="kosmoradar"><img class="kf-ob" loading="lazy" decoding="async" src="assets/kafel_kosmoradar.svg" width="1060" height="600" style="object-position:50% 30%" alt="">
@@ -1839,6 +1866,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
     </nav>
     
     <section class="hk-nowe" aria-label="What is new"><p class="hk-nowe-okres">0·329–0·335 ATR</p><h2>What is new</h2><p>The UNS Halley has arrived at the Rift (0·335 ATR).</p><p>0·334 ATR, PSV Itokawa: a heavy failure of the radiators.</p><p>0·332 ATR, the UNS Halley: Equipment failure in the water store. Damage: Water store (light).</p><button type="button" data-page="news">THE WHOLE WEEK →</button></section>
+<aside class="bn bn-himiko" aria-label="Advertisement · From the world of Himiko"><div class="bn-p"><span class="bn-znak">Advertisement · From the world of Himiko</span><a href="mikono-party-lagrange-branch.html"><picture><source media="(max-width:699px)" srcset="assets/baner_mikono_telefon.jpg" width="1200" height="750"><img loading="lazy" decoding="async" src="assets/baner_mikono_szeroki.jpg" width="1940" height="500" alt="Billboard of the Mikono Party: three raised hands above riveted steel, and the words “The hands that build the ships should own the yard”"></picture></a></div></aside>
     <section class="kf-reszta" aria-labelledby="kf-rt"><h2 id="kf-rt">Everything else</h2><nav aria-label="Everything else"><button type="button" data-page="deneb">Planet Deneb</button><button type="button" data-page="tech">Tech Tree</button><button type="button" data-page="devices">Devices</button><button type="button" data-page="goals">Life goals</button><button type="button" data-page="families">Family files</button><button type="button" data-page="companies">Company files</button><button type="button" data-page="institutions">Institutions</button><button type="button" data-page="secrets">Secrets</button><button type="button" data-page="archive">The Warm Archive</button><button type="button" data-page="units">Units</button><button type="button" data-page="records">Records</button><button type="button" data-page="glossary">Glossary</button><button type="button" data-page="contact">Contact</button><button type="button" data-page="sitemap">Site map</button></nav></section>
   </div>
 </div>
@@ -1960,7 +1988,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
     </div>
     <div class="wa-stats">
       <div class="wa-stat"><div class="v">1387</div><div class="l">PEOPLE ALIVE</div></div>
-      <div class="wa-stat"><div class="v">525</div><div class="l">UNITS</div></div>
+      <div class="wa-stat"><div class="v">527</div><div class="l">UNITS</div></div>
       <div class="wa-stat"><div class="v">35</div><div class="l">SHIPS &amp; CRAFT</div></div>
       <div class="wa-stat"><div class="v">13</div><div class="l">FACTIONS</div></div>
       <div class="wa-stat"><div class="v">158</div><div class="l">TECHNOLOGIES</div></div>
@@ -1987,7 +2015,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
       <span class="md-text">
         <span class="md-tag">THE LIVING ENGINE</span>
         <strong>How the Archive counts</strong>
-        <span class="md-sub">1387 people, 525 units, 35 ships, 158 technologies — counted with real physics.</span>
+        <span class="md-sub">1387 people, 527 units, 35 ships, 158 technologies — counted with real physics.</span>
       </span>
       <span class="md-go">OPEN →</span>
     </button>
@@ -2183,7 +2211,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
     <section class="b-sec">
       <p class="b-kicker">THE PROGRAMME IN NUMBERS</p>
       <h2>Counted, not estimated</h2>
-      <p class="sub">1387 people alive in the world, 35 ships and craft, 13 factions, 525 units, 158 technologies — the same count the Warm Archive keeps.</p>
+      <p class="sub">1387 people alive in the world, 35 ships and craft, 13 factions, 527 units, 158 technologies — the same count the Warm Archive keeps.</p>
       <div class="b-status" style="margin-top:0">
         <div class="b-stat"><div class="v">1387</div><div class="l">PEOPLE ALIVE</div></div>
         <div class="b-stat"><div class="v">35</div><div class="l">SHIPS &amp; CRAFT</div></div>
@@ -2530,6 +2558,8 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
       </span>
       <span class="id-go">OPEN →</span>
     </button>
+    <a class="inst-door door-partia" href="mikono-party-lagrange-branch.html"><img loading="lazy" decoding="async" src="assets/mikono_party.svg" width="96" height="96" alt=""><span class="id-text"><span class="id-tag">LAGRANGE YARDS</span><strong>Mikono Party</strong><span class="id-sub">The hands that build the ships should own the yard.</span></span><span class="id-go">OPEN →</span></a>
+<aside class="bn bn-himiko" aria-label="Advertisement · From the world of Himiko"><div class="bn-p"><span class="bn-znak">Advertisement · From the world of Himiko</span><a href="mikono-party-lagrange-branch.html"><picture><source media="(max-width:699px)" srcset="assets/baner_mikono_telefon.jpg" width="1200" height="750"><img loading="lazy" decoding="async" src="assets/baner_mikono_szeroki.jpg" width="1940" height="500" alt="Billboard of the Mikono Party: three raised hands above riveted steel, and the words “The hands that build the ships should own the yard”"></picture></a></div></aside>
 
     <h2 class="also-head">Also entered</h2>
     <p class="also-sub">Orders and powers of the age, each with its own page in the Registers. Their own doors, in their own colours, will stand here as their seals are kept.</p>
@@ -3161,7 +3191,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
       <li><button class="st-go" type="button" data-page="families">Family files</button> — every household: who belongs to it, where they live, its shared money month by month, family on Earth.</li>
       <li><button class="st-go" type="button" data-page="secrets">Secrets</button> — what people keep to themselves and their files do not say.</li>
       <li><button class="st-go" type="button" data-page="glossary">Glossary</button> — every word and abbreviation explained.</li>
-<li><button class="st-go" type="button" data-page="contact">Contact</button> — write to Andree, who makes all this.</li>    </ul>
+<li><button class="st-go" type="button" data-page="contact">Contact</button> — write to the administrator of this site.</li>    </ul>
     <h3 aria-level="2" style="margin-top:34px">Seals: what you can trust</h3>
     <ul class="st-map">
       <li><b>Sealed by the Order of Archivists</b> — the Books, the Apocrypha and the records. Written by a human, changed by nobody; true as far as the writer knew.</li>
@@ -3460,6 +3490,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
       <p>Repaired on a loader at Lassell Station: life support.</p>
       <p>Repaired on the UNS Halley: water store.</p>
     </section>
+<aside class="bn bn-himiko" aria-label="Advertisement · From the world of Himiko"><div class="bn-p"><span class="bn-znak">Advertisement · From the world of Himiko</span><a href="mikono-party-lagrange-branch.html"><picture><source media="(max-width:699px)" srcset="assets/baner_mikono_telefon.jpg" width="1200" height="750"><img loading="lazy" decoding="async" src="assets/baner_mikono_szeroki.jpg" width="1940" height="500" alt="Billboard of the Mikono Party: three raised hands above riveted steel, and the words “The hands that build the ships should own the yard”"></picture></a></div></aside>
     <section>
       <h3 aria-level="2">Read on</h3>
       <div class="gx-dalej">
@@ -3497,15 +3528,15 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
 
 <div id="contact-view" class="sub-view" hidden role="main">
   <div class="sub-top">
-    <div class="st-name"><strong>CONTACT</strong><span>WRITE TO ANDREE</span></div>
+    <div class="st-name"><strong>CONTACT</strong><span>SITE ADMINISTRATOR</span></div>
   </div>
   <div class="wrap" style="padding-top:44px">
     <div class="gx">
     <div class="sec-head">
       <p class="kicker" style="color:var(--gold)">OUTSIDE THE STORY</p>
-      <h2 aria-level="1">Contact</h2>
+      <h2 aria-level="1">Contact the site administrator</h2>
     </div>
-    <p>Chronicles of Himiko is made by Andree. Write to him about music, ideas, cooperation or anything else.</p>
+    <p>Questions, cooperation, music, or a problem with the site? Write to the administrator of himiko.world.</p>
     <p class="og-drogi"><a class="og-d" href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="noopener">FACEBOOK: RESEARCH BUREAU →</a><a class="og-d" href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="noopener">INSTAGRAM: RESEARCH BUREAU →</a></p>
     <p>Found a mistake on the site? Use REPORT AN ERROR at the foot of the page.</p>
     </div>
@@ -3584,7 +3615,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
       <li><button class="sm-item" type="button" data-page="units"><strong>Units</strong><span>The tree of planets, bases, ships and vehicles.</span></button></li>
       <li><button class="sm-item" type="button" data-page="records"><strong>Records</strong><span>Every public register in one place.</span></button></li>
       <li><button class="sm-item" type="button" data-page="glossary"><strong>Glossary</strong><span>Every word explained.</span></button></li>
-<li><button class="sm-item" type="button" data-page="contact"><strong>Contact</strong><span>Write to Andree, who makes all this.</span></button></li>    </ul>
+<li><button class="sm-item" type="button" data-page="contact"><strong>Contact</strong><span>Write to the administrator of this site.</span></button></li>    </ul>
   </div>
   <div class="sub-foot">SITE MAP · KEPT BY THE ORDER OF ARCHIVISTS<br>0·335 ATR (2085-09-19)<br>
     <button class="sub-back" type="button" data-home>⌂ HOME</button></div>
@@ -5072,9 +5103,9 @@ var ENTRIES = [
   kv:[["Date","0·300 ATR"],["Issued by","Solar Research Bureau"],["Subject","UNS Halley"],["Mark","Recorded"]],
   links:["ship-halley","org-bureau","loc-seam"]},
  {id:"sys-archive", code:"SYS-WARM-ARCHIVE", cat:"Warm Archive", status:"happened", title:"The Warm Archive",
-  blurb:"The engine beneath everything: 1387 people, 525 units, 35 ships, 158 technologies, counted with real physics.",
-  body:"The Warm Archive is the engine under everything. It counts 1387 people, 525 units, 35 ships and craft, 13 factions and 158 technologies, and it holds the first rule of this world: realism. Whatever happens here obeys known physics. A few things, such as the Rift, lie where physics has no answer yet, and even they follow fixed rules.",
-  kv:[["People counted","1387"],["Units","525"],["Ships & craft","35"],["Technologies","158"]],
+  blurb:"The engine beneath everything: 1387 people, 527 units, 35 ships, 158 technologies, counted with real physics.",
+  body:"The Warm Archive is the engine under everything. It counts 1387 people, 527 units, 35 ships and craft, 13 factions and 158 technologies, and it holds the first rule of this world: realism. Whatever happens here obeys known physics. A few things, such as the Rift, lie where physics has no answer yet, and even they follow fixed rules.",
+  kv:[["People counted","1387"],["Units","527"],["Ships & craft","35"],["Technologies","158"]],
   links:["ship-halley","term-atr"]},
  {id:"term-atr", code:"TERM-ATR", cat:"Warm Archive", status:"anchor", title:"ATR — the count of years",
   blurb:"0·335 ATR is today in the world; 10·027 ATR is where the chronicle is written. Always explained in place.",
@@ -5193,7 +5224,7 @@ var BACKS={Books:["books","THE BOOKS","I \u00b7 THE VOLUMES"],Apocrypha:["apocry
   Devices:["devices","DEVICES","EQUIPMENT \u00b7 BY KIND"],
   "Tech Tree":["tech","TECH TREE","158 TECHNOLOGIES \u00b7 COUNTED"],
   Timeline:["timeline","TIMELINE","THE COUNT"],
-  Units:["units","UNITS","525 UNITS \u00b7 COUNTED"],
+  Units:["units","UNITS","527 UNITS \u00b7 COUNTED"],
   Records:["records","RECORDS","EVERY PUBLIC REGISTER"]};
 var BACKS_BY_VIEW={heroes:["heroes","HEROES","MAIN CHARACTERS"],
   devices:BACKS.Devices,tech:BACKS["Tech Tree"],
@@ -6120,7 +6151,7 @@ window.HK_UDOSTEPNIJ=function(a,t){var b=el("button","hk-sh");b.type="button";b.
   function zapisz(){try{sessionStorage.setItem(KLUCZ,JSON.stringify({hash:location.hash,stack:navStack,
     view:currentView,entry:currentEntry,under:currentUnder,scroll:window.scrollY||0}));}catch(x){}}
   /* adres działu tej samej strony otwieram od razu (jeden wpis w historii): przez location.href powstawały dwa i „wstecz” trzeba było nacisnąć dwa razy */
-  function openEngine(url){var m=/^(?:index\.html)?#(.+)$/.exec(url); if(m&&idz(m[1])) return; hkMiejsce(); zapisz(); location.href=(window.HK_BASE||"")+url;}
+  function openEngine(url){var m=/^(?:index\.html)?#(.+)$/.exec(url); if(m&&idz(m[1])) return; hkMiejsce(); zapisz(); url=(window.HK_BASE||"")+url; if(window.HK_STRONA&&HK_STRONA(url)) return; location.href=url;}   /* HK_STRONA: gdy gra radio, strona/radio.js */
   
   function zaloga(g){var q=/^crew-([A-Z][A-Z0-9-]+)$/.exec(g);return q&&ENTRIES.some(function(e){return e.jed===q[1];})?q[1]:"";}
   function idz(g){var q;
@@ -6171,7 +6202,7 @@ window.HK_UDOSTEPNIJ=function(a,t){var b=el("button","hk-sh");b.type="button";b.
   if(hkY) setTimeout(function(){backTo(hkY);},0);   
 })();
 </script>
-<script>window.HK_SZUKAJ_V="5862938a13"</script>
+<script>window.HK_SZUKAJ_V="7df16bd1fc"</script>
 <style>
 #search-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#search-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 .sz{max-width:820px;margin:0 auto}.sz-pole{display:flex;gap:8px}.sz-pole input{flex:1;min-width:0}
@@ -6404,65 +6435,7 @@ window.HK_UDOSTEPNIJ=function(a,t){var b=el("button","hk-sh");b.type="button";b.
   zHasha();
 })();
 </script>
-<script>(function(){var V="1a79eef68a62d512",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><style id="hk-radio-css">#hk-radio{position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:6px;max-width:calc(100vw - 20px);font:600 12px/1.2 "IBM Plex Mono",ui-monospace,monospace}
-#hk-radio button{min-height:44px;border:1px solid rgba(201,164,92,.55);border-radius:22px!important;background:#0e0a05!important;color:#e9cf96!important;cursor:pointer;font:inherit;letter-spacing:.03em}
-#hk-radio .r-on{display:flex;align-items:center;gap:9px;padding:0 15px 0 13px;min-width:0}
-#hk-radio .r-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:min(230px,52vw)}
-#hk-radio .r-i{width:44px;flex:none;padding:0}
-#hk-radio button:focus-visible{outline:2px solid #e9cf96;outline-offset:2px}
-#hk-radio .r-ps{width:20px;height:20px;flex:none;fill:currentColor}#hk-radio .r-st,#hk-radio.on:not(.r-czeka) .r-pl{display:none}#hk-radio.on:not(.r-czeka) .r-st{display:block}
-#hk-radio:not(.gra) .r-ik{display:none!important}
-#hk-radio .r-g{display:flex;align-items:center;gap:12px;margin:10px 0 2px;min-height:44px}#hk-radio .r-g input{flex:1;min-width:0;accent-color:#e9cf96}
-#hk-radio .r-ik{display:flex;align-items:flex-end;gap:2px;height:14px;flex:none}
-#hk-radio .r-ik i{width:3px;height:5px;background:currentColor;border-radius:1px}
-#hk-radio .r-ik i:nth-child(2){height:9px}
-#hk-radio.gra .r-ik i{animation:hkr 1s ease-in-out infinite alternate}
-#hk-radio.gra .r-ik i:nth-child(2){animation-delay:-.4s}#hk-radio.gra .r-ik i:nth-child(3){animation-delay:-.7s}
-@keyframes hkr{from{height:3px}to{height:14px}}
-#hk-radio .r-o{position:absolute;left:0;bottom:52px;width:min(340px,calc(100vw - 20px));max-height:55vh;overflow:auto;box-sizing:border-box;padding:14px 16px;border:1px solid rgba(201,164,92,.55);border-radius:10px;background:#0e0a05;color:#d9cdb4;font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif}
-#hk-radio .r-o[hidden],#hk-radio .r-i[hidden]{display:none}
-#hk-radio .r-o b{color:#e9cf96}#hk-radio .r-o p{margin:8px 0 0}
-/* telefon: po przewinięciu wyłączone radio zwija się do ikonki, żeby nie zasłaniać czytania */
-@media(max-width:700px){#hk-radio.r-mini:not(.on) .r-n{display:none}#hk-radio.r-mini:not(.on) .r-on{width:44px;padding:0;justify-content:center}}
-@media(prefers-reduced-motion:reduce){#hk-radio.gra .r-ik i{animation:none;height:11px}}
-@media print{#hk-radio{display:none}}
-</style><script id="hk-radio-js">window.HK_RADIO={"nazwa": "Concord Radio", "utwory": [{"t": "Himiko Hikari", "a": "Chronicles of Himiko", "s": 179.67, "u": "https://andree.is/himiko/muzyka/Himiko_Hikari.mp3", "z": "radio/Himiko_Hikari.mp3"}, {"t": "Bulkhead", "a": "Mia Kangur", "s": 599.61, "u": "https://andree.is/himiko/muzyka/Bulkhead.mp3", "z": "radio/Bulkhead.mp3"}, {"t": "Last Light of Home", "a": "Chronicles of Himiko", "s": 207.33, "u": "https://andree.is/himiko/muzyka/Last_Light_of_Home.mp3", "z": "radio/Last_Light_of_Home.mp3"}, {"t": "Signal", "a": "Chronicles of Himiko", "s": 184.53, "u": "https://andree.is/himiko/muzyka/Signal.mp3", "z": "radio/Signal.mp3"}, {"t": "Through the Void", "a": "Chronicles of Himiko", "s": 222.54, "u": "https://andree.is/himiko/muzyka/Through_the_Void.mp3", "z": "radio/Through_the_Void.mp3"}, {"t": "The Kessler Cascade", "a": "Chronicles of Himiko", "s": 149.24, "u": "https://andree.is/himiko/muzyka/The_Kessler_Cascade.mp3", "z": "radio/The_Kessler_Cascade.mp3"}, {"t": "Second Orbit", "a": "Chronicles of Himiko", "s": 460.04, "u": "https://andree.is/himiko/muzyka/Second_Orbit.mp3", "z": "radio/Second_Orbit.mp3"}, {"t": "Home", "a": "Chronicles of Himiko", "s": 158.69, "u": "https://andree.is/himiko/muzyka/Home.mp3", "z": "radio/Home.mp3"}, {"t": "We Are the Strangers", "a": "Chronicles of Himiko", "s": 207.54, "u": "https://andree.is/himiko/muzyka/We_Are_the_Strangers.mp3", "z": "radio/We_Are_the_Strangers.mp3"}, {"t": "Dos Mundos", "a": "Chronicles of Himiko", "s": 205.04, "u": "https://andree.is/himiko/muzyka/Dos_Mundos.mp3", "z": "radio/Dos_Mundos.mp3"}, {"t": "Golem", "a": "Tomáš Procházka", "s": 604.24, "u": "https://andree.is/himiko/muzyka/Golem.mp3", "z": "radio/Golem.mp3"}, {"t": "Heard", "a": "Chronicles of Himiko", "s": 222.04, "u": "https://andree.is/himiko/muzyka/Heard.mp3", "z": "radio/Heard.mp3"}, {"t": "The Fusion Pilot", "a": "Chronicles of Himiko", "s": 185.39, "u": "https://andree.is/himiko/muzyka/The_Fusion_Pilot.mp3", "z": "radio/The_Fusion_Pilot.mp3"}, {"t": "Pulsar", "a": "Chronicles of Himiko", "s": 156.87, "u": "https://andree.is/himiko/muzyka/Pulsar.mp3", "z": "radio/Pulsar.mp3"}, {"t": "The First Summer Without Ice", "a": "Chronicles of Himiko", "s": 145.37, "u": "https://andree.is/himiko/muzyka/The_First_Summer_Without_Ice.mp3", "z": "radio/The_First_Summer_Without_Ice.mp3"}, {"t": "The Plague of Adults", "a": "Chronicles of Himiko", "s": 202.03, "u": "https://andree.is/himiko/muzyka/The_Plague_of_Adults.mp3", "z": "radio/The_Plague_of_Adults.mp3"}, {"t": "The Burning of the North", "a": "Chronicles of Himiko", "s": 184.84, "u": "https://andree.is/himiko/muzyka/The_Burning_of_the_North.mp3", "z": "radio/The_Burning_of_the_North.mp3"}, {"t": "Cinder Station and the First Child", "a": "Chronicles of Himiko", "s": 209.03, "u": "https://andree.is/himiko/muzyka/Cinder_Station_and_the_First_Child.mp3", "z": "radio/Cinder_Station_and_the_First_Child.mp3"}], "opis": ["Music from the world of Himiko, around the clock. Everyone who tunes in hears the same moment.", "The music is composed in code, with the help of AI.", "Instrument samples: FluidR3 by Frank Wen, FluidR3Mono by Michael Cowgill, MuseScore_General by S. Christian Collins (MIT License).", "Solo viola samples (modified): Sonatina Symphonic Orchestra by Mattias Westlund, CC Sampling Plus 1.0 (creativecommons.org/licenses/sampling+/1.0).", "Instrument samples: VSCO 2 Community Edition by Versilian Studios (CC0).", "Solo cello samples: Karoryfer x bigcat cello, performed by Kamila Borowiak (CC0)."]};(function(){'use strict';
-var D=window.HK_RADIO,L=D&&D.utwory;if(!L||!L.length||document.getElementById('hk-radio'))return;
-var T=L.reduce(function(s,x){return s+x.s},0),A=null,I=-1,ON=false,CZEKA=false,SLYCHAC=false,ZLE=0,ZAPAS=false,ZEGAR=0;
-function mem(v){try{if(v===undefined)return sessionStorage.getItem('hk-radio');sessionStorage.setItem('hk-radio',v)}catch(e){return null}}
-function teraz(){var t=(Date.now()/1000)%T,i=0;while(i<L.length-1&&t>=L[i].s){t-=L[i].s;i++}return[i,t]}   // zegar: wszyscy słyszą to samo w tej samej chwili
-var GLOS=1;try{var g=parseFloat(localStorage.getItem('hk-radio-glos'));if(g>=0&&g<=1)GLOS=g}catch(e){}   // głośność zapamiętana na tym urządzeniu
-var B=document.createElement('div');B.id='hk-radio';B.setAttribute('role','region');B.setAttribute('aria-label',D.nazwa);
-B.innerHTML='<button type="button" class="r-on" aria-pressed="false"><svg class="r-ps" viewBox="0 0 24 24" aria-hidden="true"><path class="r-pl" d="M7 4.5v15l12.5-7.5z"/><path class="r-st" d="M6 6h12v12H6z"/><\/svg><span class="r-n"><\/span><span class="r-ik" aria-hidden="true"><i><\/i><i><\/i><i><\/i><\/span><\/button><button type="button" class="r-i" aria-expanded="false" aria-label="About this radio" hidden>i<\/button><div class="r-o" hidden><\/div>';
-document.body.appendChild(B);
-var P=B.querySelector('.r-on'),N=B.querySelector('.r-n'),Q=B.querySelector('.r-i'),O=B.querySelector('.r-o');
-function rysuj(){B.classList.toggle('gra',ON&&!CZEKA&&SLYCHAC);B.classList.toggle('on',ON);B.classList.toggle('r-czeka',ON&&CZEKA);P.setAttribute('aria-pressed',ON?'true':'false');Q.hidden=!ON;if(!ON){O.hidden=true;Q.setAttribute('aria-expanded','false')}
- N.textContent=!ON?D.nazwa:CZEKA?'Tap anywhere to resume':!SLYCHAC?'Tuning in…':L[I].t+' · '+L[I].a;P.setAttribute('aria-label',(ON&&!CZEKA?'Stop ':'Play ')+D.nazwa+(ON&&SLYCHAC?', now playing '+L[I].t:''))}
-function cisza(){[].forEach.call(document.querySelectorAll('video,audio'),function(v){if(!v.paused&&!v.muted)v.pause()})}
-function nieGra(){clearTimeout(ZEGAR);if(!ON||CZEKA)return;if(!ZAPAS&&L[I].z){ZAPAS=true;graj()}else if(++ZLE<4)ZEGAR=setTimeout(graj,3000);else{wylacz();N.textContent='Radio is off the air'}}   // serwer milczy: kopia ze strony, a gdy i ona nie gra, radio mówi to wprost
-function graj(){clearTimeout(ZEGAR);SLYCHAC=false;var k=teraz(),x=L[k[0]];ON=true;I=k[0];
- if(!A){A=new Audio();A.preload='auto';A.addEventListener('ended',function(){ZLE=0;setTimeout(graj,300)});
-  A.addEventListener('error',function(){if(ON)nieGra()});
-  A.addEventListener('timeupdate',function(){if(ON&&!SLYCHAC&&!A.paused&&A.currentTime>0){clearTimeout(ZEGAR);SLYCHAC=true;ZLE=0;CZEKA=false;rysuj()}})}
- A.volume=GLOS;A.src=ZAPAS&&x.z?x.z:x.u;ZEGAR=setTimeout(nieGra,ZAPAS?15000:6000);
- A.addEventListener('loadedmetadata',function(){var t=teraz();if(t[0]===I&&t[1]>2)try{A.currentTime=Math.min(t[1],A.duration-1)}catch(e){}},{once:true});
- var p=A.play();if(p&&p.catch)p.catch(function(e){if(e&&e.name==='NotAllowedError'){clearTimeout(ZEGAR);CZEKA=true;rysuj()}});rysuj()}
-function wylacz(){clearTimeout(ZEGAR);ON=false;SLYCHAC=false;CZEKA=false;if(A){A.pause();A.removeAttribute('src');A.load()}rysuj()}
-P.addEventListener('click',function(){if(ON&&!CZEKA){mem('0');wylacz()}else{mem('1');CZEKA=false;ZLE=0;cisza();graj()}});
-Q.addEventListener('click',function(){O.hidden=!O.hidden;Q.setAttribute('aria-expanded',O.hidden?'false':'true')});
-// film albo inny dźwięk na stronie ma pierwszeństwo: radio milknie
-document.addEventListener('play',function(e){if(ON&&e.target!==A&&!e.target.muted){mem('0');wylacz()}},true);
-var h=document.createElement('b');h.textContent=D.nazwa;O.appendChild(h);
-// głośność; iPhone i iPad nie pozwalają stronie jej zmieniać (zostają przyciski telefonu), więc suwaka tam nie ma
-(function(){var p=document.createElement('audio');try{p.volume=.5}catch(e){}if(p.volume!==.5)return;var l=document.createElement('label');l.className='r-g';l.innerHTML='<span>Volume<\/span><input type="range" min="0" max="100" step="1" aria-label="Volume">';var s=l.lastChild;s.value=Math.round(GLOS*100);
- s.addEventListener('input',function(){GLOS=s.value/100;if(A)A.volume=GLOS;try{localStorage.setItem('hk-radio-glos',GLOS)}catch(e){}});O.appendChild(l)})();
-D.opis.forEach(function(t){var p=document.createElement('p');p.textContent=t;O.appendChild(p)});
-addEventListener('scroll',function(){B.classList.toggle('r-mini',(window.scrollY||0)>200)},{passive:true});
-
-['click','keydown'].forEach(function(z){document.addEventListener(z,function(e){if(ON&&CZEKA&&e.key!=='Escape'&&!B.contains(e.target)&&!(e.target.closest&&e.target.closest('video,audio'))){CZEKA=false;ZLE=0;graj()}},true)});
-rysuj();if(mem()==='1')graj();   // grało przed odświeżeniem albo na poprzedniej stronie: gra dalej od tej samej chwili; nie grało: cisza
-})();
-</script><script>(function(){var T={"PL-42057": "Andree"};function rob(){var h=decodeURIComponent(location.hash.slice(1)),n=h.replace(/^p-/i,'').split('&')[0].toUpperCase(),g=/^p-/i.test(h)?document.getElementById('art-links'):document.getElementById('tw');
+<script>(function(){var V="000ce22c526eedbf",bar=null;function show(d){if(bar)return;bar=document.createElement("div");bar.id="hk-nowa-wersja";bar.setAttribute("role","status");bar.style.cssText="position:fixed;top:0;left:0;right:0;z-index:99999;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;background:#140d07;color:#efe3c8;border-bottom:1px solid #b8955a;font:15px/1.4 Georgia,serif;box-shadow:0 2px 12px rgba(0,0,0,.6)";bar.appendChild(document.createTextNode("🕛 A new day in Himiko"+(d?": "+d:"")));var b=document.createElement("button");b.type="button";b.textContent="Refresh";b.style.cssText="background:transparent;color:#e8c983;border:1px solid #b8955a;padding:6px 16px;letter-spacing:.12em;font:13px monospace;cursor:pointer";b.onclick=function(){location.reload()};bar.appendChild(b);document.body.appendChild(bar)}function check(){if(location.protocol==="file:")return Promise.resolve(null);return fetch("wersja.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.wersja||j.wersja===V)return "ta sama";if(document.hidden){location.reload();return "odswiezam"}show(j.dzien);return "pasek"}).catch(function(){return null})}window.HK_SPRAWDZ_WERSJE=check;setInterval(check,900000);document.addEventListener("visibilitychange",function(){if(!document.hidden)check();else if(bar)location.reload()})})()</script><style id="hk-konta-css">#hk-konta{display:block!important;box-sizing:border-box;position:relative;background:#0b0805;color:#b9a98a;border-top:1px solid rgba(201,164,92,.35);padding:26px 18px calc(30px + env(safe-area-inset-bottom,0px));text-align:center;font:16px/1.5 "EB Garamond",Georgia,serif}#hk-konta .hk-kg{margin:0 auto 14px;max-width:900px}#hk-konta .hk-kg:last-child{margin-bottom:0}#hk-konta b{display:block;font:600 12px/1.5 "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c;margin:0 0 2px}#hk-konta a{display:inline-block;margin:0;border:0;background:none;font:16px/1.5 "EB Garamond",Georgia,serif!important;letter-spacing:normal;text-transform:none;padding:11px 12px;color:#efe3c8;text-decoration:underline;text-decoration-color:rgba(201,164,92,.6);text-underline-offset:4px}#hk-konta a:hover,#hk-konta a:focus-visible{color:#f0d48a;text-decoration-color:currentColor}#hk-konta a:focus-visible{outline:2px solid #f0d48a;outline-offset:-3px}@media print{#hk-konta{display:none}}</style><nav id="hk-konta" aria-label="Our accounts"><div class="hk-kg"><b>Chronicles of Himiko</b><a href="https://www.youtube.com/@ChroniclesofHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on YouTube">YouTube</a><a href="https://www.tiktok.com/@chroniclesofhimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on TikTok">TikTok</a><a href="https://www.patreon.com/ChroniclesOfHimiko" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on Patreon">Patreon</a><a href="https://www.worldanvil.com/w/himiko-andreeis" target="_blank" rel="me noopener" aria-label="Chronicles of Himiko on World Anvil">World Anvil</a></div><div class="hk-kg"><b>Research Bureau</b><a href="https://www.facebook.com/people/Research-Bureau-Chronicles-of-Himiko/61597124095128/" target="_blank" rel="me noopener" aria-label="Research Bureau on Facebook">Facebook</a><a href="https://www.instagram.com/researchbureauhimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Instagram">Instagram</a><a href="https://x.com/SurveyOfficeHim" target="_blank" rel="me noopener" aria-label="Research Bureau on X">X</a><a href="https://www.reddit.com/user/ResearchBureauHimiko/" target="_blank" rel="me noopener" aria-label="Research Bureau on Reddit">Reddit</a></div></nav><link id="hk-radio-css" rel="stylesheet" href="assets/radio-a9408af4b6.css"><script id="hk-radio-js" src="assets/radio-a9408af4b6.js"></script><script>(function(){var T={"PL-42057": "Andree"};function rob(){var h=decodeURIComponent(location.hash.slice(1)),n=h.replace(/^p-/i,'').split('&')[0].toUpperCase(),g=/^p-/i.test(h)?document.getElementById('art-links'):document.getElementById('tw');
  [].forEach.call(document.querySelectorAll('.hk-rozmowa'),function(x){if(x.getAttribute('data-n')!==n||!g||!g.contains(x))x.remove()});if(!g||!T[n]||g.querySelector('.hk-rozmowa')||!g.textContent.trim()&&g.id==='tw')return;
  var a=document.createElement('a');a.className='hk-rozmowa';a.href='#talk';a.setAttribute('data-n',n);a.textContent='Talk to '+T[n];a.style.cssText='display:inline-block;margin:18px 12px 6px 0;padding:11px 20px;border:1px solid currentColor;border-radius:6px;font:600 15px "IBM Plex Mono",monospace;letter-spacing:.06em;text-decoration:none;color:inherit';
  if(document.getElementById('talk-view'))a.addEventListener('click',function(ev){ev.preventDefault();showView('talk')});g.appendChild(a)}

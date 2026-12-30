@@ -5269,6 +5269,8 @@ PLAN-52836,2085-08-15,0·300 ATR,record,1,Already in the registers when they wer
 PLAN-68226,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-78365,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 PLAN-78405,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PTY-0001,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
+PTY-0002,2085-09-19,0·335 ATR,arrival,1,Registered: party (Mikono Party)
 PY-0001,2049-06-10,36·234 BTR,birth,1,Born (PY)
 PY-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-032
 PY-0001,2085-08-15,0·300 ATR,work,1,Post: Onboard equipment technician (Halley)

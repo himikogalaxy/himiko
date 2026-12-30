@@ -98,7 +98,7 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .gx-droga li::after{left:26px;right:10px;top:6px;bottom:auto;width:auto;height:1px}}
 .gx a{color:var(--gold-bright);text-underline-offset:3px}
 /* CO NOWEGO na stronie głównej (P307, Z444): trzy zdania i wejście do całości */
-.hk-nowe{border:1px solid var(--line-gold);border-left:3px solid var(--gold);background:rgba(20,13,6,.72);padding:16px 18px 14px;margin:0 0 26px;color:var(--cream)}.hk-nowe h2{font-size:1.2rem;letter-spacing:.05em;margin:4px 0 8px}
+.hk-nowe{border:1px solid var(--line-gold);border-left:3px solid var(--gold);background:rgba(20,13,6,.72);padding:16px 18px 14px;margin:34px 0 26px;color:var(--cream)}.hk-nowe h2{font-size:1.2rem;letter-spacing:.05em;margin:4px 0 8px}
 .hk-nowe .hk-nowe-okres{margin:0;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.16em;color:var(--gold)}.hk-nowe p{margin:0 0 .5em;line-height:1.5;font-size:1.06rem}
 .hk-nowe button{all:unset;cursor:pointer;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.16em;color:var(--gold-bright);padding:10px 0;min-height:24px}.hk-nowe button:hover,.hk-nowe button:focus-visible{text-decoration:underline;text-underline-offset:4px}
 .hk-fikcja{font-size:.98rem;color:var(--muted-dark)}.hk-fikcja button{all:unset;cursor:pointer;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px;padding:8px 0}.hk-fikcja button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}
@@ -1283,7 +1283,7 @@ img{max-width:100%}
 .tl-dzien:focus-visible{outline:2px solid var(--gold-bright)}
 
 /* 📢 OGŁOSZENIA (strona/ogloszenia.py; Andrzej P2080, P2082): okienko na stronie głównej i własna strona ogłoszenia; nazwy zaczynają się od og- */
-.og{position:relative;margin:14px 0 26px;padding:0;border:1px solid var(--line-gold);background:#0c0906;color:var(--cream)}
+.og{position:relative;margin:0 0 26px;padding:0;border:1px solid var(--line-gold);background:#0c0906;color:var(--cream)}
 .og-tasma{display:grid;touch-action:pan-y}
 .og-k{grid-area:1/1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:264px;visibility:hidden;opacity:0;transition:opacity .9s ease,visibility 0s .9s}
 .og-k.og-teraz{visibility:visible;opacity:1;transition:opacity .9s ease}
@@ -1307,6 +1307,33 @@ img{max-width:100%}
 .og-str .og-koniec{padding:12px 14px;border:1px solid #e08a78;color:#f6cdbf}
 .og-dol{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:26px 0 0}
 .og-drogi{display:flex;flex-wrap:wrap;gap:12px}
+
+/* 🪧 BANERY (strona/banery.py; Andrzej P2098, P2102): spokojna reklama w stałym miejscu strony; nazwy zaczynają się od bn- */
+.bn{max-width:970px;margin:30px auto;padding:0}
+.bn-p{border:1px solid var(--line-gold,#6b5226);background:#0c0906;padding:8px}
+.bn-znak{display:block;margin:0 0 8px;padding:0 2px;font:600 .75rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;color:#9fd0f5}.bn-himiko .bn-znak{color:var(--gold-bright,#f0d283)}
+.bn a{display:block}.bn a:focus-visible{outline:2px solid var(--gold-bright,#f0d283);outline-offset:3px}
+.bn img{display:block;width:100%;height:auto;aspect-ratio:1940/500;object-fit:cover}
+@media(max-width:699px){.bn img{aspect-ratio:1200/750}}
+
+/* 🚩 STRONA PARTII (strona/partie_strona.py; Andrzej P2101): plakat z czerwieni, stali i kremu; nazwy zaczynają się od pty- */
+.pty{background:#f3e7d3;color:#2a1512}
+.pty-gora{position:relative;padding:44px 20px 40px;text-align:center;color:#fff3e0;background:repeating-conic-gradient(from 0deg at 50% 210px,rgba(255,150,110,.12) 0 6deg,transparent 6deg 15deg),radial-gradient(75% 95% at 50% 210px,#d8342d,#a91619 50%,#5d090d);border-bottom:8px solid #6a7684}
+.pty-gora img{display:block;width:min(300px,64vw);height:auto;margin:0 auto 22px}
+.pty-gora h1{margin:0;font:700 clamp(2.5rem,9vw,4.4rem)/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#fff3e0;text-shadow:0 3px 0 #4a0709}
+.pty-gora .pty-od{margin:10px 0 0;font:600 1.1rem/1.4 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffe3bd}
+.pty-gora .pty-haslo{max-width:24ch;margin:26px auto 0;font:600 clamp(1.5rem,5vw,2.1rem)/1.15 "Barlow Condensed",sans-serif;color:#ffd566}
+.pty-tresc{max-width:700px;margin:0 auto;padding:38px 20px 20px}
+.pty-tresc section{padding:0 0 26px}
+.pty-tresc h2{margin:0 0 8px;font:700 1.75rem/1.15 "Barlow Condensed",sans-serif;letter-spacing:.02em;color:#a01418;text-transform:none}
+.pty-tresc p{margin:0;font-size:1.2rem;line-height:1.6;color:#2a1512}
+.pty-tresc p a{color:#a01418;text-underline-offset:3px}
+.pty-stopka{max-width:700px;margin:0 auto;padding:18px 20px 44px;border-top:3px solid #a01418}
+.pty-stopka p{margin:0 0 18px;font-size:1.05rem;line-height:1.5;color:#5b3f38}
+.pty-guziki{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pty-guziki a,.pty .pty-guziki button{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #a01418;background:#a01418;color:#fff3e0;font:600 1.05rem/1 "Barlow Condensed",sans-serif;letter-spacing:.08em;text-decoration:none}
+.pty-guziki a:hover,.pty .pty-guziki button:hover{background:#7d0d11}.pty-guziki a:focus-visible{outline:3px solid #2a1512;outline-offset:3px}
+.door-partia{background:#a91619;border:1px solid #6b0c10;color:#fff3e0;text-decoration:none}.door-partia img{width:96px;height:96px}.door-partia .id-tag,.door-partia .id-go{color:#ffd566}.door-partia .id-sub{color:#ffe3bd}.door-partia strong{color:#fff3e0}
 
 @media(min-width:820px){.secondary{padding-left:20px;padding-right:20px}.secondary .sec-in{width:min(1080px,100%)}}.gnav .way-btn:disabled{visibility:hidden}.hk-legenda p{max-width:none;margin:0 0 8px;padding:8px 12px;border-left:2px solid rgba(201,164,92,.45);background:rgba(255,255,255,.03)}.hk-legenda p.hk-lg-t{border:0;background:none;padding:0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.22em;color:var(--gold);text-transform:uppercase}
 /* PÓŁKA APOCRYPHA: mini Timeline i karty w rzędach bez dziur (strona/polka.py; Andrzej P1695, P1703) */
@@ -1626,7 +1653,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .hk-sh-gl body:has(#home-view:not([hidden])) .gnav .gnav-share{display:inline-flex;order:-1;margin:0 auto 0 0}.hk-sh-gl body:has(#home-view:not([hidden])) .gnav-share span{display:inline}
 html:not(.hk-sh-gl) body:has(#home-view:not([hidden])) :is(.gnav-share,.d-share,.hk-sh-pas){display:none!important}
 
-body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,body:has(#film-view,#post-view) .hk-sh-pas,body:has(#home-view:not([hidden])) .hk-sh-pas{display:none}
+body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,body:has(#film-view,#post-view,#partia-view,#ogloszenie-view) .hk-sh-pas,body:has(#home-view:not([hidden])) .hk-sh-pas{display:none}
 
 .hk-post .ps{display:flex;border-top:1px solid rgba(255,255,255,.14)}.hk-post .ps .hk-sh.hk-sh{flex:1;min-height:52px;border:0;background:none;color:#cfe0ff;font:600 1rem/1 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:.02em}.hk-post .ps .hk-sh.hk-sh:hover{background:rgba(255,255,255,.07)}.hk-post .ps .hk-sh.hk-sh:focus-visible{outline-offset:-3px}
 .hk-postp{padding:26px 12px 40px;background:#071129}.hk-post h1{margin:0 0 .5em;color:#fff;font:600 22px/1.3 "IBM Plex Sans",system-ui,sans-serif;letter-spacing:0}

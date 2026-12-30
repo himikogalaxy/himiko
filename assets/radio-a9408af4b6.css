@@ -1,0 +1,27 @@
+#hk-radio{position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:6px;max-width:calc(100vw - 20px);font:600 12px/1.2 "IBM Plex Mono",ui-monospace,monospace}
+#hk-radio button{min-height:44px;border:1px solid rgba(201,164,92,.55);border-radius:22px!important;background:#0e0a05!important;color:#e9cf96!important;cursor:pointer;font:inherit;letter-spacing:.03em}
+#hk-radio .r-on{display:flex;align-items:center;gap:9px;padding:0 15px 0 13px;min-width:0}
+#hk-radio .r-n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:min(230px,52vw)}
+#hk-radio .r-i,#hk-radio .r-v{width:44px;flex:none;padding:0}#hk-radio .r-v svg,#hk-radio .r-g svg{width:22px;height:22px;flex:none;display:block;margin:auto;fill:currentColor}#hk-radio .r-fa{fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
+#hk-okno{position:fixed;inset:0;width:100%;height:100vh;height:100dvh;border:0;z-index:39;background:#080705}
+.hk-w-oknie,.hk-w-oknie body{overflow:hidden!important}.hk-w-oknie body>*:not(#hk-okno):not(#hk-radio){display:none!important}
+#hk-radio button:focus-visible{outline:2px solid #e9cf96;outline-offset:2px}
+#hk-radio .r-ps{width:20px;height:20px;flex:none;fill:currentColor}#hk-radio .r-st,#hk-radio.on:not(.r-czeka) .r-pl{display:none}#hk-radio.on:not(.r-czeka) .r-st{display:block}
+#hk-radio:not(.gra) .r-ik{display:none!important}
+/* suwak głośności: na komputerze zawsze obok przycisku, gdy radio gra; na telefonie nad radiem, po dotknięciu głośniczka */
+#hk-radio .r-g{display:none;align-items:center;box-sizing:border-box;height:44px;padding:0 14px;border:1px solid rgba(201,164,92,.55);border-radius:22px;background:#0e0a05;color:#e9cf96;gap:10px}#hk-radio .r-g input{width:110px;min-width:0;height:44px;margin:0;accent-color:#e9cf96;background:none;cursor:pointer}#hk-radio .r-g input:focus-visible{outline:2px solid #e9cf96;outline-offset:2px}
+@media(min-width:701px){#hk-radio.on .r-g{display:flex}#hk-radio .r-v{display:none}}
+@media(max-width:700px){#hk-radio.on .r-n{max-width:min(230px,38vw)}#hk-radio.on.r-glos .r-g{display:flex;position:absolute;left:0;bottom:52px;width:min(300px,calc(100vw - 20px))}#hk-radio .r-g input{flex:1}}
+#hk-radio .r-ik{display:flex;align-items:flex-end;gap:2px;height:14px;flex:none}
+#hk-radio .r-ik i{width:3px;height:5px;background:currentColor;border-radius:1px}
+#hk-radio .r-ik i:nth-child(2){height:9px}
+#hk-radio.gra .r-ik i{animation:hkr 1s ease-in-out infinite alternate}
+#hk-radio.gra .r-ik i:nth-child(2){animation-delay:-.4s}#hk-radio.gra .r-ik i:nth-child(3){animation-delay:-.7s}
+@keyframes hkr{from{height:3px}to{height:14px}}
+#hk-radio .r-o{position:absolute;left:0;bottom:52px;width:min(340px,calc(100vw - 20px));max-height:55vh;overflow:auto;box-sizing:border-box;padding:14px 16px;border:1px solid rgba(201,164,92,.55);border-radius:10px;background:#0e0a05;color:#d9cdb4;font:400 13px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+#hk-radio .r-o[hidden],#hk-radio .r-i[hidden],#hk-radio .r-v[hidden]{display:none}
+#hk-radio .r-o b{color:#e9cf96}#hk-radio .r-o p{margin:8px 0 0}
+/* telefon: po przewinięciu wyłączone radio zwija się do ikonki, żeby nie zasłaniać czytania */
+@media(max-width:700px){#hk-radio.r-mini:not(.on) .r-n{display:none}#hk-radio.r-mini:not(.on) .r-on{width:44px;padding:0;justify-content:center}}
+@media(prefers-reduced-motion:reduce){#hk-radio.gra .r-ik i{animation:none;height:11px}}
+@media print{#hk-radio{display:none}}

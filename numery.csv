@@ -55,6 +55,7 @@ PH,0000,random
 PK,0003,random
 PL,0009,random
 PLAN,0001,random
+PTY,0002,seq
 PY,0001,random
 RND,0005,seq
 ROB,0220,seq
