@@ -562,11 +562,6 @@ img{max-width:100%}
 .cwn-card h3{margin:10px 0 8px;font-size:1.32rem;line-height:1.25;color:#fff;font-family:"IBM Plex Sans",sans-serif}
 .cwn-card p{margin:0;color:var(--c-soft);line-height:1.6;font-size:1rem}
 .cwn-card .meta{margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.14em;color:#8fa5c4}
-.cwn-sched{border-top:1px solid var(--c-line)}
-.cwn-row{display:grid;grid-template-columns:6.2rem 1fr;gap:16px;padding:18px 2px;border-bottom:1px solid var(--c-line)}
-.cwn-row .t{font-family:"IBM Plex Mono",monospace;font-size:.95rem;color:var(--c-gold2);padding-top:3px}
-.cwn-row h3{margin:0 0 3px;font-size:1.22rem;color:#fff;font-family:"IBM Plex Sans",sans-serif}
-.cwn-row p{margin:0;color:var(--c-soft);line-height:1.55}
 .cwn .iv-foot{border-top:1px solid var(--c-line);color:#8fa5c4}
 .cwn .iv-foot img{width:150px;height:auto;border-radius:10px;display:block;margin:0 auto 14px}
 @media(min-width:820px){.cwn-cards{grid-template-columns:repeat(3,1fr)}}
