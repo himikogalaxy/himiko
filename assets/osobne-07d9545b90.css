@@ -76,16 +76,8 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .entry-start,.entry-os{min-height:148px}
 .entry-start h2,.entry-os h2{font-size:1.32rem}
 .entry-start .es-go,.entry-os .es-go{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.2em;color:var(--gold-bright);white-space:nowrap}
-#start-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
-#start-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
-.st-film{aspect-ratio:16/9;width:100%;border:1px solid var(--line-gold);background:radial-gradient(80% 80% at 50% 40%,rgba(201,164,92,.16),rgba(0,0,0,.6));
-  display:grid;place-items:center;text-align:center;padding:0;margin:18px 0 8px;overflow:hidden}
-.st-film video{width:100%;height:100%;display:block;background:#000}
-.st-film b{display:block;font-family:"IBM Plex Mono",monospace;letter-spacing:.2em;font-size:.78rem;color:var(--gold-bright);margin-top:10px}
-.st-film .es-play{width:64px;height:64px;border-radius:50%;border:1.5px solid var(--gold-bright);display:grid;place-items:center;margin:0 auto;color:var(--gold-bright);font-size:1.5rem;padding-left:5px}
-.st-map{margin:10px 0 0;padding-left:20px;display:grid;gap:8px}.st-map b{color:var(--gold-bright);font-weight:600}
 #sitemap-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#sitemap-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
-#himiko-view,#deneb-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#himiko-view .sub-foot,#deneb-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
+#himiko-view,#deneb-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#start-view .sub-foot,#himiko-view .sub-foot,#deneb-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 #news-view,#about-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#news-view .sub-foot,#about-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 /* HIMIKO & THE RIFT (Andrzej 0·325 ATR, P307, Z440): galaktyka i Szczelina na jednej stronie */
 .gx{max-width:760px;margin:0 auto}.gx p{font-size:1.12rem;line-height:1.62;margin:0 0 1em}.gx h3{font-size:1.5rem;letter-spacing:.04em;margin:0 0 .5em;color:var(--gold-bright)}.gx section{margin:42px 0 0;padding:0}.gx .sec-head h2{max-width:none}
@@ -108,15 +100,6 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .sm-list .sm-sub{margin-left:22px;width:calc(100% - 22px);border-left-style:dashed}.sm-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}@media(min-width:820px){.sm-list{grid-template-columns:repeat(2,1fr)}}
 .sm-item{display:block;width:100%;text-align:left;font:inherit;cursor:pointer;color:var(--cream);background:rgba(20,13,6,.72);border:1px solid var(--line-gold);padding:12px 14px}
 .sm-item:hover,.sm-item:focus-visible{border-color:var(--gold-bright)}.sm-item strong{display:block;font-size:1.08rem;letter-spacing:.03em}.sm-item span{color:var(--muted-dark);font-size:.98rem}
-.st-steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px;counter-reset:st}
-.st-steps li{counter-increment:st}
-.st-step{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;font:inherit;text-align:left;cursor:pointer;
-  color:var(--cream);background:rgba(20,13,6,.72);border:1px solid var(--line-gold);padding:14px 14px}
-.st-step:hover,.st-step:focus-visible{border-color:var(--gold-bright)}
-.st-step::before{content:counter(st);width:40px;height:40px;border:1px solid var(--gold);display:grid;place-items:center;font-family:Cinzel,Georgia,serif;color:var(--gold-bright);font-size:1.1rem}
-.st-step strong{display:block;font-size:1.12rem;letter-spacing:.04em}
-.st-step span{color:var(--muted-dark);font-size:1rem;line-height:1.35}
-.st-step em{font-style:normal;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.7rem);letter-spacing:.2em;color:var(--gold-bright)}
 .scroll-cue{position:relative;z-index:2;text-align:center;padding:22px 0 26px;
   font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.68rem);letter-spacing:.3em;color:var(--muted-dark)}
 /* phone: the original Rift photograph, large, 230vw wide and centred
@@ -1265,10 +1248,64 @@ img{max-width:100%}
   .way-btn .wic{font-size:.9rem}
   .gnav-burger{padding:9px 10px;letter-spacing:.1em;gap:8px;flex:none}
 }
-.st-map .st-go,#start-view p .st-go{all:unset;cursor:pointer;font-weight:700;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
-.st-map .st-go:focus-visible{outline:2px solid var(--gold-bright)}
 .tl-cisza{cursor:default;opacity:.85}.tl-dzien{all:unset;cursor:pointer;color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .tl-dzien:focus-visible{outline:2px solid var(--gold-bright)}
+
+
+#start-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
+#start-view [data-home]{min-height:44px}
+.st-cala{padding-top:34px;padding-bottom:20px}
+.st-cala section{margin:46px 0 0;padding:0}
+.st-cala section>h3{display:flex;align-items:center;gap:16px;margin:0 0 16px;font-size:1.32rem;font-weight:600;letter-spacing:.08em;color:var(--gold-bright)}
+.st-cala section>h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(201,164,92,.55),transparent)}
+.st-cala h4{margin:0 0 6px;font-family:Cinzel,Georgia,serif;font-weight:600;font-size:1.08rem;line-height:1.3;letter-spacing:.03em;color:var(--cream)}
+.st-gora{display:grid;gap:24px}
+.st-wstep .kicker{margin:0 0 10px;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.26em;color:var(--gold)}
+.st-wstep h2{margin:0 0 14px;font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.16;letter-spacing:.04em}
+.st-wstep p{margin:0 0 12px;font-size:1.16rem;line-height:1.5}.st-wstep .st-dwa{color:var(--muted-dark)}
+.st-film{position:relative;align-self:center;aspect-ratio:16/9;width:100%;overflow:hidden;border:1px solid var(--line-gold);background:#000}
+.st-film video,.st-film img{display:block;width:100%;height:100%;object-fit:cover}
+.st-czeka img{opacity:.62}.st-czeka p{position:absolute;inset:auto 0 0;margin:0;padding:46px 16px 16px;text-align:center;background:linear-gradient(180deg,transparent,rgba(0,0,0,.8))}
+.st-czeka span{display:block;font-family:Cinzel,Georgia,serif;font-size:clamp(1.3rem,4vw,1.7rem);letter-spacing:.14em;color:#fbf5e6}
+.st-czeka small{display:block;margin-top:4px;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.2em;color:var(--gold-bright)}
+.st-kroki{counter-reset:st;list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.st-krok{counter-increment:st;position:relative;display:grid;min-width:0}
+.st-dwoje{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line-gold)}
+.st-nr::before{content:counter(st)}.st-nr{position:absolute;z-index:2;left:10px;top:10px;width:40px;height:40px;display:grid;place-items:center;border:1px solid var(--gold-bright);background:rgba(8,6,4,.82);font-family:Cinzel,Georgia,serif;font-weight:600;font-size:1.2rem;color:var(--gold-bright);pointer-events:none}
+.st-obraz{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-width:0;min-height:206px;padding:0;overflow:hidden;cursor:pointer;text-align:left;font:inherit;color:var(--cream);background:#0a0806;border:1px solid var(--line-gold)}
+.st-obraz img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.st-obraz:hover img{transform:scale(1.04)}.st-obraz:hover,.st-obraz:focus-visible{border-color:var(--gold-bright);box-shadow:0 0 0 1px var(--gold-bright)}.st-obraz:focus-visible{z-index:1;outline:2px solid var(--gold-bright);outline-offset:2px}
+.st-podpis{position:relative;display:block;padding:56px 16px 14px;background:linear-gradient(180deg,rgba(6,5,4,0),rgba(6,5,4,.76) 50px,rgba(6,5,4,.94) 100%)}
+.st-podpis strong{display:block;margin:0 0 3px;font-family:Cinzel,Georgia,serif;font-weight:600;font-size:1.32rem;line-height:1.2;letter-spacing:.04em;color:#fbf5e6}
+.st-podpis span{display:block;font-size:1rem;line-height:1.35;color:#ddd0b4}
+.st-obraz .os-pas{left:62px;right:16px;top:25px;bottom:auto}
+.st-rzeczy,.st-pieczecie{display:grid;gap:12px}
+.st-rzeczy article,.st-pieczec{min-width:0;padding:16px;border:1px solid var(--line-gold);background:rgba(20,13,6,.72)}
+.st-rzeczy p{margin:0 0 8px;font-size:1.06rem;line-height:1.45;color:var(--muted-dark)}.st-rzeczy p:last-child{margin:0}.st-rzeczy p strong{color:var(--cream)}
+.st-znak{height:96px;margin:0 0 14px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.st-r-szew .st-znak img{width:100%;height:100%;object-fit:cover}.st-r-zakon .st-znak img{height:100%;width:auto}
+.st-znak b{font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:2.4rem;line-height:1.1;color:var(--gold-bright)}.st-znak small{font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.2em;color:var(--muted-dark)}
+.st-pieczec{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;align-items:start}.st-pieczec img{display:block;width:76px;height:76px}
+.st-pieczec p{margin:0;font-size:1.04rem;line-height:1.4;color:var(--muted-dark)}.st-pieczec p b{color:var(--gold-bright);font-weight:600}
+.st-pieczec summary{display:flex;align-items:center;min-height:44px;cursor:pointer;list-style:none;font-family:"IBM Plex Mono",monospace;font-size:.78rem;letter-spacing:.08em;color:var(--gold-bright)}
+.st-pieczec summary::-webkit-details-marker,.st-spis summary::-webkit-details-marker{display:none}
+.st-pieczec summary::before,.st-spis summary::before{content:"+";flex:none;width:1.3em;font-family:"IBM Plex Mono",monospace;color:var(--gold-bright)}.st-pieczec [open]>summary::before,.st-spis[open]>summary::before{content:"–"}
+.st-pieczec summary:focus-visible,.st-spis summary:focus-visible{outline:2px solid var(--gold-bright);outline-offset:-2px}
+#start-view .st-ukryte{display:grid;border:1px solid var(--line-gold);background:#080604;overflow:hidden}
+.st-ukryte img{display:block;width:100%;height:170px;object-fit:cover}.st-ukryte>div{padding:18px 18px 20px}.st-ukryte h3{margin:0 0 10px;font-size:1.32rem;font-weight:600;letter-spacing:.06em;color:var(--gold-bright)}
+.st-ukryte p{margin:0 0 10px;font-size:1.08rem;line-height:1.5;color:var(--muted-dark)}
+.st-dalej{min-height:46px;margin-top:6px;padding:0 18px;cursor:pointer;border:1px solid var(--gold);background:transparent;font-family:"IBM Plex Mono",monospace;font-size:.82rem;letter-spacing:.08em;color:var(--gold-bright)}.st-dalej:hover,.st-dalej:focus-visible{background:#241708;border-color:var(--gold-bright)}
+.st-spis{margin:46px 0 0;border:1px solid var(--line-gold);background:rgba(20,13,6,.72)}
+.st-spis summary{display:flex;flex-wrap:wrap;align-items:center;gap:2px 0;min-height:64px;padding:12px 16px;cursor:pointer;list-style:none}
+.st-spis summary strong{flex:1;font-family:Cinzel,Georgia,serif;font-weight:600;font-size:1.22rem;letter-spacing:.05em;color:var(--cream)}.st-spis summary span{flex-basis:100%;padding-left:1.3em;color:var(--muted-dark)}
+.st-spis ul{list-style:none;margin:0;padding:4px 16px 12px;display:grid;gap:12px 28px}.st-spis li{line-height:1.45;color:var(--muted-dark)}.st-spis>p{margin:0;padding:12px 16px 16px;border-top:1px solid rgba(201,164,92,.2)}
+.st-go{all:unset;cursor:pointer;font-weight:700;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px}.st-go:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
+.st-jutro{margin:30px 0 26px;font-size:1.1rem;line-height:1.5;color:var(--muted-dark)}
+@media(max-width:619px){.st-dwoje .st-obraz{min-height:270px}.st-dwoje .st-podpis{padding:40px 12px 12px}.st-dwoje .st-podpis strong{font-size:1.16rem}.st-dwoje .st-obraz img{height:72%}}
+@media(min-width:620px){.st-kroki{grid-template-columns:repeat(2,minmax(0,1fr))}.st-dwoje{grid-column:1/-1}.st-obraz{min-height:244px}.st-pieczecie{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:760px){.st-ukryte{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.st-ukryte img{height:100%}.st-spis ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.st-gora{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}.st-rzeczy{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.st-obraz img{transition:none}}
 
 /* 📢 OGŁOSZENIA (strona/ogloszenia.py; Andrzej P2080, P2082): okienko na stronie głównej i własna strona ogłoszenia; nazwy zaczynają się od og- */
 .og{position:relative;margin:0 0 26px;padding:0;border:1px solid var(--line-gold);background:#0c0906;color:var(--cream)}
