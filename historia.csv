@@ -36,6 +36,7 @@ AR-43660,2035-09-20,50·336 BTR,birth,1,Born (AR)
 AR-43660,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 AR-43660,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-026
 AR-43660,2085-09-09,0·325 ATR,work,1,Post: Protection officer (Varnholt L1 Exchange)
+AR-43660,2085-09-20,0·336 ATR,family,1,Birthday party
 AR-54198,2035-08-27,50·312 BTR,birth,1,Born (AR)
 AR-54198,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-004
 AR-54198,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
@@ -260,6 +261,7 @@ BR-83034,2044-09-20,41·337 BTR,birth,1,Born (BR)
 BR-83034,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 BR-83034,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-030
 BR-83034,2085-09-09,0·325 ATR,work,1,Post: Physician (Varnholt L1 Exchange)
+BR-83034,2085-09-20,0·336 ATR,family,1,Birthday party
 BR-85298,2082-07-25,3·279 BTR,birth,1,Born (BR)
 BR-85298,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-547
 BR-87915,2035-04-16,50·179 BTR,birth,1,Born (BR)
@@ -1840,6 +1842,7 @@ DK-89755,2048-09-20,37·337 BTR,birth,1,Born (DK)
 DK-89755,2085-08-15,0·300 ATR,home,1,Quarters assigned: Merlin D4-002
 DK-89755,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Merlin
 DK-89755,2085-08-22,0·307 ATR,work,1,Post: Helmsman (Merlin)
+DK-89755,2085-09-20,0·336 ATR,family,1,Birthday party
 DK-91071,2045-04-05,40·168 BTR,birth,1,Born (DK)
 DK-91071,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 DK-91071,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-070
@@ -2650,6 +2653,7 @@ GB-69092,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 GB-69092,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 GB-69092,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
 GB-69092,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
+GB-69092,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -2733,6 +2737,7 @@ GH-62203,2057-12-05,27·047 BTR,birth,1,Born (GH)
 GH-62203,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GH-62203,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-676
 GH-62203,2085-09-02,0·318 ATR,work,1,Post: Robotics maintenance technician (Lagrange Yards)
+GH-62203,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
 GH-72725,2039-01-19,46·092 BTR,birth,1,Born (GH)
 GH-72725,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GH-72725,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-325
@@ -4660,6 +4665,7 @@ NG-0004,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-003
 NG-0004,2085-08-15,0·300 ATR,work,1,Post: Sensors (Halley)
 NG-0004,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 NG-0004,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
+NG-0004,2085-09-20,0·336 ATR,family,1,Birthday party
 NG-0005,2047-01-02,38·075 BTR,birth,1,Born (NG)
 NG-0005,2084-10-19,0·000 ATR,relations,1,Rivalry with Adaeze Nwosu
 NG-0005,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-032
@@ -4759,6 +4765,7 @@ NL-13011,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-204
 NL-13011,2085-09-09,0·325 ATR,work,1,Post: Food and nutrition scientist (Varnholt L1 Exchange)
 NL-16083,2076-01-08,9·081 BTR,birth,1,Born (NL)
 NL-16083,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-635
+NL-16083,2085-09-20,0·336 ATR,health,2,"Illness, 16 days off duty, until 0·352 ATR"
 NL-17731,2039-07-28,46·282 BTR,birth,1,Born (NL)
 NL-17731,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-17731,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-685
@@ -6039,6 +6046,7 @@ STN-59798,2085-09-16,0·332 ATR,money,2,"Large transaction: 115 663 Kr, steel fr
 STN-59798,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Priya Das (witness)."
 STN-59798,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
 STN-59798,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
+STN-59798,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -6458,6 +6466,7 @@ US-93869,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 US-93869,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hydrogen 1 605 kg for Saiga. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rosa Aguilar (witness)."
 US-93869,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
 US-93869,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
+US-93869,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001

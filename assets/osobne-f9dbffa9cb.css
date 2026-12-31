@@ -43,6 +43,7 @@ h1,h2,h3,.cinzel{font-family:"Cinzel",Georgia,serif;font-weight:600}
 .hero-top{position:relative;z-index:3;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
   padding:18px 20px 0;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.18em;color:var(--muted-dark)}
 .hero-top .seal{color:var(--gold)}
+@media(max-width:429px){.hero-top{letter-spacing:.03em;flex-wrap:nowrap;white-space:nowrap}}@media(max-width:359px){.hero-top{letter-spacing:-.03em;padding-left:15px;padding-right:15px}}   /* wąski telefon: oba napisy w jednej linii (Andrzej P2108) */
 .hero-mid{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
   text-align:center;padding:24px 20px 0}
 .kept{margin:0 0 14px;font-size:1.05rem;font-style:italic;color:var(--parchment);letter-spacing:.04em}
@@ -1092,9 +1093,9 @@ img{max-width:100%}
 [hidden]{display:none!important}
 #heroes-view,#tech-view,#market-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
 #heroes-view .sub-foot,#tech-view .sub-foot,#market-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
-#devices-view,#glossary-view{background:radial-gradient(120% 70% at 50% 0%,#f0e3c6,var(--parchment) 50%,var(--parchment2));color:var(--ink)}
-#devices-view .sub-foot,#glossary-view .sub-foot{border-top:1px solid var(--line-ink);color:var(--ink-soft)}
-#devices-view .sub-foot .sub-back,#glossary-view .sub-foot .sub-back{border-color:var(--line-ink);color:var(--ink)}
+#glossary-view{background:radial-gradient(120% 70% at 50% 0%,#f0e3c6,var(--parchment) 50%,var(--parchment2));color:var(--ink)}
+#glossary-view .sub-foot{border-top:1px solid var(--line-ink);color:var(--ink-soft)}
+#glossary-view .sub-foot .sub-back{border-color:var(--line-ink);color:var(--ink)}
 /* filter chips and search, shared by the new shelves */
 .filter-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .filter-chip{cursor:pointer;background:none;border:1px solid var(--line-gold);color:var(--muted-dark);
@@ -1102,15 +1103,14 @@ img{max-width:100%}
   font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.12em;transition:border-color .15s,color .15s,background .15s}
 .filter-chip:hover,.filter-chip:focus-visible{border-color:var(--gold-bright);color:var(--gold-bright)}
 .filter-chip[aria-pressed="true"]{background:rgba(201,164,92,.16);border-color:var(--gold-bright);color:var(--gold-bright)}
-#devices-view .filter-chip,#glossary-view .filter-chip,#records-view .filter-chip{border-color:var(--line-ink);color:var(--ink-soft)}
-#devices-view .filter-chip:hover,#devices-view .filter-chip:focus-visible,
+#glossary-view .filter-chip,#records-view .filter-chip{border-color:var(--line-ink);color:var(--ink-soft)}
 #glossary-view .filter-chip:hover,#glossary-view .filter-chip:focus-visible,
 #records-view .filter-chip:hover,#records-view .filter-chip:focus-visible{border-color:var(--gold-dim);color:var(--ink)}
-#devices-view .filter-chip[aria-pressed="true"],#glossary-view .filter-chip[aria-pressed="true"],
+#glossary-view .filter-chip[aria-pressed="true"],
 #records-view .filter-chip[aria-pressed="true"]{
   background:rgba(201,164,92,.22);border-color:var(--gold-dim);color:var(--ink)}
 .shelf-empty{padding:30px 6px;text-align:center;font-style:italic;font-size:1.12rem;color:var(--muted-dark)}
-#devices-view .shelf-empty,#glossary-view .shelf-empty{color:var(--ink-soft)}
+#glossary-view .shelf-empty{color:var(--ink-soft)}
 /* Heroes: the great ones, each with a page of their own */
 .hero-grid{display:grid;gap:18px}
 @media(min-width:820px){.hero-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
@@ -1134,23 +1134,47 @@ img{max-width:100%}
 .hero-note{border:1px solid var(--line-gold);background:rgba(36,23,8,.45);padding:20px 22px;
   margin-top:22px;color:var(--muted-dark);font-size:1.12rem;max-width:78ch}
 .hero-note strong{color:var(--gold-bright)}
-/* Devices: an encyclopedia of equipment, browsed by kind */
+/* Devices: an equipment manual. Drawing-office blue with a fine grid, plates with an icon and a colour of their kind (strona/buduj.py, URZ_ZNAK); the same look covers the article of one device */
+#devices-view,#article-view[data-cat="Devices"]{--ink:#e9f0f5;--ink-soft:#b4c3cf;--line-ink:#35495a;--gold-dim:#ff8a3d;
+  background-color:#101a23;background-image:linear-gradient(rgba(126,170,204,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(126,170,204,.075) 1px,transparent 1px),
+  linear-gradient(rgba(126,170,204,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(126,170,204,.04) 1px,transparent 1px);
+  background-size:120px 120px,120px 120px,24px 24px,24px 24px;color:var(--ink);font-family:"Barlow",sans-serif}
+#devices-view .sub-foot,#article-view[data-cat="Devices"] .sub-foot{border-top:1px solid var(--line-ink);color:var(--ink-soft)}
+#devices-view .sub-foot .sub-back{border-color:var(--line-ink);color:var(--ink)}
+#devices-view .sec-head{max-width:none;border-left:4px solid #ff8a3d;padding-left:18px}
+#devices-view .sec-head .kicker{color:#ff9d5c;font-size:.75rem;letter-spacing:.2em}
+#devices-view .sec-head h2,#article-view[data-cat="Devices"] h1,#article-view[data-cat="Devices"] h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#fff}
+#devices-view .sec-head p:not(.kicker){color:var(--ink-soft);font-size:1.08rem;line-height:1.5;max-width:62ch}
+#devices-view .filter-chip{border-radius:3px;border-color:var(--line-ink);background:#16232e;color:var(--ink-soft);font-size:.75rem;letter-spacing:.08em}
+#devices-view .filter-chip:hover,#devices-view .filter-chip:focus-visible{border-color:#ff8a3d;color:#fff}
+#devices-view .filter-chip[aria-pressed="true"]{background:#ff8a3d;border-color:#ff8a3d;color:#14100c;font-weight:600}
+#devices-view .search{border-color:var(--line-ink);background:#0b131a;border-radius:3px}
+#devices-view .search span{color:#ff9d5c}
+#devices-view .search input{font-family:"IBM Plex Mono",monospace;font-size:1rem}
+#devices-view .search input::placeholder{color:#93a6b5;font-style:normal}
+#devices-view .shelf-empty{color:var(--ink-soft);font-style:normal}
 .device-grid{display:grid;gap:14px}
 @media(min-width:700px){.device-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1040px){.device-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.device-card{text-align:left;cursor:pointer;width:100%;min-width:0;
-  border:1px solid var(--line-ink);background:rgba(255,250,235,.55);color:var(--ink);
-  padding:20px;display:flex;flex-direction:column;transition:border-color .15s,background .15s}
-.device-card:hover,.device-card:focus-visible{border-color:var(--gold-dim);background:rgba(255,250,235,.9)}
-.device-card .dc-tag{font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.63rem);letter-spacing:.2em;color:#7a5a24;overflow-wrap:anywhere}
-.device-card h3{margin:8px 0 7px;font-size:1.34rem;letter-spacing:.03em;line-height:1.25}
-.device-card p{margin:0 0 16px;color:var(--ink-soft);font-size:1.04rem;line-height:1.45}
-.device-card .dc-fields{margin-top:auto;border-top:1px solid var(--line-ink);padding-top:12px;
-  display:grid;gap:5px;font-size:.98rem;color:var(--ink-soft)}
-.device-card .dc-fields b{font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:max(var(--hk-min,0px),.62rem);
-  letter-spacing:.16em;color:#7a5a24;display:block}
-.device-card .dc-go{margin-top:14px;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.68rem);
-  letter-spacing:.18em;color:#7a5a24}
+@media(min-width:1040px){.device-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.device-card{text-align:left;cursor:pointer;width:100%;min-width:0;position:relative;font-family:"Barlow",sans-serif;
+  border:1px solid var(--line-ink);border-top:3px solid var(--dk,#8fa3b3);border-radius:3px;background:#16232e;color:var(--ink);
+  padding:16px 18px 14px;display:flex;flex-direction:column;transition:border-color .15s,background .15s}
+.device-card:hover,.device-card:focus-visible{border-color:var(--dk,#8fa3b3);background:#1c2d3a}
+.device-card .dc-top{display:flex;align-items:center;gap:12px}
+.device-card .dc-ico{flex:none;width:46px;height:46px;padding:8px;border:1px solid var(--line-ink);border-radius:3px;background:#0e1820;color:var(--dk,#8fa3b3)}
+.device-card .dc-ico svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.device-card .dc-tag{font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.08em;color:var(--dk,#8fa3b3);overflow-wrap:anywhere}
+.device-card h3{margin:12px 0 6px;font:600 1.5rem/1.15 "Barlow Condensed",sans-serif;letter-spacing:.01em;color:#fff}
+.device-card p{margin:0 0 16px;color:var(--ink-soft);font-size:1rem;line-height:1.45}
+.device-card .dc-fields{margin-top:auto;border-top:1px dashed var(--line-ink);padding-top:10px;display:grid;gap:7px;font-size:.95rem;line-height:1.35;color:var(--ink)}
+.device-card .dc-fields b{font-family:"IBM Plex Mono",monospace;font-weight:500;font-size:.75rem;letter-spacing:.08em;color:#93a6b5;display:block}
+.device-card .dc-go{margin-top:12px;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.08em;color:#ff9d5c}
+#article-view[data-cat="Devices"] .art-id,#article-view[data-cat="Devices"] .kv .k,#article-view[data-cat="Devices"] .linkbtn .lid{color:#ff9d5c;font-size:.75rem;letter-spacing:.1em}
+#article-view[data-cat="Devices"] .art-body{font-size:1.15rem;line-height:1.55}
+#article-view[data-cat="Devices"] .kv>div,#article-view[data-cat="Devices"] .linkbtn{background:#16232e}
+#article-view[data-cat="Devices"] .kv .v{font-weight:500;font-size:1.05rem}
+#article-view[data-cat="Devices"] .kv a{color:#8fc7f0}
+#article-view[data-cat="Devices"] .badge{border-radius:3px;border-color:var(--line-ink);background:#16232e;color:var(--ink-soft)}
 /* Tech Tree: the great branches, tier upon tier */
 .tech-stats{margin-bottom:26px;grid-template-columns:repeat(3,minmax(0,1fr))}
 .tech-stats .wa-stat{padding:16px 14px}
@@ -1322,7 +1346,10 @@ img{max-width:100%}
 .pty-gora img{display:block;width:min(300px,64vw);height:auto;margin:0 auto 22px}
 .pty-gora h1{margin:0;font:700 clamp(2.5rem,9vw,4.4rem)/1 "Barlow Condensed",sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#fff3e0;text-shadow:0 3px 0 #4a0709}
 .pty-gora .pty-od{margin:10px 0 0;font:600 1.1rem/1.4 "Barlow Condensed",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#ffe3bd}
-.pty-gora .pty-haslo{max-width:24ch;margin:26px auto 0;font:600 clamp(1.5rem,5vw,2.1rem)/1.15 "Barlow Condensed",sans-serif;color:#ffd566}
+.pty-gora .pty-haslo{max-width:30ch;text-wrap:balance;margin:26px auto 0;font:600 clamp(1.5rem,5vw,2.1rem)/1.15 "Barlow Condensed",sans-serif;color:#ffd566}
+.pty-gora .pty-oddzial{max-width:620px;margin:28px auto 0;padding:18px 20px 20px;border-top:3px solid #ffd566;background:rgba(70,6,9,.55)}
+.pty-gora .pty-oddzial .pty-od{margin:0}
+.pty-gora .pty-haslo2{text-wrap:balance;margin:8px 0 0;font:600 clamp(1.25rem,4vw,1.6rem)/1.2 "Barlow Condensed",sans-serif;color:#fff3e0}
 .pty-tresc{max-width:700px;margin:0 auto;padding:38px 20px 20px}
 .pty-tresc section{padding:0 0 26px}
 .pty-tresc h2{margin:0 0 8px;font:700 1.75rem/1.15 "Barlow Condensed",sans-serif;letter-spacing:.02em;color:#a01418;text-transform:none}
@@ -1634,6 +1661,8 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 #hk-ok.hk-ok .hk-ok-m{min-height:1.4em!important;margin:10px 0 12px!important;font-size:16.8px!important;line-height:1.4!important;color:#cfc2a6!important}#hk-ok .hk-ok-d{display:flex!important;justify-content:flex-end!important;gap:8px!important}#hk-ok.hk-ok a:focus-visible,#hk-ok.hk-ok button:focus-visible,#hk-ok.hk-ok input:focus-visible{outline:2px solid #e8c987!important;outline-offset:2px!important}
 
 #hk-ok.hk-ok .hk-ok-wi{flex:1 1 auto!important;min-height:54px!important;font-size:16px!important;letter-spacing:.14em!important;background:linear-gradient(180deg,#fff0a8,#ffd84d 55%,#ffc928)!important;border-color:#fff3b8!important;color:#1a1202!important;box-shadow:0 0 0 1px rgba(255,216,77,.35),0 0 26px -2px rgba(255,210,70,.6)!important}#hk-ok.hk-ok .hk-ok-wi:hover{background:linear-gradient(180deg,#fff6c8,#ffe27a 55%,#ffd34d)!important}#hk-ok.hk-ok .hk-ok-d button:last-child{min-height:54px!important}
+
+#hk-ok.hk-ok .hk-ok-x{margin:0 0 16px!important}#hk-ok.hk-ok .hk-ok-x .hk-ok-n{margin-top:0!important}#hk-ok.hk-ok .hk-ok-x a{gap:6px!important;padding:0 4px!important;letter-spacing:0!important}
 @media(max-width:380px){#hk-ok .hk-ok-g{grid-template-columns:repeat(2,minmax(0,1fr))!important}#hk-ok .hk-ok-r{grid-template-columns:1fr!important}}
 
 .ts-u{position:relative;z-index:2}.ts .ts-u>.ts-w{width:calc(100% - var(--od))}.ts-u .ts-tx{padding-bottom:70px!important}.ts-u>.hk-sh.hk-sh{position:absolute;z-index:3;right:12px;bottom:12px}
