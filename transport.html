@@ -866,7 +866,7 @@ document.addEventListener("click",function(z){var b=z.target.closest?z.target.cl
   if(b.hasAttribute("data-udostepnij-tu")){var x=tu();b.setAttribute("data-udostepnij",x.a);b.setAttribute("data-tytul",x.t);b.setAttribute("data-co",x.co);var d=b.closest("#drawer"),k=document.getElementById("drawer-close");if(d&&k)k.click()}
   otworz(b)});
 
-function tu(){var f=location.pathname.split("/").pop(),x=location.hash.replace(/^#/,""),t=document.title.replace(/ — Chronicles of Himiko$/,"")||"Chronicles of Himiko",a;if(f==="index.html")f="";if(/^(?:top|home|hk-[\w-]*)?$/.test(x))x="";
+function tu(){var f=location.pathname.split("/").pop(),x=location.hash.replace(/^#/,""),t=document.title.replace(/ — Chronicles of Himiko$/,"").replace(/^(Chronicles of Himiko): .*$/,"$1")||"Chronicles of Himiko",a;if(f==="index.html")f="";if(/^(?:top|home|hk-[\w-]*)?$/.test(x))x="";
   if(f||!x)a=f+(x?"#"+x:"");else a=CO.drzwi[x]||"#"+x;return {a:a,t:t,co:a?"this page":"the whole world"}}
 
 function przycisk(k,napis){var b=el("button",k);b.type="button";b.setAttribute("data-udostepnij-tu","");b.innerHTML=IK+"<span>"+napis+"</span>";return b}

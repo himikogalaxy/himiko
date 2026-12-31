@@ -162,6 +162,8 @@ window.fetch=function(u,o){if(typeof u!=='string'||/^[a-z]+:/i.test(u)||!/\.csv(
 .bn-znak{display:block;margin:0 0 8px;padding:0 2px;font:600 .75rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.06em;color:#9fd0f5}.bn-himiko .bn-znak{color:var(--gold-bright,#f0d283)}
 .bn a{display:block}.bn a:focus-visible{outline:2px solid var(--gold-bright,#f0d283);outline-offset:3px}
 .bn img{display:block;width:100%;height:auto;aspect-ratio:1940/500;object-fit:cover}
+
+.bn-sep{display:flex;align-items:center;gap:14px;margin:44px 0;color:#8a6526;font-size:1rem;line-height:1}.bn-sep::before,.bn-sep::after{content:"";height:1px;flex:1;background:currentColor;opacity:.65}
 @media(max-width:699px){.bn img{aspect-ratio:1200/750}}
 </style>
 <style id="hk-oprawa">:root{--black:#060504;--coal:#0d0a07;--brown:#3a2817;--brown2:#241708;--gold:#c9a45c;--gold-bright:#e8c987;--gold-dim:#8a6f3c;--gold-txt:#9a7d45;--parchment:#e9dcc0;--cream:#f2ead8;--muted-dark:#b8a888;--line-gold:rgba(201,164,92,.45)}
@@ -857,7 +859,7 @@ document.addEventListener("click",function(z){var b=z.target.closest?z.target.cl
   if(b.hasAttribute("data-udostepnij-tu")){var x=tu();b.setAttribute("data-udostepnij",x.a);b.setAttribute("data-tytul",x.t);b.setAttribute("data-co",x.co);var d=b.closest("#drawer"),k=document.getElementById("drawer-close");if(d&&k)k.click()}
   otworz(b)});
 
-function tu(){var f=location.pathname.split("/").pop(),x=location.hash.replace(/^#/,""),t=document.title.replace(/ — Chronicles of Himiko$/,"")||"Chronicles of Himiko",a;if(f==="index.html")f="";if(/^(?:top|home|hk-[\w-]*)?$/.test(x))x="";
+function tu(){var f=location.pathname.split("/").pop(),x=location.hash.replace(/^#/,""),t=document.title.replace(/ — Chronicles of Himiko$/,"").replace(/^(Chronicles of Himiko): .*$/,"$1")||"Chronicles of Himiko",a;if(f==="index.html")f="";if(/^(?:top|home|hk-[\w-]*)?$/.test(x))x="";
   if(f||!x)a=f+(x?"#"+x:"");else a=CO.drzwi[x]||"#"+x;return {a:a,t:t,co:a?"this page":"the whole world"}}
 
 function przycisk(k,napis){var b=el("button",k);b.type="button";b.setAttribute("data-udostepnij-tu","");b.innerHTML=IK+"<span>"+napis+"</span>";return b}
