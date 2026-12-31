@@ -166,7 +166,7 @@ section{padding:64px 0 70px}
 .reg-group:hover,.reg-group[aria-pressed="true"]{border-color:var(--gold-dim);background:rgba(255,250,235,.8)}
 .reg-group .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
 /* czytelnik z powiększonym tekstem w telefonie: jedno długie słowo łamie się, zamiast rozpychać stronę w bok (Z1478) */
-.wa-door strong,.ms-item .v{overflow-wrap:anywhere}
+.ms-item .v{overflow-wrap:anywhere}
 .reg-group h3{margin:0;font-size:1.22rem;letter-spacing:.04em}
 .reg-group .count{font-family:"IBM Plex Mono",monospace;font-size:.78rem;color:#7a5a24;white-space:nowrap}
 .reg-group p{margin:6px 0 0;color:var(--ink-soft);font-size:1.02rem;line-height:1.4}
@@ -676,21 +676,7 @@ img{max-width:100%}
 .wa-stat{background:var(--coal);padding:18px}
 .wa-stat .v{font-family:"IBM Plex Mono",monospace;font-size:1.7rem;color:var(--gold-bright)}
 .wa-stat .l{font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.64rem);letter-spacing:.2em;color:var(--muted-dark);margin-top:4px}
-/* the doors of the Warm Archive: every row is filled from edge to edge, however many doors there are
-   (--p, --t, --k = the width of a door out of 60 on a phone, a tablet and a computer; strona/archiwum_kafle.py) */
-.wa-doors{display:grid;grid-template-columns:repeat(60,minmax(0,1fr));gap:10px 0;margin:30px -5px 0}
-.wa-doors .wa-door{grid-column:span var(--p);display:flex;flex-direction:column;justify-content:flex-start;margin:0 5px;padding:16px 15px 17px;text-align:left;text-decoration:none;cursor:pointer;
-  color:var(--muted-dark)!important;background:rgba(36,23,8,.4);border:1px solid var(--line-gold)!important;text-decoration:none!important}
-.wa-doors .wa-door:hover,.wa-doors .wa-door:focus-visible{border-color:var(--gold-bright)!important;background:rgba(58,40,23,.55);color:var(--cream)!important}
-.wa-door i{display:block;font-style:normal;font-size:1.6rem;line-height:1;margin:0 0 10px}
-.wa-door strong{display:block;font-family:"Cinzel",serif;font-weight:600;font-size:1.02rem;letter-spacing:.03em;line-height:1.25;color:var(--cream);margin:0 0 5px}
-.wa-door span{display:block;font-family:"EB Garamond",serif;font-size:1rem;line-height:1.35}
-.wa-how{margin:40px 0 14px;font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.24em;color:var(--gold)}
-@media(min-width:620px){.wa-doors .wa-door{grid-column:span var(--t)}}
-@media(min-width:960px){.wa-doors .wa-door{grid-column:span var(--k)}}
 @media(min-width:820px){.wa-stats{grid-template-columns:repeat(3,1fr)}}
-.wa-text p{margin:0 0 16px;font-size:1.18rem;color:var(--muted-dark);max-width:62ch}
-.wa-text p strong{color:var(--cream)}
 #article-view{background:radial-gradient(120% 70% at 50% 0%,#f0e3c6,var(--parchment) 50%,var(--parchment2));color:var(--ink)}
 #article-view .sub-foot{border-top:1px solid var(--line-ink);color:var(--ink-soft)}
 #article-view .sub-foot .sub-back{border-color:var(--line-ink);color:var(--ink)}
@@ -1397,6 +1383,36 @@ button.apo-pole:hover small,button.apo-pole:focus-visible small{color:var(--gold
 }
 @media(min-width:1000px){.apo-card{grid-column:span 2}.apo-card.apo-pol{grid-column:span 3}}
 
+
+#archive-view .wa-gora{margin-bottom:18px}
+#archive-view .wa-gora .wa-dzis{margin:12px 0 0;font-family:"IBM Plex Mono",monospace;font-size:.86rem;line-height:1.5;letter-spacing:.04em;color:var(--gold-bright)}
+.wa-dzis b{font-weight:400;white-space:nowrap}
+.wa-pasek{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line-gold);border:1px solid var(--line-gold);margin:0 0 8px}
+.wa-pasek .wa-n{grid-column:span 2;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:58px;padding:8px 10px;border:0;background:var(--coal);color:var(--muted-dark);text-align:left;text-decoration:none;cursor:pointer;font:inherit}
+.wa-pasek .wa-n:nth-child(n+4){grid-column:span 3}
+.wa-n b{font-family:"IBM Plex Mono",monospace;font-weight:400;font-size:1.25rem;line-height:1.15;color:var(--gold-bright)}
+.wa-n span{font-family:"IBM Plex Mono",monospace;font-size:.75rem;line-height:1.25}
+.wa-pasek .wa-n:hover,.wa-pasek .wa-n:focus-visible{background:#241708;color:var(--cream)}
+#archive-view .wa-grupa{min-width:0;margin-top:30px;padding:0}
+#archive-view .wa-grupa h3{margin:0 0 10px;font-size:1.12rem;letter-spacing:.06em;color:var(--gold-bright)}
+/* drzwi: --p, --t, --k = szerokość jednych drzwi z 60 na telefonie, tablecie i komputerze */
+.wa-doors{display:grid;grid-template-columns:repeat(60,minmax(0,1fr));gap:10px 0;margin:0 -5px}
+.wa-doors .wa-door{grid-column:span var(--p);display:flex;flex-direction:column;justify-content:flex-start;margin:0 5px;padding:14px 14px 15px;text-align:left;cursor:pointer;
+  color:var(--muted-dark)!important;background:rgba(36,23,8,.4);border:1px solid var(--line-gold)!important;text-decoration:none!important}
+.wa-doors .wa-door:hover,.wa-doors .wa-door:focus-visible{border-color:var(--gold-bright)!important;background:rgba(58,40,23,.55);color:var(--cream)!important}
+.wa-door i{display:block;font-style:normal;font-size:1.5rem;line-height:1;margin:0 0 9px}
+.wa-door strong{display:block;font-family:"Cinzel",serif;font-weight:600;font-size:1.02rem;letter-spacing:.03em;line-height:1.25;color:var(--cream);margin:0 0 5px;overflow-wrap:anywhere}
+.wa-door span{display:block;font-family:"EB Garamond",serif;font-size:1rem;line-height:1.35}
+#archive-view .wa-miejsca{margin:14px 0 0;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.wa-text{margin-top:44px}
+.wa-text p{margin:0 0 16px;font-size:1.18rem;color:var(--muted-dark);max-width:62ch}
+.wa-text p strong{color:var(--cream)}
+.wa-how{margin:34px 0 14px;font-family:"IBM Plex Mono",monospace;font-size:.76rem;letter-spacing:.24em;color:var(--gold)}
+@media(max-width:699px){.wa-miejsca figcaption{display:none}}
+@media(min-width:620px){.wa-doors .wa-door{grid-column:span var(--t)}}
+@media(min-width:820px){.wa-pasek{grid-template-columns:repeat(5,minmax(0,1fr))}.wa-pasek .wa-n,.wa-pasek .wa-n:nth-child(n+4){grid-column:auto;padding:8px 14px}}
+@media(min-width:960px){.wa-doors .wa-door{grid-column:span var(--k)}.wa-pas{display:flex;gap:28px}.wa-grupa{flex:var(--n) 1 0}}
+
 /* TIMELINE GRAFICZNY (strona/os_czasu.py). --k = kolor epoki; linia czasu: na telefonie z lewej, od 900 px na środku. */
 #timeline-view{overflow-x:clip}
 .ts{position:relative;--os:33px;--od:52px;margin-top:8px}
@@ -1623,6 +1639,7 @@ button.ts-w::before{left:auto;right:-21px;width:21px}button.ts-p::before{left:-2
 .fp-ob bdi[lang=ja]{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","Noto Serif CJK JP",serif;letter-spacing:.08em}.fp-ob bdi[lang=ar]{font-family:"Geeza Pro","Noto Naskh Arabic","Traditional Arabic","Times New Roman",serif;font-size:1.18em}
 .fp-w .fp-ob{margin:0 0 8px;font-size:1.22rem}.fp-ok .fp-ob{margin:-2px 0 8px}.hk-film>.fp-ob{margin:-8px 16px 20px;font-size:1.35rem}
 /* film utworu na karcie autora, „Voices of Himiko” (strona/utwory.py; Andrzej P2017) */
+.hk-film-gl{width:100%;max-width:1000px;margin:0 auto 34px}.hk-film-gl .hc-utwor{margin:0}
 .hc-utwor{margin:0 0 20px}   /* reszta wyglądu to wzór .fp-k; niczego tu nie zmieniać (Andrzej P2032) */
 
 .hk-obr{margin:26px 0;padding:0}.hk-obr img{display:block;width:100%;height:auto;border:1px solid var(--line-gold)}.hk-obr a{display:block}.hk-obr a:focus-visible{outline:2px solid var(--gold-bright);outline-offset:3px}.hk-obr figcaption{margin:9px 2px 0;font-size:1rem;line-height:1.45;color:var(--muted-dark)}.hk-obr3{display:grid;gap:18px;margin:26px 0}.hk-obr3 .hk-obr{margin:0}@media(min-width:700px){.hk-obr3{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}}#books-view#books-view{position:relative;z-index:0;background:none}#books-view section{background:none}#books-view:not([hidden])::before{content:"";position:fixed;z-index:-1;top:0;left:0;width:100%;height:100vh;height:100lvh;background:#080705 url(plakat_niebo.jpg) center/cover no-repeat;pointer-events:none}body:has(#books-view:not([hidden])) #hk-konta{background:none}#books-view,body:has(#books-view:not([hidden])) #hk-konta{text-shadow:0 0 3px #080705,0 0 6px #080705,0 0 6px #080705,0 0 10px #080705,0 0 10px #080705}#books-view article{text-shadow:none}.hk-plakat{margin:34px 0 52px}.hk-plakat a{max-width:340px;margin:0 auto}.hk-plakat img{box-shadow:0 0 0 1px rgba(0,0,0,.6),0 18px 60px 10px rgba(0,0,0,.75)}@media(min-width:900px){.hk-plakat a{max-width:400px}}.hk-mies{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.hk-mies li{padding:10px 14px;border-left:4px solid var(--p);background:rgba(255,255,255,.04)}.hk-mies b{display:block;color:var(--cream);font-family:Cinzel,Georgia,serif;letter-spacing:.04em}.hk-mies span{color:var(--muted-dark);font-size:1rem}@media(min-width:700px){.hk-mies{grid-template-columns:repeat(4,minmax(0,1fr))}}
