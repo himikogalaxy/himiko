@@ -2045,7 +2045,10 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
 #top{position:absolute;top:0}
 .gnav .way-btn,.gnav .gnav-burger,.drawer .drawer-close{border-radius:0;font-family:"IBM Plex Mono",monospace;box-shadow:none}
 .drawer .drawer-close{border-radius:50%}
-/* na stronach silnika pasek nie jest przyklejony: strony mają własne przyklejone zakładki (teczka statku) */
+/* na telefonie i tablecie pasek zostaje na górze, gdy czytelnik przewija stronę (Andrzej P2393: „to powinno zostawać tam na górze… ponieważ to jest nawigacja”), bez belki UNDER CONSTRUCTION;
+   własne przyklejone rzeczy strony stoją pod nim (--hk-pas), a duży obrazek nad nim; na komputerze pasek stron silnika przewija się jak dotąd. Test: testy/test_pasek_zostaje.py */
 .gnav{position:relative!important}
+:root{--hk-pas:0px}
+@media(max-width:1279px),(pointer:coarse){:root{--hk-pas:var(--nav-h)}.gnav{position:sticky!important;top:0}html{scroll-padding-top:calc(var(--nav-h) + 10px)}#zakladki{top:var(--hk-pas)!important}#duze{z-index:61!important}}
 
 .hk-osobna .gnav{position:sticky!important;top:0}.hk-osobna .story-door,.hk-osobna .story-back,.hk-osobna .sub-back,.hk-osobna .hk-pn a{text-decoration:none}.hk-osobna .story-back,.hk-osobna .sub-back{display:inline-block}.hk-read h1{font-family:"Cinzel",Georgia,serif;color:var(--cream);margin:.3em 0 1em;line-height:1.2;font-size:clamp(1.55rem,5.6vw,2.1rem);letter-spacing:.05em}.hk-read h2.hk-sr{color:var(--gold-bright);font-size:1.05rem;letter-spacing:normal;margin:1.8em 0 .6em}

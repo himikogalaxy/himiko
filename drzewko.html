@@ -15,7 +15,7 @@ h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;font-w
 button,input{font:inherit;color:inherit}
 [hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.top{position:sticky;top:0;z-index:5;background:var(--pan);border-bottom:1px solid var(--lin);padding:10px max(2vw,12px) 8px}
+.top{position:sticky;top:var(--hk-pas,0px);/* pod paskiem nawigacji, który na tablecie zostaje na górze (P2393) */z-index:5;background:var(--pan);border-bottom:1px solid var(--lin);padding:10px max(2vw,12px) 8px}
 .r1{display:flex;align-items:center;gap:8px}.r1 h1{font-size:22px;flex:1}.sub{color:var(--mut);font-size:13px}
 .btn{min-height:40px;min-width:40px;padding:0 12px;border-radius:10px;border:1px solid var(--lin);background:var(--bg);cursor:pointer;font-weight:600;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;gap:6px}a.btn{color:var(--acc)}
 .chip{flex:none;min-height:36px;padding:4px 12px;border-radius:18px;border:1px solid var(--lin);background:transparent;cursor:pointer;font-size:14px;white-space:nowrap}
@@ -309,6 +309,8 @@ window.fetch=function(u,o){if(typeof u!=='string'||/^[a-z]+:/i.test(u)||!/\.csv(
 .drawer .drawer-close{border-radius:50%}
 
 .gnav{position:relative!important}
+:root{--hk-pas:0px}
+@media(max-width:1279px),(pointer:coarse){:root{--hk-pas:var(--nav-h)}.gnav{position:sticky!important;top:0}html{scroll-padding-top:calc(var(--nav-h) + 10px)}#zakladki{top:var(--hk-pas)!important}#duze{z-index:61!important}}
 .gnav-search{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:center;flex:none;margin-left:auto;min-height:38px;padding:8px 12px;cursor:pointer;text-decoration:none;font:600 max(var(--hk-min,0px),.72rem) "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;color:#efe3c8;background:rgba(36,23,8,.55);border:1px solid rgba(201,164,92,.35);border-radius:0;box-shadow:none}.gnav-search svg{color:#f0d48a;flex:none}.gnav-search:hover,.gnav-search:focus-visible{border-color:#f0d48a;color:#f0d48a}.gnav-search~.gnav-burger{margin-left:0}.gnav-links~.gnav-search{margin-left:auto}@media(min-width:1180px){.gnav-links~.gnav-search{margin-left:8px}}@media(max-width:760px){.gnav-search{padding:8px 10px;min-height:40px}.gnav-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}</style><script>try{if(parent!==window&&parent.HK_RADIO_OKNO)window.goatcounter={allow_frame:true}}catch(e){}</script><script data-goatcounter="https://himiko.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <link rel="icon" type="image/png" href="assets/zakon_ikona.png">
 <style id="hk-min">:root{--hk-min:12px}:where(small,sub,sup){font-size:max(12px,.8333em)}</style></head>
@@ -457,7 +459,7 @@ $('#szukaj').addEventListener('input',e=>{q=e.target.value.trim();galezie();drab
 {let y0=null;const p=$('#panel');p.addEventListener('touchstart',e=>{y0=p.scrollTop<=0?e.touches[0].clientY:null},{passive:true});
  p.addEventListener('touchend',e=>{if(y0!==null&&e.changedTouches[0].clientY-y0>70&&innerWidth<900)zamknij();y0=null})}
 // ile góry ekranu zajmuje przyklejony nagłówek (0, gdy nie jest przyklejony): lista gałęzi i karta stoją pod nim, a nie na nim (dawniej stałe 132 px, a nagłówek ze znakami grup ma ok. 240; 0·327 ATR)
-function gora(){const g=$('.top'),h=getComputedStyle(g).position==='sticky'?g.offsetHeight:0;document.documentElement.style.setProperty('--gora',h+'px');return h}
+function gora(){const g=$('.top'),n=document.querySelector('.gnav'),h=(getComputedStyle(g).position==='sticky'?g.offsetHeight:0)+(n&&getComputedStyle(n).position==='sticky'?n.offsetHeight:0);document.documentElement.style.setProperty('--gora',h+'px');return h}
 addEventListener('resize',gora);addEventListener('load',gora);if(window.ResizeObserver)new ResizeObserver(gora).observe($('.top'));
 gal=BAR.includes('energy')?'energy':BAR[0];teksty();gora();
 {const h0=location.hash.match(/^#t-([a-z0-9-]+)$/),id=h0&&h0[1].replace(/-/g,'_');if(id&&T[id]){otworz(id,true);addEventListener('load',()=>setTimeout(()=>{if(sel===id)naWidok(id,'instant')},600))}}   // przy pierwszych odwiedzinach nad drzewkiem otwiera się „About this page” i spycha je w dół; po nim jeszcze raz (Z1945)

@@ -300,6 +300,8 @@ window.fetch=function(u,o){if(typeof u!=='string'||/^[a-z]+:/i.test(u)||!/\.csv(
 .drawer .drawer-close{border-radius:50%}
 
 .gnav{position:relative!important}
+:root{--hk-pas:0px}
+@media(max-width:1279px),(pointer:coarse){:root{--hk-pas:var(--nav-h)}.gnav{position:sticky!important;top:0}html{scroll-padding-top:calc(var(--nav-h) + 10px)}#zakladki{top:var(--hk-pas)!important}#duze{z-index:61!important}}
 .gnav-search{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:center;flex:none;margin-left:auto;min-height:38px;padding:8px 12px;cursor:pointer;text-decoration:none;font:600 max(var(--hk-min,0px),.72rem) "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.12em;color:#efe3c8;background:rgba(36,23,8,.55);border:1px solid rgba(201,164,92,.35);border-radius:0;box-shadow:none}.gnav-search svg{color:#f0d48a;flex:none}.gnav-search:hover,.gnav-search:focus-visible{border-color:#f0d48a;color:#f0d48a}.gnav-search~.gnav-burger{margin-left:0}.gnav-links~.gnav-search{margin-left:auto}@media(min-width:1180px){.gnav-links~.gnav-search{margin-left:8px}}@media(max-width:760px){.gnav-search{padding:8px 10px;min-height:40px}.gnav-search span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}</style><style id="hk-motyw" data-motyw="zakon">
 :root{--bg:#0a0806!important;--panel:#14100a!important;--fg:#e9dcc0!important;--ink:#e9dcc0!important;--mute:#a8977a!important;--dim:#a8977a!important;
  --line:#3a2c18!important;--accent:#c9a45c!important;--acc:#c9a45c!important;color-scheme:dark!important;
