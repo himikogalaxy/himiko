@@ -2,7 +2,7 @@
 
 > Chronicles of Himiko is a hard science fiction novel series and living simulation engine: humanity's road through the Rift into the Himiko galaxy, where every person, ship and credit is counted.
 
-Everything on himiko.world is in English. The world moves forward by itself, and the pages are rebuilt from the game engine.
+Everything on himiko.world is in English. The world moves forward by itself, and the pages are rebuilt from the living engine.
 
 ## Start
 - [Home](https://himiko.world/): the front page of the world
@@ -17,7 +17,7 @@ Everything on himiko.world is in English. The world moves forward by itself, and
 - [Timeline](https://himiko.world/#timeline): what happened, day by day
 
 ## The world
-- [Himiko and the Rift](https://himiko.world/#himiko): what the galaxy and the Rift are, in plain words
+- [What is Himiko?](https://himiko.world/#himiko): the Rift, the galaxy, the story and its living world, in plain words
 - [The Registers](https://himiko.world/#register): people, ships, places and institutions
 - [Research Bureau](https://himiko.world/#bureau): press releases and the scientific seal
 

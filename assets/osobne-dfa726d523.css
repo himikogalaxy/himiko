@@ -58,7 +58,7 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .atr small{display:block;margin-top:6px;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.18em;color:var(--muted-dark)}
 .hero-line{margin:18px auto 0;max-width:34ch;font-size:1.22rem;color:var(--cream)}
 .hero-line em{color:var(--gold-bright)}
-.hero-what{margin:14px auto 0;max-width:46ch;font-style:italic;font-size:1.08rem;line-height:1.45;color:var(--cream);opacity:.86;text-shadow:0 1px 6px #000,0 0 14px #000}   /* Andrzej 16.12.2026: jedno zdanie, czym jest Himiko */
+.hero-what{margin:14px auto 0;max-width:36ch;font-size:1.22rem;line-height:1.4;color:var(--cream);text-shadow:0 1px 6px #000,0 0 14px #000}.hero-what strong{display:block;margin:0 0 4px;font-weight:600;font-size:1.42rem;line-height:1.25;color:var(--gold-bright)}   /* czym jest Himiko: słowa Andrzeja (P2327) */
 .entries{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;
   width:min(1120px,100%);margin:48px auto 0;padding:0 16px}
 .entry{display:block;width:100%;font:inherit;cursor:pointer;text-decoration:none;color:var(--cream);text-align:left;
@@ -77,9 +77,9 @@ h1 .l2{display:block;font-size:clamp(2.7rem,13vw,6.2rem);letter-spacing:.18em;ma
 .entry-start h2,.entry-os h2{font-size:1.32rem}
 .entry-start .es-go,.entry-os .es-go{margin-left:auto;font-family:"IBM Plex Mono",monospace;font-size:max(var(--hk-min,0px),.72rem);letter-spacing:.2em;color:var(--gold-bright);white-space:nowrap}
 #sitemap-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#sitemap-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
-#himiko-view,#deneb-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#start-view .sub-foot,#himiko-view .sub-foot,#deneb-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
+#deneb-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#start-view .sub-foot,#himiko-view .sub-foot,#deneb-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
 #news-view,#about-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}#news-view .sub-foot,#about-view .sub-foot{border-top:1px solid var(--line-gold);color:var(--muted-dark)}
-/* HIMIKO & THE RIFT (Andrzej 0·325 ATR, P307, Z440): galaktyka i Szczelina na jednej stronie */
+/* strony pisane (.gx): Planet Deneb, About, Contact; droga do Himiko (.gx-droga) także w strona/czym_jest.py */
 .gx{max-width:760px;margin:0 auto}.gx p{font-size:1.12rem;line-height:1.62;margin:0 0 1em}.gx h3{font-size:1.5rem;letter-spacing:.04em;margin:0 0 .5em;color:var(--gold-bright)}.gx section{margin:42px 0 0;padding:0}.gx .sec-head h2{max-width:none}
 .gx-foto{margin:26px 0 0;border:1px solid var(--line-gold);overflow:hidden}.gx-foto img{display:block;width:100%;height:clamp(150px,30vw,250px);object-fit:cover;object-position:50% 50%}
 .gx-droga{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:0}
@@ -1309,6 +1309,40 @@ img{max-width:100%}
 @media(min-width:900px){.st-gora{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}.st-rzeczy{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.st-obraz img{transition:none}}
 
+
+#himiko-view{background:linear-gradient(180deg,var(--black),var(--coal) 16%,var(--coal) 84%,var(--black));color:var(--cream)}
+.cz-cala{padding-top:30px;padding-bottom:24px}.cz-cala h2,.cz-cala h3,.cz-cala h4{font-family:Cinzel,Georgia,serif}
+.cz-gora{display:grid;gap:22px}
+.cz-kicker{margin:0 0 8px;font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.2em;color:var(--gold)}
+.cz-gora h2{margin:0 0 12px;max-width:none;font-size:clamp(2.1rem,7vw,3.2rem);line-height:1.1;letter-spacing:.03em}
+.cz-nazwa{margin:0 0 8px;font-size:clamp(1.35rem,4.4vw,1.7rem);line-height:1.25;color:var(--gold-bright)}.cz-zdanie{margin:0;max-width:30em;font-size:1.24rem;line-height:1.45}
+.cz-kadr{align-self:center;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--line-gold);background:#000}.cz-kadr img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.75);filter:brightness(1.3)}
+.cz-cala section{margin:52px 0 0;padding:0}
+.cz-pyt{display:grid;gap:16px}.cz-pyt>*{min-width:0}
+.cz-ob>img,.cz-ob .hk-obr img{display:block;width:100%;aspect-ratio:16/10;height:auto;object-fit:cover;border:1px solid var(--line-gold)}.cz-ob .hk-obr{margin:0}.cz-ob .hk-obr figcaption{margin-top:8px}
+.cz-tx h3,.cz-nikt h3{margin:0 0 10px;font-size:clamp(1.55rem,5.4vw,2rem);line-height:1.18;letter-spacing:.03em;color:var(--gold-bright)}
+.cz-tx p{margin:0 0 .8em;font-size:1.2rem;line-height:1.5}
+.cz-guziki{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.cz-go{min-height:48px;padding:0 18px;cursor:pointer;border:1px solid var(--gold);background:rgba(20,13,6,.72);font-family:"IBM Plex Mono",monospace;font-size:.84rem;letter-spacing:.05em;color:var(--gold-bright)}.cz-go:hover,.cz-go:focus-visible{background:#241708;border-color:var(--gold-bright)}
+.cz-wiecej{border:1px solid var(--line-gold);background:rgba(20,13,6,.6)}
+.cz-wiecej>summary{display:flex;align-items:center;min-height:50px;padding:0 16px;cursor:pointer;list-style:none;font-family:"IBM Plex Mono",monospace;font-size:.84rem;letter-spacing:.08em;color:var(--gold-bright)}
+.cz-wiecej>summary::-webkit-details-marker{display:none}.cz-wiecej>summary::before{content:"+";width:1.4em}.cz-wiecej[open]>summary::before{content:"–"}.cz-wiecej>summary:focus-visible{outline:2px solid var(--gold-bright);outline-offset:-2px}
+.cz-wiecej>div{max-width:760px;padding:4px 16px 18px}.cz-wiecej p{margin:0 0 1em;font-size:1.12rem;line-height:1.58}.cz-wiecej h4{margin:22px 0 8px;font-size:1.2rem;letter-spacing:.04em;color:var(--gold-bright)}
+.cz-nikt{max-width:760px}.cz-nikt p{margin:0;font-size:1.2rem;line-height:1.5}
+.cz-start{display:flex;align-items:center;gap:18px;width:100%;min-height:104px;padding:16px 20px;cursor:pointer;text-align:left;font:inherit;color:var(--cream);border:1px solid var(--gold-bright);background:linear-gradient(90deg,rgba(60,40,14,.9),rgba(20,13,6,.78))}
+.cz-start:hover,.cz-start:focus-visible{background:rgba(66,46,20,.95)}.cz-start .es-play{flex:none;display:grid;place-items:center;width:52px;height:52px;padding-left:4px;border:1.5px solid var(--gold-bright);border-radius:50%;font-size:1.2rem;color:var(--gold-bright)}
+.cz-start strong{display:block;font-family:Cinzel,Georgia,serif;font-size:1.5rem;font-weight:600;letter-spacing:.04em}.cz-start strong+span{color:var(--muted-dark);font-size:1.1rem}
+.cz-dalej{display:grid;gap:10px;margin-top:12px}
+@media(min-width:700px){.cz-dalej{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:900px){.cz-gora{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}.cz-pyt{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 40px;align-items:center}.cz-pyt:nth-of-type(even) .cz-ob{order:2}.cz-wiecej{grid-column:1/-1;order:3}.cz-dalej{grid-template-columns:repeat(4,minmax(0,1fr))}.cz-cala section{margin-top:68px}}
+.entry-czym{position:relative;grid-column:1/-1;display:flex;align-items:flex-end;min-height:308px;padding:0;overflow:hidden;border-color:var(--gold-bright);background:#020203}
+.entry-czym .ec-ob{position:absolute;left:0;top:0;width:100%;height:216px;object-fit:cover;object-position:50% 46%;transition:transform .6s ease}.entry-czym:hover .ec-ob{transform:scale(1.03)}.entry-czym:hover,.entry-czym:focus-visible{background:#020203;box-shadow:0 0 0 1px var(--gold-bright)}
+.entry-czym .ec-t{position:relative;flex:1;min-width:0;padding:50px 18px 16px;background:linear-gradient(180deg,rgba(2,2,3,0),rgba(2,2,3,.86) 46px,#020203)}
+.entry-czym .num{font-size:.75rem;letter-spacing:.14em;color:var(--gold-bright)}.entry-czym h2{margin:4px 0;font-size:clamp(1.7rem,6.6vw,2.2rem);color:#fbf5e6}.entry-czym p{font-size:1.1rem;color:#e6dac0}
+.entry-czym .es-go{position:absolute;right:12px;top:12px;padding:6px 10px;background:rgba(2,2,3,.7);font-family:"IBM Plex Mono",monospace;font-size:.75rem;letter-spacing:.16em;color:var(--gold-bright)}
+@media(min-width:820px){.entry-czym{align-items:center;min-height:270px}.entry-czym .ec-ob{left:auto;right:0;width:62%;height:100%;object-position:50% 47%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%);mask-image:linear-gradient(90deg,transparent,#000 42%)}.entry-czym .ec-t{flex:0 1 56%;padding:22px 26px;background:none;text-shadow:0 0 8px #020203,0 0 14px #020203}.entry-czym h2{font-size:2.5rem}.entry-czym p{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){.entry-czym .ec-ob{transition:none}}
+
 /* 📢 OGŁOSZENIA (strona/ogloszenia.py; Andrzej P2080, P2082): okienko na stronie głównej i własna strona ogłoszenia; nazwy zaczynają się od og- */
 .og{position:relative;margin:0 0 26px;padding:0;border:1px solid var(--line-gold);background:#0c0906;color:var(--cream)}
 .og-tasma{display:grid;touch-action:pan-y}
@@ -1782,7 +1816,7 @@ body:has(:is(.story-view,#chapter-view):not([hidden]) .hk-sh-dol) .hk-sh-pas,bod
 .kf-reszta button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;min-height:46px;border-top:1px solid rgba(201,164,92,.2);font-size:1.08rem;color:var(--cream)}.kf-reszta button::after{content:"→";margin-left:auto;padding-left:8px;color:var(--gold)}
 .kf-reszta button:hover{color:var(--gold-bright)}.kf-reszta button:focus-visible{outline:2px solid var(--gold-bright);outline-offset:-2px}
 @media(min-width:700px) and (max-width:1023px){.kf-siatka[style*="--d:3"] .kf-duzy{grid-column:span 6}}
-@media(max-width:899px){.kf-maly{grid-column:span 6}}
+@media(max-width:899px){.kf-maly{grid-column:span 6}.kf-maly.kf-sam{grid-column:1/-1}}
 @media(max-width:699px){.kf-siatka{gap:10px}.kf{grid-column:span 6;min-height:206px}.kf-maly{min-height:178px}.kf-siatka .kf-duzy{grid-column:1/-1;min-height:204px}
 .kf strong{font-size:1.32rem}.kf-maly .kf-op{display:none}.kf-t{padding:50px 13px 12px}.kf-maly .kf-t{padding:40px 12px 11px}.kf-gielda{padding:6px 12px;font-size:.75rem}.kf-tag{letter-spacing:.1em}.kf-gl{font-size:1.16rem;margin-top:28px}.kf-reszta nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:359px){.kf-siatka .kf{grid-column:1/-1}.kf-reszta nav{grid-template-columns:1fr}}
