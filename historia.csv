@@ -526,6 +526,7 @@ CL-23033,2027-06-11,58·235 BTR,birth,1,Born (CL)
 CL-23033,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CL-23033,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-048
 CL-23033,2085-09-09,0·325 ATR,work,1,Post: Guest rooms attendant (Varnholt L1 Exchange)
+CL-23033,2085-09-21,0·337 ATR,money,2,"Large transaction: 2 001 172 Kr, line service: L1 courier run 1, Earth orbit to Varnholt L1 Exchange, 116 t, 10 passengers. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Alonso Ramírez (witness)."
 CL-33589,2085-04-05,0·168 ATR,birth,1,Born (CL)
 CL-33589,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-589
 CL-37564,2028-04-10,57·174 BTR,birth,1,Born (CL)
@@ -843,6 +844,7 @@ CN-40659,2040-09-21,45·338 BTR,birth,1,Born (CN)
 CN-40659,2077-06-05,8·229 BTR,relations,1,Became friends with Darragh O’Connor
 CN-40659,2085-08-22,0·307 ATR,work,1,Post: Lander co-pilot (Lassell Station)
 CN-40659,2085-08-23,0·308 ATR,home,1,Quarters assigned: Lassell B2-L1-051
+CN-40659,2085-09-21,0·337 ATR,family,1,Birthday party
 CN-41489,2029-03-06,56·138 BTR,birth,1,Born (CN)
 CN-41489,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-41489,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-090
@@ -1103,6 +1105,9 @@ CN-75932,2085-09-15,0·331 ATR,money,2,"Large transaction: 230 000 Kr, founding 
 CN-75932,2085-09-16,0·332 ATR,money,2,"Large transaction: 409 275 Kr, taxi fares: order 1, Moon orbit (Shackleton), 4 passengers; fuel surcharge 243 675 Kr: hydrogen 14 113 kg. Signed by Na Yu (Order of Archivists) and Merel Bos (witness). Signed on Earth: bank."
 CN-75932,2085-09-16,0·332 ATR,money,2,"Large transaction: 243 675 Kr, fuel: taxi Voyager: hydrogen 14 113 kg × 17.27 Kr/kg. Signed by Na Yu (Order of Archivists) and Emma Moodley (witness). Signed on Earth: bank."
 CN-75932,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hydrogen 1 605 kg for Saiga. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rosa Aguilar (witness)."
+CN-75932,2085-09-21,0·337 ATR,money,2,"Large transaction: 108 494 Kr, freight: fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rahul Patel (witness)."
+CN-75932,2085-09-21,0·337 ATR,money,2,"Large transaction: 510 560 Kr, freight: launch from Baikonur, fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Asmaa Taha (witness)."
+CN-75932,2085-09-21,0·337 ATR,money,2,"Large transaction: 2 001 172 Kr, line service: L1 courier run 1, Earth orbit to Varnholt L1 Exchange, 116 t, 10 passengers. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Alonso Ramírez (witness)."
 CN-75954,2038-10-22,46·003 BTR,birth,1,Born (CN)
 CN-75954,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-75954,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-072
@@ -1686,6 +1691,7 @@ DE-87967,2032-08-22,53·308 BTR,birth,1,Born (DE)
 DE-87967,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-87967,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-157
 DE-87967,2085-09-02,0·318 ATR,work,1,Post: Storekeeper (Lagrange Yards)
+DE-87967,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
 DE-88113,2059-09-28,26·344 BTR,birth,1,Born (DE)
 DE-88113,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 DE-88113,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-056
@@ -2018,6 +2024,7 @@ EG-45692,2035-04-07,50·170 BTR,birth,1,Born (EG)
 EG-45692,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 EG-45692,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-057
 EG-45692,2085-09-09,0·325 ATR,work,1,Post: Dock and cargo handler (Varnholt L1 Exchange)
+EG-45692,2085-09-21,0·337 ATR,money,2,"Large transaction: 510 560 Kr, freight: launch from Baikonur, fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Asmaa Taha (witness)."
 EG-49452,2032-03-03,53·136 BTR,birth,1,Born (EG)
 EG-49452,2085-08-15,0·300 ATR,home,1,Quarters assigned: Meridian D3-003
 EG-49452,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Meridian
@@ -2654,6 +2661,7 @@ GB-69092,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 GB-69092,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
 GB-69092,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 GB-69092,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
+GB-69092,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -3725,6 +3733,7 @@ IE-50523,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-595
 IE-50523,2085-09-02,0·318 ATR,work,1,Post: Nurse and medic (Lagrange Yards)
 IE-56444,2077-10-15,8·361 BTR,birth,1,Born (IE)
 IE-56444,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-587
+IE-56444,2085-09-21,0·337 ATR,health,1,"Illness, 7 days off duty, until 0·344 ATR"
 IE-60515,2047-03-26,38·158 BTR,birth,1,Born (IE)
 IE-60515,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 IE-60515,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-553
@@ -3984,6 +3993,7 @@ IN-96283,2050-02-05,35·109 BTR,birth,1,Born (IN)
 IN-96283,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 IN-96283,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-078
 IN-96283,2085-09-09,0·325 ATR,work,1,Post: Warehouse worker (Varnholt L1 Exchange)
+IN-96283,2085-09-21,0·337 ATR,money,2,"Large transaction: 108 494 Kr, freight: fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rahul Patel (witness)."
 IN-97323,2030-05-03,55·196 BTR,birth,1,Born (IN)
 IN-97323,2085-08-31,0·316 ATR,arrival,2,Entered the registers aboard PSV Yeboah
 IN-97323,2085-08-31,0·316 ATR,home,1,Quarters assigned: Yeboah D3-004
@@ -4807,6 +4817,7 @@ NL-49925,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-49925,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-545
 NL-49925,2085-09-02,0·318 ATR,work,1,Post: Office clerk (Lagrange Yards)
 NL-49925,2085-09-06,0·322 ATR,health,1,"Illness, 2 days, still at work, until 0·324 ATR"
+NL-49925,2085-09-21,0·337 ATR,award,1,Received the Clean Log Clasp for 10 years without a penalty
 NL-61001,2034-02-12,51·116 BTR,birth,1,Born (NL)
 NL-61001,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-61001,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-016
@@ -4970,6 +4981,7 @@ PE-99721,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-589
 PE-99721,2085-09-02,0·318 ATR,work,1,Post: Crane and manipulator operator (Lagrange Yards)
 PH-13716,2069-09-21,16·337 BTR,birth,1,Born (PH)
 PH-13716,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-697
+PH-13716,2085-09-21,0·337 ATR,school,1,Went on to high school
 PH-15507,2051-07-15,34·269 BTR,birth,1,Born (PH)
 PH-15507,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 PH-15507,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-269
@@ -5646,6 +5658,7 @@ SHIP-HENRY-BLOGG,2085-09-11,0·327 ATR,arrival,1,Registered: ship
 SHIP-HENRY-BLOGG,2085-09-12,0·328 ATR,flight,2,Flight to Ceres Port
 SHIP-HENRY-BLOGG,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 5 people"
 SHIP-HENRY-BLOGG,2085-09-16,0·332 ATR,flight,2,Turned round and began to brake
+SHIP-HENRY-BLOGG,2085-09-21,0·337 ATR,flight,2,Arrived at Ceres Port
 SHIP-HONGYUN,2079,6–5 BTR,arrival,1,Registered: ship (Hongyun Trading)
 SHIP-HONGYUN,2085-08-22,0·307 ATR,arrival,2,Entered the registers
 SHIP-HONGYUN,2085-08-23,0·308 ATR,work,1,"Evacuation drill, 3 people"
@@ -5707,6 +5720,7 @@ SHIP-SAIGA,2085-09-11,0·327 ATR,arrival,1,"Registered: ship (Steppe Orbital Lin
 SHIP-SAIGA,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-SAIGA,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hydrogen 1 605 kg for Saiga. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rosa Aguilar (witness)."
 SHIP-SAIGA,2085-09-18,0·334 ATR,flight,2,Flight to Varnholt L1 Exchange
+SHIP-SAIGA,2085-09-21,0·337 ATR,flight,2,Arrived at Varnholt L1 Exchange
 SHIP-SOKOLOV,2071-05-14,14·207 BTR,arrival,1,Registered: ship
 SHIP-SOKOLOV,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-SOKOLOV,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
@@ -5762,6 +5776,7 @@ SHIP-VOYAGER,2085-09-15,0·331 ATR,flight,2,Flight to Varnholt L1 Exchange
 SHIP-VOYAGER,2085-09-16,0·332 ATR,money,2,"Large transaction: 409 275 Kr, taxi fares: order 1, Moon orbit (Shackleton), 4 passengers; fuel surcharge 243 675 Kr: hydrogen 14 113 kg. Signed by Na Yu (Order of Archivists) and Merel Bos (witness). Signed on Earth: bank."
 SHIP-VOYAGER,2085-09-16,0·332 ATR,money,2,"Large transaction: 243 675 Kr, fuel: taxi Voyager: hydrogen 14 113 kg × 17.27 Kr/kg. Signed by Na Yu (Order of Archivists) and Emma Moodley (witness). Signed on Earth: bank."
 SHIP-VOYAGER,2085-09-16,0·332 ATR,flight,2,Arrived at Varnholt L1 Exchange
+SHIP-VOYAGER,2085-09-21,0·337 ATR,flight,2,Flight to Shackleton
 SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
@@ -5937,6 +5952,9 @@ STN-21713,2085-09-15,0·331 ATR,money,2,"Large transaction: 230 000 Kr, founding
 STN-21713,2085-09-16,0·332 ATR,money,2,"Large transaction: 409 275 Kr, taxi fares: order 1, Moon orbit (Shackleton), 4 passengers; fuel surcharge 243 675 Kr: hydrogen 14 113 kg. Signed by Na Yu (Order of Archivists) and Merel Bos (witness). Signed on Earth: bank."
 STN-21713,2085-09-16,0·332 ATR,money,2,"Large transaction: 243 675 Kr, fuel: taxi Voyager: hydrogen 14 113 kg × 17.27 Kr/kg. Signed by Na Yu (Order of Archivists) and Emma Moodley (witness). Signed on Earth: bank."
 STN-21713,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hydrogen 1 605 kg for Saiga. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rosa Aguilar (witness)."
+STN-21713,2085-09-21,0·337 ATR,money,2,"Large transaction: 108 494 Kr, freight: fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rahul Patel (witness)."
+STN-21713,2085-09-21,0·337 ATR,money,2,"Large transaction: 510 560 Kr, freight: launch from Baikonur, fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Asmaa Taha (witness)."
+STN-21713,2085-09-21,0·337 ATR,money,2,"Large transaction: 2 001 172 Kr, line service: L1 courier run 1, Earth orbit to Varnholt L1 Exchange, 116 t, 10 passengers. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Alonso Ramírez (witness)."
 STN-34912,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 STN-34912,2085-08-31,0·316 ATR,money,2,"Large transaction: 300 000 000 Kr, share capital: Hayabusa Belt Mining. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Piotr Zalewski (witness)."
 STN-34912,2085-09-01,0·317 ATR,money,2,"Large transaction: 21 471 101 Kr, fuel: barge Itokawa: hydrogen 1 967 299 kg × 10.91 Kr/kg, run to L1 with 3 000 t ore. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Marit Solheim (witness)."
@@ -6047,6 +6065,7 @@ STN-59798,2085-09-17,0·333 ATR,money,2,"Large transaction: 115 663 Kr, steel fr
 STN-59798,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
 STN-59798,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 STN-59798,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
+STN-59798,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -6220,6 +6239,7 @@ US-12886,2049-09-21,36·337 BTR,birth,1,Born (US)
 US-12886,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 US-12886,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-365
 US-12886,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
+US-12886,2085-09-21,0·337 ATR,family,1,Birthday party
 US-12889,2059-03-21,26·153 BTR,birth,1,Born (US)
 US-12889,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-12889,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-005
@@ -6467,6 +6487,10 @@ US-93869,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hyd
 US-93869,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Maria Tarasova (witness)."
 US-93869,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 US-93869,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
+US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 108 494 Kr, freight: fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rahul Patel (witness)."
+US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 510 560 Kr, freight: launch from Baikonur, fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Asmaa Taha (witness)."
+US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 2 001 172 Kr, line service: L1 courier run 1, Earth orbit to Varnholt L1 Exchange, 116 t, 10 passengers. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Alonso Ramírez (witness)."
+US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
