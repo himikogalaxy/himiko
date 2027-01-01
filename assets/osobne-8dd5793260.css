@@ -1304,7 +1304,7 @@ img{max-width:100%}
 .st-go{all:unset;cursor:pointer;font-weight:700;color:var(--gold-bright);text-decoration:underline;text-underline-offset:3px}.st-go:focus-visible{outline:2px solid var(--gold-bright);outline-offset:2px}
 .st-jutro{margin:30px 0 26px;font-size:1.1rem;line-height:1.5;color:var(--muted-dark)}
 @media(max-width:619px){.st-dwoje .st-obraz{min-height:270px}.st-dwoje .st-podpis{padding:40px 12px 12px}.st-dwoje .st-podpis strong{font-size:1.16rem}.st-dwoje .st-obraz img{height:72%}}
-@media(min-width:620px){.st-kroki{grid-template-columns:repeat(2,minmax(0,1fr))}.st-dwoje{grid-column:1/-1}.st-obraz{min-height:244px}.st-pieczecie{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:620px){.st-kroki{grid-template-columns:repeat(2,minmax(0,1fr))}.st-dwoje,.st-krok:first-child{grid-column:1/-1}.st-obraz{min-height:244px}.st-krok:first-child .st-obraz{min-height:340px}.st-pieczecie{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:760px){.st-ukryte{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.st-ukryte img{height:100%}.st-spis ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:900px){.st-gora{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}.st-rzeczy{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.st-obraz img{transition:none}}
@@ -1334,6 +1334,8 @@ img{max-width:100%}
 .cz-start strong{display:block;font-family:Cinzel,Georgia,serif;font-size:1.5rem;font-weight:600;letter-spacing:.04em}.cz-start strong+span{color:var(--muted-dark);font-size:1.1rem}
 .cz-dalej{display:grid;gap:10px;margin-top:12px}
 @media(min-width:700px){.cz-dalej{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* telefon: złoty tytuł pytania stoi nad obrazkiem, żeby obrazek Szczeliny nie zlewał się z filmem (Andrzej P2390, 0·337 ATR (2085-09-21)) */
+@media(max-width:899.9px){.cz-tx{display:contents}.cz-tx>*{order:1}.cz-tx>h3{order:-1;margin:0}.cz-tx>p{margin:0}.cz-tx>.cz-guziki{margin:0}.cz-wiecej{order:2}}
 @media(min-width:900px){.cz-gora{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}.cz-pyt{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 40px;align-items:center}.cz-pyt:nth-of-type(even) .cz-ob{order:2}.cz-wiecej{grid-column:1/-1;order:3}.cz-dalej{grid-template-columns:repeat(4,minmax(0,1fr))}.cz-cala section{margin-top:68px}}
 .entry-czym{position:relative;grid-column:1/-1;display:flex;align-items:flex-end;min-height:308px;padding:0;overflow:hidden;border-color:var(--gold-bright);background:#020203}
 .entry-czym .ec-ob{position:absolute;left:0;top:0;width:100%;height:216px;object-fit:cover;object-position:50% 46%;transition:transform .6s ease}.entry-czym:hover .ec-ob{transform:scale(1.03)}.entry-czym:hover,.entry-czym:focus-visible{background:#020203;box-shadow:0 0 0 1px var(--gold-bright)}
