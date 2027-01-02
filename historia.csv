@@ -408,10 +408,12 @@ CA-77836,2030-05-02,55·195 BTR,birth,1,Born (CA)
 CA-77836,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-77836,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-044
 CA-77836,2085-09-09,0·325 ATR,work,1,Post: Warehouse worker (Varnholt L1 Exchange)
+CA-77836,2085-09-22,0·338 ATR,health,1,A year without rest
 CA-78950,2031-09-22,54·338 BTR,birth,1,Born (CA)
 CA-78950,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-78950,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-002
 CA-78950,2085-09-09,0·325 ATR,work,1,Post: Head of engineering (Varnholt L1 Exchange)
+CA-78950,2085-09-22,0·338 ATR,family,1,Birthday party
 CA-79206,2043-05-04,42·197 BTR,birth,1,Born (CA)
 CA-79206,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-79206,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-176
@@ -464,6 +466,7 @@ CA-97017,2052-09-25,33·342 BTR,birth,1,Born (CA)
 CA-97017,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-97017,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-177
 CA-97017,2085-09-09,0·325 ATR,work,1,Post: Microbial ecologist (Varnholt L1 Exchange)
+CA-97017,2085-09-22,0·338 ATR,health,1,A year without rest
 CA-97210,2036-10-05,49·352 BTR,birth,1,Born (CA)
 CA-97210,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CA-97210,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-178
@@ -1069,6 +1072,7 @@ CN-71223,2048-09-22,37·339 BTR,birth,1,Born (CN)
 CN-71223,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-71223,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-051
 CN-71223,2085-08-22,0·307 ATR,work,1,Post: Ice miner (Lassell Station)
+CN-71223,2085-09-22,0·338 ATR,family,1,Birthday party
 CN-71834,2034-03-03,51·135 BTR,birth,1,Born (CN)
 CN-71834,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 CN-71834,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B1-L1-052
@@ -1311,6 +1315,7 @@ CO-24487,2063-09-13,22·329 BTR,birth,1,Born (CO)
 CO-24487,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 CO-24487,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-050
 CO-24487,2085-09-09,0·325 ATR,work,1,Post: Dock and cargo handler (Varnholt L1 Exchange)
+CO-24487,2085-09-22,0·338 ATR,health,1,A year without rest
 CO-26207,2036-07-11,49·266 BTR,birth,1,Born (CO)
 CO-26207,2085-08-15,0·300 ATR,home,1,Quarters assigned: Vigil D3-009
 CO-26207,2085-08-22,0·307 ATR,arrival,2,Entered the registers aboard PSV Vigil
@@ -1604,6 +1609,7 @@ DE-21758,2057-11-20,27·032 BTR,birth,1,Born (DE)
 DE-21758,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-21758,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-145
 DE-21758,2085-09-02,0·318 ATR,work,1,Post: Production planner (Lagrange Yards)
+DE-21758,2085-09-22,0·338 ATR,health,1,A year without rest
 DE-22742,2060-03-13,25·146 BTR,birth,1,Born (DE)
 DE-22742,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Lagrange Yards
 DE-22742,2085-09-09,0·325 ATR,home,1,Quarters assigned: Lagrange Y3-L1-156
@@ -1696,6 +1702,7 @@ DE-88113,2059-09-28,26·344 BTR,birth,1,Born (DE)
 DE-88113,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 DE-88113,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-056
 DE-88113,2085-09-09,0·325 ATR,work,1,Post: Dock and cargo handler (Varnholt L1 Exchange)
+DE-88113,2085-09-22,0·338 ATR,health,1,A year without rest
 DE-90308,2070-11-24,14·036 BTR,birth,1,Born (DE)
 DE-90308,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-634
 DE-90379,2078-11-21,6·033 BTR,birth,1,Born (DE)
@@ -1838,6 +1845,7 @@ DK-81954,2044-02-07,41·111 BTR,birth,1,Born (DK)
 DK-81954,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DK-81954,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-652
 DK-81954,2085-09-02,0·318 ATR,work,1,Post: Storekeeper (Lagrange Yards)
+DK-81954,2085-09-22,0·338 ATR,health,1,A year without rest
 DK-84204,2059-04-17,26·180 BTR,birth,1,Born (DK)
 DK-84204,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 DK-84204,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-190
@@ -2130,6 +2138,7 @@ ES-45402,2058-10-18,27·364 BTR,birth,1,Born (ES)
 ES-45402,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 ES-45402,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-183
 ES-45402,2085-09-09,0·325 ATR,work,1,Post: Furnace engineer (Varnholt L1 Exchange)
+ES-45402,2085-09-22,0·338 ATR,health,1,A year without rest
 ES-50237,2046-02-07,39·111 BTR,birth,1,Born (ES)
 ES-50237,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 ES-50237,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-184
@@ -2175,6 +2184,7 @@ ES-75600,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Ex
 ES-75600,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-062
 ES-75600,2085-09-09,0·325 ATR,work,1,Post: Power plant operator (Varnholt L1 Exchange)
 ES-75600,2085-09-11,0·327 ATR,money,2,"Large transaction: 702 500 000 Kr, ship purchase: Tulpar (Light Freighter, new build). Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Óscar Gómez (witness)."
+ES-75600,2085-09-22,0·338 ATR,health,1,A year without rest
 ES-75889,2083-02-13,2·117 BTR,birth,1,Born (ES)
 ES-75889,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-688
 ES-76592,2057-10-21,27·002 BTR,birth,1,Born (ES)
@@ -2662,6 +2672,7 @@ GB-69092,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel fro
 GB-69092,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 GB-69092,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
 GB-69092,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
+GB-69092,2085-09-22,0·338 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Dennis De Graaf (witness)."
 GB-70649,2030-05-22,55·215 BTR,birth,1,Born (GB)
 GB-70649,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GB-70649,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-313
@@ -2754,6 +2765,7 @@ GH-73056,2040-09-29,45·346 BTR,birth,1,Born (GH)
 GH-73056,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GH-73056,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-328
 GH-73056,2085-09-02,0·318 ATR,work,1,Post: Electrical and avionics engineer (Lagrange Yards)
+GH-73056,2085-09-22,0·338 ATR,health,1,A year without rest
 GH-74604,2059-06-17,26·241 BTR,birth,1,Born (GH)
 GH-74604,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 GH-74604,2085-09-09,0·325 ATR,money,2,"Large transaction: 740 000 Kr, founding capital: Third Signature Assurance, L1 office. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Kwame Fosu (witness)."
@@ -2865,6 +2877,7 @@ GR-58015,2055-09-22,30·338 BTR,birth,1,Born (GR)
 GR-58015,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GR-58015,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-352
 GR-58015,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
+GR-58015,2085-09-22,0·338 ATR,family,1,Birthday party
 GR-63234,2033-03-08,52·140 BTR,birth,1,Born (GR)
 GR-63234,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GR-63234,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-451
@@ -2873,6 +2886,7 @@ GR-64158,2048-06-21,37·246 BTR,birth,1,Born (GR)
 GR-64158,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 GR-64158,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-355
 GR-64158,2085-09-02,0·318 ATR,work,1,Post: EVA fitter (Lagrange Yards)
+GR-64158,2085-09-22,0·338 ATR,health,1,A year without rest
 GR-64800,2027-03-19,58·151 BTR,birth,1,Born (GR)
 GR-64800,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 GR-64800,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-082
@@ -3347,10 +3361,12 @@ HR-19230,2038-11-15,46·027 BTR,birth,1,Born (HR)
 HR-19230,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HR-19230,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-436
 HR-19230,2085-09-02,0·318 ATR,work,1,Post: Design and configuration engineer (Lagrange Yards)
+HR-19230,2085-09-22,0·338 ATR,health,1,A year without rest
 HR-19799,2056-02-26,29·130 BTR,birth,1,Born (HR)
 HR-19799,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HR-19799,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-542
 HR-19799,2085-09-02,0·318 ATR,work,1,Post: Crane and manipulator operator (Lagrange Yards)
+HR-19799,2085-09-22,0·338 ATR,health,1,A year without rest
 HR-21491,2044-12-31,40·073 BTR,birth,1,Born (HR)
 HR-21491,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HR-21491,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-533
@@ -3363,6 +3379,7 @@ HR-39364,2063-04-21,22·184 BTR,birth,1,Born (HR)
 HR-39364,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HR-39364,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-059
 HR-39364,2085-09-02,0·318 ATR,work,1,Post: Apprentice (Lagrange Yards)
+HR-39364,2085-09-22,0·338 ATR,health,1,A year without rest
 HR-40494,2062-02-05,23·109 BTR,birth,1,Born (HR)
 HR-40494,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HR-40494,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-062
@@ -3473,6 +3490,7 @@ HU-19871,2035-02-19,50·123 BTR,birth,1,Born (HU)
 HU-19871,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HU-19871,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-566
 HU-19871,2085-09-02,0·318 ATR,work,1,Post: Teacher (Lagrange Yards)
+HU-19871,2085-09-22,0·338 ATR,health,1,A year without rest
 HU-28055,2068-11-28,16·040 BTR,birth,1,Born (HU)
 HU-28055,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-709
 HU-35255,2061-07-24,24·278 BTR,birth,1,Born (HU)
@@ -3533,6 +3551,7 @@ HU-90377,2053-06-19,32·243 BTR,birth,1,Born (HU)
 HU-90377,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HU-90377,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-092
 HU-90377,2085-09-02,0·318 ATR,work,1,Post: Cook (Lagrange Yards)
+HU-90377,2085-09-22,0·338 ATR,health,1,A year without rest
 HU-91702,2063-04-06,22·169 BTR,birth,1,Born (HU)
 HU-91702,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 HU-91702,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-095
@@ -3932,6 +3951,7 @@ IN-52151,2054-02-20,31·124 BTR,birth,1,Born (IN)
 IN-52151,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 IN-52151,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y3-L1-102
 IN-52151,2085-09-02,0·318 ATR,work,1,Post: Charter broker (Lagrange Yards)
+IN-52151,2085-09-22,0·338 ATR,health,1,A year without rest
 IN-57742,2027-06-22,58·246 BTR,birth,1,Born (IN)
 IN-57742,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 IN-57742,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-006
@@ -4003,6 +4023,7 @@ IR-12455,2085-09-02,0·318 ATR,arrival,2,Entered the registers aboard PSV Lanter
 IR-12455,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lantern D3-001
 IR-12455,2085-09-02,0·318 ATR,work,1,Post: Captain of the Lantern
 IR-12455,2085-09-14,0·330 ATR,work,1,"Started training in Care, level 0 to 1, until 0·340 ATR"
+IR-12455,2085-09-22,0·338 ATR,health,1,A year without rest
 IT-0001,2039-12-30,45·072 BTR,birth,1,Born (IT)
 IT-0001,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R2-L2-026
 IT-0001,2085-08-15,0·300 ATR,work,1,Post: Optics (Halley)
@@ -4124,6 +4145,7 @@ JO-16691,2038-03-28,47·160 BTR,birth,1,Born (JO)
 JO-16691,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 JO-16691,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-536
 JO-16691,2085-09-02,0·318 ATR,work,1,Post: Habitat and life support technician (Lagrange Yards)
+JO-16691,2085-09-22,0·338 ATR,health,1,A year without rest
 JO-20821,2074-07-20,11·274 BTR,birth,1,Born (JO)
 JO-20821,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-536
 JO-33641,2037-04-18,48·181 BTR,birth,1,Born (JO)
@@ -4251,6 +4273,7 @@ KE-10889,2053-05-31,32·224 BTR,birth,1,Born (KE)
 KE-10889,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 KE-10889,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-084
 KE-10889,2085-09-09,0·325 ATR,work,1,Post: Protection officer (Varnholt L1 Exchange)
+KE-10889,2085-09-22,0·338 ATR,health,1,A year without rest
 KE-12701,2080-10-03,5·350 BTR,birth,1,Born (KE)
 KE-12701,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-620
 KE-13023,2081-11-02,3·014 BTR,birth,1,Born (KE)
@@ -4370,10 +4393,12 @@ KR-53687,2043-03-31,42·163 BTR,birth,1,Born (KR)
 KR-53687,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 KR-53687,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-085
 KR-53687,2085-08-22,0·307 ATR,work,1,Post: Mechanic (Lassell Station)
+KR-53687,2085-09-22,0·338 ATR,health,1,A year without rest
 KR-56517,2030-05-03,55·196 BTR,birth,1,Born (KR)
 KR-56517,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 KR-56517,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-475
 KR-56517,2085-09-02,0·318 ATR,work,1,Post: Robot operator (Lagrange Yards)
+KR-56517,2085-09-22,0·338 ATR,health,1,A year without rest
 KR-63400,2046-02-17,39·121 BTR,birth,1,Born (KR)
 KR-63400,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 KR-63400,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-015
@@ -4523,6 +4548,7 @@ MX-52303,2051-05-30,34·223 BTR,birth,1,Born (MX)
 MX-52303,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 MX-52303,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-197
 MX-52303,2085-09-09,0·325 ATR,work,1,Post: Furnace engineer (Varnholt L1 Exchange)
+MX-52303,2085-09-22,0·338 ATR,health,1,A year without rest
 MX-53985,2074-12-09,10·051 BTR,birth,1,Born (MX)
 MX-53985,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-658
 MX-54267,2035-01-04,50·077 BTR,birth,1,Born (MX)
@@ -4765,6 +4791,7 @@ NL-10109,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 NL-10109,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-571
 NL-10109,2085-09-02,0·318 ATR,work,1,Post: Robotics maintenance technician (Lagrange Yards)
 NL-10109,2085-09-09,0·325 ATR,family,1,Birthday party
+NL-10109,2085-09-22,0·338 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Dennis De Graaf (witness)."
 NL-12014,2037-10-28,47·009 BTR,birth,1,Born (NL)
 NL-12014,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 NL-12014,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-004
@@ -5413,6 +5440,7 @@ SE-0001,2085-09-03,0·319 ATR,money,2,"Large transaction: 445 270 Kr, steel from
 SE-0001,2085-09-17,0·333 ATR,award,1,"The Outer Reach Ribbon for service aboard Halley, more than 40 AU from the Sun"
 SE-0001,2085-09-19,0·335 ATR,award,1,The crew of Halley completed a voyage of 35 days to the Rift
 SE-0001,2085-09-19,0·335 ATR,award,1,"The Long Voyage Star for 5 long voyages, awarded aboard Halley"
+SE-0001,2085-09-22,0·338 ATR,health,1,A year without rest
 SE-0002,2052-12-01,32·043 BTR,birth,1,Born (SE)
 SE-0002,2084-10-19,0·000 ATR,relations,1,Rivalry with Aisha Rahman
 SE-0002,2085-08-15,0·300 ATR,home,1,Quarters assigned: Halley R1-L2-033
@@ -5721,6 +5749,7 @@ SHIP-SAIGA,2085-09-12,0·328 ATR,work,1,"Evacuation drill, 3 people"
 SHIP-SAIGA,2085-09-18,0·334 ATR,money,2,"Large transaction: 130 454 Kr, fuel: hydrogen 1 605 kg for Saiga. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Rosa Aguilar (witness)."
 SHIP-SAIGA,2085-09-18,0·334 ATR,flight,2,Flight to Varnholt L1 Exchange
 SHIP-SAIGA,2085-09-21,0·337 ATR,flight,2,Arrived at Varnholt L1 Exchange
+SHIP-SAIGA,2085-09-22,0·338 ATR,flight,2,Flight to Lagrange Yards
 SHIP-SOKOLOV,2071-05-14,14·207 BTR,arrival,1,Registered: ship
 SHIP-SOKOLOV,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-SOKOLOV,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Sokolov. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Amina Diallo (witness)."
@@ -5777,6 +5806,8 @@ SHIP-VOYAGER,2085-09-16,0·332 ATR,money,2,"Large transaction: 409 275 Kr, taxi 
 SHIP-VOYAGER,2085-09-16,0·332 ATR,money,2,"Large transaction: 243 675 Kr, fuel: taxi Voyager: hydrogen 14 113 kg × 17.27 Kr/kg. Signed by Na Yu (Order of Archivists) and Emma Moodley (witness). Signed on Earth: bank."
 SHIP-VOYAGER,2085-09-16,0·332 ATR,flight,2,Arrived at Varnholt L1 Exchange
 SHIP-VOYAGER,2085-09-21,0·337 ATR,flight,2,Flight to Shackleton
+SHIP-VOYAGER,2085-09-22,0·338 ATR,flight,2,Arrived at Shackleton
+SHIP-VOYAGER,2085-09-22,0·338 ATR,flight,2,Flight to Varnholt L1 Exchange
 SHIP-YEBOAH,2076-09-02,9·319 BTR,arrival,1,Registered: ship
 SHIP-YEBOAH,2085-08-31,0·316 ATR,arrival,2,Entered the registers
 SHIP-YEBOAH,2085-09-01,0·317 ATR,money,2,"Large transaction: 1 748 759 Kr, parts and wear: 833 kg × 2 099.35 Kr/kg, Yeboah. Signed by Lorcan Moody (bank), Ruth Abernathy (Order of Archivists) and Kofi Mensah (witness)."
@@ -5825,6 +5856,7 @@ SN-52446,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SN-52446,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-341
 SN-52446,2085-09-02,0·318 ATR,work,1,Post: Habitat services worker (Lagrange Yards)
 SN-52446,2085-09-15,0·331 ATR,health,1,"Illness, 2 days, still at work, until 0·333 ATR"
+SN-52446,2085-09-22,0·338 ATR,health,1,A year without rest
 SN-59873,2051-12-17,33·059 BTR,birth,1,Born (SN)
 SN-59873,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SN-59873,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y2-L1-575
@@ -5845,6 +5877,7 @@ SN-70720,2026-01-03,59·076 BTR,birth,1,Born (SN)
 SN-70720,2085-09-02,0·318 ATR,arrival,2,Entered the registers at Lagrange Yards
 SN-70720,2085-09-02,0·318 ATR,home,1,Quarters assigned: Lagrange Y1-L1-472
 SN-70720,2085-09-02,0·318 ATR,work,1,Post: Propulsion engineer (Lagrange Yards)
+SN-70720,2085-09-22,0·338 ATR,health,1,A year without rest
 SN-81509,2050-02-04,35·108 BTR,birth,1,Born (SN)
 SN-81509,2085-08-22,0·307 ATR,arrival,2,Entered the registers at Lassell Station
 SN-81509,2085-08-22,0·307 ATR,home,1,Quarters assigned: Lassell B2-L1-036
@@ -6066,6 +6099,7 @@ STN-59798,2085-09-18,0·334 ATR,money,2,"Large transaction: 115 663 Kr, steel fr
 STN-59798,2085-09-19,0·335 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Agustín Fuentes (witness)."
 STN-59798,2085-09-20,0·336 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Yaa Antwi (witness)."
 STN-59798,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
+STN-59798,2085-09-22,0·338 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Dennis De Graaf (witness)."
 STN-60846,2074,11–10 BTR,arrival,1,Registered: base (Zhao Helium Corporation)
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Bo Zhao, Lan Zhao, Piotr Wiśniewski, Ethan Lee and 198 more"
 STN-60846,2085-08-22,0·307 ATR,arrival,2,"New here: Kenta Kobayashi, Orla Kelly, Eoin O’Brien, Yan Zhang and 16 more"
@@ -6381,6 +6415,7 @@ US-64614,2033-08-23,52·308 BTR,birth,1,Born (US)
 US-64614,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-64614,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-127
 US-64614,2085-09-09,0·325 ATR,work,1,Post: Power plant operator (Varnholt L1 Exchange)
+US-64614,2085-09-22,0·338 ATR,health,1,"Illness, 3 days, still at work, until 0·341 ATR"
 US-66292,2029-05-01,56·194 BTR,birth,1,Born (US)
 US-66292,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-66292,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-207
@@ -6446,6 +6481,7 @@ US-91443,2060-09-26,25·343 BTR,birth,1,Born (US)
 US-91443,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-91443,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-131
 US-91443,2085-09-09,0·325 ATR,work,1,Post: Cook (Varnholt L1 Exchange)
+US-91443,2085-09-22,0·338 ATR,health,1,A year without rest
 US-91988,2025-11-24,59·036 BTR,birth,1,Born (US)
 US-91988,2085-09-15,0·331 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 US-91988,2085-09-15,0·331 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-015
@@ -6491,6 +6527,7 @@ US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 108 494 Kr, freight: 
 US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 510 560 Kr, freight: launch from Baikonur, fresh food 6 382 kg for Varnholt L1 Exchange. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Asmaa Taha (witness)."
 US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 2 001 172 Kr, line service: L1 courier run 1, Earth orbit to Varnholt L1 Exchange, 116 t, 10 passengers. Signed by Thomas Edwards (bank), Na Yu (Order of Archivists) and Alonso Ramírez (witness)."
 US-93869,2085-09-21,0·337 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Sebastian Mayer (witness)."
+US-93869,2085-09-22,0·338 ATR,money,2,"Large transaction: 115 663 Kr, steel from Earth: 1.2 t. Signed by Thomas Edwards (bank), Evie James (Order of Archivists) and Dennis De Graaf (witness)."
 US-94216,2039-04-30,46·193 BTR,birth,1,Born (US)
 US-94216,2085-08-15,0·300 ATR,arrival,2,Entered the registers aboard USS Kittiwake
 US-94216,2085-08-15,0·300 ATR,home,1,Quarters assigned: Kittiwake D4-001
@@ -6534,6 +6571,8 @@ VEH-0007,2085-08-15,0·300 ATR,record,1,Already in the registers when they were 
 VEH-0007,2085-08-26,0·311 ATR,failure,2,"Heavy failure of the work tool. Attachment out of action, machine grounded for repair. About 30 working days of repair."
 VEH-0007,2085-08-26,0·311 ATR,failure,2,Failure: Work tool
 VEH-0007,2085-09-06,0·322 ATR,failure,1,Repaired: Work tool
+VEH-0007,2085-09-22,0·338 ATR,failure,1,Minor failure of the work tool. The attachment works more slowly. About 4.9 working days of repair.
+VEH-0007,2085-09-22,0·338 ATR,failure,1,Failure: Work tool
 VEH-0008,2085-08-15,0·300 ATR,record,1,Already in the registers when they were opened
 VEH-0008,2085-08-24,0·309 ATR,failure,1,"Minor failure of the drive. Slower, higher energy use. About 10 working days of repair."
 VEH-0008,2085-08-24,0·309 ATR,failure,1,Failure: Drive
@@ -6595,6 +6634,7 @@ VN-91279,2058-06-25,27·249 BTR,birth,1,Born (VN)
 VN-91279,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 VN-91279,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-138
 VN-91279,2085-09-09,0·325 ATR,work,1,Post: Customs and transfer officer (Varnholt L1 Exchange)
+VN-91279,2085-09-22,0·338 ATR,health,1,A year without rest
 VN-97391,2028-09-23,57·340 BTR,birth,1,Born (VN)
 VN-97391,2085-09-09,0·325 ATR,arrival,2,Entered the registers at Varnholt L1 Exchange
 VN-97391,2085-09-09,0·325 ATR,home,1,Quarters assigned: Varnholt L1 R1-L1-213
